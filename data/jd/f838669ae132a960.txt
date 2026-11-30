@@ -1,0 +1,57 @@
+AMOT, founded in 1948, provides control, safety, and hazardous area solutions for engines, compressors, turbines, marine, and other industrial applications.
+AMOT is seeking a motivated and detail-oriented AI & Analytics Associate who is passionate about solving challenging business problems with data and modern AI
+tooling. In this role, you will partner with the BI & Analytics team and cross-functional stakeholders to accelerate AMOT's digital transformation by building
+analytical solutions, intelligent workflows, and AI-driven automations within the Microsoft ecosystem. This is a hands-on role designed for a graduate student
+who wants to apply academic foundations to real industrial business problems and build a portfolio of measurable outcomes.
+Position Type: Co-op / Internship (Graduate-level, semester or summer term)
+Location: [On-site – Houston]
+Duration & Schedule: 10–12 week summer internship OR 4–8 month co-op aligned to Fall, Spring, or Summer academic terms; full-time (40 hours per week).
+Key Responsibilities
+Engage with stakeholders across all levels of the organization to map end-to-end workflows for Sales, Customer Service, and Supply Chain functions, and
+translate business needs into well-scoped analytics or automation problem statements.
+Collaborate within cross-functional teams to identify process bottlenecks and propose intelligent automation opportunities, prioritizing solutions based on
+business impact, feasibility, and time-to-value.
+Leverage AI tools such as Microsoft Copilot and Claude to accelerate analysis, prototyping, and solution development, while applying sound judgment about when
+AI assistance is appropriate.
+Contribute to the design, development, and deployment of internal AI chatbots and autonomous agents within the Microsoft Azure ecosystem (Azure AI Foundry,
+Azure OpenAI, Copilot Studio, Power Platform) to improve productivity and service levels.
+Build evaluation datasets, design test cases, and measure the quality, accuracy, and safety of deployed AI agents.
+Support adoption through training, documentation, and change-management support.
+Document architectures, workflows, prompts, and lessons learned so that work is reproducible and transferable.
+Required
+EDUCATION AND EXPERIENCE:
+Currently pursuing a Master's degree (or in the final year of an undergraduate program transitioning to graduate study) in Information Systems, Computer
+Science, Data Analytics, Data Science, Business Analytics, Industrial Engineering, or a related field.
+Foundational programming skills in Python, including familiarity with libraries such as pandas, NumPy, and at least one visualization or ML library.
+Working knowledge of SQL — able to write joins, aggregations, and window functions against a relational database.
+Conceptual understanding of large language models (LLMs), prompt engineering, and retrieval-augmented generation (RAG).
+Strong analytical and problem-solving skills with a business-oriented mindset; able to frame ambiguous problems and structure an approach.
+Clear written and verbal communication skills, with the ability to explain technical concepts to non-technical stakeholders.
+Preferred
+Hands-on experience with Power BI (DAX, Power Query) or another enterprise BI tool.
+Exposure to the Microsoft Azure AI stack — Azure AI Foundry, Azure OpenAI, Azure AI Search, or Cognitive Services.
+Experience building automations with Power Automate, Copilot Studio, or similar low-code platforms.
+Familiarity with version control (Git), Jupyter notebooks, and basic software engineering hygiene.
+Coursework, projects, or internships involving applied machine learning, NLP, or generative AI.
+Prior exposure to manufacturing, industrial, or B2B operations is a plus but not required.
+What You Will Gain
+Real ownership of AI and analytics deliverables that are used by AMOT employees and influence operational decisions.
+Practical experience deploying AI solutions in an industrial manufacturing environment, including governance, security, and adoption considerations.
+A portfolio of measurable outcomes suitable for academic capstones, theses, or future job applications.
+Compensation
+Employee Type: Hourly
+Currency: USD
+Salary Minimum: 20,000
+Salary Maximum: 35,000
+Incentive: No
+Disclaimer: Where a specific pay range is noted, it is a good faith estimate at the time of this posting. The actual salary offered will be based on experience,
+skills, qualifications, market / business considerations, and geographic location.
+For more information on AMETEK's competitive benefits, please click here.
+AMETEK, Inc. is a leading global provider of industrial technology solutions serving a diverse set of attractive niche markets with annual sales over $7.5
+billion.
+AMETEK is committed to making a safer, sustainable, and more productive world a reality. We use differentiated technology solutions to solve our customers’ most
+complex challenges. We employ 22,000 colleagues, in 35 countries, that are grounded by our core values: Ethics and Integrity, Respect for the Individual,
+Inclusion, Teamwork, and Social Responsibility. AMETEK is a component of the S&P 500. Visit https://www.ametek.com/careers for more information.
+We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, national origin,
+religion, sexual orientation, gender identity, status as a veteran, and basis of disability or any other federal, state or local protected class. Individuals
+who need a reasonable accommodation because of a disability for any part of the employment process should call 1 (866) 263-8359.

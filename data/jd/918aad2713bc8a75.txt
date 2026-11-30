@@ -1,0 +1,69 @@
+Description
+Do you want to work on a team researching and developing innovative ways to produce impactful information from many different types of sensors and sources of
+data?
+Would you like to advance your ideas from concept to prototype to field testing on US military ships, aircraft, satellites, and ground systems?
+Are you excited about designing systems that will advance our nation's Intelligence, Surveillance, and Reconnaissance (ISR) and Battle Management Command and
+Control (BMC2) capabilities with leading edge technology?
+If so, and if you are currently pursuing a Bachelor's, Master's or PhD degree in Computer Science, Applied Mathematics, Electrical Engineering, Software
+Engineering, Computer Engineering, Data Science, Physics, Artificial Intelligence/Machine Learning, or Systems Engineering, we'd love to have you join our team
+at APL!
+Our team serves as the Laboratory’s premier engine for transforming cutting edge ISRT and BMC2 concepts into combat ready kill chain and counter–kill chain
+capabilities. We integrate high fidelity modeling and analytics, software interfaces and DevOps, operations and threat characterization, rapid prototyping, and
+integrated test and experimentation to address the most demanding capability gaps for the Joint Force. Our team designs and develops interoperable, end to end
+autonomous and distributed kill chain architectures and rigorously evaluates them through realistic test environments and field experimentation to ensure
+successful technology transition. Through this work, we enable warfighters to achieve and sustain dominance in contested environments across the full spectrum
+of conflict.
+As a member of our team you will:
+- You will apply your knowledge of computer science, applied mathematics, and/or engineering to challenging problems in developing algorithms, machine learning,
+artificial intelligence, pattern recognition, target detection and tracking, data fusion, and resource optimization, mathematical-physical models, software
+prototypes, and deployable software applications for ISRT applications.
+- Use mission level modeling and simulation tools to evaluate and improve ISR&T and BMC2 concepts, sensor architectures, and kill chain performance.
+- Develop new multi-sensor data fusion, and multi-sensor resource optimization techniques.
+- Develop and analyze new ISRT and BMC2 concepts and architectures.
+- Plan, execute and conduct data analysis and integration and test (I&T) for field tests and experiments.
+- Collaborate with teams to develop user interfaces, visualizations, and network/web services.
+- Present your results to project leads
+Qualifications
+You meet our minimum qualifications for the job if you...
+- Are pursuing a Bachelor's, Master's or PhD degree in Computer Science, Applied Mathematics, Electrical Engineering, Software Engineering, Computer
+Engineering, Data Science, Physics, Artificial Intelligence/Machine Learning, Systems Engineering
+- Have a passion for learning and developing new and useful things.
+- Have some skills and experience programming in Python, MATLAB, Java, C++ and/or others.
+- Have the ability to work and collaborate effectively in a team environment.
+- Have a minimum 3.0 GPA on a 4.0 scale. Note: When prompted to upload attachments, please include a copy of your college transcripts (unofficial transcripts
+are acceptable).
+- Are able to obtain an Interim Secret level security clearance by your start date and can ultimately obtain a Secret level clearance. If selected, you will be
+subject to a government security clearance investigation and must meet the requirements for access to classified information. Eligibility requirements include
+U.S. citizenship.
+You'll go above and beyond our minimum requirements if you…
+- Have prior, relevant internship experience.
+- Have experience developing fully functional software applications.
+- Have experience or desire in supporting field experimentation and test events, working with military systems, operators and/or warfighters.
+About Us
+Why Work at APL?
+The Johns Hopkins University Applied Physics Laboratory (APL) brings world-class expertise to our nation’s most critical defense, security, space and science
+challenges. While we are dedicated to solving complex challenges and pioneering new technologies, what makes us truly outstanding is our culture. We offer a
+vibrant, welcoming atmosphere where you can bring your authentic self to work, continue to grow, and build strong connections with inspiring teammates.
+At APL, we celebrate our differences of perspectives and encourage creativity and bold, new ideas. Our employees enjoy generous benefits, including a robust
+education assistance program, unparalleled retirement contributions, and a healthy work/life balance. APL’s campus is located in the Baltimore-Washington metro
+area. Learn more about our career opportunities at https://www.jhuapl.edu/careers .
+All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, gender identity or expression, sexual
+orientation, national origin, age, physical or mental disability, genetic information, veteran status, occupation, marital or familial status, political
+opinion, personal appearance, or any other characteristic protected by applicable law. APL is committed to providing reasonable accommodation to individuals of
+all abilities, including those with disabilities. If you require a reasonable accommodation to participate in any part of the hiring process, please contact
+Accessibility@jhuapl.edu .
+The referenced pay range is based on JHU APL’s good faith belief at the time of posting. Actual compensation may vary based on factors such as geographic
+location, work experience, market conditions, education/training and skill level with consideration for internal parity. For salaried employees scheduled to
+work less than 40 hours per week, annual salary will be prorated based on the number of hours worked. APL may offer bonuses or other forms of compensation per
+internal policy and/or contractual designation. Additional compensation may be provided in the form of a sign-on bonus, relocation benefits, locality allowance
+or discretionary payments for exceptional performance. APL provides eligible staff with a comprehensive benefits package including retirement plans, paid time
+off, medical, dental, vision, life insurance, short-term disability, long-term disability, flexible spending accounts, education assistance, and training and
+development. Applications are accepted on a rolling basis.
+Minimum Rate
+$22.60 Hourly
+Maximum Rate
+$47.95 Hourly
+Do you want to work on a team researching and developing innovative ways to produce impactful information from many different types of sensors and sources of
+data?
+Would you like to advance your ideas from concept to prototype to field testing on US military ships, aircraft, satellites, and ground systems?
+Are you excited about designing systems that will advance our nation

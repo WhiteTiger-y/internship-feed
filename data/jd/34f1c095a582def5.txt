@@ -1,0 +1,55 @@
+Our Gridtern Program provides currently enrolled college students with the opportunity to gain practical experience in the energy industry.
+Intern responsibilities will vary based upon your area of interest and department placement. Applying to this opportunity confirms your interest in being
+considered for one or more of the departments below for summer 2027.
+Available Roles
+Customer Data & Analytics (Waltham, MA)
+Our Customer Data & Analytics team develops and manages enterprise customer data solutions that support business operations and analytics across National Grid.
+By partnering with business and technology teams, the team delivers reliable and actionable customer insights that help improve decision-making, enhance
+operational efficiency, and create better outcomes for our customers.
+As a Gridtern, you will support this team by assisting with gathering and analyzing user feedback, supporting reporting and analysis efforts, and helping
+document business requirements and product needs. Throughout the summer, you will have opportunities to collaborate with both business and IT teams while
+gaining hands-on experience supporting customer data initiatives and product development efforts. You will develop analytical, communication, and problem-
+solving skills while contributing to stakeholder engagement activities, creating reports and insights, and supporting the successful delivery of customer data
+products and solutions. You'll also gain exposure to how enterprise data products are developed and managed while exploring opportunities to apply analytics,
+AI, and data-driven problem-solving to real business challenges that impact customers across National Grid.
+Data Analytics and Engineering Controls (Waltham, MA)
+Our Data Analytics & Engineering Controls (DA&EC) team supports Gas Asset Management & Engineering by delivering data, analytics, technology, and engineering
+solutions that improve how National Grid manages its gas assets and makes informed business decisions. The team works across data management, analytics and
+reporting, system enablement, automation, engineering controls, and continuous improvement initiatives, partnering with Engineering, Operations, IT, and other
+stakeholders to transform data into actionable insights that support the safe, reliable, and efficient operation of the gas network.
+As a Gridtern, you will support the DA&EC team while gaining hands-on experience in data analytics, process improvement, and technology solutions. You will
+assist with analyzing and validating data, developing dashboards and reports, documenting business processes and requirements, researching new technologies, and
+supporting solutions using tools such as Power BI, Snowflake, GIS, and Microsoft Copilot. Working alongside engineering, data, IT, and business teams, you will
+help solve operational challenges and contribute to initiatives that improve data quality, automation, and asset management decision-making.
+Data Science & Machine Learning (Waltham, MA)
+Our Data Science & Machine Learning team delivers advanced analytics, machine learning, and AI solutions that help the business make better decisions, improve
+operations, and manage critical infrastructure more effectively. Working across electric, gas and corporate functions in the U.S. and U.K., the team partners
+with business units to build and deploy AI, machine learning and generative AI solutions that solve business problems, improve decision-making, and drive
+operational efficiencies across National Grid.
+As a Gridtern, you will work on a data science project that addresses a real business challenge while collaborating with experienced Data Scientists and Machine
+Learning professionals. Project assignments are based on current business needs and may involve developing predictive analytics solutions, enhancing AI-powered
+tools, analyzing complex datasets, or building innovative machine learning applications. Past Gridtern projects have included analyzing smart meter data to
+identify customers with central air conditioning, enhancing National Grid's internal generative AI assistant, and developing computer vision solutions to
+improve operational efficiency and reduce costs.
+Machine Learning Engineering (Waltham, MA)
+Our Machine Learning Engineering team is responsible for building and maintaining National Grid's AI Platform. This team helps to develop various data pipelines
+that power machine learning solutions, help bring data science models into production, supports cloud infrastructure in Azure, and builds the tools and
+platforms used by data scientists and engineers across the organization.
+As a Gridtern, you will work alongside Machine Learning Engineers and Data Scientists to help build and maintain National Grid's AI Platform. You will
+contribute to machine learning projects, develop tools that support the Data Science team, collaborate on data pipelines that power data-driven solutions, and
+assist with deploying machine learning models into production environments. Additionally, you will also gain hands-on experience with technologies such as
+Python, SQL, Azure, GitHub, Docker, Kubernetes, and Airflow while developing technical skills, learning software engineering best practices, and contributing to
+projects that deliver real business impact. *This role requires a valid US Driver's license.
+National Grid Partners, Business Development (Waltham, MA)
+Our National Grid Partners (NGP) Business Development team works at the intersection of National Grid's business units and the startup ecosystem to identify,
+evaluate, and advance innovative technologies that can help solve business challenges. This team partners with stakeholders across the company to understand
+priority use cases, assess emerging technologies, connect business needs with leading startups, and support the adoption and scaling of innovative solutions.
+Through this work, they help bring visibility to cutting-edge technologies and support National Grid's efforts to operate more efficiently and effectively.
+As a Gridtern, you will gain hands-on experience supporting technology innovation, business development, and strategic analysis initiatives. You may help
+summarize business stakeholder needs, identify technology use cases, research startup technologies and market trends, and support the evaluation of potential
+opportunities. You'll assist with developing presentations, status updates, and business materials while helping connect business needs with innovative
+technology solutions. You'll also collaborate with team members on strategic projects and explore how AI and emerging technologies can improve team
+effectiveness and business outcomes. By the end of the summer, you will have strengthened your skills in business analysis, technology strategy, stakeholder
+engagement, market research, presentation development, AI applications, and strategic problem-solving.
+Network Security Operations Center (Waltham, MA)
+Our Network Security Operations

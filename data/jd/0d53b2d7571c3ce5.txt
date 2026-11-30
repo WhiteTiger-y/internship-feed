@@ -1,0 +1,66 @@
+At MITRE, your passion fuels work that impacts our nation and improves lives. This is where your skills strengthen national security, cybersecurity, health,
+transportation, and citizen services. We’re a nonprofit engineering, applied research, and advanced technology organization working in the public interest. With
+objectivity and integrity at our core, we lead federally funded research and development centers for U.S. government agencies – collaborating with industry and
+academia to deliver integrated, high-impact solutions that advance our nation’s health, security, and prosperity. Our people tackle the toughest technical
+challenges, supported by competitive benefits, meaningful career development, and a culture of innovation, collaboration, and technical excellence. Choose MITRE
+for a career with purpose — and help shape the future.
+MITRE’s Modeling and Analysis Division is partnering with MITRE’s Strategic Non-Kinetic Effects Division to host and oversee 2 Bentley University graduate
+student interns in Spring 2027 as the next phase of collaboration for our shared partnership with the Massachusetts High Technology Council (MHTC) and Bentley
+University on the MassTalent2050 project. The internship will focus on research priorities of both MITRE and Bentley to include understanding the U.S. China
+strategic competition from a workforce perspective, building upon Bentley’s role as a Massachusetts Center of Excellence for workforce intelligence along with
+leveraging workforce intelligence data. Position has a dual-reporting structure, reporting to both MITRE and Bentley’s Center for Analytics and Data Science.
+Candidates will receive additional information about this arrangement during the initial screening process.
+Job Responsibilities
+- Work collaboratively on a Spring 2027 research project that develops an analytic capability to inform U.S. strategic talent competition from a regional and/or
+global perspective
+- Conduct research to identify policies, regulations, investments, education infrastructure, geographic proximities, cost of living and/or other factors that
+contribute to the identified workforce competitive posture.
+- Deliver and enhance an interactive PowerBI tool that provides actionable insights for strategic talent competition and workforce intelligence in support of
+MassTalent2050.
+- Work within Bentley’s research computing environment of talent and workforce data to query, analyze, draw insights from, and develop PowerPoint or written
+narratives about the research findings in support of data-driven roundtable or other events.
+- If time permits, conduct predictive modeling to (1) assess which factors are the most meaningful for competitive posture and (2) assess how changes in policy
+could impact competitive posture (e.g., how “elastic” is relative competitive posture) as a way to drive actionable insight.
+Basic Qualifications
+- Sustained excellence in academic performance
+- Must be a student enrolled full-time in an accredited Master’s or PhD degree-seeking program in Business, Finance, Business Analytics, Labor Economics or a
+related degree and continue to be enrolled full-time the semester following the internship.
+- Interest in labor markets, economics, workforce policy, or topics related to strategic competition for workforce talent.
+- Proficiency with PowerBI or similar data visualization tool preferred.
+- Proficiency with one or more modern programming languages or technical tools such as Python, Java, C++, R, MATLAB, SAS, or similar platforms.
+- Experience with visualization, dashboard, or application development.
+- Must be eligible to obtain and maintain a Secret U.S Government issued Security Clearance. Per the U.S. Government’s eligibility requirements, you must be a
+U.S Citizen to be considered for a security clearance.
+- This position is fully on-site and requires a part-time commitment of 10–20 hours per week at MITRE Bedford, MA.
+Preferred Qualifications
+- Interest in serving the public.
+- Strong communication and collaboration skills.
+- Experience applying technical, analytical, or quantitative concepts in an internship, research, or lab setting.
+- Expertise in labor markets, economics, workforce policy, or topics related to strategic competition for workforce talent.
+- Experience manipulating datasets and developing visualizations or analytical outputs.
+- Experience with modeling, simulation, analysis, optimization, statistics, machine learning, or visualization.
+- Exposure to complex systems modeling, geospatial analytics, economic modeling, or operational analysis.
+Clearance
+In addition to passing MITRE’s employment background check, you may be submitted for a U.S. Government Security clearance. This is determined by the Department
+of Defense’s adjudicative guidelines for receiving a clearance, to include U.S. citizenship. Other jobs may require vetting for various levels of agency public
+trust, fitness, suitability, controlled access, and special programs access determination consistent with the work program to which you are assigned.
+This requisition requires the candidate to have a minimum of the following clearance(s):
+None
+This requisition requires the hired candidate to have or obtain, within one year from the date of hire, the following clearance(s):
+Not Applicable
+Salary compensation range and midpoint:
+$46,500 - $58,000 - $69,500 Annual
+Work Location Type:
+Onsite
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability.
+Commitment to Non-Discrimination
+All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by
+applicable federal, state, local or international law.
+MITRE intends to maintain a website that is fully accessible to all individuals. If you are unable to search or apply for jobs and would like to request a
+reasonable accommodation for any part of MITRE’s employment process, please email recruitinghelp@mitre.org for general support and collegerecruiting@mitre.org
+for intern positions. This service is for individuals requiring reasonable accommodation requests. Please note that vendor solicitations will not receive a
+reply.
+Benefits information may be found here.
+Copyright © 1997-2026, The MITRE Corporation. All rights reserved. MITRE is a registered trademark of The MITRE Corporation. Material on this site may be copied
+and distributed with permission only.

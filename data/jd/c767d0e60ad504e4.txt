@@ -1,0 +1,63 @@
+Job Description
+This Systems Engineering Intern role is within Kilby Labs, the central R&D organization of Texas Instruments (TI). The lab is chartered to develop novel and
+innovative technologies and strategies for new business opportunities, drive next generation, differentiated technologies for existing businesses and recruit
+top technical talent for TI.
+In this Systems Engineering intern role, you will have the chance to research compact and interpretable AI models and system architectures for sensing
+applications in industrial, automotive and renewable energy infrastructure, such as arc fault detection, grid fault detection, or battery state of charge and
+state of health estimation and fault detection. You will be challenged with developing interpretable AI models with the smallest memory and computation
+footprint. Techniques of interest include inherently interpretable and explainable AI (XAI) architectures, where the tradeoff between interpretability and
+computational efficiency is itself a core research challenge. You will develop new system concepts and approaches, demonstrating the concepts through system
+level simulations and hardware prototyping and engaging with the product group to drive new differentiated product development. We are looking for a dynamic,
+self-motivated, hard-working, results-oriented individual to contribute in an extremely talented team environment.
+Responsibilities
+System Knowledge: Develop and apply system expertise in a given application area and design solutions using existing TI silicon devices (DSPs, MCUs, MPUs,
+analog components, etc.) as well as specify and develop new devices
+Signal Processing: Develop algorithms to calibrate, intelligently operate and analyze sensor data, and provide desired excitation signals/results for a given
+application
+Hardware Design: Define data and control data paths, AFE hardware requirements for sensor and actuation interfaces to digital signal processing units (DSPs,
+MCUs, MPUs, etc) and work with board designers to develop prototype systems
+System Simulations: Develop complete system simulations to validate the viability of a given solution, analyze system performance requirements and perform
+system tradeoff analysis
+Prototyping: Develop a working prototype together with team members using TI product portfolio: DSP/MCU/MPU device + AFE + sensor to demonstrate solutions
+Product Development: Work with team members to provide necessary collateral (simulations, software, schematics, test infrastructure, user guides, and
+performance results) to ensure a smooth transition from prototyping to product development
+Intellectual Property: Generate relevant patents to protect TI position in the application space
+Emerging Technologies: Monitor competitive landscape for performance benchmarks relative to competition and find new applications/opportunities using existing
+TI products or define future products
+Qualifications
+Minimum Requirements:
+- Currently pursuing Masters or PhD degree in Electrical Engineering, Electrical and Computer Engineering or related field with AI and machine learning
+background for edge AI applications
+- Cumulative 3.0/4.0 GPA or higher
+Preferred Qualifications
+- Demonstrated AI/machine learning/signal processing experience for edge AI sensing solutions
+- Familiarity with interpretable and probabilistic AI methods is preferred
+- Proficient with simulation tools (e.g. Matlab/Simulink/Python) to develop system simulations that include sensor models and circuit components to analyze
+potential embedded sensing solutions
+- Experience in resolving differences between simulation and real time prototype results to demonstrate value in proposed solution
+- Circuit analysis to understand sensing frontend, noise sources, distortions, etc.
+- Experience in debugging HW/SW and delivering a prototype that meets requirements
+- On-time delivery of solutions with high quality
+- Works well with others and can brainstorm potential solutions together
+About Us
+Why TI?
+- The future starts here. As a TIer, you'll play a critical role in defining the next era of semiconductor technology and help create the innovations that shape
+the world around us.
+- Surround yourself with a team of innovators who value your unique perspective and will challenge you to bring your best self to work every day. We believe
+that fostering a culture of collaboration fuels both personal growth and technological breakthroughs. Explore our company culture .
+- At TI, your success goes beyond your work. Take advantage of comprehensive benefits designed to support your total well-being at work and in life, from
+competitive compensation to extensive health coverage and wellness programs. Learn more about our benefits offerings .
+About Texas Instruments
+Texas Instruments Incorporated (Nasdaq: TXN) is a global semiconductor company that designs, manufactures and sells analog and embedded processing chips for
+markets such as industrial, automotive, data center, personal electronics and communications equipment. At our core, we have a passion to create a better world
+by making electronics more affordable through semiconductors. This passion is alive today as each generation of innovation builds upon the last to make our
+technology more reliable, more affordable and lower power, making it possible for semiconductors to go into electronics everywhere. Learn more at TI.com .
+Texas Instruments is an equal opportunity employer and supports a diverse, inclusive work environment. All qualified applicants will receive consideration for
+employment without regard to race, color, religion, creed, disability, genetic information, national origin, gender, gender identity and expression, age, sexual
+orientation, marital status, veteran status, or any other characteristic protected by federal, state, or local laws.
+If you are interested in this position, please apply to this requisition.
+About The Team
+TI does not make recruiting or hiring decisions based on citizenship, immigration status or national origin. However, if TI determines that information access
+or export control restrictions based upon applicable laws and regulations would prohibit you from working in this position without first obtaining an export
+license, TI expressly reserves the right not to seek such a license for you and either offer you a different position that does not require an export license or
+decline to move forward with your employment.

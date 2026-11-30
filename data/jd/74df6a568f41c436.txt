@@ -1,0 +1,32 @@
+Conning is a leading global investment management firm with a long history of serving the insurance industry. We develop customized investment strategies that
+address our clients’ unique objectives, requirements and tolerance for risk. We develop solutions by leveraging Conning’s risk management tools and utilizing a
+highly disciplined investment process that relies on fundamental analysis. About the Internship: We are seeking a motivated and analytically oriented intern to
+join our Enterprise Data Management team for a 10-week Summer Internship Program in Hartford, Connecticut. As an Investment Data Analyst Intern, you will
+support the analysis, validation, and governance of investment data across the organization. Working alongside experienced professionals, you will create and
+support controls designed to compare and monitor the quality of security and issuer master data for fixed income and equity investments across different
+environments while supporting reporting, data governance, and operational processes. Throughout the internship, you will gain exposure to the full lifecycle of
+a security, including trading, new issue setup, quality ratings, portfolio compliance, investment performance, corporate actions, pricing, and vendor management
+activities. Responsibilities: Analyze and research investment data, performing daily reconciliations across internal systems and external data sources to
+identify, investigate, and resolve data discrepancies. Create and support controls used to validate and compare the quality of security and issuer master data
+for fixed income and equity investments across multiple systems and environments. Support investment performance, securities valuation, and enterprise data
+management activities by researching production-related issues and assisting with data-driven solutions. Support the collection, analysis, and reporting of
+investment and performance data used for portfolio management, compliance, and client reporting. Identify opportunities for process improvements and system
+enhancements and support projects related to reporting automation, data quality, and operational efficiency. Present a summary of key projects, analyses,
+findings, and recommendations to members of the Data Management and Middle Office teams at the conclusion of the internship. Requirements: Currently pursuing a
+Bachelor’s degree in Finance, Business, Data Analytics, or a related field, with an expected graduation date between December 2027 and December 2028. Available
+for the full duration of the program (6/7/2027 - 8/13/2027) and able to commute to our Hartford, CT office. Demonstrated interest in data and investment
+management, and basic knowledge of finance/accounting data and systems. Strong analytical, quantitative, and problem-solving skills. Proficiency with Microsoft
+Office Suite and strong Excel skills. Exposure to data visualization and reporting tools, such as Power BI, Tableau, or similar platforms, through coursework,
+projects, internships, or extracurricular activities. Excellent organizational and communication skills. Strong attention to detail and commitment to producing
+high-quality work. Ability to manage multiple priorities, work independently, and collaborate effectively in a team environment. Preferred: Coursework or
+experience involving data management, data quality, data governance, data reconciliation, or data analysis activities. SQL query writing skills Base
+Compensation: The base pay rate for this position is $25 per hour. This is not a commission-based position. Conning is an equal opportunity employer. Our
+company embraces the principles of inclusion; our employees can bring the best version of themselves to work every day. We thrive in an environment where
+everyone’s voice is heard, every idea counts, and the differences of our employees are valued. We provide reasonable accommodations to those who need them. If
+you are unable to complete this application due to a disability, contact us to ask for an accommodation or an alternative application process. We are an Equal
+Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, national origin, religion,
+sexual orientation, gender identity, status as a veteran, and basis of disability or any other federal, state or local protected class. Applicants must exhibit
+a strong commitment to meet compliance obligations reflecting Conning's core values of honesty and integrity; must accept responsibility for compliance in each
+role and comply with all applicable rules, regulations, and legal requirements. Conning is a leading global investment management firm with a long history of
+serving the insurance industry. We develop customized investment strategies that address our clients’ unique objectives, requirements and tolerance for risk. We
+develop solutions by leveraging Conning’s risk management tools and utilizing a highly disciplined investment process that relies on fundamental analysis.
