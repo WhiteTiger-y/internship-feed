@@ -1,0 +1,49 @@
+Shield AI is a venture-backed defense-tech company with the mission of protecting service members and civilians with intelligent systems. Its products include
+Hivemind autonomy software, V-BAT and X-BAT aircraft, and Aechelon simulation and synthetic reality technologies. With offices and facilities across the U.S.,
+Europe, the Middle East, and Asia-Pacific, Shield AI’s technology actively supports operations worldwide. For more information, visit www.shield.ai . Follow
+Shield AI on LinkedIn , X , Instagram , and YouTube .
+Job Description:
+The HMS Perception team develops the software that enables autonomous systems to understand the world around them. We work with sensor data, computer vision,
+tracking, sensor fusion, AI/ML, vision-language models (VLMs), vision-language-action (VLA) systems, simulation, and evaluation to provide reliable information
+and intelligent capabilities for autonomous systems operating on real platforms.
+As a Perception Software Engineering Intern, you will work with experienced engineers to develop and validate well-scoped perception software, tools, or tests.
+You will gain exposure to the path from sensor data and algorithms to software running in simulation, lab, and potentially field-test environments.
+What you'll do
+* Implement scoped C++ and/or Python features, tools, data-processing scripts, or tests under the guidance of experienced engineers.
+* Help analyze sensor data and evaluate perception performance, including object detection, tracking, sensor fusion, localization, situational awareness, or
+AI/ML-enabled perception workflows.
+* Support AI/ML projects such as curating and analyzing multimodal image, video, language, and action data; evaluating VLM/VLA models; or building tools that
+support model training and validation.
+* Support the development of unit tests, integration tests, visualizations, evaluation harnesses, and debugging tools.
+* Work with real and simulated data from cameras, EO/IR sensors, IMUs, GPS, radars, or other mission payloads.
+* Investigate software and data-quality issues using logs, metrics, and repeatable experiments.
+* Document technical work, test results, and setup procedures; participate in code reviews and team design discussions.
+* Collaborate with perception, autonomy, platform, simulation, and test engineers.
+Project Goals & Deliverables:
+The project will provide hands-on experience across simulation, flight dynamics, and verification/validation with production tooling. You'll gain exposure to
+aviation constraints and modeling, code review processes, and stakeholder communication. Your work will enable faster assessment of safe/legal/feasible flight
+scenarios and broader test coverage, ultimately de-risking future autonomy evaluations. Deliverables include tested and documented features integrated into our
+analysis pipeline or new simulation entities with performance validation reports.
+Required qualifications:
+You are an undergraduate, graduate or PhD student expected to graduate in December 2027 or Spring 2028.
+Pursuing a degree in Mechanical/Aerospace Engineering, Computer Science, Robotics, or related STEM field.
+Strong skills in C++ and Software Engineering
+Great written and verbal communication.
+Demonstrated history of showing ownership of project outcomes and delivering exceptional results.
+Record of working hard, being a trustworthy teammate, holding yourself and others to high standards, and being kind to others.
+Preferred qualifications:
+Experience with simulation software used in aerospace and robotics (e.g., JSBSim, Bullet, PhysX, Ardusim, Gazebo, IsaacSim)
+Experience with aviation certification and regulation.
+#LI-KC3
+#intern
+Full-time regular employee offer package:
+Pay within range listed + Bonus + Benefits + Equity
+Temporary employee offer package:
+Pay within range listed above + temporary benefits package (applicable after 60 days of employment)
+Salary compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, licenses and certifications, and
+specific work location. All offers are contingent on a cleared background and possible reference check. Military fellows and part-time employees are not
+eligible for benefits. Please speak to your talent acquisition representative for more information.
+###
+Shield AI is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of
+race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender identity or Veteran status. If you have a
+disability or special need that requires accommodation, please let us know.

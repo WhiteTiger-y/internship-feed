@@ -1,0 +1,40 @@
+Job Description
+This is an unpaid internship. We are excited to offer a Data Scientist Analyst Internship for a talented and motivated individual who is passionate about
+leveraging data to drive insights and solutions. As a Data Scientist Analyst Intern, you will have the opportunity to work closely with our data science team,
+gain hands-on experience in data analysis and machine learning techniques, and contribute to real-world projects that impact our business and customers.
+Department: Technology & Product
+Location: Chicago, Illinois
+Who We Are
+Our team's digital inventiveness and mobile location expertise creates brand stories that produce results. We are seasoned professionals who have worked in
+marketing, technology, mobile, and beyond. Our skills include Micro-fencing, mobile strategy, data analytics, and more.
+This Position Will Entail
+- Assist in collecting, cleaning, and organizing large datasets from various sources for analysis and modeling purposes.
+- Collaborate with data scientists and analysts to develop and implement data-driven models and algorithms to solve business problems and optimize processes.
+- Conduct exploratory data analysis (EDA) and apply statistical techniques to uncover trends, patterns, and correlations in data sets.
+- Develop and test predictive models using machine learning algorithms such as regression, classification, clustering, and deep learning.
+- Evaluate model performance, perform feature engineering, and iterate on models to improve accuracy and reliability.
+- Create data visualizations, dashboards, and reports to communicate findings and insights to stakeholders.
+- Participate in team meetings, brainstorming sessions, and knowledge sharing activities to enhance your skills and contribute to project success.
+- Learn and utilize data science tools and programming languages such as Python, R, SQL, and data manipulation libraries (e.g., pandas, NumPy, scikit-learn).
+- Other Duties as Assigned.
+Desired Skills Qualifications
+- Strong programming skills and familiarity with data science libraries and tools (e.g., Python, R, Jupyter Notebooks, TensorFlow, PyTorch).
+- Basic knowledge of data analysis, statistics, and machine learning concepts.
+- Proficiency in data manipulation, cleaning, and preprocessing techniques.
+- Excellent analytical and problem-solving skills with attention to detail.
+- Effective communication skills and ability to work collaboratively in a team environment.
+- Prior internship or coursework related to data science, machine learning, or analytics is a plus but not required.
+- Experience solving real problems using data mining techniques and with statistical rigor.
+Required Education And Work Experience
+- Pursuing a Bachelor's or master’s degree in computer science, Data Science, Statistics, Mathematics, Engineering, or a related field.
+- Strong understanding of Computer languages
+Preferred Qualifications
+- Masters, Ph.D. or equivalent experience in a quantitative field (computer science, physics, mathematics, engineering, bioinformatics)
+- Prior experience with standard ML models: Logistic Regression, Support Vector Machines, Neural Networks, and Hidden Markov Models
+- Experience implementing a real-world Recommender or Ranking system
+- Experience working with Amazon Web Services
+- Implemented multi-core/distributed software, preferably in a Linux environment
+Digital Factory is an equal opportunity employer, committed to recruiting, hiring, and promoting qualified people of all backgrounds, regardless of sex; race;
+color; creed; national origin; religion; age; marital status; pregnancy; physical, disability; sexual orientation; gender identity or any other basis protected
+by federal, state or local law.
+Digital Factory is an Equal Opportunity Employer

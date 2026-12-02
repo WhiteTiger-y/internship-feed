@@ -1,0 +1,58 @@
+About Snorkel
+Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with
+research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in
+2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.
+Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!
+Why Snorkel AI Research
+Snorkel offers the intellectual rigor of an elite academic lab with the velocity of a category-defining technology company. You will gain a macro-view of the AI
+ecosystem, working where the world’s largest models meet the world’s most complex data.
+About the Internship
+Work on the frontier of what AI models can and can’t do. The Frontier Benchmarks and Environments team benchmarks frontier model capability, builds the data and
+environments that push past it, and shapes where AI capability goes next. As an intern, you’ll conduct original research and see how those ideas move through a
+high-growth startup’s Go-To-Market (GTM) motion to create measurable impact for leading enterprises and LLM developers.
+You’ll work closely with Snorkel researchers on open-ended projects and produce clear research outputs: experiments, prototypes, internal writeups, and
+potentially publications, depending on project fit and timing.
+What You’ll Do
+Work on the frontier of what AI models can and can’t do. As an intern on the Frontier Benchmarks and Environments team, you’ll help us benchmark frontier model
+capability, build the data and environments that push past it, and shape where AI goes next. You may:
+- Map the jagged frontier: Track research and model releases, and run experiments to find where frontier models fail (e.g., coding agents, multimodal,
+enterprise environments, legal, health, scientific agents).
+- Turn hard problems into datasets and environments: Prototype benchmarks and agentic environments, and define quality criteria and error taxonomies.
+- Set the frontier agenda: Test hypotheses about where capabilities are heading and propose targets for the next generation of benchmarks.
+- Partner across Snorkel: Work with researchers, engineers, and forward-deployed engineers, and see how customer needs shape what we build.
+Example Project Areas
+Projects vary by mentor and collaboration needs, but may include:
+- Coding and terminal agent benchmarks: build and refresh evaluations, including automating refresh so benchmarks don’t go stale.
+- Enterprise agentic/RL environments: prototype environments for realistic workflows, including asynchronous, stateful, real-time settings.
+- Domain benchmarks (legal, health, scientific agents, cybersecurity): analyze model failures, define error taxonomies, and design evaluation specs.
+- Multimodal evaluation: design verification for image, audio, and game-based tasks.
+Multi-agent benchmarks: Evaluations of multi-agent systems.
+What We’re Looking For
+- PhD researcher: Currently pursuing a PhD in CS, Math, Stats, or a related field with a focus on ML or NLP, and a strong research record (e.g., NeurIPS, ICML,
+ICLR, EMNLP).
+- Builder-thinker: You write clean, scalable code that turns research ideas into working experiments, datasets, or tools, and you’re comfortable in complex
+codebases.
+- Point of view: You form your own view on where models and benchmarks are heading and take ownership of your bets.
+- Cross-functional collaborator: You work well with domain experts, engineers, and customer-facing teams, and can turn their judgment into a clear spec.
+- Entrepreneurial mindset: You’re curious about the business of AI: how startups scale, find product-market fit, and translate technical metrics into business
+ROI.
+Nice to have
+- Prior work on evaluation, data curation, synthetic data, weak supervision, NLP, or multimodal ML.
+- Experience collaborating with academic labs or participating in research programs.
+- Domain expertise in Cybersecurity, AI Safety/Red Teaming, Legal, Health and/or Biology.
+Internship Details
+- Duration: Up to six months
+- Location: Hybrid (San Francisco Office or New York City Office)
+- Compensation: Competitive, commensurate with experience
+Be Your Best at Snorkel
+Joining Snorkel AI means becoming part of a company that has market proven solutions, robust funding, and is scaling rapidly—offering a unique combination of
+stability and the excitement of high growth. As a member of our team, you’ll have meaningful opportunities to shape priorities and initiatives, influence key
+strategic decisions, and directly impact our ongoing success. Whether you’re looking to deepen your technical expertise, explore leadership opportunities, or
+learn new skills across multiple functions, you’re fully supported in building your career in an environment designed for growth, learning, and shared success.
+Snorkel AI is proud to be an Equal Employment Opportunity employer and is committed to building a team that represents a variety of backgrounds, perspectives,
+and skills. Snorkel AI embraces diversity and provides equal employment opportunities to all employees and applicants for employment. Snorkel AI prohibits
+discrimination and harassment of any type on the basis of race, color, religion, age, sex, national origin, disability status, genetics, protected veteran
+status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local law. All employment is decided on
+the basis of qualifications, performance, merit, and business need.
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform
+essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.

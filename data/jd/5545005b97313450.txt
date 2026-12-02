@@ -1,0 +1,51 @@
+Job Description
+Change the world. Love your job.
+We are seeking a highly motivated PhD student to join our Generative AI team this summer to work on cutting-edge Large Language Model (LLM) and AI Agent
+research and development for Edge AI applications. As a key member of our team, you will focus on advancing the state-of-the-art in LLMs and Agentic Systems,
+with applications in coding generation and optimization. Your work will involve exploring innovative approaches to integrate LLMs with other AI techniques to
+achieve human-like decision-making capabilities.
+In this machine learning research engineer intern role, you’ll have the chance to:
+- Research and develop novel LLM/AI agent architectures and training methods to improve performance and efficiency
+- Design and build multi-step agentic LLM systems with tool calling, planning, memory, multi-agent orchestration, and self-reflection loops
+- Train and align models with reinforcement learning from verifiable and human or AI feedback
+- Build rigorous evaluation pipelines for LLMs and agents, covering benchmarks, LLM-as-judge, agent trajectory analysis, robustness, and safety
+- Collaborate with internal business teams to define and implement AI strategies for our products
+Qualifications
+Minimum Requirements:
+- Currently enrolled in a PhD Program in Electrical and Computer Engineering, Computer Science, or related field
+- Cumulative 3.0/4.0 GPA or higher
+Preferred Qualifications
+- Solid background in Natural Language Processing, Large Language Models, and Deep Learning frameworks
+- Proven track record of designing, developing, and deploying machine learning models/LLMs as demonstrated by first-authored publications at leading AI/ML
+workshops or conferences
+- Proficiency in Python, C/C++, and software design, including debugging, performance analysis, and optimization
+- Excellent understanding of LLM architectures and transformer-based models
+- Experience with popular deep learning frameworks (e.g., PyTorch, JAX, ONNX) and LLM-specific libraries (e.g., transformers, trl, verl, vllm)
+- Knowledge of few-shot learning, transfer learning, and fine-tuning
+- Knowledge of LLM performance evaluation
+- Knowledge of reinforcement learning for LLM;
+- Knowledge of LLM post-training implementation, including PPO, DPO, and GRPO
+- Experience with Agentic AI implementation with tool calling
+- Excellent communication and interpersonal skills, with the ability to work in a dynamic and distributed team
+About Us
+Why TI?
+- The future starts here. As a TIer, you'll play a critical role in defining the next era of semiconductor technology and help create the innovations that shape
+the world around us.
+- Surround yourself with a team of innovators who value your unique perspective and will challenge you to bring your best self to work every day. We believe
+that fostering a culture of collaboration fuels both personal growth and technological breakthroughs. Explore our company culture .
+- At TI, your success goes beyond your work. Take advantage of comprehensive benefits designed to support your total well-being at work and in life, from
+competitive compensation to extensive health coverage and wellness programs. Learn more about our benefits offerings .
+About Texas Instruments
+Texas Instruments Incorporated (Nasdaq: TXN) is a global semiconductor company that designs, manufactures and sells analog and embedded processing chips for
+markets such as industrial, automotive, data center, personal electronics and communications equipment. At our core, we have a passion to create a better world
+by making electronics more affordable through semiconductors. This passion is alive today as each generation of innovation builds upon the last to make our
+technology more reliable, more affordable and lower power, making it possible for semiconductors to go into electronics everywhere. Learn more at TI.com .
+Texas Instruments is an equal opportunity employer and supports a diverse, inclusive work environment. All qualified applicants will receive consideration for
+employment without regard to race, color, religion, creed, disability, genetic information, national origin, gender, gender identity and expression, age, sexual
+orientation, marital status, veteran status, or any other characteristic protected by federal, state, or local laws.
+If you are interested in this position, please apply to this requisition.
+About The Team
+TI does not make recruiting or hiring decisions based on citizenship, immigration status or national origin. However, if TI determines that information access
+or export control restrictions based upon applicable laws and regulations would prohibit you from working in this position without first obtaining an export
+license, TI expressly reserves the right not to seek such a license for you and either offer you a different position that does not require an export license or
+decline to move forward with your employment.

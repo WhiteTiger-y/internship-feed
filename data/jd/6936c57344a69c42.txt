@@ -1,0 +1,51 @@
+Quantitative Research Intern - Enterprise Fintech
+https://owensoftware.services/
+Owen Software Services LLC is a software development and technology consulting company building integrated cybersecurity, enterprise AI, financial intelligence,
+and custom application services. Our FinWatcher Financial Tools Suite combines quantitative research, market analysis, volatility intelligence, forecasting, and
+financial reporting capabilities within the broader Owen Product System.
+We are seeking a Quantitative Research Intern to join our growing Enterprise Fintech team. This remote internship is designed for a current student or recent
+graduate interested in applying quantitative methods to financial markets while contributing to research that can inform real software products and client
+solutions.
+Internship structure
+• Length: 12-24 weeks
+• Weekly commitment: 10–20 hours per week
+• Location: Remote within the United States
+• Scheduling: Flexible around academic and professional commitments
+• Extension: The internship may be extended based on performance, project needs, and mutual interest
+Responsibilities
+• Research equities, volatility markets, financial indicators, macroeconomic conditions, and related fintech topics
+• Collect, clean, organize, and analyze financial and economic datasets
+• Evaluate market relationships, signals, risk measures, and forecasting approaches
+• Assist with backtesting quantitative strategies and validating research assumptions
+• Help develop and document proprietary indicators for the FinWatcher platform
+• Produce clear research notes, charts, reports, and presentations for technical and business audiences
+• Review academic literature and industry research relevant to volatility, risk management, financial technology, and market behavior
+• Collaborate with software, product, and research team members to translate findings into practical tools and features
+• Maintain organized, reproducible research methods and clearly document sources, limitations, and conclusions
+• Efficiently utilize our automated workflows
+Minimum qualifications
+• Current university student or recent graduate in finance, economics, statistics, mathematics, computer science, data science, business, or a related field
+• Minimum 3.0 GPA
+• Demonstrated interest in quantitative research, fintech, economics, equities, volatility, cryptocurrency, or financial markets
+• Some relevant experience through employment, internships, university research, independent projects, investment organizations, or technical coursework
+• Strong analytical reasoning and attention to detail
+• Ability to communicate quantitative findings clearly in writing
+• Ability to work independently in a remote environment and meet agreed-upon deadlines
+• Proficiency with spreadsheets and basic statistical analysis
+Preferred qualifications
+• Experience with Python, R, SQL, MATLAB, or another analytical programming language
+• Familiarity with financial datasets, APIs, time-series analysis, econometrics, forecasting, or backtesting
+• Knowledge of options, the VIX, volatility modeling, portfolio risk, or market microstructure
+• Experience creating data visualizations or writing formal research reports
+• Familiarity with Git, reproducible research workflows, or collaborative software-development practices
+What you will gain
+• Hands-on experience contributing to an enterprise financial-intelligence service
+• Exposure to quantitative product development and applied financial research
+• Opportunities to produce publishable research and portfolio-quality work
+• Direct collaboration with company leadership and technical contributors
+• Experience translating financial theory and data analysis into practical software capabilities
+• Meaningful responsibility within a growing technology company
+The ideal candidate is intellectually curious, reliable, and comfortable investigating questions that may not have obvious answers. You should enjoy working
+with financial data, testing ideas objectively, documenting your reasoning, using automated workflows and explaining complex findings in practical language.
+Owen Software Services LLC is committed to providing an inclusive professional environment. Qualified applicants will be considered without regard to race,
+color, religion, sex, national origin, disability, veteran status, or any other status protected by applicable law.

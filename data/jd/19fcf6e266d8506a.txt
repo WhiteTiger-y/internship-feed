@@ -1,0 +1,50 @@
+Who We Are
+Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to
+increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer
+and healthier lives. Calico’s highly innovative technology labs, its commitment to curiosity-driven discovery science and, with academic and industry partners,
+its vibrant drug-development pipeline, together create an inspiring and exciting place to catalyze and enable medical breakthroughs.
+Position Description
+Calico is seeking an intern to join the Machine Learning (Molecule Design) group. To succeed, you will need to be an enthusiastic team player, detail-oriented,
+extremely organized and comfortable working on complex problems. In this position, you will develop novel machine learning methods to advance our CAMOLE design
+platform, from initial hit finding for challenging targets to maturation of hits into therapeutic candidates. You will work closely with members of the Machine
+Learning (Molecule Design) group on cutting-edge topics, including fine-tuning generative models on multimodal data, multi-objective optimization, and designing
+intelligent data acquisition strategies. The specific topic of the internship will be discussed between the successful candidate and the team.
+Responsibilities
+- Gain expertise in state-of-the-art research in machine learning based molecule design
+- Implement novel ideas for fine-tuning generative models using multimodal physics-based modeling and experimental feedback, multi-objective optimization, or
+active data acquisition strategies
+- Develop benchmarks to validate models and compare performance to existing internal and public methods
+- Communicate results through presentation and/or publication
+Position Requirements
+- Currently pursuing an MS/PhD degree, in Computer Science, Machine Learning, Computational Biology, Biomedical Informatics, Statistics, Applied Mathematics,
+Physics or related field
+- Experience applying machine learning to solve challenging problems, and with modern machine learning techniques
+- Knowledge of Python and deep learning frameworks (such as PyTorch, TensorFlow, JAX)
+- Strong analytical and quantitative problem solving skills
+- Detail-oriented and organized
+- Strong teamwork and communication skills
+- Self-motivated with a “can-do” attitude
+- Flexible, able to respond quickly to shifting priorities and able to multitask
+- Available to work for the summer months in person at our location in South San Francisco, CA
+Nice To Have
+- Experience in molecule design, cheminformatics, generative modelling and geometric deep learning
+- Familiarity with molecular dynamics tools and force-field modelling
+About Our Program
+Calico’s internship program is a paid 12-week program over the summer for students interested in understanding the fundamental science of aging and finding
+treatments for the associated and intractable diseases. Working in a collaborative environment and fully embedded in one of our labs/teams, Calico interns
+tackle a unique project under the mentorship of at least one of our scientists or engineers.
+Program Features
+- 3-month summer timeline
+- In-person experience at our offices in South San Francisco
+- Matching with at least one Calico mentor
+- Group supplemental activities weekly featuring guest speakers, Senior Leadership spotlights, and discussion groups on aging science, our drug development
+approach, and more
+- End-of-summer company-wide project showcase and poster session
+- Competitive compensation ($45 - $65/hour) and monthly living expenses stipend
+Program Eligibility
+- Able to work in-person at our offices in South San Francisco
+- Free for a consecutive period of 11-12 weeks in June, July, and August
+- Not graduating before December 2027
+- Exception for students enrolling into a graduate degree program in Fall 2027
+- Must be enrolled in a US university
+- Must apply by application deadline: February 1, 2027.

@@ -1,0 +1,44 @@
+How can an AI assistant tell whether it completed a task that requires several tool calls and information from an image? At Meta Superintelligence Labs, we
+study how to train and evaluate models that use tools. In this internship, you will build tasks with outcomes you can check, study where a model loses track of
+the goal, and test whether a change to its training helps it complete new tasks.
+Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD) Responsibilities:
+- Design tasks, including the relevant environments and eval sets that require an agent to interpret visual information and use tools across several steps for
+achieving long-horizon goals.
+- Build end to end post-training as well as evaluation frameworks covering various stages such as SFT and RL for verifying the effectiveness of proposed
+approaches over diverse multimodal use cases.
+- Ideate, iterate and implement design of novel algorithmic techniques to push the frontier of SOTA LLMs on multimodal agentic use cases.
+- Work with broader team comprising of researchers and engineers to collaborate as well as communicate research outcomes thorough technical reports and/or
+publications.
+Minimum Qualifications:
+- Research experience in machine learning, deep learning, or natural language processing
+- Experience writing research code in Python, C++, or a comparable programming language
+- Experience implementing or adapting models in PyTorch or a comparable deep learning framework
+- Must obtain work authorization in the country of employment at the time of hire and maintain ongoing work authorization during employment
+Preferred Qualifications:
+- Proven track record of achieving significant results, as demonstrated by grants, fellowships, patents, first-authored publications at leading conferences, or
+previous internship projects
+- Experience designing controlled experiments to evaluate models or training methods and explaining model behavior through quantitative analysis and individual
+examples
+- Experience training or evaluating models that process both images and text
+- Experience with supervised fine-tuning, reinforcement learning, or reward modeling
+- Experience building an agent that uses tools, or an environment in which an agent can act
+- Experience designing benchmarks, collecting demonstrations, or writing automated checks for task success
+- Experience sharing research through a paper, an open-source contribution, or a reproducible research project
+About Meta:
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
+Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like
+augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help
+shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the
+rules of physics.
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin,
+sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual
+stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also
+consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in
+certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with
+applications for employment.
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or
+accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+$7,650/month to $12,667/month + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
+rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
+benefits. Learn more about benefits at Meta.

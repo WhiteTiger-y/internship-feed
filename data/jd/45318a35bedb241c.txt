@@ -1,0 +1,54 @@
+Who We Are
+Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company whose mission is to harness advanced technologies and model systems to
+increase our understanding of the biology that controls human aging. Calico will use that knowledge to devise interventions that enable people to lead longer
+and healthier lives. Calico’s highly innovative technology labs, its commitment to curiosity-driven discovery science and, with academic and industry partners,
+its vibrant drug-development pipeline, together create an inspiring and exciting place to catalyze and enable medical breakthroughs.
+Position Description
+Calico is seeking an intern to join the Machine Learning team. We are looking for someone who is excited by creative applications of machine learning to the
+life sciences, enjoys open-ended problems without a clear playbook, and brings rigor and organization to exploratory research. In this role, you will develop
+and apply machine learning methods that extract biological signals from unsupervised representations of imaging, physiological and genomic data in large human
+cohorts. You will work closely with ML researchers and interdisciplinary scientists to advance our platform to uncover novel therapeutic targets and enable drug
+discovery in aging and age-related diseases.
+Responsibilities
+- Work within an interdisciplinary team to design and implement state-of-the-art representation learning frameworks (self-, semi-, and unsupervised learning)
+for multimodal human cohort data
+- Explore new research directions across the model development lifecycle, from multimodal integration of imaging, clinical time series and electronic health
+records to longitudinal modeling of disease progression and links to human genetics
+- Identify high-impact scientific questions where machine learning can reveal new biology, and connect findings to ongoing research programs across Calico,
+supported by scalable code for analysis and large-scale model training
+- Interpret and communicate results to team members and a wider audience of interdisciplinary scientists, including computational and experimental biologists
+Position Requirements
+- Currently pursuing an MS or PhD degree in computer science, computational biology, bioinformatics, statistics, applied mathematics, or a related field
+- Knowledge of state-of-the-art machine learning methods, particularly advancements in representation learning, multimodal ML, vision-language models
+- Experience with Python and machine learning frameworks (PyTorch, JAX, etc.)
+- Fluency with AI-assisted development tools and agentic workflows (e.g., Claude Code, Codex) to accelerate prototyping, launch experiments at scale, and
+synthesise analyses
+- Rigor in experimental design and evaluation, including careful baselines, ablations and validation of results
+- Comfort working iteratively with large, messy real-world datasets
+- Strong analytical and quantitative problem-solving skills
+- Flexible, able to respond quickly to shifting priorities, and able to multitask
+- Strong teamwork and communication skills
+- Available to work for the summer months in person at our office in South San Francisco, CA
+Nice To Have
+- Experience in applying machine learning methods to life science problems.
+- Familiarity with statistical genetics and computational biology (e.g., GWAS, fine-mapping, colocalization).
+- Experience working with biobank-scale datasets, biomedical imaging, electronic health records (EHR), or clinical time-series data.
+About Our Program
+Calico’s internship program is a paid 12-week program over the summer for students interested in understanding the fundamental science of aging and finding
+treatments for the associated and intractable diseases. Working in a collaborative environment and fully embedded in one of our labs/teams, Calico interns
+tackle a unique project under the mentorship of at least one of our scientists or engineers.
+Program Features
+- 3-month summer timeline
+- In-person experience at our offices in South San Francisco
+- Matching with at least one Calico mentor
+- Group supplemental activities weekly featuring guest speakers, Senior Leadership spotlights, and discussion groups on aging science, our drug development
+approach, and more
+- End-of-summer company-wide project showcase and poster session
+- Competitive compensation ($45 - $65/hour) and monthly living expenses stipend
+Program Eligibility
+- Able to work in-person at our offices in South San Francisco
+- Free for a consecutive period of 11-12 weeks in June, July, and August
+- Not graduating before December 2027
+- Exception for students enrolling into a graduate degree program in Fall 2027
+- Must be enrolled in a US university
+- Must apply by application deadline: February 1, 2027.

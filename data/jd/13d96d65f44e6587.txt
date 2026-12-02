@@ -1,0 +1,63 @@
+Overview
+Research Internships at Microsoft provide a dynamic environment for research careers with a network of world-class research labs led by globally-recognized
+scientists and engineers, who pursue innovation in a range of scientific and technical disciplines to help solve complex challenges in diverse fields, including
+computing, healthcare, economics, and the environment.
+Come join us in exploring how hardware security can keep pace with evolving cryptographic standards. Cryptographic technologies are fundamental to securing
+modern computing systems, protecting information, establishing trust, and enabling secure communication. However, advances in quantum computing are driving the
+need for new cryptographic approaches that can withstand emerging computational threats. The transition to post-quantum cryptography introduces new challenges
+in algorithm design, efficient implementation, and integration into resource-constrained hardware platforms.
+Research in post-quantum cryptography and hardware security explores how emerging cryptographic algorithms and innovative hardware architectures can work
+together to provide efficient, scalable, and robust security solutions. An important direction is crypto-agility: designing hardware architectures that can
+accommodate evolving cryptographic standards and emerging algorithms without requiring substantial redesign. This includes exploring shared computational
+resources, modular cryptographic engines, and reconfigurable hardware architectures.
+About the Opportunity
+As a Research Intern, you will explore the intersection of applied cryptography, computer architecture, and hardware security. You will work with experienced
+researchers and engineers to investigate emerging cryptographic algorithms and develop innovative hardware architectures for their efficient implementation.
+Depending on your background and research interests, your work may include:
+- Emerging Post-Quantum Cryptography: Investigate and evaluate emerging cryptographic algorithms, including hash-based digital signatures (SLH-DSA), code-based
+key encapsulation mechanisms (HQC), FN-DSA (Falcon), and other post-quantum cryptographic candidates.
+- Hybrid Cryptography: Explore hybrid classical and post-quantum cryptographic constructions and their efficient implementation in hardware.
+- Crypto-Agile Architectures: Research flexible hardware architectures that support multiple cryptographic algorithms through shared arithmetic and hashing
+engines, modular accelerators, and reconfigurable datapaths.
+- Hardware Design and Prototyping: Design and implement cryptographic hardware using SystemVerilog, exploring novel architectures and optimization techniques.
+- Security and Performance Evaluation: Validate hardware implementations through simulation, formal verification, and FPGA prototyping. Analyze tradeoffs in
+performance, silicon area, power consumption, and implementation security, including resistance to side-channel attacks.
+- Research Dissemination: Collaborate with researchers and engineers to publish findings, contribute to open-source projects, and present research at technical
+conferences.
+This opportunity provides an exciting environment to conduct applied research at the intersection of cryptography and hardware security, with the potential to
+contribute to the broader research community and advance the design of more trustworthy computing platforms.
+Responsibilities
+Research Interns put inquiry and theory into practice. Alongside fellow doctoral candidates and some of the world’s best researchers, Research Interns learn,
+collaborate, and network for life. Research Interns not only advance their own careers, but they also contribute to exciting research and development strides.
+During the 12-week internship, Research Interns are paired with mentors and expected to collaborate with other Research Interns and researchers, present
+findings, and contribute to the vibrant life of the community. Research internships are available in all areas of research, and are offered year-round, though
+they typically begin in the summer.
+Qualifications
+Required Qualifications
+- Currently enrolled in a Master Degree program in Computer Science, STEM, or a relevant field.
+Other Requirements
+- Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.
+- In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant
+work or research samples. After you submit your application, a request for letters may be sent to your list of references on your behalf. Note that reference
+letters cannot be requested until after you have submitted your application, and furthermore, that they might not be automatically requested for all candidates.
+You may wish to alert your letter writers in advance, so they will be ready to submit your letter.
+Preferred Qualifications
+- Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.
+- Experience designing digital hardware in a hardware description language such as SystemVerilog or Verilog.
+- Research experience in applied cryptography, such as post-quantum, hash-based, code-based or lattice-based schemes.
+- Experience implementing cryptographic algorithms in hardware or software.
+- Experience with FPGA prototyping or ASIC design flows, including simulation and synthesis.
+- Experience analyzing performance, area or power tradeoffs in hardware designs.
+- Experience with side-channel analysis or countermeasures, such as masking or leakage assessment.
+- Prior research experience shown by publications or research projects.
+Research Sciences IC2 - The base pay range for this internship is USD $5,690 - $11,210 per month.
+There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range
+for this role in those locations is USD $7,410 - $12,250 per month.
+Research Sciences IC3 - The base pay range for this internship is USD $6,810 - $13,480 per month.
+There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range
+for this role in those locations is USD $8,920 - $14,610 per month.
+Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/us/en/us-
+intern-pay
+Microsoft accepts applications and processes offers for these roles on an ongoing basis throughout the academic calendar (September - April).
+This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.
+Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenshi

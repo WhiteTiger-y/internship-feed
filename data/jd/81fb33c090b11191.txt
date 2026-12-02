@@ -1,0 +1,64 @@
+Work Location Type: Hybrid
+About Grainger
+W.W. Grainger, Inc., is a leading broad line distributor with operations primarily in North America, Japan and the United Kingdom. At Grainger, We Keep the
+World Working® by serving more than 4.5 million customers worldwide with products and solutions delivered through innovative technology and deep customer
+relationships. Known for its commitment to service and award-winning culture, the Company had 2024 revenue of $17.2 billion across its two business models. In
+the High-Touch Solutions segment, Grainger offers approximately 2 million maintenances, repair and operating (MRO) products and services, including technical
+support and inventory management. In the Endless Assortment segment, Zoro.com offers customers access to more than 14 million products, and MonotaRO.com offers
+more than 24 million products. For more information, visit www.grainger.com.
+Compensation
+This position is hourly, and the starting pay rate is $42/hour.
+The rate of pay provided above is not a guarantee of compensation. The rate reflects the expected base pay for this role at the time of this posting based on
+the job grade for this position. Grainger reserves the right to amend, modify, or terminate its compensation and benefit programs in its sole discretion at any
+time, consistent with applicable law.
+Internship Overview
+The Grainger Technology Group (GTG) internship is a 10-week, paid program based in our downtown Chicago office where interns work across teams such as Product
+Engineering, Cybersecurity, Applied Machine Learning, User Experience, Digital Experience Analytics, and more to help build the technology that keeps Grainger
+and its customers moving. As a GTG intern, you will be treated as a member of the team and contribute to meaningful work tied to real customer and business
+outcomes, not a separate side project. You will gain hands-on exposure to modern technology stacks, digital platforms, AI-enabled workflows, and enterprise
+systems while learning from experienced team members. Throughout the summer, you will also participate in networking, social, and professional development
+events and present the work you accomplished to senior leadership.
+Position Details
+As an Applied Machine Learning Intern, you will work at the intersection of machine learning engineering, data science, product thinking, and applied research.
+You will help explore data, frame problems, evaluate model approaches, and contribute to machine learning solutions that support Grainger customers, team
+members, suppliers, and business partners at scale. This role is ideal for someone who is curious, analytical, comfortable learning independently, and excited
+to use modern AI and ML tools responsibly while also validating outputs, understanding tradeoffs, and communicating what to build and why.
+You Will
+- Conduct applied machine learning research and experimentation connected to real business and customer problems.
+- Translate ambiguous questions into clear problem statements, hypotheses, data needs, evaluation criteria, and recommended approaches.
+- Explore, prepare, and analyze large-scale data to uncover patterns, opportunities, limitations, and risks within your problem area.
+- Develop, test, and evaluate machine learning models, including transformer-based, natural language processing, computer vision, or other applied AI techniques
+when appropriate.
+- Use Python, SQL, Git, modern ML tooling, and AI-enabled workflows to prototype, analyze, document, and improve solutions.
+- Evaluate model performance, data quality, bias, reliability, scalability, and applicability in different business contexts.
+- Collaborate with machine learning engineers, data scientists, software engineers, product partners, and business stakeholders to integrate ML solutions into
+existing systems and workflows.
+- Assist with production activities such as model packaging, handoff, documentation, monitoring considerations, and operational readiness when required.
+- Communicate findings, tradeoffs, and recommendations clearly to both technical and non-technical audiences.
+- Demonstrate ownership, curiosity, adaptability, and critical thinking while learning new tools and contributing as part of the team.
+- Present your work, impact, and key learnings to technology leaders at the end of the internship.
+You Have
+- Currently pursuing a degree in Computer Science, Data Science, Applied Mathematics, Statistics, Machine Learning, Artificial Intelligence, or a related
+technical field, or equivalent practical experience.
+- Expected graduation with a degree between December 2027 and June 2028; current enrollment in a graduate program (MS or PhD) is preferred.
+- Strong foundation in machine learning concepts, including model evaluation, feature/data analysis, and transformer-based models.
+- Experience coding in Python and working with SQL or other data query tools.
+- Familiarity with version control systems such as Git.
+- Ability to explain technical decisions, compare approaches, and describe the tradeoffs behind tools, models, or methods.
+- Curiosity and evidence of self-directed learning, experimentation, research, projects, or building outside of required coursework.
+- Strong communication and collaboration skills, with the ability to work across technical and non-technical teams.
+- Interest in building responsible, useful, and scalable ML solutions that create value for real users and business outcomes.
+- Does not require sponsorship.
+Preferred Qualifications
+- Practical experience in natural language processing (NLP), computer vision (CV), recommendation systems, forecasting, optimization, information retrieval, or
+generative AI applications.
+- Experience with common ML/data libraries, cloud-based tools, notebooks, experimentation platforms, or MLOps concepts.
+- Previous internship, research, industry, open-source, or project experience applying ML to real data or ambiguous problems.
+- Ability to use AI tools thoughtfully, validate outputs, and articulate when and why a tool is or is not appropriate.
+We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation,
+age, citizenship, marital status, disability, gender identity or expression, protected veteran status or any other protected characteristic under federal,
+state, or local law. We are proud to be an equal opportunity workplace.
+We are committed to fostering an inclusive, accessible work environment that includes both providing reasonable accommodations to individuals with disabilities
+during the application and hiring process as well as throughout the course of one’s employment, should you need a reasonable accommodation during the
+application and selection process, including, but not limited to use of our website, any part of the application, interview or hiring process, please advise us
+so that we can provide appropriate assistance.

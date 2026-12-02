@@ -1,0 +1,54 @@
+Before the detail, here's the challenge you'd help us solve.
+We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can
+say this. Every role here, whatever the team, plugs into that.
+Here’s what this particular role covers.
+🛠️ About the Spatial AI Team
+The Spatial AI team at Wayve Labs builds world class Spatial Intelligence for Embodied AI applications. Our models span a range of tasks from geometric
+inference to world modelling. At the perception end of the spectrum, we have methods to flexibly assimilate images, rig information, LIDAR and other sensor
+modalities to understand vehicle and scene state, including ego-pose, depth and motion. At the generative end, we build models to predict pixels and sensor
+streams into the future, with geometric and object conditioning and control. We publish our work at top flight conferences such as CVPR and NeurIPS, and apply
+it to real-world tasks for our vehicle fleet, and beyond to cross embodiment applications and manipulation. We work closely with foundation, world modelling and
+robotics teams at Wayve to deliver impact via new capabilities and fundamental unlocks to existing problems. As an intern, you will own an ambitious research
+project with a clear path to publication, working alongside researchers and engineers who are leaders in 3D vision, generative modelling and robot learning,
+with access to large-scale data and compute. Internships are open for summer 2027 and year-round.
+🧠 Your day-to-day
+Develop your research project: implement ideas, train models and analyse results.
+Meet regularly with your mentor to review progress, debug problems together and decide on the next experiments.
+Run experiments on large-scale compute and datasets that are hard to access in academia, including driving fleet data, diverse in-the-wild video and robotics
+data.
+Keep up with a fast-moving field, share findings with the team, and get feedback from researchers working on related problems in reconstruction, world models
+and robotics.
+Write up your work for submission to a top-tier conference towards the end of your internship.
+🧩 What you'll be working on
+Your project will be scoped with you to match your interests and the team's priorities. Example areas include:
+Video Models and Self-Supervised Learning: Evaluate and develop self-supervised learning strategies for geometry, from latent action models trained on massive
+unlabelled datasets, to repurposing large pre-trained video generation models as geometry learners.
+World Modelling and Synthesis: Develop geometry-aware world modelling techniques to create 3D consistent and controllable synthesis. Apply rig-agnostic encoders
+to driving and robot policies across embodiments.
+3D as Code: Explore emerging approaches that represent the world as editable programs, with agents in the loop to reconstruct and generate 3D assets, scene
+layouts and dynamics as code (e.g., Blender). Combine outputs with procedural generation to produce scalable, controllable synthetic data streams.
+Multimodal conditioning: Condition Geometry Foundation Models on rig metadata, LiDAR, IMU and other signals, and learn to infer them when they are missing.
+Data and evaluation: Integrate and measure the value of diverse data sources, such as novel imaging techniques, in-the-wild video, and synthetic / procedural
+generation, and build benchmarks that measure geometric quality where ground truth is scarce.
+🙌 You should apply if
+You are currently pursuing a PhD in Computer Science, Robotics, Electrical Engineering or a related field, with a focus on Machine Learning, Computer Vision or
+Robotics.
+You have research experience in 3D vision or spatial AI, e.g., SfM/SLAM, multi-view geometry, learned 3D reconstruction, depth estimation, point tracking, novel
+view synthesis, efficient primitive based and/or diffusion models, agentic 3D reconstruction techniques.
+You have strong Python and PyTorch skills, and experience training deep learning models.
+You understand evaluation methodology for deep learning and 3D perception systems: metrics, validation strategies and ablations.
+You have a track record of publications at venues such as CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, CoRL, RSS or ICRA.
+Nice to haves: Experience with robot learning or manipulation, self-supervised representation learning, video generative or world models, procedural 3D content
+generation or LLM agents, multi-camera rigs, or large-scale distributed training.
+Curiosity, independence, and the motivation to take a research idea from prototype to a strong publication.
+A quick, honest note before you apply.
+Wayve is not a mature, fully-structured place with the playbook already written. Much of how we work is still being written, and if you join, you’ll help write
+it. That suits people who want real ownership more than people who need a settled structure from day one.
+If that sounds like the kind of problem you want to spend your time on, we’d really like to hear from you.
+At Wayve we're committed to creating a diverse, fair and respectful culture that is inclusive of everyone based on their unique skills and perspectives, and
+regardless of sex, race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual
+orientation, gender identity, veteran status, pregnancy or related condition (including breastfeeding) or any other basis as protected by applicable law.
+For more information visit Careers at Wayve. To learn more about what drives us, visit Values at Wayve
+DISCLAIMER: We will not ask about marriage or pregnancy, care responsibilities or disabilities in any of our job adverts or interviews. However, we do look to
+capture information about care responsibilities, and disabilities among other diversity information as part of an optional DEI Monitoring form to help us
+identify areas of improvement in our hiring process and ensure that the process is inclusive and non-discriminatory.

@@ -1,0 +1,56 @@
+Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you
+intellectually and professionally?
+About Analog Devices
+Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent
+Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help
+drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's
+innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X.
+At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on
+meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that
+will become a part of your professional network.
+ADI’s culture values aligned goals, work-life balance, continuous and life-long learning opportunities, and shared rewards. The internship program features
+various lunch-and-learn topics and social events with other interns and full-time employees.
+At ADI, our goal is to develop our interns so they are the first to be considered for full-time roles.
+Apply now for the opportunity to grow your career and help innovate ahead of what’s possible.
+The Analog Garage is ADI’s research & innovation lab, located in the heart of downtown Boston. We pioneer breakthrough technologies to solve high-impact
+problems that drive tangible value. Bringing together engineers, research scientists, and business leaders, we develop new technologies and solutions in a fast-
+paced and evidence-driven innovation culture.
+About The Role
+The Algorithmic Solutions Group at the Garage develops cutting-edge, efficient algorithms to bring intelligence to the physical world. We fuse state-of-the-art
+machine learning with deep domain expertise to convert raw physical data into actionable insights, solving the hard problems where off-the-shelf solutions fall
+short.
+We are looking for a motivated research intern to develop algorithms for a high-impact biomedical sensing project, applying novel AI and signal processing
+techniques to interpret noisy, real-world radio-frequency (RF) signals from highly lossy media. You will collaborate closely with researchers across RF systems,
+machine learning, and signal processing, while being bounded by practical signal chain constraints.
+What You'll Do
+- Design and prototype algorithms to advance the state of the art in computational RF sensing, spanning analytical and learning-based methods for clutter
+suppression, detection, and reconstruction, as well as hardware-algorithm co-design.
+- Use software simulations and real-world data to demonstrate feasibility and evaluate algorithm performance.
+- Document results as internal technical reports, with opportunities to publish in top-tier conferences or journals based on the significance of findings.
+Required Qualifications
+- Enrolled in a PhD program with a concentration in Electrical Engineering, Computer Science, or a related field. Preference will be given to candidates within
+two years of completing their PhD.
+- Strong fundamentals in machine learning, deep learning, and signal processing.
+- Proficiency in Python and ML frameworks (PyTorch or TensorFlow).
+- Strong analytical, problem-solving, and communication skills.
+Preferred Qualifications
+You’ll stand out with one or more of the qualifications below. Even if you don’t meet these points or aren’t sure, we encourage you to apply. Tell us about your
+research, interests, and the perspective you would bring to the team.
+- Strong publication record in top conferences or journals.
+- Interest in biomedical sensing.
+- Experience in AI/ML for computational sensing or imaging, and inverse problems.
+- Familiarity with RF signals and systems for sensing or imaging is a plus.
+- Experience in AI/ML and optimization for hardware-algorithm co-design.
+- Domain knowledge in wave physics or electromagnetic simulation and modeling.
+For positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce -
+Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US
+Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.
+Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion,
+age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy,
+parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other
+legally protected group.
+EEO is the Law: Notice of Applicant Rights Under the Law.
+Job Req Type: Internship/Cooperative
+Required Travel: No
+The expected wage range for a new hire into this position is $22 to $41.
+Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors.

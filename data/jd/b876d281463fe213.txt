@@ -1,0 +1,31 @@
+At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine
+connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to
+prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters. The
+Position 2027 Summer Intern - Computational Science We advance science so that we all have more time with the people we love. Department Summary We are a
+dedicated bioinformatics team translating complex genomic data into actionable clinical insights. We manage end-to-end bioinformatics workflows to ensure
+accurate, timely analysis results, while continuously developing and validating next-generation analytical pipelines for new clinical assays. This internship
+position is located in Santa Clara, on-site. The Opportunity Explore new tools and algorithm to improve bioinformatics pipeline performance. Design, benchmark,
+and optimize scalable, reproducible NGS bioinformatics pipelines. Implement sample- and run-level statistical QC metrics. Program Highlights Intensive 12-weeks,
+full-time (40 hours per week) paid internship. Program start dates are in May/June (Summer). A stipend, based on location, will be provided to help alleviate
+costs associated with the internship. Ownership of challenging and impactful business-critical projects. Work with some of the most talented people in the
+biotechnology industry. Who You Are Required Education Must be pursuing a PhD degree (enrolled student). Required Majors: Bioinformatics, Computer Science,
+Computational Biology, Statistics. Required Skills Expertise working with R or Python, knowledge of object-oriented programming and modular scripting.
+Experience in data science methods such as data analysis, data visualization, machine learning and statistical modeling. Knowledge and understanding of biology
+concepts, including human genetics and genomic sequencing. Effective analytical, communication and presentation skills. Passionate about innovations in the
+diagnostics and biomedicine field. Preferred Knowledge, Skills, and Qualifications Deep understanding of high-throughput sequencing data analysis across various
+modalities (targeted panels, WGS/WES, transcriptomics, or liquid biopsy/ctDNA). In-depth understanding of statistical modeling and machine learning. Excellent
+communication skills suited for navigating complex, cross-functional organizational environments. Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $52.00 per hour. Actual pay will be determined based on experience,
+qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off benefits. Who we are
+A healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access
+to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests
+conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver
+life-changing healthcare solutions that make a global impact. Let’s build a healthier future, together. Roche is an equal opportunity employer. It is our policy
+and practice to employ, promote, and otherwise treat any and all employees and applicants on the basis of merit, qualifications, and competence. The company's
+policy prohibits unlawful discrimination, including but not limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities
+status, and consistent with all federal, state, or local laws. If you have a disability and need an accommodation in relation to the online application process,
+please contact us by completing this form Accommodations for Applicants. We believe it’s urgent to deliver medical solutions right now – even as we develop
+innovations for the future. We are passionate about transforming patients’ lives. We are courageous in both decision and action. And we believe that good
+business means a better world. That is why we come to work each day. We commit ourselves to scientific rigor, unassailable ethics, and access to medical
+innovations for all. We do this today to build a better tomorrow. We are proud of who we are, what we do, and how we do it. We are many, working as one across
+functions, across companies, and across the world. We are Roche.

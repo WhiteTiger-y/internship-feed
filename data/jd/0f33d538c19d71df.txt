@@ -1,0 +1,48 @@
+Before the detail, here's the challenge you'd help us solve.
+We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can
+say this. Every role here, whatever the team, plugs into that.
+Here’s what this particular role covers.
+🛠️ About the MEGA Team
+MEGA is building foundation models for general-purpose robots beyond self-driving vehicles. Our focus is on creating intelligent agents that can perceive,
+reason, move and manipulate the physical world across diverse embodiments, including mobile manipulators, dual-arm platforms and humanoids. While we are
+building working systems, our focus is on research and innovation, including externally communicating our work through publications. Focus areas include topics
+in pre-training for robotics such as scalable self-supervised representation learning, learning using robot native multimodal modalities; topics in post-
+training for robotics such as on-deployment learning, agentic robotics, RL. Your day-to-day work may span vision-language-action models, world and action
+models, multimodal and omni models, video generation, reinforcement learning, imitation learning and behavioral cloning. You will collaborate closely with
+researchers, ML engineers, roboticists and hardware teams to move ambitious ideas rapidly from research hypotheses to large-scale experiments and impressive
+real-world capabilities. Internships are open for summer 2027 and year-round.
+🧠 Your day-to-day
+Develop your research project: implement ideas, train models and analyse results.
+Work with and learning from a team of world class researchers
+Run experiments on large-scale compute and datasets that are hard to access in academia, such as robot adjacent and robot data.
+Keep up with a fast-moving field, share findings with the team, and get feedback from researchers working on related problems in reconstruction, world models
+and robotics.
+Write up your work for submission to a top-tier conference towards the end of your internship.
+🧩 What you’ll be working on
+Your project will be scoped with you to match your interests and the team’s priorities. Example areas include:
+Pre-training for robotics:
+Scalable Video Models and Self-Supervised Learning
+Representation learning for robot specific modalities such as tactile, force, visual from multiple sensors
+Post-training for robotics:
+On-deployment learning
+Reinforcement learning and close-to-robot learning
+Agentic Robotics
+🙌 You should apply if you have
+Deep experience in machine learning, with a focus on one or more of: vision-language models, video models, robot policies, or foundation models for robotics or
+embodied AI.
+Experience with scalable training, such as multi-node training, large datasets and/or large model training.
+Strong research track record, including publications in top-tier venues such as ICRA, CoRL, CVPR, NeurIPS, ICML or ICLR.
+Strong coding skills and hands-on experience with modern machine learning frameworks.
+Experience translating research ideas into working systems, experiments or deployed capabilities.
+Curiosity, motivation and strong communication skills.
+A quick, honest note before you apply.
+Wayve is not a mature, fully-structured place with the playbook already written. Much of how we work is still being written, and if you join, you’ll help write
+it. That suits people who want real ownership more than people who need a settled structure from day one.
+If that sounds like the kind of problem you want to spend your time on, we’d really like to hear from you.
+At Wayve we're committed to creating a diverse, fair and respectful culture that is inclusive of everyone based on their unique skills and perspectives, and
+regardless of sex, race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual
+orientation, gender identity, veteran status, pregnancy or related condition (including breastfeeding) or any other basis as protected by applicable law.
+For more information visit Careers at Wayve. To learn more about what drives us, visit Values at Wayve
+DISCLAIMER: We will not ask about marriage or pregnancy, care responsibilities or disabilities in any of our job adverts or interviews. However, we do look to
+capture information about care responsibilities, and disabilities among other diversity information as part of an optional DEI Monitoring form to help us
+identify areas of improvement in our hiring process and ensure that the process is inclusive and non-discriminatory.

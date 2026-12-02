@@ -1,0 +1,61 @@
+Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and
+languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time.
+Machine learning at Netflix improves nearly every part of our business, including personalization and search, member and title understanding, creative and
+production tooling, localization, and decision-making across the company. Our work spans recommender systems, large language models, computer vision, generative
+media, reinforcement learning, causal inference and the infrastructure that brings these methods into production.
+## About the role
+As a Machine Learning Engineer Intern, you will build and improve ML models with a focus on making them work as products, with rigor, reliability and
+scalability across large systems and data. You will help design, build and deploy models and systems that power personalized recommendations, content
+optimization, search, streaming quality and other data-driven features, and work with scientists, product partners and engineers to turn business needs into ML
+solutions. Experience with MLOps, software development and infrastructure is a plus. Interns may be pursuing a Master's or a PhD, and we match you with a team
+that fits your background and interests.
+## ML/AI communities
+Our hiring teams are grouped into five research communities. In the application* you will choose one primary community and, optionally, a secondary one.
+* Personalization: recommender systems, ranking, search, foundation models for member behavior, bandits and RL for recommendations
+* Language, Speech, LLMs & Agents: LLM post-training, evaluation, alignment, speech understanding and synthesis, agentic systems
+* Computer Vision & Media Understanding: image and video understanding, multimodal models, representation learning, media search
+* Graphics & Media Generation: generative models for image, video and 3D, neural rendering, relighting, tools for animation, VFX and games
+* Causal & Decision Science: causal inference, econometrics, experimentation, policy learning and decision-making
+If you do not have publications, choose the community that best matches your projects, coursework or experience.
+## Qualifications
+Must have:
+* Currently enrolled in a Master's or PhD program in Computer Science, Machine Learning, Artificial Intelligence, Computer Engineering, Mathematics, Statistics,
+Data Science, Economics, Physics, Cognitive Science or a related field, and returning to school for at least one semester or quarter after the internship
+* Practical ML experience shown through projects, coursework, research or prior internships
+* Experience programming in Python and at least one other language (Java, Scala, C/C++ or similar)
+* Experience with ML frameworks and libraries such as PyTorch, TensorFlow, JAX, Pandas, NumPy or Scikit-learn
+* Comfort with software engineering best practices (version control, testing, code review)
+* Familiarity with end-to-end ML pipelines, from experimentation to training or production deployment
+* Thoughtful use of AI tools in your work, including the ability to explain, check and own the results
+* Curious, self-motivated, and excited about solving open-ended problems with a team
+* Strong written and verbal communication skills
+Nice to have:
+* Familiarity with distributed compute and data tools such as Spark, Ray or Kubernetes
+* Interest in MLOps, model serving or ML infrastructure
+* Familiarity with training on GPUs and distributed training and inference (e.g., DDP, FSDP, DeepSpeed)
+* Research experience or publications in relevant areas (a plus, not required)
+## *For your application to be considered complete
+* You will be sent an Airtable form shortly after you submit your application on our careers site. Your application will not be considered complete until you
+fill out and submit this additional form. The form asks you to identify your research communities listed above.
+* Include a resume or CV with complete contact information and a list of relevant coursework and publications (if applicable). You will be asked for a short
+statement describing your research or project experience and interests. For inspiration, have a look at the Netflix Research site.
+* Applications are reviewed on a rolling basis, and it is in your best interest to apply early. The application window will remain open until roles are filled.
+## About the Internship Program
+At Netflix, we offer a personalized experience for interns, and our aim is to offer an experience that mimics what it is like to actually work here. We match
+qualified interns with projects and teams based on interests and skill sets, and fully embed interns within those teams for the summer. Netflix is a unique
+place to work and we live by our values, so it is worth learning more about our culture.
+* Internships are paid and are a minimum of 12 weeks, with a choice of fixed start dates in May or June 2027 to accommodate varying school calendars. Our summer
+internships are located at our headquarters in Los Gatos, CA, with limited opportunities in Los Angeles or New York depending on the team.
+* This program is intended for students who will be returning to school for at least one semester or quarter following the internship.
+* Conversion or return offers are based on business need and headcount, and are not guaranteed.
+At Netflix, we carefully consider a wide range of compensation factors to determine the Intern top of market. We rely on market indicators to determine
+compensation and consider your specific job, skills, and experience to get it right. These considerations can cause your compensation to vary and will also be
+dependent on your location. The overall market range for ML/AI Netflix Internships at the masters or PhD Level is typically $70/hour to $88/hour.
+This market range is based on total compensation (vs. only base salary), which is in line with our compensation philosophy. Netflix is a unique culture and
+environment. Learn more here.
+At Netflix, we believe inclusion unlocks our ability to innovate and be creative. We strive to provide an inclusive, meaningful interview experience for all
+candidates. To request an accommodation or adjustment for a disability or any other reason during the hiring process, please contact your recruiting partner.
+We are an equal opportunity employer and celebrate diversity, recognizing that it builds stronger teams. We approach diversity and inclusion seriously and
+thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual orientation, gender, gender identity
+or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service.
+Job is open for no less than 7 days and will be removed when the position is filled.

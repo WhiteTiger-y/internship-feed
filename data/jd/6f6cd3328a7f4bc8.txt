@@ -1,0 +1,73 @@
+Description
+The Center for Computational Biology (CCB) at the Simons Foundation’s Flatiron Institute is looking for ambitious undergraduate and master’s students to join us
+as 2027 summer interns.
+Running full-time in New York City from June 1 through August 13, 2027, this paid internship offers students the opportunity to push the boundaries of
+biological inquiry by integrating theory, computation, and experimentation. The program includes housing (arranged and paid for by the Flatiron Institute) and
+covered roundtrip travel to and from New York City.
+ABOUT THE CENTER FOR COMPUTATIONAL BIOLOGY: CCB advances the quantitative, predictive understanding of biological processes by uniting theory, computation, and
+experimentation. Our researchers develop rigorous mathematical and computational models of biological systems alongside robust frameworks for analyzing complex
+experimental data. By embedding collaboration from the earliest stages of inquiry, our teams tackle longstanding biological challenges, pioneer emerging
+research fields, and engineer high-quality, open-source scientific software. Today, CCB is home to more than 50 researchers—including senior scientists,
+postdoctoral fellows, visiting scholars, and graduate students—pursuing ambitious, curiosity-driven science.
+ABOUT THE SUMMER INTERNSHIP PROGRAM: Working side-by-side with leading scientists in applied mathematics, statistical inference, artificial intelligence
+(AI/ML), biophysics, and computer science, summer research interns will directly contribute to active research projects. Beyond research, interns will build
+technical and professional skills through scientific seminars, coding workshops, career-development panels, and social networking events.
+For its summer 2027 internship cohort, CCB invites applications to 4 research groups/projects:
+- Biological Transport & Networks | Image Analysis of Biological Transport Networks Over Time
+- Biomolecular Design | Engineering Protein Surfaces to Control Air–Water Interface Adsorption
+- Biophysical Modeling | Deriving Theoretical Models for Colloidal Migration
+- Statistical Biophysics | Biophysical Modeling of Temperature Sensing and Neural Signaling in C. elegans
+Applicants may apply to only one group/project.
+Please see below for further information on each project.
+BIOLOGICAL TRANSPORT & NETWORKS | Image Analysis of Biological Transport Networks Over Time
+Biological transport networks are essential for delivering oxygen and nutrients throughout living systems, and their structure changes as organisms develop. We
+are seeking an undergraduate intern for an 11-week project studying the topology of the avian yolk-sac vasculature at different developmental stages. Summer
+interns will analyze vascular network images and quantify features such as branching patterns, loops, and connectivity, and how they change in time.
+BIOMOLECULAR DESIGN | Engineering Protein Surfaces to Control Air–Water Interface Adsorption
+During cryo-electron microscopy (cryo-EM) sample preparation, proteins can accumulate at the air–water interface, causing preferred orientations, structural
+damage, or aggregation. This project will add a physics-based model of interfacial adsorption to the Rosetta/Masala Macromolecular Modeling Suite and use it to
+identify surface mutations that change how a protein adsorbs and orients while preserving its structure. The results could reveal principles for controlling
+interfacial behavior and help improve cryo-EM structure determination and the design of protein therapeutics.
+BIOPHYSICAL MODELING | Deriving Theoretical Models for Colloidal Migration
+Colloidal particles immersed in a nonuniform solute solution migrate in response to local chemical gradients, yet predicting this behavior for realistic, high-
+aspect-ratio shapes remains an open theoretical problem. In collaboration with the Biophysical Modeling group, the summer intern will derive an analytical
+slender-body framework describing how elongated particles with three-dimensional geometries and arbitrary cross-sectional profiles move in external chemical
+gradients. This project is primarily analytical and is ideal for students with a background in fluid mechanics or applied mathematics and basic knowledge of
+perturbation theory.
+STATISTICAL BIOPHYSICS | Biophysical Modeling of Temperature Sensing and Neural Signaling in C. elegans
+Living systems process information from their environments to guide behavior. We are seeking a summer intern to work on a project that will extend an existing
+model of temperature sensing and adaptation in the AFD sensory neurons of C. elegans to describe how sensory signals are transmitted from the sensory ending to
+the cell body. Our long-term goal is to understand how these worms navigate temperature gradients and learn from experience. Qualifications
+EDUCATION
+Applicants must be enrolled in an undergraduate degree program or enrolled in a master’s degree program when the program begins. Priority consideration will be
+given to those pursuing degrees in applied mathematics, statistics, computational biology, biophysics, computer science, engineering, mathematics physics, or
+related disciplines.
+RELATED SKILLS & EXPERIENCE
+One or more of the following:
+- Demonstrated abilities in mathematical modeling, biophysical analysis and/or scientific computation, scientific software and algorithm development, data
+analysis and inference, and image analysis
+- Demonstrated interest and potential to conduct original research in computational biology
+- Ability to work well in an interdisciplinary environment, and to collaborate with experimentalists
+- Strong oral and written communication, data documentation, and presentation skills
+- Excellent collaborative and interpersonal skills.
+COMPENSATION
+- Undergraduate Interns: $20.00/hour
+- Graduate Interns: $25.00/hour
+- Housing: Fully paid housing provided within walking distance of the Institute.
+- Travel: Fully paid round-trip travel to and from New York City
+Application Instructions
+To apply, please submit the following via Interfolio:
+- Resume or CV
+- Transcript (unofficial or official)
+- Cover letter (1 page max, essay and/or bullet points), which addresses your interest in computational biology as well as your qualifications and interest in
+the specific research group to which you are applying
+Please make sure to indicate project choice both in the cover letter and in the application question in the Interfolio portal.
+We review applications on a rolling basis, so we strongly encourage you to apply early.
+Inquiries regarding the application process or CCB research programs may be directed to ccbjobs@flatironinstitute.org.
+KEY DATES & DEADLINES
+- Application portal opens: December 1, 2026
+- Application deadline: January 15, 2027
+- Offers extended: By February 26, 2027
+- Decision deadline: March 5, 2027
+Use of Artificial Intelligence (AI) in Application Materials
+The Flatiron Institute values authenticity, originality, and transparency th

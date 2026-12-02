@@ -1,0 +1,50 @@
+Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you
+intellectually and professionally?
+About Analog Devices
+Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent
+Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help
+drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's
+innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X.
+At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on
+meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that
+will become a part of your professional network.
+ADI’s culture values aligned goals, work-life balance, continuous and life-long learning opportunities, and shared rewards. The internship program features
+various lunch-and-learn topics and social events with other interns and full-time employees.
+At ADI, our goal is to develop our interns so they are the first to be considered for full-time roles.
+Apply now for the opportunity to grow your career and help innovate ahead of what’s possible.
+Advanced Algorithms Research Intern: Grid Applications
+The Analog Garage: Located in the heart of downtown Boston, the Analog Garage is ADI’s Research and Advanced Development Center, empowering the company by
+pioneering breakthrough technologies. The Awareness and Control of Distribution Grid Characteristics (ACDC) Group within the Analog Garage builds the sensing
+systems and algorithms that give grid operators visibility into and control over the distribution grid, drawing on fundamental research in signal processing,
+power system engineering, machine learning, and AI. The team’s expertise spans a broad range of areas of electrical engineering and computer science, including
+signal processing, machine learning, artificial intelligence, power system engineering, and communication systems..
+Internship Opportunity: Transform Energy with Innovative Algorithms.
+We are looking for interns to work with us to create, implement, and test advanced algorithms to convert bits into insights for our distribution-grid awareness
+and control (ACDC) program, deriving insights from edge sensor data such as anomaly detection, non-intrusive load monitoring (NILM), and state estimation.
+What You’ll Do:
+The internship activities will depend on the type of internship and your background but will include a subset of the following:
+- Innovate: Create novel algorithms specialized for applications relevant to Analog Devices.
+- Develop: Develop software simulations and analyze the performance of algorithms.
+- Analyze: Model and simulate systems, implement and verify algorithms on real data and hardware.
+- Collaborate: Work alongside a multidisciplinary team of scientists and engineers.
+- Communicate: Document and present your research.
+Qualifications:
+Candidates must be pursuing a Ph.D. in Computer Science, Electrical Engineering, Physics, Mathematics or a related field. Only candidates graduating in 2025 or
+2026 will be considered, with the possibility of a return offer upon completion of the internship. Candidates should have experience in one or more of the
+following areas: signal processing; machine learning and artificial intelligence; graph, network and distributed algorithms; circuit modeling and numerical
+simulation; power networks and power system engineering; software engineering; optimization; and statistical modeling and simulation.
+Why Join Us? Our systems power the world! ADI is a leader in the development of energy chips and by working with us, you’ll have the ability to enable the
+adoption of green energy and electrification; and to deploy your work with wide reach into the energy ecosystem. You’ll be part of a dynamic work environment
+and a team that values diversity of thought and experience.
+For positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce -
+Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US
+Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.
+Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion,
+age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy,
+parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other
+legally protected group.
+EEO is the Law: Notice of Applicant Rights Under the Law.
+Job Req Type: Internship/Cooperative
+Required Travel: No
+The expected wage range for a new hire into this position is $22 to $41.
+Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors.

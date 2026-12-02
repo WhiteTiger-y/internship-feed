@@ -1,0 +1,63 @@
+Apply
+Who We Are:
+Zynga is a global leader in interactive entertainment with a mission to connect the world through games and a wholly-owned subsidiary of Take-Two Interactive
+Software, Inc. (NASDAQ: TTWO). With massive global reach in more than 175 countries and regions, the combined diverse portfolio of popular game franchises has
+been downloaded more than 6 billion times on mobile, including Star Wars™: Hunters, CSR Racing™, Dragon City, Empires & Puzzles™, FarmVille™, Golf Rival™, Hair
+Challenge™, Harry Potter: Puzzles & Spells™, High Heels!™, Merge Dragons!™, Merge Magic!™, Monster Legends, Toon Blast™, Top Eleven, Toy Blast™, Two Dots, Words
+With Friends™, and Zynga Poker™.Founded in 2007, Zynga is headquartered in California with locations in North America, Europe, and Asia. For more information,
+visit www.zynga.com or follow Zynga on Twitter , Instagram , Facebook, or the Zynga blog
+Position Overview:
+This is a 12-month placement (May 2027-April 2028) that requires you to be enrolled at an eligible Ontario university that will recognize this placement as a
+co-op.
+The Software Engineer Intern on the Machine Learning team will help build the infrastructure behind the production ML and AI systems that feed Zynga's games and
+inform how the business spends, plans, and operates: training and serving pipelines, the evaluation and quality gates that decide when a model or AI agent is
+trustworthy enough to scale, and the cost and monitoring tooling that keeps it all reliable and affordable. The team is small enough that your work ships: what
+you build goes to production, gets used by data scientists and engineers across Zynga Analytics, and comes with direct mentorship from the engineers who run the
+platform.
+What You'll Do:
+- Extend our evaluation platform for AI systems: golden datasets, LLM-as-judge evaluators, automated quality checks, and the reporting that helps teams trust
+what they ship
+- Improve cost and performance visibility: dashboards and alerts that show pipeline owners what their jobs cost and when they misbehave
+- Help evolve our ML platform: moving workloads onto modern patterns and the right compute as the stack changes
+- Contribute to production model pipelines (training, inference, monitoring) and the CI/CD that ships them
+- Work AI-natively: you will use our in-house AI platform and coding agents daily, on a platform with 1,500+ users, and some of what you build will make those
+tools better
+- Collaborate with ML engineers, data scientists, and data engineers to find problems and fix them
+What You Bring:
+- Working towards a Bachelor in Computer Science, Engineering, Data Science, or a related technical discipline (or equivalent)
+- Solid foundation in computer science: data structures, algorithms, and object-oriented design
+- Experience in Python, Java, or Golang
+- You love coding and are passionate about making things more robust
+- You love solving difficult problems and are not afraid of taking on things you know nothing about
+- You are self-motivated and eager to learn, and you ask for help when you need it
+Bonus Points:
+- You have built something on top of an LLM, even a small personal project, or have opinions about why AI outputs can't always be trusted
+- You love playing video games, board games, table tennis, or pool :)
+What We Offer You :
+- Access to employee resource groups, regular social gatherings, and team hang outs
+- Some locations offer daily lunches, and kitchens with snacks and drinks
+- In some cases, a hybrid workstyle is available, tranquil rest areas & immersive gaming spaces, employee discounts and more
+- On the job coaching and development, access to learning programs & company hosted sessions
+We expect to close this role on December 7, though it may close earlier if we receive a high volume of applications. Please don't hesitate to apply!
+The pay range for this position in Toronto, ON at the start of employment is expected to be between $35 and $39 per hour, depending on your year of study.
+However, base pay offered is based on market location, and may vary further depending on individualized factors for job candidates, such as job-related
+knowledge, skills, experience, education, year of study and other objective business considerations.
+Subject to those same considerations, the total compensation package for employees in regular roles may also include other elements, including a bonus and/or
+equity awards, in addition to a full range of medical, financial, and/or other benefits, provided that temporary or intern roles will not be eligible for many
+of these payments or benefits. Details of participation in compensation and benefit plans (if applicable) will be provided if an employee receives an offer of
+employment. If hired the company reserves the right to modify base salary (as well as any other discretionary payment or compensation or benefit program) at any
+time, including for reasons related to individual performance, company or individual department/team performance, and market factors.
+The use of artificial intelligence is not being used to screen candidates. The position is for an existing vacancy.
+We are proud to be an equal opportunity employer, which means we are committed to creating and celebrating diverse thoughts, cultures, and backgrounds
+throughout our organization. Employment with us is based on substantive ability, objective qualifications, and work ethic – not an individual’s race, creed,
+color, religion, sex or gender, gender identity or expression, sexual orientation, national origin or ancestry, alienage or citizenship status, physical or
+mental disability, pregnancy, age, genetic information, veteran status, marital status, status as a victim of domestic violence or sex offenses, reproductive
+health decision, or any other characteristics protected by applicable law.
+As an equal opportunity employer, we are committed to providing the necessary support and accommodation to qualified individuals with disabilities, health
+conditions, or impairments (subject to any local qualifying requirements) to ensure their full participation in the job application or interview process. Please
+contact us at accommodationrequest@zynga.com to request any accommodations or for support related to your application for an open position.
+Please be aware that Zynga does not conduct job interviews or make job offers over third-party messaging apps such as Telegram, WhatsApp, or others. Zynga also
+does not engage in any financial exchanges during the recruitment or onboarding process, and will never ask a candidate for their personal or financial
+information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scamp or phishing attack, and you should not engage.
+Zynga’s in-house recruitment team will only contact individuals through their official Company email addresses (i.e., via a zynga.com, take2games.com,
+naturalmotion.com, smallgiantgames.com, themavens.com, gram.gs email domain).

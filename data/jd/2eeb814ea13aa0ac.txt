@@ -1,0 +1,67 @@
+Workplace in Advertising. Klick also recently made history as Cannes Lions Healthcare Agency of the Year, Healthcare Network of the Year, and Independent Agency
+of the Year – Health.
+About our Omnichannel Enablement Craft
+Omnichannel Enablement brings channels, data and technology together to create consistent, coordinated and measurable experiences across every touchpoint. The
+craft builds omnichannel vision and roadmaps, aligns media, platforms and analytics, and turns strategy into practical, scalable solutions that improve journey
+effectiveness and measurement across the ecosystem. The team works cross-functionally, running co-creation workshops, defining capabilities, and helping teams
+put platforms, data and technical delivery into practice to solve complex, real-world problems. The craft includes consulting, analytics, solution delivery and
+technical and platform delivery, all focused on making omnichannel work end to end.
+Job Description
+The Associate Data Solutions Consultant intern supports analytics workflows and data discovery on client engagements, helping build reliable datasets, models
+and reporting assets for healthcare and life sciences brands. Working alongside senior data and engineering colleagues, you'll turn technical work into insights
+that teams can act on. Success is measured by code quality, analytical rigor, reliable delivery, and the ability to explain technical results clearly.
+What You'll Do
+- Clean, transform and validate structured and unstructured datasets using SQL and Python to support feature engineering and analysis
+- Prototype and evaluate machine learning or statistical models using libraries such as scikit-learn, PyTorch or TensorFlow, documenting performance metrics and
+trade-offs
+- Contribute to data pipelines using reproducible workflows, version control and testing practices
+- Support hand-offs of models or analytics solutions to engineering teams, including simple APIs or containers
+- Document notebooks, scripts and workflows, and present technical and non-technical summaries to cross-functional teams
+Qualifications
+Required:
+- A bachelor's, master's or PhD in data science, computer science, business analytics, statistics or a related field -- completed in 2024, 2025 or 2026, or
+graduating by August 2027 with no classes or exams during the internship (a final co-op term with us counts)
+- Proficiency in Python, with applied use of libraries such as pandas and scikit-learn in academic or project work
+- Strong SQL: complex queries with joins, aggregations and transformations on structured datasets
+- Applied understanding of supervised learning, evaluation metrics and cross-validation, shown in coursework or model development projects
+- Reproducible analysis with version control (for example Git), and the ability to explain findings to technical and non-technical audiences
+Desired:
+- Comfort and enthusiasm for using AI as a regular part of how work gets done
+- Experience with cloud data platforms (for example Microsoft Fabric, BigQuery, Snowflake, AWS, GCP or Azure)
+- Exposure to healthcare, pharmaceutical, clinical or life sciences data
+- Front-end development experience (for example Node.js or modern web frameworks)
+Additional Information
+Is this internship for you?
+Because this internship is designed to lead into a full-time role, it's open to graduates from 2024, 2025 or 2026, and to students graduating by August 2027 who
+won't have classes or exams during the internship, including those doing their final co-op term with us. You're a great fit if you can also:
+- Work full-time for the whole internship, from May 4 to August 31, 2027 (17 weeks)
+- Be available for a potential full-time role in September 2027
+- Work hybrid from our Toronto office
+- Work legally in Canada without immigration sponsorship
+If that's not you yet, follow us on LinkedIn and keep us in mind for the future. We'd love to hear from you when the timing works.
+What to expect
+- Apply early. Applications are open until January 31, 2027, and we review them as they come in.
+- What to send : your updated resume, plus a link to your GitHub or project work if you have one. If you move forward, we'll ask for a current transcript in
+English, or your diploma if you've graduated.
+- Hearing back : we take the time to review every application carefully, so it can take up to 90 days. If you're moving forward, we'll reach out. If you haven't
+heard from us by then, we've likely gone with other candidates for this role, but our recruiters may still contact you about another opportunity that fits your
+skills.
+- If you interview with us, we'll always let you know the outcome.
+This posting is for a new vacancy at Klick. The internship pays the equivalent of CAD 65,000 to 70,000 per year, prorated for the 17-week internship. If you
+receive a full-time offer at the end of the internship, your salary will be set for the full-time permanent role.
+Our Commitment to Inclusion
+Klick is consciously creating a culture where everyone can thrive and grow in their careers. We believe that our best work comes from our diverse backgrounds,
+perspectives, and skills. We strongly encourage members of historically underrepresented communities to apply, including Black people, Indigenous peoples, and
+other people of color, people with disabilities, people from gender and sexually diverse communities and people with intersectional identities. We're also
+committed to developing an inclusive, barrier-free recruitment process and work environment. Should you require any accommodation, please contact us at [email
+protected] and we will work with you to meet your accessibility needs and ensure you have a positive experience.
+Klick uses an AI-powered tool as part of an automated process to support our hiring process by analyzing your experience, skills, and qualifications to help
+identify alignment with role requirements. Please note that the tool does not make final decisions or automatically disqualify candidates. Hiring decisions are
+made by our team, with thoughtful human judgment and oversight. We are committed to fair and transparent hiring practices and have implemented safeguards to
+help mitigate bias and support compliance with applicable laws. If you have questions, accessibility needs, or concerns about the use of this tool, please
+contact us.
+By clicking the link above or any third-party link within this posting, you are leaving this site and going to a third-party website where the third-party
+website's terms and privacy policy apply
+I'm interested I'm interested
+Privacy Notice
+I'm interested Refer a friend

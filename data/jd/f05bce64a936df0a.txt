@@ -1,0 +1,57 @@
+Overview
+Research Internships at Microsoft provide a dynamic environment for research careers with a network of world-class research labs led by globally-recognized
+scientists and engineers, who pursue innovation in a range of scientific and technical disciplines to help solve complex challenges in diverse fields, including
+computing, healthcare, economics, and the environment.
+Humanity is having a difficult moment. We are told the AI agents might pose existential risks, and yet we are also told there is no alternative. Agents have
+their place, but do we really need them all the time? In this research project, we will explore the beginnings of an alternative to today’s agent-based
+approaches. The ideas are still formative. This is a high-risk, high-reward project that might be of broad use.
+We are seeking applicants for summer 2027 Research Internships to investigate Mind Gliders, an alternative workflow that shifts the emphasis from specifying
+outcomes to exploring possibilities. We hope this might address some of the persistent concerns about AI in society, including cognitive offloading, slop, and
+loss of human oversight and agency. The goal is cognitive enhancement instead of cognitive displacement.
+What is a Mind Glider? Most AI use today means prompting for a result and then re-prompting to refine it or handing the task to an agent. A Mind Glider flips
+this: your prompt for the instrument, not the result. Rather than repeatedly describing what you want in language, you navigate that space yourself. You ask the
+model to generate a custom interactive environment/editor for the neighborhood of results you are after, then explore that neighborhood yourself, for instance
+through visual controls, sliders, simulations, or other interactive representations or environments, until you find what you want. The AI builds the instrument;
+you do the gliding. You might discover what you want, change your mind about what you thought you wanted, or encounter possibilities you hadn't previously
+considered. Ideally, you finish knowing more about the problem (and perhaps about yourself), than when you started.
+Recent advances in frontier AI models have made it increasingly practical to generate interactive experiences on demand. Rather than asking AI to produce a
+particular outcome, we can ask it to create new ways of exploring, understanding, and navigating a space of possibilities. A Mind Glider can be generated for a
+particular person, problem and moment, evolving as the exploration unfolds and potentially discarded when it is no longer needed.
+Part of the Research Internship will involve defining what Mind Gliders can be, exploring new forms of human-AI interaction, and identifying the contexts in
+which they offer meaningful advantages over existing approaches. We welcome ideas that extend, challenge, or fundamentally rethink the concept. For an
+introduction to the original idea and early examples, see The New York Times .
+Responsibilities
+Research Interns put inquiry and theory into practice. Alongside fellow doctoral candidates and some of the world’s best researchers, Research Interns learn,
+collaborate, and network for life. Research Interns not only advance their own careers, but they also contribute to exciting research and development strides.
+During the 12-week internship, Research Interns are paired with mentors and expected to collaborate with other Research Interns and researchers, present
+findings, and contribute to the vibrant life of the community. Research internships are available in all areas of research, and are offered year-round, though
+they typically begin in the summer.
+Research Interns will explore Mind Gliders from complementary perspectives: interaction design, human cognition and behavior, and computational theory. Each
+Research Intern will lead a research project during the 12-week internship. Research Interns will work closely as a team, bringing together different expertise
+and informing one another’s research. We aim to publish what we learn. We’re scientists: if Mind Gliders don’t hold up, that is a result worth publishing too.
+- Designing Mind Gliders: User interface and workflow design to guide users through the use of the Mind Gliders methodology. A dedicated Mind Glider UI is not
+absolutely necessary, but users in some fields are interested in having one in order to standardize and ease adoption. Open design questions include a simple
+way in for non-technical users (today Mind Gliders are generated from an ordinary chat box), a visible, savable record of the path a person took, and whether a
+Mind Glider can adapt to someone’s expertise within a session without building or keeping a model of that person.
+- Understanding the Human Impact of Mind Gliders: Conduct human subjects research to explore how Mind Gliders affect cognition, behavior, agency, usage patterns
+and outcomes compared with conventional prompting and traditional agent-based workflows. Potential measures include interaction effort, cognitive engagement,
+learning, intuition, authorship, diversity of outcomes, speed and quality. We are equally interested in identifying benefits and risks, including cognitive
+overreliance, unintended influence, and loss of human agency.
+- The theory of Mind Gliders: Develop a formal, computational, or mathematical understanding of when and why interactive exploration might outperform repeated
+prompting or autonomous agents. Open questions include convergence, computational cost, preference discovery, diversity of outcomes, and how exploration and
+decision-making can be distributed between human and AI. We welcome approaches grounded in optimization, decision theory, machine learning, AI safety, and
+related fields.
+Qualifications
+Required Qualifications
+- Currently enrolled in a master's degree program in Computer Science, Human-Computer Interaction, Design, Education, Social Science, Medicine, Mathematics, or
+a related field.
+Other Requirements
+- Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.
+- In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant
+work or research samples. After you submit your application, a request for letters may be sent to your list of references on your behalf. Note that reference
+letters cannot be requested until after you have submitted your application, and furthermore, that they might not be automatically requested for all candidates.
+You may wish to alert your letter writers in advance, so they will be ready to submit your letter.
+- Along with your application, submit a cover letter and any relevant work or research samples.
+- In your cover letter, tell us which of the three projects you’d lean toward, and describe a time you found what you wanted by exploring rather than by
+specifying it in advance.
+- Applicants can upload other 

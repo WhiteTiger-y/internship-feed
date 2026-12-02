@@ -1,0 +1,68 @@
+Description
+The Center for Computational Neuroscience (CCN) aims to develop theories, models, and computational methods that deepen our knowledge of brain function. CCN
+takes a “systems" neuroscience approach, building models that are motivated by fundamental principles, that are constrained by properties of neural circuits and
+responses, and that provide insights into perception, cognition and behavior. This cross-disciplinary approach not only leads to the design of new model-driven
+scientific experiments, but also encapsulates current functional descriptions of the brain that can spur the development of new engineered computational
+systems, especially in the realm of machine learning. CCN is one of five centers that make up the Flatiron Institute, an internal scientific unit of the Simons
+Foundation, focused on computational aspects of a wide range of basic science. The overall mission of the Flatiron Institute is to advance scientific research
+through computational methods, including theory, modeling, simulation and data analysis.
+Our research groups are:
+- Neural circuits and algorithms (PI: Dmitri ‘Mitya’ Chklovskii)
+- High-dimensional dynamics & computation (PI: David Clark)
+- Building biological intelligence (PI: John Pearson)
+- Computational vision (PI: Eero Simoncelli)
+- Information processing in biological networks & AI (PI: Yuhai Tu)
+- Statistical analysis of neural data (PI: Alex Williams)
+- NeuroRSE: Neuroscience Research Software Engineering group
+POSITION SUMMARY
+CCN is seeking interns for the Summer at Simons Internship Program for advanced undergraduates and master’s students in physics, electrical engineering, applied
+math, computer science or a related field. Knowledge of neuroscience is recommended but not required.
+Summer at Simons is an 11-week, in-person internship for students currently enrolled in bachelor’s or master’s degree programs. CCN interns are assigned a
+primary mentor and research group within the center. They are invited to attend and present within their research group’s meetings, and are also invited to
+participate in meetings run by other research groups. Interns contribute to meaningful projects at the Simons Foundation’s internal research institute, the
+Flatiron Institute, while working closely with experienced research scientists. Throughout the summer, interns develop their technical, research and
+professional skills through hands-on project work, lectures, scientific seminars, coding and professional-development workshops, networking opportunities and
+social activities.
+Interns work from our Manhattan offices and receive housing at no cost, covered travel to and from New York City, and opportunities to explore the city with
+fellow interns and colleagues. For students joining the Flatiron Institute, the program offers an introduction to careers in scientific research, software
+engineering and scientific computing while helping them consider their future academic and professional paths. Qualifications
+Education:
+- Applicants must be enrolled in an undergraduate degree program when the internship begins; or enrolled in a master’s degree program and have completed no more
+than two years of graduate study and have not embarked on a thesis project.
+Experience:
+- Some research experience in computational neuroscience is recommended.
+Those interested in working with the NeuroRSE group should have experience in at least one of the following:
+- Using Python packages for scientific computing (e.g., matplotlib, numpy, scikit-learn, etc.).
+- Open-source software development (e.g., git, pull request workflow, writing documentation, etc.).
+- The relevant neuroscience domain (e.g., calcium image analysis, fitting models to neuroscience data) with some programming background. Additional details are
+available here.
+Related Skills & Other Requirements:
+- Experience programming in Matlab or Python
+- Working knowledge of linear algebra and vector calculus
+COMPENSATION
+- Interns at the Research Assistant (undergraduate) level will earn $20.00 per hour
+- Interns at the Research Associate (graduate) level will earn $25.00 per hour
+Application Instructions
+Required Application Materials
+- Curriculum vitae with bibliography or resume;
+- Cover letter of no more than two pages describing the candidate’s past research experience and what they hope to gain from a summer internship at the Flatiron
+Institute.
+- Current, unofficial transcripts for all universities you have attended.
+Intern Semesters and Deadlines
+- Summer Internship Period: June 1 to August 13, 2027
+- Application deadline: January 15, 2027
+- Late applications will not be accepted.
+Use of Artificial Intelligence (AI) in Application Materials
+The Flatiron Institute values authenticity, originality, and transparency throughout the application and hiring process. Applicants are expected to submit
+application materials that reflect their own original work, experiences, ideas, writing, and scientific or professional judgment. The use of AI-based tools may
+be appropriate for limited purposes during the hiring process, such as editing, formatting, or code review. However, application materials, including research
+statements, cover letters, personal statements, and other writing samples, should not be substantially authored or generated by AI systems.
+Applicants are encouraged to disclose any significant or material use of AI tools in the preparation of their application materials or throughout the hiring
+process. The Flatiron Institute does not use AI-based tools to screen applicants. Equal Employment Opportunity Statement
+Our Commitment to Expanding Pathways to Science & Opportunities for All:
+Many of the greatest ideas and discoveries come from a diverse mix of minds, backgrounds, and experiences. The Simons Foundation is committed to advancing basic
+science and mathematics to benefit humankind and expand our collective understanding of our world. As part of our mission, we support partners, programs, and
+initiatives that seek to broaden the scientific community and open pathways to science and mathematics careers.
+The Simons Foundation provides equal opportunities to all applicants without regard to race, religion, color, age, sex, pregnancy, national origin, sexual
+orientation, gender identity, genetic disposition, neurodiversity, disability, veteran status, or any other protected category under federal, state, and local
+law

@@ -1,0 +1,47 @@
+Job Description Summary
+Are you ready to see your future take flight? At GE Aerospace, we believe the world works better when it flies. We are a world-leading provider of jet engines,
+components, and integrated systems for commercial and military aircraft. We have a relentless dedication to the future of safe and more sustainable flight and
+believe in our talented people to make it happen.
+Job Description
+This intern role is part of Enterprise Optimization Research lab within GE Aerospace Research Intelligent Systems organization. As an Advanced Analytics and
+Methods Intern you will have the opportunity to work in multi-disciplinary research teams and develop and apply robust algorithms to enhance system performance
+of large complex industrial systems driven by GE Aerospace and US Government technology needs. Candidates for this role should have strong theoretical
+background on statistical methods, algorithm development and have strong interest to learn deploying algorithms at scale to improve performance of industrial
+systems.
+Roles And Responsibilities
+- Handling high-frequency multimodal data from distributed, heterogeneous information systems
+- Developing and testing algorithms within cloud-computing frameworks that solve large-scale problems
+- Code quick prototype analytics tools for early phase of software systems production
+- Patenting your inventions and develop a record of publication via conferences and peer reviewed journals
+- Research and develop tools, frameworks and processes to improve analytical methods, performance, scale and sophistication of algorithms and systems
+applications
+Required Qualifications
+- Current or upcoming enrollment in a full time Ph.D. program at an accredited university in Statistics, Computer Science, Operations Research or related STEM
+discipline.
+- Must be willing to work from the GE Aerospace Research office in Niskayuna, NY.
+- Legal authorization to work in the U.S.
+- Must be available for a 12 - 14 week internship, May-August, 2027.
+- Minimum GPA 3.0 / 4.0 scale
+Desired Qualifications - you will stand out if you have one or more of these attributes:
+- Strong theoretical knowledge of probabilistic models, algorithms and optimization
+- Demonstrated capability to rapidly develop prototypes to validate theoretical models with empirical observations
+- In-depth theoretical knowledge in one or more of the following areas: Statistical Learning, complexity theory, approximation algorithms, machine learning,
+combinatorial optimization, reinforcement learning
+- Ability to connect learning from past academic environment to industrial research environment.
+- Ability to adapt and thrive in a dynamic, outcome-focused industrial research environment
+- Self-motivated and ability to work independently and as part of a team with minimal guidance.
+- Prior internship or co-op experience in technical research, the aerospace industry or similar.
+- Exceptional academic performance with research orientation.
+- Humble: respectful, inclusive, curious/inquisitive
+- Transparent: clear communicator, collaborator, creative problem solver
+- Focused: sets strategic priorities, uses data to make decisions, critical thinker
+Eligibility Requirements: Any offer of employment is conditioned upon the successful completion of a background investigation and drug screen. Due to the nature
+of our projects, US Citizenship is required.
+The pay range for this position is $1,000-$2,200 USD weekly. The specific weekly rate offered to a candidate may be influenced by a variety of factors including
+the candidate’s experience, their education, and the work location. GE provides travel reimbursement and housing stipend for qualified interns.
+GE Aerospace offers a great work environment, professional development, challenging careers, and competitive compensation. GE Aerospace is an Equal Opportunity
+Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or
+expression, age, disability, protected veteran status or other characteristics protected by law.
+GE Aerospace will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the
+successful completion of a drug screen (as applicable). Employees may also be subject to random and reasonable-suspicion drug and alcohol testing.
+Relocation Assistance Provided: Yes

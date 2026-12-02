@@ -1,0 +1,54 @@
+About Snorkel
+Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with
+research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in
+2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.
+Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!
+Why Snorkel AI Research
+Snorkel offers the intellectual rigor of an elite academic lab with the velocity of a category-defining technology company. You will gain a macro-view of the AI
+ecosystem, working where the world’s largest models meet the world’s most complex data.
+About The Internship
+We are looking for a research intern to explore how reinforcement learning and high-quality, task-specific data can be developed together to improve large
+language models, especially on complex, multi-turn tasks with long horizons, tool use, and varied forms of feedback.
+You will work closely with Snorkel researchers on a focused research project. Depending on the project, you may design and run experiments, build prototypes, or
+analyze training behavior. You will use the results to understand what improves model performance and where changes to the tasks, environments, or training
+signals could help. You may also contribute to internal writeups or research publications.
+What You’ll Do
+- Research and prototype reinforcement learning methods and training recipes for large language models.
+- Run experiments on multi-turn and long-horizon tasks, including tasks involving tools and other forms of interaction.
+- Analyze training and evaluation results to understand what improves learning, generalization, and task performance.
+- Investigate how different forms of feedback and training signals affect model behavior.
+- Work with researchers and data teams to identify gaps in tasks or environments and assess whether changes improve training results.
+- Share your findings through experiments, prototypes, and clear technical writeups.
+Example Project Areas
+Projects Vary By Research Priorities, But May Include
+- Adapting RL algorithms and training recipes for complex, multi-turn tasks.
+- Studying how outcome-based, process-based, or other forms of feedback affect learning.
+- Diagnosing training behavior and model failures across tasks and environments.
+- Improving the tasks, environments, or training signals used in RL.
+- Exploring scalable methods for running and evaluating RL training experiments.
+What We’re Looking For
+- A PhD student in computer science, statistics, mathematics, or a related field, with a focus on reinforcement learning, machine learning, or NLP.
+- Direct research experience in reinforcement learning, language models, or a closely related area.
+- Strong programming skills and experience implementing ideas in research code or navigating complex codebases.
+- A research mindset: you can turn an open-ended question into a clear experiment, analyze the results, and communicate what you learned.
+Nice to have
+- Experience with LLM post-training, policy optimization, or distributed training.
+- Experience with multi-turn, tool-use, or long-horizon tasks.
+- Prior work on evaluation, data curation, synthetic data, or environment design.
+- Research publications or experience collaborating with academic or industry research teams.
+Internship Details
+- Duration: Up to six months
+- Location: Hybrid (San Francisco Office or New York City Office)
+- Compensation: Competitive, commensurate with experience
+Be Your Best at Snorkel
+Joining Snorkel AI means becoming part of a company that has market proven solutions, robust funding, and is scaling rapidly—offering a unique combination of
+stability and the excitement of high growth. As a member of our team, you’ll have meaningful opportunities to shape priorities and initiatives, influence key
+strategic decisions, and directly impact our ongoing success. Whether you’re looking to deepen your technical expertise, explore leadership opportunities, or
+learn new skills across multiple functions, you’re fully supported in building your career in an environment designed for growth, learning, and shared success.
+Snorkel AI is proud to be an Equal Employment Opportunity employer and is committed to building a team that represents a variety of backgrounds, perspectives,
+and skills. Snorkel AI embraces diversity and provides equal employment opportunities to all employees and applicants for employment. Snorkel AI prohibits
+discrimination and harassment of any type on the basis of race, color, religion, age, sex, national origin, disability status, genetics, protected veteran
+status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local law. All employment is decided on
+the basis of qualifications, performance, merit, and business need.
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform
+essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.

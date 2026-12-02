@@ -1,0 +1,84 @@
+deep understanding of our business and users.
+You’ll work alongside data scientists, analysts, and engineers to solve meaningful business problems, from understanding donor behavior and fundraiser success
+to improving product experiences and automating analytical workflows. You’ll build AI-first systems: reusable solutions that incorporate AI into how they
+analyze information, generate insights, or take action, with rigorous evaluation and appropriate human oversight.
+This opportunity is open to master’s or PhD students entering their final year of study. This paid, ten-week internship is planned for early June through early
+August 2027, with a schedule of up to 40 hours per week. Interns will be based near our San Francisco, CA office and follow the team’s approved hybrid schedule.
+The Job
+- Translate business and product questions into well-defined analytical problems, success metrics, and actionable recommendations.
+- Use SQL and Python to explore data, build reliable datasets, and apply statistical methods and machine learning to real-world problems.
+- Design and analyze experiments, assess uncertainty, and distinguish correlation from causation.
+- Build AI-first systems that automate repeatable analysis, support decisions, or improve user experiences using predictive models, LLMs, and AI agents where
+appropriate.
+- Establish clear baselines and reproducible evaluations to measure accuracy, business impact, reliability, latency, and cost. Investigate failure cases and
+iterate.
+- Follow responsible AI practices, including protecting sensitive data, grounding outputs in trusted sources, assessing bias, and incorporating human review
+where needed.
+- Use AI coding and analysis tools to accelerate development while independently validating generated code, results, and conclusions.
+- Collaborate with technical and business partners to deliver documented, reusable solutions with monitoring and a clear path to continued use.
+You
+- Pursuing a master’s or PhD in Data Science, Statistics, Computer Science, Mathematics, Economics, Operations Research, or a related quantitative discipline,
+and entering your final year of study.
+- Strong SQL and Python skills, including the ability to write, explain, and debug code independently.
+- A solid foundation in statistics, probability, experimental design, and machine learning.
+- Experience working with real-world data through coursework, research, internships, or independent projects.
+- Sound judgment about the limitations of AI-generated outputs and the importance of data quality, reproducibility, privacy, and validation.
+- Comfortable navigating ambiguity, learning quickly, and balancing analytical rigor with practical delivery.
+- Strong written and verbal communication skills, a commitment to documentation, and the ability to collaborate with technical and non-technical partners.
+Preferred
+- Experience with causal inference, forecasting, recommendation systems, optimization, or natural language processing.
+- Hands-on experience applying AI tools, models, or APIs, with an interest in building AI-first systems and evaluating their performance.
+- Experience building LLM applications, retrieval workflows, or agents with structured outputs, tool use, and automated evaluations.
+- Familiarity with Git, automated testing, cloud environments, or deploying and monitoring data science applications.
+- Research or projects demonstrating measurable impact through machine learning, AI, or analytical automation.
+Why you'll love it here
+- Make an Impact: Be part of a mission-driven organization making a positive difference in millions of lives every year.
+- Innovative Environment: Work with a diverse, passionate, and talented team in a fast-paced, forward-thinking atmosphere.
+- Collaborative Team: Join a fun and collaborative team that works hard and celebrates success together.
+- Growth Opportunities: Participate in learning, development, and recognition programs to help you thrive and grow.
+- Commitment to DEI: Contribute to diversity, equity, and inclusion through ongoing initiatives and employee resource groups.
+- Community Engagement: Make a difference through our volunteering program.
+We live by our core values: impatient to be great , find a way , earn trust every day , fueled by purpose . Be a part of something bigger with us!
+GoFundMe is proud to be an equal opportunity employer that actively pursues candidates of diverse backgrounds and experiences. We do not discriminate on the
+basis of race, color, religion, ethnicity, nationality or national origin, sex, sexual orientation, gender, gender identity or expression, pregnancy status,
+marital status, age, medical condition, mental or physical disability, or military or veteran status.
+The hourly rate for this position is $75.00. The pay rate was determined by role, level, and possible location across the US. Individual pay is determined by
+work location and additional factors including job-related skills, experience, and relevant education or training. Your recruiter can share more about the
+specific pay rate based on your location during the hiring process.
+If you require a reasonable accommodation to complete a job application or a job interview or to otherwise participate in the hiring process, please fill out
+this accommodation form .
+Global Data Privacy Notice for Job Candidates and Applicants
+Depending on your location, the General Data Protection Regulation (GDPR) or certain US privacy laws may regulate the way we manage the data of job applicants.
+Our full notice outlining how data will be processed as part of the application procedure for applicable locations is available here . By submitting your
+application, you are agreeing to our use and processing of your data as required.
+Learn more about GoFundMe
+We’re proud to partner with GoFundMe.org , an independent public charity, to extend the reach and impact of our generous community, while helping drive critical
+social change. You can learn more about GoFundMe.org’s activities and impact in their FY 2026 annual report .
+Our annual Year in Help report reflects our community’s impact in advancing our mission of helping people help each other. For recent company news and
+announcements, visit our Newsroom .
+Apply for this job
+*
+indicates a required field
+First Name *
+Last Name *
+Email *
+Phone Country *
+Phone *
+Resume/CV *
+Attach Attach
+Dropbox
+Google Drive
+Enter manually Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+Cover Letter
+Attach Attach
+Dropbox
+Google Drive
+Enter manually Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+LinkedIn Profile *
+Website
+Do you require any employment authorization sponsorship now or in the future? * Select...
+How did you hear about this job? If you heard about this role from a current GoFundMe employee, please list their name here as well. *
+Where are you located? *
+Are you currently enrolled in a master’s or PhD program, and will you be entering your final year of study in 2027

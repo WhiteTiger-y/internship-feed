@@ -1,0 +1,51 @@
+Engineering Intern – Robotics, Camera Systems & 3D Sensing
+Location: San Francisco, CA (Mission District)
+Work Arrangement: 100% Onsite
+Compensation: $28–$32/hr W2
+Employment Type: Contract Internship | Potential for Conversion
+About the Opportunity
+Red Oak Technologies is hiring an Engineering Intern – Robotics, Camera Systems & 3D Sensing to join an innovative technology company developing advanced
+sensing and robotics solutions.
+This opportunity is ideal for an engineering student or recent graduate with hands-on experience working with robotics cameras, stereo vision systems, depth
+cameras, or 3D sensing technologies.
+The ideal candidate enjoys working with both hardware and software and has experience integrating cameras or sensors into robotics, automation, or engineering
+projects.
+Key Responsibilities
+- Assist engineering teams with testing, evaluating, and improving advanced camera and 3D sensing systems.
+- Set up, configure, and troubleshoot camera systems, sensors, and related hardware.
+- Support integration of stereo cameras, depth cameras, LiDAR, and other vision-based sensing technologies.
+- Develop and execute test procedures to validate product functionality, performance, and reliability.
+- Use Python and other programming tools for automation, data processing, and testing.
+- Participate in hands-on hardware setup, equipment installation, troubleshooting, and system integration.
+- Contribute to proof-of-concept projects, technical demonstrations, and prototype development.
+- Assist with integrating sensing technologies into third-party software and video management platforms.
+- Analyze test results, investigate technical issues, and document engineering findings.
+- Collaborate with product, software, and hardware engineering teams.
+Required Qualifications
+- Currently pursuing or recently completed a Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, Computer Science, Robotics,
+Mechanical Engineering, or a related technical discipline.
+- Hands-on experience working with cameras used in robotics, automation, computer vision, or engineering applications.
+- Experience with at least one of the following:
+- Stereo vision cameras (such as Stereolabs ZED).
+- Depth-sensing or RGB-D cameras (such as Intel RealSense).
+- Industrial or machine-vision cameras.
+- Cameras integrated into robotics, autonomous systems, or computer vision projects.
+- Familiarity with Python, C++, or similar programming languages.
+- Experience connecting, configuring, testing, or integrating hardware and software systems.
+- Strong analytical, troubleshooting, and communication skills.
+- Ability to work onsite five days per week in San Francisco.
+Camera experience gained through university projects, robotics clubs, research laboratories, internships, or personal engineering projects is acceptable.
+Preferred Qualifications
+- Experience with Stereolabs ZED, Intel RealSense, Luxonis OAK-D, or similar 3D vision cameras.
+- Exposure to LiDAR, point clouds, depth sensing, or 3D perception technologies.
+- Familiarity with ROS/ROS2, OpenCV, or computer vision libraries.
+- Experience with camera calibration, image processing, depth estimation, or sensor fusion.
+- Experience with engineering validation, test automation, or data analysis.
+- Familiarity with hardware integration, technical documentation, or system-level testing.
+- Exposure to video management software or third-party system integrations.
+Why Consider This Opportunity?
+- Gain hands-on experience with advanced robotics, camera systems, and 3D sensing technologies.
+- Work alongside experienced engineers on real-world product development and integration projects.
+- Apply classroom knowledge to practical hardware and software engineering challenges.
+- Build experience with emerging technologies used in robotics, automation, and intelligent sensing systems.
+This contract internship offers potential for conversion based on individual performance and business needs.

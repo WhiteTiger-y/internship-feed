@@ -1,0 +1,49 @@
+About Our Internship Program
+Zoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity
+to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond the classroom, intellectual
+curiosity, and a genuine interest in Zoox's mission.
+Job Description
+The Spatial AI Data Team sits in the Autonomy vertical (Spatial AI) and focuses on data-centric ML methods that make Zoox’s AI models better. We collaborate
+across Zoox with Perception, ML, Data Science and Labeling Operations to build the training data behind our custom models. Our work includes pre-labeling (auto-
+labeling) and human-in-the-loop labeling workflows.
+We are looking for a Data Scientist Intern to join the Spatial AI Data Team. You will evaluate and tune off-the-shelf and internal Zoox models for use in human-
+in-the-loop data labeling applications. You will measure how accurate pre-labels are and how labelers behave in the application, so we can produce higher-
+quality training data faster. You will work across models, datasets and labeling tools, in close partnership with Perception engineers, ML researchers and
+labeling teams.
+Our mission is to deliver the best possible training data to Zoox’s models. We build scalable, high-quality labeling methods that improve model accuracy, reduce
+labeling cost and speed up iteration.
+In this Role, You Will...
+- Evaluate off-the-shelf and internal Zoox models for pre-labeling on PCP/Spatial AI data
+- Fine-tune and tune selected models to improve pre-labeling accuracy
+- Analyze pre-label accuracy and human behavior within the labeling application, such as accept, edit and reject patterns
+- Identify where pre-labeling helps or hurts labeler efficiency and label quality
+- Recommend improvements to pre-labeling models and human-in-the-loop workflows
+- Document and present your results to the team
+Internship Requirements
+- Working toward PhD degree in a field relevant to autonomous driving (computer science, robotics), to the analysis of human data (computational neuroscience,
+cognitive science) or a related field
+- Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship
+- Able to commit to a full-time, 12-week internship beginning in May/June 2027
+- Ability to relocate to the Bay Area, California or Boston, MA for the duration of the internship
+- Interns at Zoox may not use any proprietary information they are working on as part of their thesis, any published work with their university, or to be
+distributed to anyone outside of Zoox
+Qualifications
+- Experience with data-centric ML development and data curation for ML; and/or experience applying and finetuning ML models for scientific applications
+- Proficient using data query languages (Pandas, SQL, and/or Spark/scala) and using Python for analytics
+- Proficient in exploratory data analysis (EDA), data visualization, and statistical modeling and analysis
+Bonus Qualifications
+- Experience with experiment design and statistical comparisons (A/B testing, parametric/non-parametric statistics, etc.)
+- Experience with human data collection, including annotation task design
+Compensation
+The monthly salary range for this position is $8,500 to $10,500. Compensation will vary based on geographic location and level of education. Additional benefits
+may include medical insurance and a relocation stipend.
+About Zoox
+Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the
+intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking
+for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.
+Follow us on LinkedIn
+Accommodations
+If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.
+A Final Note:
+You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to
+be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.

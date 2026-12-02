@@ -1,0 +1,39 @@
+About us
+At PhysicsX, we build AI-powered software that helps engineers design, simulate, and optimise physical systems. Our work sits at the intersection of physics,
+machine learning, and engineering, supporting teams across industries such as aerospace, automotive, semiconductors, and energy. Joining PhysicsX means learning
+how advanced AI tools are built and applied to real engineering problems.
+Our internship opportunities are designed for students who want to apply what they’ve learned in their degrees to real engineering problems. You’ll work
+alongside simulation engineers, data scientists, machine learning engineers and research scientists on our projects, gaining hands-on experience and insight
+into how physical AI is developed and used in industry.
+What you will do
+- Join our customer-facing teams of simulation engineers, data scientists, and Machine Learning engineers to develop an understanding of the physics and
+engineering challenges we are solving
+- Work at the intersection of engineering, research, and software to translate the results of our R&D and projects into re-usable libraries, tooling and
+products
+- Continuously apply and improve engineering best practices and standards
+- Design, build and test data pipelines for machine learning that are reliable, scalable and easily deployable
+- Explore and manipulate 3D point cloud & mesh data
+- Create analytics environments and resources in the cloud or on-premises, spanning data engineering and science
+- Identify the best libraries, frameworks and tools for a given task, make product design decisions to set us up for success
+Who you are
+- A PhD or Masters student studying Physics, Engineering, Math, Computer Science, or equivalent
+- Experience applying Machine learning methods (including 3D graph/point cloud deep learning methods) to real-world engineering applications, with a focus on
+driving measurable impact in industry settings.
+- Strong Python programming skills with experience using common libraries and frameworks such as PyTorch, TensorFlow, and MLFlow
+- Exposure to software engineering concepts and best practices (e.g., versioning, testing, CI/CD, API design, MLOps)
+- Excellent collaboration and communication skills - with teams and customers alike
+- Strong problem-solving skills and the ability to analyze issues, identify causes, and recommend solutions quickly
+Salary:
+The estimated range for this position is $45 - 55 USD per hour. The total compensation will be determined by each individual's relevant qualifications, skills
+and work experience.
+Join us!
+Be part of something larger: You’ll have real-world impact by contributing directly to projects with tangible outcomes, such as validated models for energy
+storage, aerospace, or industrial flow systems.
+Work with a fun group of colleagues that support you, challenge you and help you grow. We come from many different backgrounds, but what we have in common is
+the desire to operate at the very top of our fields and solve truly challenging problems in science and engineering. If you are similarly capable, ambitious and
+driven, you'll find yourself at home here.
+Support for active engagement with academic and industrial partners in various forms (conferences, site visits, collaborations).
+Our roles are hybrid, and we work from the office at least 4 days per week in either London City or Manhattan, New York. This structure is designed to provide
+meaningful exposure to our teams and projects while maintaining flexibility.
+As a result, applicants must be based in the city associated with the role and have the full right to work in the relevant country for the duration of the
+internship. We’re unable to consider applications from candidates who cannot meet these requirements.
