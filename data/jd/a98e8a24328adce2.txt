@@ -1,0 +1,63 @@
+Responsibilities
+The ByteDance Infrastructure Storage team builds storage products and services for large-scale business workloads. The US storage team focuses on storage system
+development, operations, and reliability, with an increasing focus on storage optimization for artificial intelligence (AI) training and inference workloads.
+Join the AI storage team as a PhD intern and work on focused projects that improve storage performance and intelligence for AI training and inference. You will
+gain hands-on experience with I/O analysis, benchmarking, GPU-aware systems, distributed AI workloads, and production-oriented storage engineering.
+We are looking for talented individuals to join us for an internship. PhD internships at Our Company provide students with the opportunity to actively
+contribute to our products and research, as well as to the organization's future plans and emerging technologies. Our dynamic internship experience blends
+hands-on learning, enriching community-building and professional development events, and collaboration with industry experts. Applications will be reviewed on a
+rolling basis, so we encourage you to apply early. Please clearly state your availability in your resume (Start date, End date).
+Responsibilities
+- Analyze or simulate storage I/O patterns for distributed AI training and inference workloads under mentor guidance.
+- Build or improve benchmarking, profiling, or validation tools for AI storage scenarios.
+- Explore optimizations for datasets, checkpoints, KV cache, multi-tier caching, or model loading.
+- Support experiments in intelligent storage, hot and cold data analysis, log processing, or storage operations automation.
+- Document results, present findings, and collaborate with storage and AI infrastructure engineers.
+Qualifications
+Minimum Qualification(s):
+- Education: Currently pursuing a PhD in Computer Science or a related technical discipline.
+- Programming: Solid coding skills in C++ or Python, with a foundation in algorithms and data structures.
+- AI Systems Fundamentals: Familiarity with deep learning frameworks, distributed parallelism strategies, collective communication, or operator optimization.
+- GPU and Parallel Computing: Exposure to CUDA programming or other GPU acceleration technologies and parallel computing concepts.
+- Storage or Systems Interest: Coursework, research, or project experience in storage systems, distributed systems, operating systems, I/O optimization,
+caching, or AI infrastructure.
+- Research and Communication: Ability to learn quickly, run structured experiments, document findings, and work collaboratively with mentors.
+Preferred Qualification(s):
+- Hands-on projects involving KV cache, multi-tier caching, model distribution, checkpoint storage, or model loading.
+- Experience with distributed training or inference workflows for large AI models.
+- Interest in large model algorithms, model training and tuning, agent-related AI systems, or intelligent storage operations.
+Job Information
+【For Pay Transparency】Compensation Description Intern (Annually) - Campus Intern
+The base salary range for this position in the selected city is $60 - $60annually.
+Benefits may vary depending on the nature of employment and the country work location. Interns have day one access to health insurance, life insurance,
+wellbeing benefits and more. Interns also receive 10 paid holidays per year and paid sick time (56 hours if hired in first half of year, 40 if hired in second
+half of year).
+The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
+For Los Angeles County (unincorporated) Candidates:
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los
+Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and
+negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:
+- Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;
+- Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems;
+and
+- Exercising sound judgment.
+About Us
+Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. With a suite of more than a dozen products, including TikTok, Lemon8, CapCut and
+Pico as well as platforms specific to the China market, including Toutiao, Douyin, and Xigua, ByteDance has made it easier and more fun for people to connect
+with, consume, and create content.
+Why Join ByteDance
+Inspiring creativity is at the core of ByteDance's mission. Our innovative products are built to help people authentically express themselves, discover and
+connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and enrich life - a mission we
+work towards every day.
+As ByteDancers, we strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company.
+By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our Company, and our users. When we create
+and grow together, the possibilities are limitless. Join us.
+Diversity & Inclusion
+ByteDance is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects
+people from across the globe and so does our workplace. At ByteDance, our mission is to inspire creativity and enrich life. To achieve that goal, we are
+committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope
+you are too.
+Reasonable Accommodation
+ByteDance is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious
+beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-
+request

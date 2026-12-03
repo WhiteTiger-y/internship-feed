@@ -1,0 +1,64 @@
+Student Intern - HHSIAN
+We’re determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every
+opportunity to achieve your goals – and to help others accomplish theirs, too. Join our team as we help shape the future.
+Enterprise Risk Management
+Model & AI Risk Management Intern, Summer 2027
+The Enterprise Risk Management organization helps The Hartford understand, manage, and anticipate risk. ERM provides an independent assessment of the company’s
+risk profile while supporting the business segments’ pursuit of profitable growth. The organization oversees traditional risks such as Financial and Market
+Risk, Insurance Risk, and Operational Risk, as well as emerging risks such as Cybersecurity and Artificial Intelligence.
+Within ERM, the Model & AI Risk Management team manages risk associated with models and artificial intelligence across The Hartford. The team works with
+business and functional areas to evaluate and validate critical models and establish consistent governance policies, standards, and practices.
+Models are used throughout Employee Benefits, Personal Insurance, Business Insurance, and The Hartford Investment Management Company to support product pricing,
+reserving, underwriting, valuation, planning, and other business decisions. These models use a range of actuarial, statistical, machine learning, and generative
+AI techniques and may be developed using Python, R, SQL, Excel/VBA, and cloud platforms such as AWS and Google Cloud.
+What’s in it for you?
+Joining The Hartford’s ERM Summer Internship Program is an opportunity to apply advanced analytical and technical skills within an enterprise risk-management
+setting. You will gain practical experience evaluating how models and AI solutions are developed, used, governed, and monitored across a large financial
+services organization.
+Over The Course Of The Ten-week Program, You Will
+- Gain exposure to The Hartford’s Model & AI Risk Management Framework, governance practices, policies, and standards.
+- Analyze active models and AI solutions used throughout the organization.
+- Learn how statistical models, machine learning, generative AI, and other advanced analytical techniques support insurance and investment decisions.
+- Participate in the continued development of risk-management practices for generative AI and other emerging technologies.
+- Collaborate and network with professionals across ERM, Data Science, Actuarial, Technology, and business areas.
+- Develop your knowledge of risk management and corporate skills through training, on-the-job learning, leadership exposure, and one-on-one mentoring.
+- Apply your education and technical skills to a summer-long project culminating in a Capstone presentation to senior management.
+- Build the communication skills needed to explain technical methodologies, model results, risks, and recommendations to both technical and non-technical
+audiences.
+Responsibilities
+As a Model & AI Risk Management Intern, you may:
+- Assist with the review and validation of statistical, actuarial, machine learning, and AI models used to support business decisions.
+- Evaluate model methodologies, assumptions, data, results, performance, and implementation.
+- Support assessments of generative AI solutions, including prompt engineering, retrieval-augmented generation, agent workflows, and large language model
+evaluation.
+- Apply statistical analysis and inference to assess model behavior, performance, limitations, and potential risks.
+- Review model-related work with team members, model developers, and business partners to ensure deliverables address established expectations.
+- Research emerging modeling techniques, AI capabilities, governance practices, and relevant industry developments.
+- Help identify and assess data sources, analytical techniques, and tools that may affect model effectiveness or risk.
+- Prepare clear documentation of methodologies, testing, findings, limitations, and recommendations.
+- Maintain organized project notes, version history, analysis files, and technical documentation.
+- Prepare and deliver presentations that translate technical findings and model risks for a range of business partners and senior leaders.
+Required Qualifications
+- Must be authorized to work in the United States without sponsorship now or in the future.
+- Currently pursuing a Master’s or Ph.D. in Data Science, Statistics, Applied Mathematics, Quantitative Economics, Actuarial Science, Computer Science, or a
+similar analytical field.
+- Experience with statistical modeling, statistical inference, or machine learning using Python.
+- Strong analytical, critical-thinking, and problem-solving skills.
+- Strong written and verbal communication skills, including the ability to explain methodologies, visualizations, findings, and recommendations to both
+technical and non-technical audiences.
+- Ability to maintain organized project notes, version histories, analysis files, and technical documentation.
+- Interest in risk management, model governance, artificial intelligence, and the responsible use of advanced analytics.
+- Ability to work effectively in a collaborative, team-based environment.
+Preferred Qualifications
+- Understanding of generative AI concepts, including prompt engineering, retrieval-augmented generation, agent workflows, and large language model evaluation.
+- Experience developing or evaluating modeling solutions in cloud-native environments such as AWS SageMaker or Google Cloud.
+- Exposure to SQL and experience navigating databases to identify and extract relevant data.
+- Familiarity with R, Excel/VBA, Unix, or Git.
+- Experience presenting analytical results or technical recommendations to business audiences.
+Compensation
+The listed annualized base pay range is primarily based on analysis of similar positions in the external market. Actual base pay could vary and may be above or
+below the listed range based on factors including but not limited to performance, proficiency and demonstration of competencies required for the role. The base
+pay is just one component of The Hartford’s total compensation package for employees. Other rewards may include short-term or annual bonuses, long-term
+incentives, and on-the-spot recognition. The annualized base pay range for this role is:
+$40-$41
+Equal Opportunity Employer/Sex/Race/Color/Veterans/Disability/Sexual Orientation/Gender Identity or Expression/Religion/Age

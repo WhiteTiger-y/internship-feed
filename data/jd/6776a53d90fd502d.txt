@@ -1,0 +1,50 @@
+Description
+Gain hands-on experience in clinical cancer outcomes research focused on cardio-oncology—the intersection of cancer treatment and cardiovascular health. Under
+the mentorship of a physician-scientist, you will contribute to research examining the cardiovascular effects of cancer therapies, including radiation therapy,
+with a focus on gastrointestinal and thoracic cancers.
+This internship offers structured mentorship and progressive training in clinical research, patient data collection, radiation treatment data review, analysis,
+and scientific communication. You will work alongside researchers to explore relationships between cancer treatment, cardiovascular risk factors, and patient
+outcomes.
+Responsibilities and Learning Opportunities
+Working with your mentor and research team, you will:
+- Review project background and scientific literature to understand research objectives, study design, and scope.
+- Support research planning, preparation, data collection, evaluation, and analysis.
+- Review electronic medical records to collect clinical information, including laboratory results, health history, cancer history, imaging history, treatment
+details, and cardiovascular risk factors.
+- Extract radiation treatment information and dose metrics for cardiac substructures from radiation treatment planning systems.
+- Enter, organize, and manage research data using REDCap.
+- Analyze relationships between radiation dose metrics and cardiovascular outcomes, interpret findings, and develop evidence-based scientific conclusions with
+guidance from the research team.
+- Prepare data summaries, research presentations, and poster materials.
+- Participate in weekly supervisor check-ins and research team meetings to discuss progress, literature updates, preliminary findings, and data collection
+challenges.
+- Attend academic seminars, investigator lectures, and peer networking opportunities.
+- Contribute to healthcare workforce research projects as appropriate.
+Training Progression
+Phase 1: Introduction and Orientation
+Meet with your mentor to review research objectives and foundational cardio-oncology concepts. Receive training in electronic medical record navigation,
+protected health information protocols, radiation treatment planning systems, and radiation dose metrics.
+Phase 2: Foundation Building
+Begin collecting patient data, with an emphasis on cardiovascular risk factors and cancer treatment details. Learn to extract radiation dose information for
+cardiac substructures and develop greater independence and efficiency in systematic data collection.
+Phase 3: Skill Development and Analysis
+Explore relationships between radiation dose metrics and cardiovascular outcomes. Prepare data summaries and preliminary analyses, discuss findings and
+challenges with the research team, and strengthen scientific communication skills through presentation practice.
+Phase 4: Independent Research and Project Development
+Take on increasingly independent data analysis and interpretation as your skills develop, with continued mentorship and oversight. Contribute to advanced
+research activities and develop research poster and presentation materials.
+Throughout the internship, you will receive ongoing training in healthcare data management and analysis and participate in weekly mentoring and team
+discussions.
+Research Systems and Data Confidentiality
+You will receive training in REDCap for data entry, CS-Link for clinical data collection, and Mosaiq and Eclipse for radiation treatment information.
+This role involves reviewing identifiable patient information during primary data collection. You will receive training in the handling of protected health
+information and use only a CSMC computer for this work.
+This internship does not involve working with biological specimens or samples.
+Internship Outcomes
+By the end of the internship, you will have developed foundational knowledge of cardio-oncology, clinical cancer research, cancer staging, treatment types, and
+cardiovascular risk factors. You will also gain practical experience in research design, clinical chart review, radiation treatment data collection, literature
+review, data analysis, and communicating research through talks and poster presentations.
+Qualifications Education & Experience Requirements:
+- Must be 18 years of age or older.
+- Must have a High School Diploma or GED.
+- Must reside in the greater Los Angeles area or surrounding cities while conducting all activities related to the intern or visitor appointment.

@@ -1,0 +1,65 @@
+Want to help us help others? We’re hiring!
+GoFundMe is the world’s most powerful community for good, dedicated to helping people help each other. By uniting individuals and nonprofits in one place,
+GoFundMe makes it easy and safe for people to ask for help and support causes, for themselves and each other. Together, our community has raised more than $40
+billion since 2010.
+Join us! GoFundMe is looking for a Machine Learning Engineer Intern to join our Applied AI team. Applied AI builds the machine learning and AI systems behind
+GoFundMe’s products, such as next best actions that help organizers grow their fundraisers, Smart Goals, fundraiser classification and tagging, and
+recommendations for supporters. We deliver these as backend services that we own and run in production, and we keep improving them through our own experiments.
+You’ll join our team of machine learning and AI engineers. You’ll take a scoped project from prototype to production: build or improve a model or AI service,
+put it behind an API, and set up the evaluation and monitoring that show whether it works. You’ll be expected to build AI-first, using LLMs, embeddings, and
+agents where they beat simpler approaches, and using AI coding tools to move faster while owning the correctness of what you ship.
+You’re an ideal candidate if you enjoy turning models into software that people use and you care about how a system behaves after launch. You bring strong
+programming and machine learning fundamentals, a habit of measuring before and after you change something, and a collaborative approach to learning and
+delivering results.
+This opportunity is open to Masters or PhD students entering their final year of study. This 10 week internship runs from June to August and is based in San
+Francisco, CA with interns expected onsite three days per week.
+The Job…
+- Build, train, and evaluate machine learning models for real product problems, such as ranking, classification, recommendation, and prediction, using
+GoFundMe’s fundraiser, donor, and engagement data.
+- Turn prototypes into production services: package models, expose them through APIs, and deploy them on our cloud infrastructure with Docker and Kubernetes.
+- Build LLM-powered services using prompting, structured outputs, retrieval, embeddings, or agents where they are the right tool, and compare them against
+simpler baselines.
+- Build reliable data and feature pipelines with SQL, Snowflake, and Databricks for training, batch scoring, and online inference.
+- Define offline evaluations and online success metrics before you ship; measure model quality, latency, and cost, investigate failure cases, and iterate.
+- Add monitoring and alerting so the team can see how your system behaves in production, including errors, data drift, and its effect on business metrics.
+- Partner with data scientists to design and analyze A/B tests of your changes, and with the product and engineering teams that call our APIs.
+- Follow responsible AI practices, including protecting sensitive data, grounding outputs in trusted sources, assessing bias, and incorporating human review
+where needed.
+- Use AI coding tools to accelerate development while reviewing, testing, and validating generated code yourself.
+- Write documentation, tests, and a handoff plan so your work keeps running and improving after the internship ends.
+You...
+- Pursuing a Masters or PhD in Computer Science, Machine Learning, Statistics, Electrical Engineering, or a related technical field, and entering your final
+year of study.
+- Strong software engineering fundamentals, including the ability to write clean, tested code and debug it independently.
+- A solid foundation in machine learning, including supervised learning, model evaluation, feature engineering, and common failure modes such as overfitting and
+data leakage.
+- Hands-on experience training and evaluating models with libraries such as scikit-learn, PyTorch, XGBoost, or Hugging Face, through coursework, research,
+internships, or independent projects.
+- Working knowledge of SQL and experience with messy, real-world data.
+- Sound judgment about the limitations of AI-generated code and model outputs, and the importance of reproducibility, privacy, and validation.
+- Comfortable navigating ambiguity, learning quickly, and balancing engineering rigor with practical delivery.
+- Strong written and verbal communication skills, a commitment to documentation, and the ability to collaborate with engineers, data scientists, and product
+partners.
+Nice to have...
+- Experience deploying a model or ML service, such as building an API, containerizing it with Docker, or running it on a cloud platform like AWS.
+- Experience building LLM applications, retrieval (RAG) pipelines, or agents, including automated evaluations and guardrails.
+- Experience with recommendation systems, learning to rank, embeddings and vector search, or natural language processing.
+- Familiarity with MLOps tooling such as MLflow, Databricks, or workflow orchestrators, and with Git, CI/CD, and automated testing.
+- Experience with Spark or other large-scale data processing.
+- Publications, open-source contributions, or projects that show a model shipped and measured in a real setting.
+Why you'll love it here...
+- Make an Impact: Be part of a mission-driven organization making a positive difference in millions of lives every year.
+- Innovative Environment: Work with a diverse, passionate, and talented team in a fast-paced, forward-thinking atmosphere.
+- Collaborative Team: Join a fun and collaborative team that works hard and celebrates success together.
+- Competitive Benefits: Enjoy competitive pay and comprehensive healthcare benefits.
+- Holistic Support: Enjoy financial assistance for things like hybrid work, family planning, along with generous parental leave, flexible time-off policies, and
+mental health and wellness resources to support your overall well-being.
+- Growth Opportunities: Participate in learning, development, and recognition programs to help you thrive and grow.
+- Commitment to DEI: Contribute to diversity, equity, and inclusion through ongoing initiatives and employee resource groups.
+- Community Engagement: Make a difference through our volunteering and Gives Back programs.
+We live by our core values: impatient to be great, find a way, earn trust every day, fueled by purpose. Be a part of something bigger with us!
+GoFundMe is proud to be an equal opportunity employer that actively pursues candidates of diverse backgrounds and experiences. We are committed to providing
+diversity, equity, and inclusion training to all employees, and we do not discriminate on the basis of race, color, religion, ethnicity, nationality or national
+origin, sex, sexual orientation, gender, gender identity or expression, pregnancy status, marital status, age, medical condition, mental or physical disability,
+or military or veteran status.
+The hourly rate for this position is $75.00. The pay rate was determined b

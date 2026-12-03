@@ -1,0 +1,43 @@
+The Data Science Intern, working under direct supervision, works on predictive models related to real-world insurance problems, leverages data to drive
+insights, supports decision-making, and contributes to the development of innovative solutions. As a Data Science Intern, you will collaborate with experienced
+professionals on meaningful projects, hone your technical acumen, refine programming skills, and communication abilities in a supportive and collaborative
+environment. Throughout the summer, the internship also provides broad exposure and interaction with professionals across the organization giving you a
+comprehensive view of the company and the property and casualty insurance industry.
+Job Responsibilities
+- Work closely with data scientists, underwriters, actuaries, or other team members to develop and deliver data-driven insights that enable stakeholders to
+accomplish business goals.
+- Seek feedback from supervisors or mentors to actively seek opportunities for improvement and apply learning to enhance performance throughout the internship.
+- Complete a Data Science project or projects which will be assigned closer to the start of the internship, some typical project scopes include:
+- Collecting, cleaning, and analyzing large datasets to identify trends, patterns, or correlations relevant to the business
+- Employing exploratory data analysis
+- Investigating feature generation
+- Supporting the development or implementation of predictive models to forecast insurance risks, customer behaviors, or business outcomes, which may involve
+various model forms and approaches (e.g., GLM, Machine Learning, Deep Learning, etc.)
+- Creating clear, concise, and visually appealing reports, dashboards, or presentations that communicate findings and insights to stakeholders or data science
+leaders
+- Create thorough documentation of data processes, models, and analyses to ensure transparency and reproducibility.
+- Participate in department specific opportunities to build connections, receive mentorship, and apply technical acumen in Data Science through on-the-job
+learning opportunities that enhance knowledge and skills.
+- Engage in enterprise-wide internship program events and activities designed to enhance professional skills, career readiness, and personal awareness and
+reflection.
+- Exhibit professionalism through punctuality, reliability, and a positive attitude, while demonstrating a strong work ethic in fulfilling assigned
+responsibilities.
+Job Qualifications
+- Actively enrolled in a Masters degree program, PhD Preferred, in Data Science, Actuarial Science, Computer Science, Mathematics, Statistics, or a related
+discipline, with a solid understanding of statistical methods.
+- Must have some proficiency in programming languages such as Python, R, or SQL.
+- Strong problem-solving orientation preferred.
+Location
+- Hybrid defined as three (3) or more days per week in the office. Housing may be available.
+This job description describes the general nature and level of work performed in this role. It is not intended to be an exhaustive list of all duties, skills,
+responsibilities, knowledge, etc. These may be subject to change and additional functions may be assigned as needed by management.
+About Us
+Founded in 1848, Westfield is a global leader in property and casualty insurance, delivering superior risk insights and innovative solutions to customers
+through a diverse portfolio of insurance products. Westfield underwrites commercial, personal, surety, and specialty lines of coverage through a network of
+leading independent agents and brokers in the United States and specialty products through Lloyd’s of London Syndicate 1200. As a mutual insurance company with
+more than 3,000 employees, Westfield has revenues in excess of $4 billion and more than $10 billion in assets.
+Equal Opportunity Employer
+United States: All applicants receive consideration for employment without regard to race, color, sex, religion, national origin, age, sexual orientation,
+gender identity, disability, or status as a protected veteran.
+United Kingdom: Westfield is committed to equality of opportunity for all staff and applications from individuals are encouraged regardless of age, disability,
+sex, gender reassignment, sexual orientation, pregnancy and maternity, race, religion or belief and marriage and civil partnerships.

@@ -1,0 +1,53 @@
+RWE Americas, LLC
+To start as soon as possible, full time, fixed term
+The AI Engineer Intern is an early-career technical role that supports the AI Platform team in building the shared services, reusable patterns, and tooling that
+teams across RWEA use to develop AI products securely and at scale, in line with the architectural standards set by the Data & AI Platform Architect.
+The intern also builds hands-on, from small proofs of concept to agentic AI products, and helps turn what works into reusable platform capabilities that meet
+enterprise architecture and security standards.
+Over the course of the internship, the intern owns a defined project with clear deliverables, working closely with experienced AI engineers and presenting
+results to the team and IT/OT leadership.
+Role Responsibilities:
+- Contribute to the shared platform services, reusable components, and documentation that individuals, teams, and external partners use to build AI products
+securely and at scale, spanning data ingestion, models, agents, retrieval, evaluation, security and guardrails, and the overall model lifecycle
+- Build small proofs of concept and contribute to AI products alongside internal teams, working with the platform’s core building blocks (models, retrieval, and
+agents), to validate broader use cases and inform reusable platform features
+- Develop evaluation methods and tooling, such as golden datasets and automated evaluations, that users can apply to measure the quality and reliability of
+models, retrieval, and agents
+- Support the security, guardrails, monitoring, and observability of AI products running on the platform, including investigating performance and safety issues
+and documenting findings
+- Help enable platform users by reviewing product designs against platform standards, answering technical questions, and turning recurring needs into platform
+improvements
+- Plan and deliver an internship project against clear milestones and present results to the team and IT/OT leadership
+Job Requirements and Experiences:
+- Currently enrolled in a bachelor’s or master’s degree program in Computer Science, Engineering, Data Science, or a related STEM field
+- No professional experience required. Candidates should show relevant skills through coursework, projects, research, or prior internships
+- Proficiency in Python and familiarity with version control (Git), with working knowledge of at least one AI/ML framework or LLM API
+- Exposure to agentic AI, retrieval-augmented generation (RAG), or LLM application development, and interest in how AI systems are evaluated and monitored
+- A platform mindset with interest in building reusable, secure, self-service capabilities that help others deliver AI products, while staying hands-on enough
+to build products directly when needed
+- Strong analytical and problem-solving skills, with the ability to learn new tools and platforms quickly
+- Clear written and verbal communication, including the ability to explain technical work to non-technical audiences and work with a range of stakeholders, from
+internal teams to external partners
+- Collaborative and quality-focused, with a commitment to writing clean, well-documented, maintainable code
+- Exposure to cloud platforms (e.g., Azure, AWS, GCP) or data platforms (e.g., Microsoft Fabric, Databricks) strongly preferred
+- Interest in the power, utilities, or clean energy sector preferred
+Work Enviorment:
+This is an office-based role with occasional travel to other RWE Americas offices and field locations. The employee must be able to sit, walk, or stand for
+extended periods.
+Applicants must be legally authorized to work in the United States. RWE Americas is unable to sponsor or take over sponsorship of employment visas at this time.
+RWE Americas may use AI tools in parts of recruiting, such as screening and interview scheduling. These tools support, but people make all hiring decisions. AI
+tools assess applicants only against the qualifications in the posted job description. Contact us with questions or to learn more or request an alternative
+process or reasonable accommodation.
+Benefits offered: Paid time off and Holidays.
+Apply with just a few clicks: ad code 94169. Any questions? Contact HR: rwe_americas_recruiting@rwe.com
+We look forward to meeting you. Of course, you can find us on LinkedIn, Instagram, Facebook, YouTube and Xing, too.
+All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national
+origin, disability, veteran status, or other legally protected status.
+RWE Americas, a subsidiary of RWE, is a US-based energy company that is helping to meet the growing demand for energy across the United States. Backed by RWE's
+125-year global legacy of managing diverse power assets, RWE Americas operates approximately 13 GW of power projects across 27 states. With a talented workforce
+of 2,000 employees, RWE Americas develops, constructs and operates wind, solar and battery storage projects that safely deliver affordable, reliable electricity
+to our customers. Committed to responsible development, RWE Americas invests in local and rural communities, creating jobs and partnering with stakeholders to
+support and strengthen the places where we live and work. Learn more about how RWE Americas is generating impact at americas.rwe.com.
+At RWE Americas, we foster a culture defined by our Essential Behaviors - Have Courage, Create Impact and Actively Collaborate. We encourage bold thinking and
+continuous learning, and we value ownership, resilience and inclusion in everything we do. When you join us, you become part of a team that supports your
+development, respects your contributions and celebrates shared success. This is a place where you can grow your career and make a meaningful difference.

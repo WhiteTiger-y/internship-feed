@@ -1,0 +1,41 @@
+Overview:
+Bloomberg Industry Group delivers essential intelligence and workflow tools across law, tax, and government through data, analytics, and expert insights and
+journalism.
+The AI enablement team drives the next generation of generative AI capabilities that support our engineers. As an intern, you will work on building generative
+AI code generation systems or the underlying platforms for context and compute that enable our software engineers.
+Responsibilities:
+Generative AI is a rapidly evolving field and the priorities a G
+enAI team change over time. We expect internships to cover some of the following responsibilities, but new priorities may emerge between job listing and the
+start date:
+- Build generative AI harnesses for software delivery
+- Develop or enhance AI agent workflows, including multi-step reasoning and task orchestration.
+- Work with MCP systems to extend agent capabilities and control context.
+- Prototype reinforcement learning for genAI systems to optimize prompts, context and tool calls.
+- Collaborate with news, content, platfrom, and product engineering teams to evaluate, refine, and integrate models into production environments.
+- Document and present technical findings and prototype outcomes.
+Qualifications:
+- Pursuing a degree in Computer Science, Machine Learning, Sciences, Maths, or related field.
+- Proficiency in a scripting language (Python, JS, …) and/or systems languages (C,Rust,…)
+- Experience with large language models, agentic systems, or reinforcement learning concepts.
+- Be open to full-time work in 2028
+How To Stand Out
+An exceptional candidate may differentiate themselves with some of the following. These are not requirements and you should feel comfortable applying if you do
+not meet all of these:
+- Relevant work experience: Exposure to core genAI system design – harnesses, orchestrating multiple agents on problems, verifying genAI performance on tasks,
+setting up cloud environments for extended LLM agent execution, etc.
+- Relevant work experience: Exposure to managed systems and cloud infrastructure.
+- Motivation and curiosity: Strong interest in understanding problems, questioning assumptions and then designing solutions.
+- Proactive ownership: when assigned a task, be eager to understand the end goal and to step outside of areas of formal responsibility to meet that goal
+- Built something: In school or hobby, have built something from scratch or overhauled a non-functional part of a system.
+- Bayesian statistics: Have formal background or work experience in A/B testing and Bayesian statistics
+Finally, we highlight that excellence has no single mold, particularly in a field as rapidly evolving as AI. We’re looking for excellent candidates of all
+backgrounds with strong business intuition and coding skills, and welcome applicants regardless of ethnic/national origin, gender, race, religious beliefs,
+disability, sexual orientation or age.
+Equal Opportunity
+Bloomberg Industry Group maintains a continuing policy of non-discrimination in employment. It is Bloomberg Industry Group’s policy to provide equal opportunity
+and access for all persons, and the Company is committed to attracting, retaining, developing, and promoting the most qualified individuals without regard to
+age, ancestry, color, gender identity or expression, genetic predisposition or carrier status, marital status, national or ethnic origin, race, religion or
+belief, sex, sexual orientation, sexual and other reproductive health decisions, parental or caring status, physical or mental disability, pregnancy or
+maternity/parental leave, protected veteran status, status as a victim of domestic violence, or any other classification protected by applicable law (“Protected
+Characteristic”). Bloomberg prohibits treating applicants or employees less favorably in connection with the terms and conditions of employment, in all phases
+of the employment process, because of one or more Protected Characteristics (“Discrimination”).

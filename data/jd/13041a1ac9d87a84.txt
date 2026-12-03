@@ -1,0 +1,69 @@
+Product Analyst Intern - AI & Incubation
+Your Role
+As a Product Analyst Intern, you will support Wind River’s Product team in exploring how generative AI and AI-powered tools can accelerate market research,
+competitive intelligence, product analysis, and product development across industries such as automotive, aerospace, defense, industrial, medical, and telecom.
+You will gain hands-on experience using generative AI platforms, AI-assisted development tools, data analysis, and market research techniques to turn complex
+information into actionable insights. Working alongside Product Managers, Engineers, Sales, and Marketing teams, you will contribute to AI-driven product
+initiatives and learn how market, customer, and AI insights influence product strategy and development.
+Your Responsibilities
+- Use generative AI tools such as ChatGPT, Claude, and similar platforms to support market research, competitive analysis, summarization, trend identification,
+and opportunity discovery.
+- Explore prompt engineering techniques to improve the quality, consistency, and efficiency of AI-assisted research and analysis.
+- Support market and competitive research using public sources, industry reports, and AI-powered research tools.
+- Analyze and organize market data to identify customer needs, emerging technologies, AI adoption trends, and potential business opportunities.
+- Assist in creating AI-supported dashboards, presentations, competitive profiles, feature comparisons, and concise opportunity briefs.
+- Support Product Managers with product requirements, user stories, feature analysis, market positioning, and product scoping.
+- Explore AI development and Command Line Interface (CLI) assistant platforms, such as Amazon Kiro, Claude Code, OpenAI Codex, or similar tools.
+- Gain exposure to Edge AI, embedded systems, and cloud technologies and their applications across Wind River’s target industries.
+- Participate in sprint planning, product discussions, customer workshops, engineering discussions, and product demonstrations.
+- Collaborate with Product Managers, Engineers, Sales, and other teams to explore opportunities to incorporate AI-driven insights into product decisions and
+workflows.
+- Document AI use cases, prompts, learnings, templates, and best practices to help improve and scale the use of AI within product research and development
+activities.
+Your Background
+- Currently pursuing a Bachelor’s or Master’s degree in Business Administration, Computer Science, Business Analytics, Engineering, Economics, Finance, or a
+related field.
+- Strong interest in Artificial Intelligence, generative AI, and AI-enabled product development.
+- Hands-on exposure to generative AI tools such as ChatGPT, Claude, or similar platforms through coursework, personal projects, internships, or other
+experience.
+- Interest in learning and applying prompt engineering and AI-assisted research techniques.
+- Strong analytical and problem-solving skills with an interest in turning data into meaningful insights.
+- Experience with Excel and PowerPoint through coursework, projects, internships, or other practical experience.
+- Strong written and verbal communication skills in English.
+- Ability to work collaboratively with both technical and non-technical teams.
+- Previous coursework, projects, or internship experience involving AI, data analysis, market research, product analytics, or competitive analysis is a plus.
+- Familiarity with AI CLI assistants such as Amazon Kiro, Claude Code, OpenAI Codex, or similar platforms is a plus, but not required.
+- Familiarity with Edge AI, embedded systems, cloud technologies, data visualization, Jira, or GitLab is a plus, but not required.
+- Curious, proactive, and excited to experiment with emerging AI technologies in a fast-paced environment
+Why Join Aptiv / Wind River
+You grow at Aptiv.
+Aptiv's winning culture is global by design. We bring together diverse perspectives, cultures, and business contexts to solve our customers' toughest
+challenges. In this environment, every individual can grow, lead, and make an impact, regardless of background, because inclusion fuels how we innovate and win.
+You make an impact at Aptiv.
+One of the strengths of humanity is our drive to progress, to improve, to achieve more tomorrow than we did yesterday. People need solutions they can trust when
+it matters most. At Aptiv, you are building those solutions every day.
+You have support at Aptiv.
+We ensure you have the resources and support you need to take care of your family, your physical health, and your mental health with a competitive benefits
+package.
+Compensation
+This role is compensation range is between $4,500 to $5,500 USD monthly. Compensation is determined through interviews and a review of the education,
+experience, knowledge, skills, location, and abilities of the applicant, and equity with other team members.
+Your Benefits
+- Working in an international company that takes pride in a mission and vision, to make the world a safer, greener and better connected place
+- Opportunities to join social events, including sport groups and celebrations
+- Holiday Pay
+- Learning and development opportunities
+- Discount programs with various manufacturers and retailers
+- Recognition for innovation and excellence
+- Opportunities to give back to the community
+Meet the Next-Generation Aptiv / Wind River
+At Wind River, we deliver innovative solutions that people trust when it matters most.
+Progress is never static. It is about reaching further, exploring new possibilities, and enabling mobility. Wind River empowers customers to create solutions
+people rely on, advancing safety and autonomy in Automotive and Commercial Vehicles, enabling mission-critical performance in Aerospace & Defense, and powering
+intelligent systems across Energy, Enterprise, and Telecommunications. We also drive precision and efficiency in Industrials & Robotics and support life-
+critical innovation in Medical technologies.
+Guided by our winning culture and values to Think & Act Like Owners, as One Team, and Play to Win, we turn commitment into results and achieve more together.
+Join Us to Deliver Innovative Solutions That People Trust!
+Privacy Notice - Active Candidates: https://www.aptiv.com/privacy-notice-active-candidates
+Aptiv is an equal employment opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion,
+national origin, sex, gender identity, sexual orientation, disability status, protected veteran status or any other characteristic protected by law.

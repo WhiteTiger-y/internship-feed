@@ -1,0 +1,39 @@
+About Flexion
+At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile
+prototypes to real-world humanoid deployment. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich), and backed by
+leading international VC firms. In just months, we've gone from our first line of code to deploying real humanoid capabilities.
+The role
+We are looking for an MSc or PhD student with strong programming skills and an interest in world representations and spatial understanding. You will join a
+research team working across 3D generation, multimodal learning, world models, and simulation.
+With guidance from the team lead and experienced researchers, you will own a focused research project suited to your background and interests. You will explore
+ideas, propose approaches, implement methods, and evaluate results against a clear research question.
+Your work will contribute to a broader effort to build environments and representations that support agent reasoning, evaluation, and robot learning. This is an
+opportunity to develop research independence while contributing reproducible code, experiments, and findings that the team can build on.
+Key Responsibilities
+- Own a focused research project in world representations or spatial understanding, with guidance from the team lead and experienced researchers
+- Read relevant research, propose approaches, and implement and adapt methods in Python and PyTorch
+- Develop project datasets, baselines, and evaluation tools for 3D environments or representations
+- Run controlled experiments to assess results against a clear research question
+- Analyze failure cases and communicate findings and limitations to the team
+- Deliver reproducible code and experiments that support the team's work in agent reasoning, evaluation, and robot learning
+Requirements
+- Current enrollment in an MSc or PhD program in Computer Science, Robotics, Machine Learning, Computer Vision, or a related field
+- Strong Python skills and practical experience with PyTorch or another machine learning framework
+- Good foundations in machine learning and linear algebra
+- Familiarity with 3D data, scene representations, or computer vision
+- Relevant project experience in generative modeling, spatial understanding, simulation, or robot learning
+- Ability to read research papers and implement the methods they describe
+- Strong analytical skills and a systematic approach to experiments and debugging
+- Curiosity about current research in 3D generation, world models, and multimodal learning
+- Clear communication and the ability to work both independently and with a team
+Preferred Qualifications
+- Independent research, a thesis project, or a substantial implementation of a published method
+- Experience with computer graphics, 3D scene generation, or simulation tools
+- Familiarity with transformers, LLMs, or VLMs
+- Experience with robot learning or embodied AI
+These additional skills are not required. Prior publications are welcome but are not expected.
+Benefits
+- Competitive compensation
+- A front-row seat at one of Europe's most ambitious robotics companies
+- Working with world-class roboticists and researchers at the forefront of the field
+- An energetic, collaborative team with a bias for action

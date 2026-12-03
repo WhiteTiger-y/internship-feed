@@ -1,0 +1,64 @@
+About Vibrantz Technologies
+Vibrantz Technologies is a leading global provider of specialty chemicals and materials solutions whose purpose is to bring color, performance, and vibrancy to
+life. Every day, our employees, the products we make, and our valued customer partnerships are inspired by this purpose.
+Serving over 11,000 customers, Vibrantz's technologies are trusted in a variety of advanced materials, color solutions and performance coatings applications and
+consumer products. We are experts in particle engineering, glass and ceramic science and color technology. Our technologies are used in small amounts to make
+big impacts on applications and consumer products, including durable vehicles and batteries, easier-to-clean appliances, energy efficient roof titles and
+bricks, stronger and more decorative glass, and echo-friendly paints.
+Headquartered in Houston, Texas, Vibrantz has over 50 manufacturing facilities and sales offices on six continents, and we employe 4,500 individuals. Our shared
+culture is rooted strongly in our four core values that focus on winning with customers, striving for excellence, championing people, and doing the right thing.
+Vibrantz is owned by American Securities, a leading U.S. private equity firm that invests in market-leading North American companies with annual revenue
+generally ranging from $200 million to $2 billion and/or $50 million to $200 million of EBITDA. American Securities and its affiliates have approximately $23
+Billion under management and are based in New York with an office in Shanghai.
+For more information, please visit www.vibrantz.com and www.american-securities.com
+Location
+Houston, TX
+Total Rewards
+We offer comprehensive total rewards packages including base pay, variable incentive programs, 401K, medical, dental, vision, life & disability and variety of
+well-being resources that meet the needs of our diverse workforce. Union benefits are governed by the applicable collective bargaining unit agreement.
+$15.07 - $18.84
+Vibrantz is committed to maintaining pay transparency in accordance with applicable laws and best practices. Compensation for this position will be determined
+based on a combination of factors, including education, professional certifications, relevant experience, and other job-related considerations permitted by law.
+Overview
+We’re looking for a curious, motivated intern who enjoys coding, exploring new technologies, and turning ideas into useful tools. You’ll join our AI team to
+help build AI agents, internal applications, and automation workflows that solve real business problems. Working alongside the AI team and business users,
+you’ll write and debug code, connect APIs and data sources, and test solutions that can be used in everyday operations.
+The role is hands-on and technical, with a focus on developing practical AI-powered tools and automations. You’ll also learn how to evaluate AI solutions,
+improve them based on feedback, and help employees understand and use what you build through documentation, demonstrations, and short tutorials. Your projects
+will depend on your skills, interests, and business needs, with guidance and support from the team.
+The internship lasts six months and is hybrid, with 1–2 days per week in the office (schedule may vary).
+Responsibilities
+- Help define manageable projects with the AI team and business users, build prototypes, and improve solutions based on feedback.
+- Write, test, and debug code for AI agents, API integrations, automation workflows, and internal applications.
+- Use AI coding assistants such as Claude Code to support development while reviewing, understanding, and validating the generated code.
+- Connect approved APIs, databases, and business systems to support automated workflows, following established access, security, error-handling, and human-
+review practices.
+- Create and refine prompts, multi-step workflows, Claude Skills, and Claude Projects for specific business tasks.
+- Troubleshoot technical issues, participate in code reviews, and help test and validate solutions before release.
+- Document application setup, workflows, and technical processes so others can understand, maintain, and use the tools.
+- Create short tutorial videos, demonstrate new tools, and help employees learn how to use AI and automation solutions.
+Qualifications
+What We’re Looking For
+- Pursuing a degree in Computer Science, Engineering, Information Systems, Artificial Intelligence, or a related field, or equivalent self-directed learning and
+project work.
+- Ability to write, understand, and debug code in at least one relevant programming language, such as Python, JavaScript/TypeScript, or PHP. You should be able
+to explain a project you’ve built and the technical decisions behind it. Coursework and personal projects count.
+- Basic understanding of APIs, HTTP requests, and JSON, including the ability to connect a script or application to an API.
+- Hands-on familiarity with an AI tool such as Claude or ChatGPT, and an interest in applying AI to real business workflows.
+- Strong problem-solving skills and attention to detail, with a willingness to test results, ask questions, and learn unfamiliar technologies.
+- Strong written and verbal communication skills, including the ability to explain technical concepts to non-technical users and create clear documentation or
+walkthroughs.
+Strongly Preferred
+- Experience with React, Laravel, or Python libraries used for application development or automation.
+- Familiarity with Git, SQL, webhooks, Postman, or Microsoft Power Automate.
+- Exposure to Claude Code, Claude Skills, Claude Projects, MCP (Model Context Protocol), or other AI agent and integration tools.
+- Experience creating technical documentation, recording tutorials, or demonstrating a technical project to others.
+You don’t need to match every item above. We value strong coding fundamentals, hands-on learning, curiosity about AI, and the ability to explain your work and
+contribute to real projects.
+Vibrantz is committed to protecting your privacy. We provide a Website Privacy Policy located on our www.vibrantz.com site to explain the type of information we
+collect and inform you of the specific practices and guidelines that protect the security and confidentiality of your personal data. Please read that pocky
+carefully. If any term in the policy is unacceptable to you, please do not use the Website or provide any personal data. This policy may change from time to
+time (see Revisions to our Privacy Policy on www.vibrantz.com).
+Vibrantz Technologies Inc. ("Vibrantz") is an equal opportunity employer and complies with all applicable federal, state, and local fair employment practices
+laws. Vibrantz strictly prohibits and does not tolerate discrimination against employees, applicants, or any other covered persons because of race, color,
+religion, cree, national origin or ancestry, ethnicity, sex gender, age physical or mental disability, genetic information, sexual orient

@@ -1,0 +1,56 @@
+The Position
+2027 Summer Intern - AI for Drug Discovery (AIDD)
+Department Summary
+Join Genentech’s AI for Drug Discovery (AIDD) Large Molecule Drug Discovery team for a 6-month research internship developing new machine learning methods for
+the design of therapeutic proteins. You will investigate open research questions in generative modeling, with an emphasis on building models for the development
+of large molecule protein therapeutics.
+The project will explore the generation of protein sequences and three-dimensional structures, conditioned on target structure and design objectives. The
+emphasis will be on methods that advance machine learning for therapeutic protein design, supported by rigorous computational evaluation.
+You will work closely with other ML researchers and collaborate with computational scientists and protein engineers across AIDD. Your goal will be to develop
+original research suitable for publication at leading machine learning or computational biology venues, with the potential for internal application.
+This internship position is located in New York, on-site.
+The Opportunity
+You will work on structure-based generative models for large molecules (antibodies, nanobodies, peptides, and other protein therapeutics). Your responsibilities
+will include:
+- Formulating and investigating research questions at the intersection of generative modeling and therapeutic protein design.
+- Designing, implementing, training, and scaling structure-based generative models on GPU/HPC resources.
+- Building reproducible experiments, baselines, ablations, and in silico evaluation workflows to benchmark methods.
+- Collaborating with ML researchers, computational scientists, and protein engineers to connect methodological advances to real therapeutic design problems.
+- Communicating results through team meetings and a final presentation, and contributing to a research manuscript or other publication(s).
+Program Highlights
+- Intensive 6 months full-time (40 hours per week) paid internship.
+- Program start dates are in May/June (Summer).
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Required Education
+Who You Are
+You must be currently enrolled in a degree program or have graduated within one year of your last degree, meeting one of the following criteria:
+- Must be pursuing a Bachelor's Degree (enrolled student).
+- Must have attained a Bachelor's Degree within the last year (not currently enrolled in a graduate program).
+- Must be pursuing a Master's Degree (enrolled student).
+- Must have attained a Master's Degree within the last year.
+- Must be pursuing a PhD (enrolled student).
+Required Majors: Computer Science, Machine Learning / Artificial Intelligence, Computational Biology, Bioinformatics, Biophysics, Bioengineering, Applied
+Mathematics, Statistics, Physics, Chemistry, Biochemistry, or a related quantitative field.
+Required Skills
+- Experience implementing and training deep learning models in Python using a framework such as PyTorch or JAX, through coursework, research, or projects.
+- Ability to design experiments and interpret results.
+- Curiosity about protein structure and drug discovery. No prior biology background is needed.
+Preferred Knowledge, Skills, And Qualifications
+- Background in protein or antibody engineering, structural biology, or biophysics.
+- Familiarity with protein design tools and concepts (e.g., cofolding models, protein language models, de novo design)
+- Familiarity with generative modeling frameworks (e.g., diffusion, flow matching, autoregressive/transformer-based approaches)
+- Experience with GPU/HPC environments and good software practices (git, testing, reproducibility).
+- Evidence of research contributions through publications, preprints, open-source contributions, or research projects.
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $45.00-$52.00 per hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.
