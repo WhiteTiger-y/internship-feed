@@ -1,0 +1,63 @@
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+The Opportunity
+We are looking for a research intern to work on tactile sensing and haptic perception for robot manipulation, from sensor hardware through learned policies that
+combine touch with vision and proprioception.
+The intern who joins our team will create working prototypes, interact frequently with team members, run experiments on both simulated and physical robots.. We
+are looking for someone who is comfortable working with large existing datasets as well as a growing collection of data from our own robots, and who enjoys
+moving between the bench and the code.
+What You'll Do:
+Prototype tactile sensing hardware using CAD, 3D printing, laser cutting and hand tools.
+Write working code prototypes for tactile-inclusive multimodal models and policies.
+Run experiments on simulated and real robots, and deploy and test them inside and outside the lab.
+Design, execute and summarize system tests.
+Work with large static datasets and a growing corpus of robot data.
+Document designs and results, and share progress with the team often.
+Areas of Focus
+Projects will draw on one or more of these areas:
+Tactile sensing and haptic perception
+Haptic- and tactile-inclusive multimodal models
+Data-efficient learning of robust policies from proprioception, images, force and dense tactile sensing
+Robot learning for mobile manipulation
+Cross-embodiment transfer
+Universal (UMI-style or ego-centric) data collection methods
+Integration of VLA policy methods with model-based robotics methods
+Post-training for continual learning
+Human-robot interaction
+Qualifications
+Please link your portfolio or include a list of projects you’ve worked on that exemplify your relevant skills for this position.
+Currently pursuing a Ph.D. or M.S. in Robotics, Mechanical Engineering, Electrical Engineering, Computer Science, or a related field.
+Understanding of common mechanical components and robot sensors.
+Solid fundamentals in mechanical CAD (for example Onshape or SolidWorks).
+Experience with rapid prototyping techniques and equipment (3D printers, laser cutters, hand tools).
+Experience designing, executing and summarizing system tests.
+Strong Python skills; C++ experience is helpful but not required.
+Experience with machine learning and familiarity with large datasets and models.
+Hardware experience, ideally deploying learned policies on real robots, is strongly preferred.
+Desire to deploy and test robots both inside and outside the lab.
+A "make it happen" attitude, comfort with fast prototyping, and willingness to ask questions when in doubt.
+Bonus Qualifications
+Hands-on use of machine learning for learned control, such as behavior cloning or reinforcement learning, for manipulation.
+System integration skills, including state-of-the-art ML tools and databases.
+Electronic assembly skills (crimping, soldering, wire routing) and debugging experience.
+Experience designing for small-scale contract manufacturing and assembly.
+Programming experience in MATLAB, Python, C++ or similar.
+Strong written and verbal communication, including design documents and systems drawings.
+The pay range for this position at commencement of employment is expected to be between $40 and $63/hour for Massachusetts-based roles. Base pay offered will
+depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
+offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
+details regarding these benefit plans will be provided if an employee receives an offer of employment.
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or
+apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal
+information.
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an
+innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to
+provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation,
+national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status
+protected under federal, state or local laws.
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with
+arrest and conviction records for employment.

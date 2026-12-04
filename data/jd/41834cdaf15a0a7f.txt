@@ -1,0 +1,48 @@
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+The Internship
+We are looking for a curious and motivated engineering intern with strong software skills and a passion for understanding how robots perform, why they fail, and
+how to make them better. You’ll help build the tools that show developers how well their robots are performing and where they’re improving. Depending on your
+background, your project could focus on log analysis and debugging, behavior-level performance, fleet and sensor health, or agentic workflows. This role is
+ideal for someone excited to see their tools put to use by the developers taking robots out of the lab and into real-world deployment.
+The Team
+This internship will be embedded in the Research Transfer and Operations team within the TRI Robotics division. The team builds the infrastructure that keeps
+robot development moving: log replay and analysis tools, test and data pipelines, and the tooling and networks that support work at our headquarters and in the
+field. We work closely with onboard software developers, simulation, verification and validation, and the prototype integration and test crew who run the robots
+day to day. As a member of the team, you’ll build tools that developers use right away to understand what happened during a test and why.
+Responsibilities
+Design and build software tools for log replay, visualization, and performance and failure analysis that robot developers use to evaluate and debug test runs.
+Write tests that keep those tools reliable as they grow.
+Investigate robot performance and failures from integration and field tests, and turn what you learn into tooling that makes the next analysis faster.
+Depending on your focus, extend analysis to specific behaviors, planners, sensors, or the robot fleet, or build agentic workflows that use LLMs to triage runs
+and summarize root causes.
+Partner with engineers across onboard software, simulation, verification and validation, and field testing, in Robotics and at Toyota.
+Stay up to date on the state of the art in robotics tooling, observability, and AI agents.
+Present your work to the team at the end of the summer.
+Qualifications
+Pursuing a BS or MS degree in Robotics, Engineering, Computer Science, or a related field.
+Strong software engineering skills in Python; experience with C++ is a plus.
+Experience in one or more of: robotics software (e.g., planning, perception, or ROS), building developer tools or data visualizations, working with LLMs or AI
+agents, or robot hardware and sensors.
+Comfortable digging into messy, real-world data and turning it into clear answers.
+Shown initiative outside of studies (e.g., demonstrable projects or volunteering).
+A team player with strong communication skills and a willingness to learn from others.
+Passionate about seeing robotics have a real-world, large-scale impact.
+The pay range for this position at commencement of employment is expected to be between $45 and $70/hour for California-based roles. Base pay offered will
+depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
+offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
+details regarding these benefit plans will be provided if an employee receives an offer of employment.
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or
+apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal
+information.
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an
+innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to
+provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation,
+national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status
+protected under federal, state or local laws.
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with
+arrest and conviction records for employment.

@@ -1,0 +1,57 @@
+At GE Appliances, a Haier company, we come together to make “good things, for life.” As the fastest-growing appliance company in the U.S., we’re powered by
+creators, thinkers and makers who believe that anything is possible and that there’s always a better way. We believe in the power of our people and in giving
+them the freedom to explore, discover and build good things, together.
+The GE Appliances philosophy, backed by three simple commitments defines the way we work, invent, create, do business, and serve our communities: we come
+together, we always look for a better way, and we create possibilities.
+Candidates must be legally authorized to work in the United States at the time of hire and must be able to maintain such authorization without current or future
+employer or school sponsorship. GE Appliances will not sponsor employment-based visas for this position now or in the future.
+Interested in joining us on our journey?
+The Summer 2027 Co-op/Intern role is based in Louisville, KY. Exact start and end dates will be confirmed.
+You will work with the AI Lab leader and builders, consumer insights, product and marketing teams, and research collaborators. The focus is to develop and
+evaluate a small set of consumer-insights pilots, document what works, and make useful methods easier for other teams to apply. Projects will reflect business
+priorities, available data, and the scope of a summer rotation.
+Position
+AI Lab Co-op-Synthetic Crowds & AI for Insights
+Location
+USA, Louisville, KY
+How You'll Create Possibilities
+- Work with your assignment leader and business partners to turn consumer and product questions into focused research experiments with clear success criteria.
+- Build synthetic-crowd workflows that vary perspectives and constraints. Use problem-first search to explore solutions, Object Affordance Search to identify
+new uses for features or technologies, and synthetic ethnography to investigate everyday consumer routines.
+- Prepare approved consumer research, reviews, product information, and outcome data for analysis. Document sources, data quality, and access restrictions; use
+approved AI tools and platforms.
+- Use Python, natural language processing (NLP), embeddings, and clustering to organize generated ideas and consumer feedback. Assess solution diversity,
+coverage, and novelty against human-generated ideas or existing research where available.
+- Help consumer and product experts review candidate unmet needs and concepts. Support targeted interviews, observation, or concept tests to validate promising
+hypotheses; distinguish synthetic outputs from findings observed with real consumers.
+- With technical guidance and suitable labeled data, test whether LLM representations improve predictions of consumer choice, feature-configuration value, or
+A/B test outcomes. Compare with simple baselines using held-out data and report limitations.
+- Prototype scripts, simple applications, or research workflows that help teams explore and interpret results. Record prompts, model versions, experiment
+settings, and evaluation results so work can be reproduced.
+- Share demonstrations and concise recommendations with business partners. Deliver documented prototypes, an evaluation summary, and reusable playbooks that
+explain when to use each method and what still requires validation.
+What You'll Bring to Our Team
+- Currently enrolled in an accredited university pursuing a bachelor's degree or higher in Computer Science, Data Science, Economics, Psychology, Cognitive
+Science, Business Analytics, Engineering, or a related field with quantitative or computational coursework.
+- May 2027 or later graduation date
+- Cumulative GPA >=3.0 (out of 4.0)
+- Legal authorization to work in the country/region where the business is hiring is required. We will not sponsor individuals for employment visas now, nor in
+the future, for this position
+Our Culture
+Our work is centered on our People and Culture as reflected in our Zero Distance philosophy and we recognize the importance of reaffirming our commitment to
+inclusion and diversity (I&D). This underscores our commitment to fostering an environment where every individual feels valued, connected, and empowered to
+contribute, while positioning our organization to adapt seamlessly to the evolving needs of our workforce and communities.
+This reflects our dedication to creating solutions that: Empower colleagues by fostering an environment where all voices are heard, valued, and encouraged to
+contribute. Strengthen communities where we live and work. Reinforce a culture of belonging, purpose, and engagement. Reflect the diversity of the communities
+we serve through our workforce, products, and practices.
+By further embedding Zero Distance into our People and Culture framework, we will continue to build a deeply connected organization. We are cultivating a
+culture of engagement, belonging, and connection, because while attracting new talent remains a priority, retention is a cornerstone of our strategy.
+GE Appliances is a trust-based organization. It is important we offer our employees the flexibility they need to do their best work while balancing the needs of
+the business and individuals. When you join GE Appliances, you will have the opportunity to work with your leader to create a flexible work arrangement that
+balances the needs of the individual, team, and organization.
+GE Appliances is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual
+orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.
+GE Appliances participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the
+U.S
+If you are an individual with a disability and need assistance or an accommodation to use our website or to apply, please send an e-mail to
+ask.recruiting@geappliances.com

@@ -1,0 +1,56 @@
+Company Description
+About AbbVie
+AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of
+tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and
+products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com. Follow @abbvie on LinkedIn,
+Facebook, Instagram, X and YouTube.
+Job Description
+Agentic AI Internship Overview
+Envision spending your summer working with energetic colleagues and inspirational leaders, all while gaining world-class experience in one of the most dynamic
+organizations in the pharmaceutical industry. This is a reality for AbbVie Interns.
+Targets nominated through large-scale analyses of multimodal, cross-therapeutic area (TA) datasets present significant development challenges. Advancing these
+targets requires consequential decisions about development strategy, toxicity identification and mitigation, and optimal modality—each of which depends on
+integrating large volumes of disparate data. Comparative assessments of target potential, commercial opportunity, and competing programs are also rarely
+conducted comprehensively because of the resources required. A systematic evaluation that combines human genetics, preclinical disease evidence, clinical and
+real-world data, and commercial and competitive landscape analyses will be critical to prioritizing cross-TA targets for further development.
+This Agentic AI Intern will develop an AI-enabled, human-in-the-loop framework to synthesize diverse evidence streams and enable more consistent, transparent
+target assessment across therapeutic areas. This work also provides an opportunity to pressure-test and optimize co-scientist capabilities for data analysis and
+synthesis by closely examining the evidence underlying prioritized targets.
+Key responsibilities include:
+- Implementation of a cross-TA multimodal evaluation framework
+- Connect existing data and analysis repositories, including multi-omics, clinical, genetic, RWD and other data
+- Execute target evaluation rubric on candidate targets
+- Evaluate agentic/co-scientist target evaluation results
+- Focused analysis of target ranking, including underlying data, chain of thought, and ranking stability
+Qualifications
+Minimum Qualifications
+- Currently enrolled in university, pursuing a PhD in Bioinformatics, Genomics, Biostatistics, Computer Science, or other related field
+- Must be enrolled in university for at least one semester following the internship
+- Proficiency in R and/or Python
+- Experience working with Linux-based compute environments and version control tools
+- Familiarity with common omics data types (e.g. bulk and single cell RNAseq, spatial transcriptomics, proteomics)
+- Experience with agentic AI (e.g. skill development, tool integration, MCP, agent evaluation frameworks)
+- Strong background in statistics
+- Excellent organizational, communication, collaboration, and interpersonal skills
+Preferred Qualifications
+- Expected graduation date between December 2027 – June 2028
+- Real-world data analysis, GWAS, and advanced statistics
+- Familiarity with key large-scale multi-omics datasets (e.g. TCGA, Human Cell Atlas, GTEx)
+- Expertise in human biology (immunology, oncology, neuroscience) is a plus
+Additional Information
+Benefits and Amenities:
+- Competitive pay
+- Relocation support for eligible students
+- Select wellness benefits and paid holiday / sick time
+Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law:
+The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the
+time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic
+location, and we may ultimately pay more or less than the posted range. This range may be modified in the future.
+Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any
+bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole
+and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law.
+AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community.  Equal
+Opportunity Employer/Veterans/Disabled.
+US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html
+US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more:
+https://www.abbvie.com/join-us/reasonable-accommodations.html

@@ -1,0 +1,52 @@
+The Life Time Technology team is at the forefront of the evolution of Life Time into a digital-first company, transforming existing experiences and creating
+brand new ones both online and in our clubs. If you enjoy a fast-paced environment with the latest technologies and have a passion for health and fitness – we
+should meet. Work is a team effort, and we are a highly motivated, highly collaborative team; we always win or lose together. We invest in our team members and
+ensure they have the tools and opportunities to learn, grow and thrive. We offer an incredible benefits package, generous club discounts, and a fully subsidized
+Signature Life Time Membership. Want to Love Your Life? Join our team.
+Position Summary
+As a Machine Learning Intern at Life Time, you will have the unique opportunity to contribute to the development and maturity of the machine learning and data
+science discipline. This internship allows you to collaborate closely with a dynamic team of data scientists and data engineers through hands-on experience and
+development of analytical products that accelerate business decisions.
+Job Duties And Responsibilities
+- Collaborate with cross-functional teams to understand product requirements and actively contribute to translating them into technical solutions
+- Assist in the design, implementation, and optimization of machine learning algorithm
+- Contribute to the development and deployment of data science models, ensuring a focus on efficiency and accuracy
+- Analyze data, build prototypes, and explore new methodologies to demonstrate the “art of possible” with business partners
+- Learn and implement techniques to enhance the personalized recommendations for members
+- Participate in code reviews and knowledge-sharing sessions to foster a collaborative development environment across technology and the business
+- Contributes to the evolving machine learning capabilities that enable data science at the organization
+Position Requirements
+- Currently pursuing a degree in Computer Science, Machine Learning, or a related field
+- Strong problem-solving and analytical skills, with the ability to thrive in a fast-paced environment
+- Basic proficiency in programming languages such as Python and SQL
+- Experience building machine learning models by way of work, projects, or courses, with a strong willingness to learn
+- Experience with feature engineering and data cleaning/pre-processing
+- Ability to communicate effectively with business and technical audiences
+Preferred Requirements
+- Experience with ML experimentation, evaluation, and optimization/retraining of models
+- Experience using at least one major deep learning framework (PyTorch, Tensorflow, etc.)
+- Familiarity with data science libraries like Pandas
+- Familiarity with modern data platform technology (e.g., Snowflake)
+- Familiarity with cloud platforms such as Azure
+- Familiarity with visualization tools like Domo, Tableau, Looker Studio
+- Familiarity with advanced AI concepts
+Pay
+This is an hourly position with wages starting at $14.25 and pays up to $17.00, based on experience and qualifications.
+Benefits
+All team members receive the following benefits while working for Life Time:
+- A fully subsidized membership
+- Discounts on Life Time products and services
+- 401(k) retirement savings plan with company discretionary match (21 years of age and older)
+- Training and professional development
+- Paid sick leave where required by law
+Full-time Team Members are eligible for additional benefits, including:
+- Medical, dental, vision, and prescription drug coverage
+- Short term and long term disability insurance
+- Life insurance
+- Pre-tax flexible spending and dependent care plans
+- Parental leave and adoption assistance
+- Paid time off, including 5 to 20 vacation days per calendar year (based on tenure) and paid sick leave
+- Deferred compensation plan, if the team member meets the required income threshold
+Life Time is a place for everyone. As an organization, we are committed to an inclusive, diverse and equitable workplace that respects and celebrates the unique
+contributions of each individual while ensuring we remain an equal opportunity employer that recruits, hires, trains and promotes based on merit and
+qualifications.

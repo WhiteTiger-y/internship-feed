@@ -1,0 +1,68 @@
+Job Description
+To help facilitate administration of relocation benefits if you are selected, please apply using the permanent address you would move from.
+Work Arrangement:
+Hybrid: This role is categorized as hybrid. This means the successful candidate is expected to report to Warren, Michigan - at three times per week, at minimum.
+Role context: This role is within the Engineering team and focuses on using AI to accelerate the propulsion system design process.
+What You'll Do
+- Develop, train, and evaluate machine learning and deep learning models that support AI-accelerated engineering design workflows.
+- Optimize large language models and other neural networks for faster, lower-cost inference. This includes model compression and quantization techniques such as
+post-training quantization (PTQ) and quantization-aware training (QAT).
+- Reproduce results from recent research papers, benchmark new algorithms against existing approaches, and recommend the best-performing methods.
+- Deploy and port models to efficient runtimes and edge or accelerator hardware, and measure speed, accuracy, and memory trade-offs.
+- Create, clean, and annotate datasets, and design evaluation and benchmarking frameworks to measure model quality.
+- Write clean, well-documented code in Python and, where needed, C or C++. Use Git and Linux-based high-performance computing tools.
+- Document your findings and present results to technical and non-technical audiences.
+Your Skills & Abilities (Required Qualifications)
+- Currently pursuing a Master's or PhD in Computer Science, Electrical or Computer Engineering, Mechanical Engineering, Robotics, Data Science, Applied
+Mathematics, or a related STEM field.
+- Graduating between December 2027-August 2029
+- Strong programming skills in Python.
+- Hands-on experience with a deep learning framework such as PyTorch.
+- Ability to read research papers and turn them into working experiments.
+- Strong analytical, problem-solving, and communication skills.
+What Will Give You a Competitive Edge (Preferred Qualifications)
+AI and machine learning:
+- Experience with large language models (for example Qwen, Llama, or Gemma) and LLM optimization.
+- Experience with model quantization, including PTQ, QAT, and low-bit or 1-bit approaches (for example GPTQ, SpinQuant, EfficientQAT, or NanoQuant).
+- Experience with computer vision and deep learning, including building prototypes for CNNs (for example ResNet), object detection (for example YOLO), pose
+estimation, action recognition, photogrammetry, and image-based estimation or regression.
+- Experience with model evaluation and benchmarking, and with reproducing published research results.
+- Experience with multi-agent coordination or communication.
+Deployment and tools:
+- Experience with edge AI or edge inference and with model deployment, compilation, or porting. Tools include ONNX Runtime, OpenVINO, AIMET, and OpenCV.
+- Experience building real-time video pipelines, multithreaded applications, or performance-optimized C++ code.
+- Familiarity with cluster and containerized workflows (for example Slurm and Apptainer).
+- Experience building supporting tools and interfaces with FastAPI, React, Node.js, or SQLite.
+- Programming experience beyond Python, such as C, C++, Rust, JavaScript, or Swift.
+Professional skills:
+- Research experimentation, algorithm evaluation, and dataset creation or annotation.
+- Demonstrated leadership or initiative in academic, extracurricular, or project settings.
+- Ability to work independently and as part of a team, with effective communication and relationship-building skills.
+- High level of self-motivation, and adaptability in a fast-paced environment.
+What you’ll get from us (Benefits):
+- Paid US GM Holidays
+- GM Family First Vehicle Discount Program
+- Result-based potential for growth within GM
+- Intern events to network with company leaders and peers
+About GM
+Our vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we embrace the responsibility to lead the change that will make our world
+better, safer and more equitable for all.
+Why Join Us
+We believe we all must make a choice every day – individually and collectively – to drive meaningful change through our words, our deeds and our culture. Every
+day, we want every employee to feel they belong to one General Motors team.
+Benefits Overview
+From day one, we're looking out for your well-being–at work and at home–so you can focus on realizing your ambitions. Learn how GM supports a rewarding career
+that rewards you personally by visiting Total Rewards resources.
+Non-Discrimination and Equal Employment Opportunities (U.S.)
+General Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely fosters inclusion and belonging. We
+strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop better products for our customers.
+All employment decisions are made on a non-discriminatory basis without regard to sex, race, color, national origin, citizenship status, religion, age,
+disability, pregnancy or maternity status, sexual orientation, gender identity, status as a veteran or protected veteran, or any other similarly protected
+status in accordance with federal, state and local laws.
+We encourage interested candidates to review the key responsibilities and qualifications for each role and apply for any positions that match their skills and
+capabilities. Applicants in the recruitment process may be required, where applicable, to successfully complete a role-related assessment(s) and/or a pre-
+employment screening prior to beginning employment. To learn more, visit How we Hire.
+Accommodations
+General Motors offers opportunities to all job seekers including individuals with disabilities. If you need a reasonable accommodation to assist with your job
+search or application for employment, email us or call us at 1-800-865-7580. In your email, please include a description of the specific accommodation you are
+requesting as well as the job title and requisition number of the position for which you are applying.
