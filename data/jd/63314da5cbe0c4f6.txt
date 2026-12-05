@@ -1,0 +1,69 @@
+Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start
+Location :
+San Jose
+Employment Type :
+Intern
+Job Code :
+A30235A
+Apply to this job Share this listing:
+Responsibilities
+The TikTok AI Data Service and Operations (ADSO) team advances AI across TikTok by turning human expertise and real-world insight into data for model training,
+evaluation, and improvement. We work with product and algorithm teams to develop data standards, build evaluation datasets, and identify opportunities to
+strengthen model performance.
+Human judgment is nuanced and context-dependent, while models and product requirements continue to evolve. We translate that judgment into consistent data
+across languages, domains, and product scenarios, combining domain expertise, AI-powered automation, and global operations to improve evaluation methods and
+data production systems.
+You will collaborate with algorithm, product, engineering, and operations teams throughout the model development lifecycle. This provides opportunities to
+deepen your understanding of AI systems, shape how models are trained and evaluated, and see how stronger data and evaluation practices inform product
+improvements.
+Project Intern: for current students who are not yet graduating, looking to gain practical hands-on experience.
+How do we know whether an AI assistant actually completed a user's task? If a user asks it to reschedule a meeting, a convincing reply isn't enough. Did it
+update the right event, preserve the attendees, and explain what changed? The Model Data team builds evaluation and training data to help AI agents move beyond
+answering questions to reliably completing real-world work.
+As a Project Intern, you will work with product managers, researchers, engineers, and domain experts to turn real user needs into reproducible multi-step tasks,
+evaluation environments, and scoring criteria. You'll write and test the first examples yourself, inspect agent planning, tool calls, and execution outcomes,
+and investigate whether failures stem from model behavior, tools and environments, or task design and scoring. Working with expert contributors, you'll turn
+these findings into targeted training data and product improvement recommendations, then use held-out evaluations to check whether the next version genuinely
+improves.
+We're looking for curiosity about LLMs and AI agents, hands-on experience using AI tools for complex tasks, data analysis skills with spreadsheets, SQL, or
+Python, and clear written and spoken English. We welcome early-career candidates who have demonstrated project ownership through internships, research,
+coursework, startups, open-source contributions, or independent work. You'll gain practical experience in agent evaluation, post-training data, and automated
+quality assurance, develop product judgment and technical understanding, and see your impact through measurable improvements in what AI agents can accomplish.
+You will contribute to impactful short-term projects and gain hands-on experience in a fast-paced, professional environment. This internship offers the
+opportunity to develop practical skills, apply your knowledge to real-world challenges, and explore your career interests.
+Applications are reviewed on a rolling basis, so we encourage you to apply early.
+Responsibilities
+- Help design evaluations grounded in real user needs. Work with teammates to define scenarios, task context, and available tools. Write and test tasks with
+verifiable outcomes, and contribute scoring criteria that recognize different valid ways to complete a task.
+- Run evaluations and investigate failures. Inspect agent actions, tool calls, and final results. Reproduce failures and gather evidence to help distinguish
+issues in agent behavior, tools and environments, or task design and scoring.
+- Own a defined data workstream. Create evaluation cases and training examples, test initial samples, and deliver an assigned batch or task set. Track progress,
+address review feedback, and flag quality or timeline risks early.
+- Support consistent data quality. Review examples against agreed standards, compare reviewer judgments, and document disagreements. Help improve instructions
+and reference examples, and use spreadsheets or scripts to check data completeness and consistency.
+- Turn findings into measurable improvements. Summarize recurring failure patterns with supporting examples, contribute targeted training data, and run held-out
+evaluations to check whether later versions improve.
+Qualifications
+Minimum Qualification(s):
+- Currently pursuing a graduate degree. Relevant backgrounds include data science, computer science, or other related science and engineering majors.
+- Hands-on experience using AI assistants or LLM tools for multi-step tasks.
+- Ability to use spreadsheets, SQL, or Python to inspect data, identify patterns, and conclusions.
+- Write understandable instructions, explain findings, and collaborate with technical and nontechnical teammates.
+- Curiosity about AI agents and a willingness to test assumptions, learn from feedback, and take responsibility for a defined deliverable.
+- Proficiency in spoken and written English and Mandarin Chinese to support content-related work and collaboration with Mandarin-speaking technical teams;
+Preferred Qualification(s):
+- Experience creating evaluation tasks, scoring rubrics, reference examples, or training data through research, coursework, hackathons, open-source
+contributions, or personal projects.
+- Familiarity with tool-using agents, execution traces, or automated graders, including comparing automated scores with human judgment.
+- Experience reviewing peers' work, resolving differences in interpretation, or improving shared output through specific feedback.
+- Experience using scripts, notebooks, or APIs to automate data checks, sample examples for review, or summarize evaluation results.
+Job Information
+【For Pay Transparency】Compensation Description (Hourly) - Campus Intern
+The hourly rate range for this position in the selected city is $25- $25.
+Benefits may vary depending on the nature of employment and the country work location. Interns have day one access to health insurance, life insurance,
+wellbeing benefits and more. Interns also receive 10 paid holidays per year and paid sick time (56 hours if hired in first half of year, 40 if hired in second
+half of year). Interns who are not working 100% remote may also be eligible for housing allowance.
+The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
+For Los Angeles County (unincorporated) Candidates:
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los
+Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal his

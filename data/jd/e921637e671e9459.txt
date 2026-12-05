@@ -1,0 +1,60 @@
+System Simulation and AI‑driven Design Engineer Internship
+Siemens Foundational Technology (FT) is the central R&D organization of Siemens, shaping the future of System Simulation and AI‑enhanced engineering
+technologies. Our mission is to accelerate innovation across Siemens’ industry, infrastructure, mobility, and energy businesses.
+We are looking for a highly motivated intern to join our Design and Simulation of Systems research group in Princeton, NJ. This team develops next‑generation
+methods that combine system simulation with AI to make the design of complex engineered systems faster and more efficient.
+This is a full‑time remote internship for at least 6 months. Onsite in Princeton NJ is also available for a more enriched experience.
+Transform the Everyday with us.
+Role Summary
+In this internship, you will work at the frontier of system simulation and AI‑driven design—developing methods that use multi‑domain system models (e.g., in
+Amesim and Modelica) together with AI techniques such as graph neural networks and grammars to explore, generate, and optimize system architectures efficiently.
+Your work will contribute to next-generation engineering capabilities, such as:
+- Automated generation and exploration of system architectures using design grammars
+- Graph neural network surrogates that predict system behavior directly from system topology
+- Inverse design of multi-domain systems
+- Fast, simulation‑informed design space exploration and optimization
+- Reusable, AI‑ready libraries of multi‑domain system models (e.g., fluid, thermal, mechanical, electrical)
+You will be mentored by experienced researchers and collaborate in an interdisciplinary environment spanning system simulation, machine learning, optimization,
+and industrial application domains.
+Key Responsibilities
+- Develop multi‑domain system simulation models (e.g., fluid, thermal, mechanical, electrical, controls) using tools such as Simcenter Amesim and Modelica. The
+main focus will be in modeling HVAC and energy systems.
+- Apply graph neural networks and other AI/ML methods to learn from system models represented as graphs, enabling fast performance prediction and surrogate
+modeling.
+- Develop grammar‑based and generative approaches for automatically creating and modifying system architectures and model topologies.
+- Build AI‑driven inverse design workflows that combine simulation, optimization (e.g., Bayesian optimization, reinforcement learning), and surrogate models for
+efficient design space exploration.
+- Benchmark new methods against traditional design and simulation approaches, existing tools, and third‑party or in‑house datasets.
+- Collaborate closely with domain experts, simulation engineers, and AI researchers to deliver innovative and practical prototypes.
+- Document methods and results, present progress to the research team, and contribute to publications where possible.
+Required
+Education and Experience
+- Currently enrolled in a master’s program in Mechanical, Aerospace, Electrical, Computer, Applied Physics, Computer Science, or similar from an accredited
+uniiversity.
+- Experience with system simulation or modeling tools (e.g., Amesim, Modelica, MATLAB/Simulink, or equivalent).
+- Hands‑on experience with Python and ML frameworks (PyTorch, TensorFlow, JAX, etc.).
+- Familiarity with data‑driven modeling methods such as neural networks, surrogate models, or optimization techniques.
+- Proficient in English both written and verbal
+- Must be located in the U.S. and legally authorized to work in the U.S. without corporate sponsorship for the duration of the internship.
+Preferred
+- Enrollment in a PhD program.
+- Experience with graph neural networks (e.g., PyTorch, DGL) or other geometric deep learning methods.
+- Knowledge of design grammars, generative design, or automated system architecture synthesis.
+- Experience with Modelica, Amesim, or related physical modeling ecosystems (e.g., Simcenter, OpenModelica, Dymola).
+- Experience with design optimization, reinforcement learning, or Scientific Machine Learning (SciML).
+- Familiarity with Linux and HPC or GPU environments.
+Additional Desired Qualifications
+- Ability to learn new tools, technologies, and scientific domains quickly.
+- Strong analytical, modeling, and problem‑solving skills.
+- Ability to work effectively in an interdisciplinary research environment.
+- Strong communication skills (written and verbal).
+- Ability to work independently, take initiative, and manage time effectively.
+About Siemens
+Siemens is a global technology company focused on industry, infrastructure, transport, and healthcare. From resource-efficient factories, resilient supply
+chains, and smarter buildings and grids to sustainable transportation and advanced healthcare, we create technology with purpose and deliver measurable value
+for customers.
+Our commitment to equity and inclusion
+We value each person's unique identity and perspective. We are committed to equitable opportunity and to building a workforce that reflects the diversity of
+society while attracting talent based on qualifications, skills, and experience. We welcome employees to bring their authentic selves to work and help us
+transform the everyday.
+$35-56

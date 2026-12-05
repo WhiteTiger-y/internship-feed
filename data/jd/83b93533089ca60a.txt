@@ -1,0 +1,69 @@
+Company Overview
+At Bloom Energy, our vision for a world powered by clean, reliable, and affordable energy is more than just a dream—we’re making it a reality.
+For over two decades, we’ve been at the forefront of the global energy transition, pioneering solutions that empower critical industries to thrive in a rapidly
+digitizing, energy-intensive world. From revolutionizing power for AI-driven data centers to ensuring resilience for hospitals, electric grids, manufacturing
+facilities, and utilities, our solid oxide fuel cell (SOFC) and solid oxide electrolyzer (SOEC) technologies are redefining what’s possible by delivering energy
+abundance for all. With more than 30,000 fuel cell modules deployed worldwide, we are the trusted partner for Fortune 100 companies and innovators alike. Our
+cutting-edge solutions enable unparalleled “time-to-power” capabilities, reliability, and sustainability, ensuring our customers remain ahead in a world where
+soaring energy demand and intensifying energy scarcity are rapidly becoming the new norm.
+At Bloom, we thrive on collaboration, bold thinking, and relentless innovation. We believe that, together, we can create a brighter, more sustainable future
+while tackling the most pressing challenges of the 21st century.
+Department Overview
+The Computational and Decision Sciences (CDS) group is a multidisciplinary team at the intersection of data science, optimization, and systems engineering. We
+specialize in transforming complex engineering challenges into data-driven solutions by leveraging advanced analytics, machine learning, simulation, and
+decision theory. Our mission is to empower strategic and operational decision-making across the company—whether it's optimizing supply chains, improving product
+reliability, or enhancing R&D efficiency. By combining deep domain expertise with cutting-edge computational tools, CDS drives innovation, efficiency, and
+competitive advantage.
+Role Overview
+CDS has a set of legacy models, mostly developed in notebooks, for predicting failures, detecting anomalies and supporting controls decisions on fuel-cell
+systems. This research-focused role takes those models and makes them better and smaller: re-develop and validate them, then compress and convert them so they
+can run within edge constraints (latency, memory, compute). You will explore the accuracy-versus-footprint trade-off and benchmark candidates on cloud GPU
+infrastructure with simulated edge conditions. Another intern handles packaging and deployment; you own the models.
+What You Will Build
+- A modernized, reproducible version of one or more legacy notebook models, with a documented baseline, clean data splits, and proper evaluation.
+- A compressed model family (quantized, pruned, and/or distilled) with measured accuracy loss against the baseline.
+- Converted model artifacts (e.g., ONNX, TorchScript, TensorRT, TFLite) validated numerically against the original.
+- A benchmark harness that reports latency, throughput, memory and accuracy under simulated edge resource limits, run on cloud GPU/CPU.
+- A technical report with recommendations: which model, which format, and what the edge target must provide.
+Why This Internship
+- Research problems grounded in real equipment data, with a clear path to production impact.
+- Access to enterprise NVIDIA GPU infrastructure for training and benchmarking.
+- Mentorship from CDS scientists; potential to publish internally and contribute to patents.
+Position Responsibilities
+- Audit legacy notebooks and models: reproduce results, find data leakage or evaluation problems, and set a trustworthy baseline.
+- Re-develop models in clean, tested PyTorch/Python code for time-series and tabular problems: anomaly detection, fault classification, failure and remaining-
+useful-life prediction, and controls/surrogate models.
+- Apply model compression: post-training quantization, quantization-aware training, structured/unstructured pruning, knowledge distillation, and architecture
+simplification.
+- Convert and optimize models with ONNX, ONNX Runtime, TensorRT, TFLite/LiteRT, ExecuTorch, or OpenVINO; verify numerical parity and operator coverage.
+- Build benchmarks for latency, throughput, memory, and accuracy; emulate edge constraints (CPU limits, reduced precision, batch size 1) using our cloud NVIDIA
+GPU environment and simulated data.
+- Evaluate robustness: drift, missing or noisy sensors, and false-alarm vs. missed-detection trade-offs.
+- Hand off model artifacts and specifications to the MLOps/software intern for packaging and deployment.
+- Write up findings and present results; contribute ideas that could become papers or patents.
+Minimum Qualifications
+- Currently enrolled in a Master’s or PhD program in Computer Science, Electrical/Computer Engineering, Chemical Engineering, Applied Mathematics/Statistics, or
+a related discipline.
+- Must return to the program after the internship (graduating between December 2027 and December 2028).
+Required Skills And Experience
+- Enrolled in an MS or PhD program with coursework or research in machine learning, deep learning, signal processing, or statistics.
+- Strong Python and PyTorch (TensorFlow/JAX also acceptable); comfortable with NumPy, pandas, and scikit-learn.
+- Solid grounding in ML fundamentals: optimization, regularization, validation methodology, and evaluation of imbalanced and time-series problems.
+- Experience developing and training neural networks beyond course assignments (research project, thesis, or internship).
+- Understanding of numerical precision and why quantization works (INT8/FP16/BF16).
+- Ability to read research papers and implement methods from them.
+- Clear written and verbal communication; able to explain trade-offs to engineers and non-specialists.
+Desired Qualifications (Nice To Have)
+- Hands-on experience with model compression (quantization, pruning, distillation) or efficient-ML research (e.g., neural architecture search, low-rank
+methods).
+- Experience with deployment formats and runtimes: ONNX, ONNX Runtime, TensorRT, TFLite/LiteRT, ExecuTorch, OpenVINO, TVM.
+- C++ or CUDA experience for performance-critical inference code; profiling tools (PyTorch Profiler, Nsight).
+- Time-series modeling: 1D-CNN, LSTM/GRU, Transformers, state-space models, autoencoders, and classical methods (ARIMA, Kalman filters, isolation forest).
+- Survival analysis, remaining-useful-life, or predictive-maintenance experience.
+- Physics-informed or hybrid modeling, surrogate models, or reinforcement learning for controls.
+- Familiarity with MLflow or similar experiment tracking and with Docker.
+- Familiarity with embedded or edge constraints: ARM, MCUs, TinyML, CMSIS-NN, or NVIDIA Jetson.
+- Experience with MongoDB, ClickHouse, SQL, and handling large telemetry datasets.
+- Publications, preprints, or open-source work in ML, efficient deep learning, or related areas.
+- Background in chemical, mechanical or electrical engineering, or electrochemistry/fuel cells.
+Visa Sponsorsh

@@ -1,0 +1,50 @@
+Scientific ML for Fluid Dynamics Simulations- Research Intern
+We are seeking a passionate and innovative Research Intern with a background in computational fluid dynamics (CFD) and scientific machine learning (SciML) to
+join our Foundational Technology team at Siemens.
+In this role, you will help advance next-generation Scientific ML surrogate models for CFD simulation, supporting engineering simulation tools that align with
+Siemens’ strategic goals.
+You will have the opportunity to work hands-on with Siemens’ proprietary CFD and simulation tools and with large-scale distributed computing resources, gaining
+experience with cutting-edge platforms that are shaping the future of engineering simulation.
+This is a full‑time remote internship. Onsite in Princeton NJ is also available for a more enriched experience.
+Transform the Everyday with us.
+Key Responsibilities:
+- Research and improve Scientific ML surrogates for CFD, such as Transolver++, Universal Physics Transformers (UPT), and FLARE, as well as neural operators
+(e.g., FNO) and graph-based or transformer-based mesh models, to improve prediction accuracy, speed, generalization, and reusability.
+- Develop and benchmark state-of-the-art CFD simulation methods and their SciML surrogates for the analysis of fluid flows, heat transfer, species/aerosol
+transport and aerodynamics, supporting design decisions.
+- Build scalable pipelines for CFD data generation, surrogate training, and inference using distributed computing (HPC clusters, multi-GPU and multi-node
+training).
+- Present, explain, and demonstrate technical results with customers on abstract levels in internal meetings, visits, video conferences, and external
+conferences.
+- Contribute to protecting the results of your work through patent applications and to publishing results at conferences or in top journals.
+Basic Qualifications:
+- Currently pursuing a Ph.D. or M.S. in Mechanical Engineering, Aerospace Engineering, Computer Science, Applied Mathematics, Physics, or similar, from an
+accredited university with a strong focus on CFD or computational science.
+- Experience with deep learning frameworks such as PyTorch or JAX, and GPU computing.
+- Practical experience using and building Scientific ML surrogate models, such as Transolver++, UPT, FLARE, neural operators; familiarity with transfer
+learning, generative AI, or reinforcement learning.
+- Hands-on research or project experience in CFD simulation and its numerical methods (e.g., finite volume/finite element, turbulence modeling, meshing).
+- Experience with CFD tools such as OpenFOAM, Simcenter STAR-CCM+, or similar.
+- Proficiency in Python and C++ programming languages.
+- Ability to work in international project teams with strong customer orientation and communication skills.
+- Proficiency in English both (verbal & written).
+- Must be located in the U.S. and legally authorized to work in the U.S. without corporate sponsorship for the duration of the internship.
+Preferred Qualifications:
+- Experience with high-fidelity CFD (RANS, LES, DNS), mesh generation, and handling of large unstructured simulation datasets.
+- Experience with distributed computing and parallel programming (MPI, OpenMP, CUDA, multi-GPU training, Slurm/HPC environments).
+- Experience in software development, version control, and reproducible research workflows.
+- Publications at leading relevant conferences or in relevant scientific journals.
+- Real-world problem-solving and a hands-on, can-do mentality.
+- Flexibility and resourcefulness to work in a growing, dynamic, interdisciplinary team of specialists.
+About Siemens:
+We are a global technology company focused on industry, infrastructure, transport, and healthcare. From more resource-efficient factories, resilient supply
+chains, and smarter buildings and grids to sustainable transportation as well as advanced healthcare, we create technology with purpose adding real value for
+customers.
+Our Commitment to Equity and Inclusion in our Diverse Global Workforce:
+We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity
+of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and
+transform the everyday with us.
+Protecting the environment, conserving our natural resources, fostering the health and performance of our people as well as safeguarding their working
+conditions are core to our social and business commitment at Siemens. They are an integral part of our Business Conduct Guidelines and our corporate strategy.
+#CFD, #ScientificML, #SurrogateModeling, #DistributedComputing, #AIinEngineering, #InternshipOpportunities
+$35-56

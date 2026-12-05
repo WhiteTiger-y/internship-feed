@@ -1,0 +1,31 @@
+Business Unit
+Technology Engineering Group (TEG) is responsible for supporting the company and its business groups on technology and operational platforms, as well as the
+construction and operation of R&D management and data centers, TEG provides users with a full range of customer services. As the operator of the largest
+networking, devices, and data center in Asia,TEG also leads the Tencent Technology Committee in strengthening infrastructure R&D through internal and
+distributed open source collaboration, constructing new platforms and supporting business innovation.
+What The Role Entails
+【Project Description】
+With the rapid advancement of agents, agent evaluation is facing growing challenges. As AI enters its second half, frontier evaluation has become an urgent need
+— one that not only objectively reflects model capabilities, but also points the direction for future agent iteration.Key Challenge
+How to efficiently and reliably build agent evaluation environments remains an open problem. As model capabilities improve, constructing complex environments is
+becoming both increasingly important and increasingly difficult.What You'll Work On
+This project focuses on exploring frontier agent evaluation, building evaluation environments, and the reliable synthesis of data.
+Who We Look For
+【Requirements】
+1、Master's degree or above in NLP, Machine Learning, Pattern Recognition, Artificial Intelligence, Computer Science, or a related field.
+2、Deep hands-on experience in NLP/LLM, with substantial experience in data construction and model tuning for generative AI, complex reasoning, or specific
+vertical domains (e.g., code generation, mathematical theorem proving)
+3、Strong engineering skills, with proficiency in at least one of Python, C/C++; familiarity with instruction evolution (e.g., Self-Instruct) and synthetic data
+pipeline architectures
+4、Familiarity with distributed training frameworks such as DeepSpeed and Megatron, and proficient use of at least one deep learning framework (e.g., PyTorch);
+5、Publications at top-tier conferences (e.g., ACL, EMNLP, NeurIPS, ICML, ICLR) are a strong plus, particularly in data synthesis, model fine-tuning, or
+breakthroughs in specific domain capabilities.
+Location State(s)
+US-California-Palo Alto
+The expected base pay range for this position in the location(s) listed above is $28.27 to $60.00 per hour. Actual pay may vary depending on job-related
+knowledge, skills, and experience. This position will be eligible for 1 hour of paid sick leave for every 30 hours worked and up to 13 paid holidays throughout
+the calendar year. Subject to the terms and conditions of the applicable plans then in effect, full-time interns are also eligible to enroll in the Company-
+sponsored medical plan.
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster
+an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.

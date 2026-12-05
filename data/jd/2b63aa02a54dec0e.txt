@@ -1,0 +1,46 @@
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers,
+robots, and self-driving cars that can understand the world. Doing what's never been done before takes vision, innovation, and the world's best talent. As an
+NVIDIAN, you'll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can
+make a lasting impact on the world.
+We are looking for PhD research interns to join our User Simulation and Advanced Synthetic Data Generation team for summer 2027. User simulation is quickly
+becoming core infrastructure for evaluating and training AI models and agents. They are judged by how they work with users, people or other agents, over many
+turns: holding a conversation, using tools, or collaborating on code in a real repository. Real data is thinnest here: slow and costly to collect, skewed toward
+existing users, and missing the long tail of languages, domains, and safety scenarios. We build grounded synthetic users and simulators (Nemotron-Personas, NeMo
+User Sim), then use both to find capability gaps and close them with targeted training data and RL environments. You will own a research project from method to
+experiments to a paper-ready result. Our bar is downstream impact: your work should measurably improve models, not just look plausible. Strong projects ship in
+NeMo User Sim and feed into production training.
+What You'll Be Doing
+- Researching state-of-the-art techniques in user simulation, user modeling, synthetic data generation, reward modeling, and RL for LLMs and agents.
+- Designing and implementing new methods. Examples include calibrating simulated users against real-user behavior, and generating scenarios that reach the long
+tail. Others include interactive coding with simulated users, verifier-grounded trajectory synthesis, and extracting process rewards from multi-turn
+interactions.
+- Running experiments that show your methods improve downstream models in accuracy, robustness, multilingual parity, agentic safety, or coding collaboration.
+- Working with researchers and engineers to bring your methods into NeMo User Sim and production training and evaluation pipelines.
+- Preparing your findings for internal presentations and publication at top-tier AI conferences.
+What We Need To See
+- Pursuing a PhD in Computer Science, Machine Learning, Computational Linguistics, Computational Neuroscience, Cognitive Science, or equivalent program area,
+with a focus on deep learning, NLP, or LLMs.
+- Research experience in at least one of: user simulation or user modeling, synthetic data generation, LLM post-training (SFT/RLHF/DPO/RL), reward modeling,
+coding agents, interactive simulation, or behavioral modeling.
+- Excellent Python skills, and hands-on experience with the LLM training and serving stack (e.g., Hugging Face, vLLM, distributed training).
+- Publications at top-tier AI, ML, or NLP conferences.
+- You put the mission ahead of ownership and credit.
+Ways To Stand Out From The Crowd
+- Training or fine-tuning LLMs end to end, including RL in multi-turn or tool-use settings, and evaluating them on real downstream tasks.
+- Work on coding agents, terminal agents, or SWE-bench-style environments.
+- Prior work on user simulation, agent–user interaction modeling, or behavioral modeling grounded in real population data or cognitive science.
+- Prior work on LLM-as-judge calibration or evaluator robustness.
+- Multilingual, low-resource, or sovereign-AI work, or contributions to open-source projects.
+NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking people in
+the world working for us. If you're creative and autonomous, and you want your research to land in production models and open-source tools rather than only in
+papers, we want to hear from you!
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 38 USD – 94 USD.
+You will also be eligible for Intern benefits.
+Applications for this job will be accepted at least until December 7, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+, , JR2030933

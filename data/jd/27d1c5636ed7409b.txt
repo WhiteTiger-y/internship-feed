@@ -1,0 +1,61 @@
+Transportation
+You’ll receive either an ORCA card for local public transit or paid parking in or near the building.
+Events, community, and opportunities
+At USAFacts, we believe a great internship is about more than just the work. Throughout the summer, you'll have opportunities to connect with your fellow
+interns, build relationships across the organization, and make the most of your time in the Seattle area. From organization-wide events and team outings to boat
+rides, paddleboarding adventures, and sushi dinners, you'll have plenty of opportunities to build connections and have fun along the way. Each intern cohort
+receives a dedicated morale budget to plan activities together and make the summer their own. You'll also have the unique opportunity to present your projects
+and accomplishments directly to USAFacts founder and former Microsoft CEO Steve Ballmer and other organizational leaders.
+The Opportunity
+As a Graduate Research and Data Analyst Intern at USAFacts, you’ll help turn government data into research and insights that inform policymakers, partners, and
+the public. Working alongside our research and advocacy team, you’ll source, clean, and analyze data and write up what you find in clear, nonpartisan terms.
+You’ll take ownership of defined research assignments, with support from your mentor, applying sound analytical methods, evaluating data quality and
+limitations, and communicating findings to both technical and nontechnical audiences. Your work may contribute to USAFacts publications, data products,
+congressional engagement, and efforts to make government data more accessible and useful.
+This internship offers the opportunity to apply your graduate-level training to substantive research questions, strengthen your experience working with complex
+public data, and make meaningful contributions to projects used by decision-makers and the public.
+Key Priorities and Responsibilities
+- Source, clean, analyze, and interpret government data to answer research questions and identify meaningful findings and trends.
+- Conduct research using government datasets, documentation, and other primary sources, assessing data quality, methodological limitations, and appropriate
+uses, with guidance from your mentor.
+- Develop reproducible analyses using tools such as Python, R, SQL, or Excel, and document methodologies and findings to support accuracy and transparency.
+- Translate complex data and research findings into clear, accessible written content, data visualizations, and other materials for public and policymaker
+audiences.
+- Contribute to the development and quality assurance of USAFacts research publications, data products, and analytical tools.
+- Leverage AI-enabled tools and workflows for research and data analysis, while centering accuracy and reliability.
+- Research government policies, legislation, and initiatives related to government data collection, transparency, and accessibility.
+- Collaborate with research and cross-functional team members to develop analytical approaches, troubleshoot data challenges, and communicate results.
+- Follow all Ballmer Group security and office procedures, rules, and regulations.
+- Perform other related tasks and projects as directed by your supervisor(s).
+The Ideal Candidate
+- Currently enrolled in a master’s degree program in public policy, public administration, economics, statistics, data science, or a related quantitative or
+social science field (including programs with a quantitative track, such as political science or sociology).
+- Graduate-level coursework or equivalent research experience in applied statistics, econometrics, quantitative research methods, or data analysis.
+- Proficiency in at least one analytical programming language, such as Python, R, or SQL.
+- Strong research skills, including the ability to identify appropriate data sources, evaluate data quality and limitations, and apply sound analytical methods.
+- Excellent written communication skills, with the ability to translate technical findings into clear, accessible insights for nontechnical audiences.
+- Strong attention to detail and commitment to producing accurate, well-documented, and reproducible work.
+- Ability to manage defined assignments, identify challenges, and exercise sound judgment about when to seek guidance.
+- Interest in government, public policy, and using data to improve public understanding of important issues.
+- Strong collaboration, communication, and organizational skills, with the ability to work effectively in a fast-moving, interdisciplinary environment.
+Preferred Experience & Skills
+- Experience conducting applied research or data analysis through graduate coursework, research assistantships, internships, or professional work.
+- Experience working with large or complex public datasets, particularly data from federal, state, or local government sources.
+- Experience using Excel, Python, R, or SQL to clean, manipulate, analyze, or validate data.
+- Familiarity with using data visualization tools or libraries to communicate data findings.
+- Experience developing reproducible analytical workflows, documenting methodologies, or conducting data quality assurance.
+- Experience using AI tools for research, data analysis, coding, or related analytical tasks.
+- Familiarity with public policy research, legislative analysis, or government statistical programs.
+- Experience presenting quantitative findings through projects, research reports, written publications, presentations, or other materials.
+Additional Information
+The position is based in Bellevue, Washington and our organization practices intentional hybrid work . All USAFacts employees are expected to work on-site
+Tuesdays, Wednesdays, and Thursdays. Mondays and Fridays remain flexible work-from-home or office workdays.
+This intern position is a not-exempt role located in Bellevue, WA. The intern role is paid at a ra te of $33 per hour. Interns are not eligible for the
+company’s standard benefits package, but you will receive the paid time off, housing support, and transportation support described above. Start and end dates
+are flexible between May and September to fit your school schedule, for a minimum of 10 weeks. We’re not able to coordinate academic credit through your school.
+Nonpartisan Commitment
+USAFacts is a nonpartisan, not-for-profit organization dedicated to making government data accessible and understandable as a free public service. Consistent
+with our Political Activity Policy, and to preserve the trust and neutrality essential to our mission, all employees must refrain from political activity that
+could compromise our impartiality. This includes making political donations, volunteering for or publicly supporting political candidates, parties, or
+campaigns. Additionally, employees are expected to avoid expressing partisan views on public platforms where they are identifiable as affiliated with USAFacts.
+This policy helps ensure our work—and our organization—remains

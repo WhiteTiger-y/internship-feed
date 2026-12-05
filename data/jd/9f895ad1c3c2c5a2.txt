@@ -49,7 +49,7 @@ Bonus Qualifications
 - Experience with human-robot interaction, human motion or intent prediction, or learning from egocentric human video
 - Experience with long-horizon or hierarchical task execution
 - System integration skills across ML tooling, simulation, robot middleware, and data pipelines
-The pay range for this position at commencement of employment is expected to be between $40 and $58/hour for Massachusetts-based roles. Base pay offered will
+The pay range for this position at commencement of employment is expected to be between $40 and $63/hour for Massachusetts-based roles. Base pay offered will
 depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
 offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
 details regarding these benefit plans will be provided if an employee receives an offer of employment.
