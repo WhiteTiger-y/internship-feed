@@ -1,0 +1,100 @@
+- Join Talent Community
+- View All Jobs
+Language
+English (United States)
+Español (México)
+日本語 (日本)
+Sign in / Create Account
+Search Jobs
+Job Description
+Apply now
+Job Title:
+Audio AI Engineering Intern-Summer 2027
+Posting Start Date:
+8/14/26
+Job Location(s):
+Hillsboro
+If you are looking for a challenging and exciting career in the world of technology, then look no further. Skyworks is an innovator of high-performance analog
+semiconductors whose solutions are powering the wireless networking revolution. Through our broad technology expertise and one of the most extensive product
+portfolios in the industry, we are Connecting Everyone and Everything, All the Time.
+At Skyworks, you will find a fast-paced environment with a strong focus on global collaboration, minimal layers of management, and the freedom to make
+meaningful contributions in a setting that encourages creative thinking. We are excited about the opportunity to work with you and glad you want to be part of a
+team of talented individuals who together are changing the way the world communicates.
+Requisition ID: 78172
+Job Description:
+Description
+Skyworks is a prominent semiconductor and technology company that is empowering the wireless networking revolution, connecting people, places, and things around
+the world. We are looking for a current student who is available to work full-time in our Hillsboro, Oregon office as part of our summer 2027 internship
+program. You will be working with our AI group to help research and develop cutting-edge speech and signal processing algorithms for edge devices.
+Responsibilities
+As part of this team, you will share responsibility for some of the following tasks:
+Development of neural networks
+Analyze neural network efficiency and performance
+Port to and test neural networks on microprocessors and other constrained devices
+Develop neural network based real-time audio algorithms that are memory and computationally efficient
+Research state of the art neural networks in the audio domain
+Required Experience and Skills
+- Must be enrolled as a degree seeking student. No courses should be taken during the internship unless required by your school. Preferably enrolled in a
+master’s or PhD program in a STEM related field that involves programming (e.g. Computer Science, Computer Engineering, Mathematics, ...). Bachelor students may
+be considered if they have professional experience or personal projects applying neural networks to solve complex problems, and/or advanced embedded
+programming.
+- Commitment to work onsite for 3 months (May/June - August 2027)
+- Experience with at least one deep learning framework (preferably Tensorflow)
+- Understanding of common neural network layer types and their mathematical operations
+- Programming in Python and C/C++ (preferably experience with embedded programming)
+- Knowledge of bit level representations for integer and float types
+- Conceptual understanding of computer architecture, memory, and caching
+- Familiarity with audio/speech/music signals
+- Proficient in Linux (Ubuntu)
+- Desire to write clean, maintainable code under version control (Git)
+The typical pay range for an Engineering intern across the U.S. is currently USD $29.00 - $49.00 per hour and for a Non-Engineering intern across the U.S. is
+currently USD $23.00 - $42.00 per hour. Starting pay will depend on level of education, the ultimate job duties and requirements, and work location. Skyworks
+has different pay ranges for different work locations in the U.S.
+Skyworks is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex,
+sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Skyworks strives to
+create an accessible workplace; if you need an accommodation due to a disability, please contact us at accommodations@skyworks.com.
+Apply now
+- Skyworks is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national origin, gender, sexual orientation,
+gender identity, age, physical or mental disability, genetic factors, military/veteran status or other characteristic protected by law.
+- CAREERS HOME
+- SKYWORKSINC.COM
+- TOP JOB SEARCHES
+- VIEW ALL JOBS
+- PRIVACY POLICY
+- COOKIE CONSENT MANAGER
+Copyright 2026 Skyworks Solutions, Inc.
+×
+Cookie Consent Manager
+This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. Further information
+is available in our Cookies Policy and our Privacy Policy .
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these cookies.
+Consent to all Functional Cookies
+Show More Details
+Functional Cookies
+Provider
+Description
+Enabled
+Bowen Craggs
+"EnglishNo"/"EnglishYes" cookies are set to indicate the user rejected/accepted the invitation to take a visitor survey. "EnglishNo" would prevents the user
+from being asked to take the survey again for 90 days.
+Consent to cookies from provider BowenCraggs
+Confirm My Choices
+Accept All Cookies

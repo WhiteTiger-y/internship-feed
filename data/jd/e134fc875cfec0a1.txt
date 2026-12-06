@@ -1,0 +1,76 @@
+Job Details:
+Job Description:
+The Role and Impact
+The Networking Architecture Group within Intel's Central Engineering Group (CEG) defines next-generation networking silicon, Infrastructure Processing Unit
+(IPU/DPU) platforms, and scalable data-movement architectures for cloud hyperscalers and frontier AI workloads.
+We are seeking a high-caliber Graduate Research Intern to conduct pathfinding/research at the convergence of AI systems architecture, IPU/DPU-accelerated
+networking, high-performance transport protocols, and Agentic AI system security. In this role, you will analyze real-world distributed inference and training
+bottlenecks, explore hardware/software co-design opportunities across host xPUs and network accelerators, and build proof-of-concept prototypes that influence
+future silicon roadmaps.
+You will work closely with distinguished architects, silicon designers, and systems researchers, with direct opportunities to publish in premier academic
+venues, file patents, and contribute to production-grade open-source AI serving runtimes.
+What You'll Do
+During your internship, you will lead a focused pathfinding project centered around one or more of the following key domains:
+1. IPU and Interconnect Architecture for Distributed AI
+• Workload Characterization: Profile state-of-the-art LLM, multimodal, and multi-agent workloads to quantify memory-wall constraints, communication overheads,
+and KV-cache access patterns.
+• Disaggregated Inference Architecture: Explore hardware offloads for disaggregated prefill/decode serving architectures, analyzing interconnect bandwidth and
+latency tradeoffs across CXL, PCIe, and fabric links.
+• Heterogeneous Memory and Caching: Model IPU-orchestrated memory hierarchies (SRAM, DRAM, host memory) to enable low-latency, zero-copy KV-cache migration and
+compression.
+2. Next-Generation Transport and Collective Communication
+• AI Fabric and Transport Protocols: Investigate next-generation RDMA/RoCE-class transport mechanisms, custom congestion control algorithms, and adaptive
+routing tailored to incast-heavy AI collective traffic (e.g., All-to-All, All-Reduce).
+• Runtime and Hardware Co-Design: Prototype kernel- and runtime-level optimizations within open-source serving engines (e.g., vLLM, SGLang, DeepSpeed) to
+exploit SmartNIC/IPU offloads and minimize host CPU orchestrator overheads.
+3. Agentic AI Systems and Platform Security
+• Autonomous Agent Threat Modeling: Identify emerging hardware and architectural vulnerabilities in multi-agent workflows, including prompt injection vector
+boundaries, context pipeline hijacking, and multi-tenant cache contamination.
+• Secure Memory and Isolation Enclaves: Prototype architectural mechanisms-such as hardware-enforced memory isolation, cryptographic attestation, and IPU-
+assisted telemetry-to safeguard distributed KV-cache pools and agent execution paths.
+4. Prototyping, Evaluation and Academic Dissemination
+• Prototyping and Simulation: Run architectural studies leveraging cycle-level or event-level simulators or physical hardware testbeds to evaluate proposed
+architectural improvements against standard benchmarks. Create solutions/prototype for demonstration.
+• Publication and IP: Formulate research results for submission to top-tier architecture, networking, or systems conferences (e.g., ISCA, MICRO, ASPLOS,
+SIGCOMM, NSDI, MLSys, USENIX Security) and submit intellectual property disclosures.
+Behavioral Traits We Value
+• First-Principles Problem Solving: Proven ability to break down complex system bottlenecks and reason from architectural fundamentals.
+• Technical Ownership: Self-starter capability to define hypotheses, architect experiments, and drive ambiguous research problems to measurable conclusions.
+• Cross-Disciplinary Collaboration: Ability to bridge hardware architecture concepts with software runtime implementations and communicate findings effectively
+to diverse engineering teams.
+Qualifications:
+Minimum Qualifications
+• Active enrollment in a Ph.D. program in Computer Science, Computer Engineering, Electrical Engineering, or a closely related STEM discipline.
+• Research or coursework foundation in at least one of the following domains: Computer architecture and memory subsystems, Distributed systems and high-
+performance interconnects, Datacenter networking and RDMA protocols, System security, confidential computing, or secure hardware enclaves.
+• Strong software development proficiency in C/C++ and Python.
+• Familiarity with modern AI inference runtimes and ML frameworks (e.g., vLLM, SGLang, TensorRT-LLM, PyTorch).
+• Experience using performance analysis, profiling, or simulation tools (e.g., PyTorch Profiler, Linux perf, ns-3, gem5, or custom trace-driven simulators).
+Preferred Qualifications
+• Track record of peer-reviewed publications or submissions to leading systems, networking, architecture, or security conferences (e.g., ISCA, MICRO, HPCA,
+ASPLOS, SIGCOMM, NSDI, EuroSys, SOSP, MLSys, USENIX Security).
+• Deep understanding of high-performance transport protocols (RDMA/RoCEv2, InfiniBand, programmable data planes with P4, or custom congestion control).
+• Practical experience with IPU/DPU, SmartNIC, or PCIe/CXL hardware acceleration paradigms.
+• Hands-on knowledge of low-level systems programming: Linux kernel networking, , DPDK, etc.
+• Background in confidential computing (TEEs), hardware-rooted trust/attestation, or emerging Agentic AI security models.
+We invite you to bring your ideas, curiosity, and passion for AI innovation to Intel, where you will have the opportunity to make a direct impact while growing
+your expertise and building a solid foundation for your future career. Apply today to be part of a team that's shaping the possibilities of tomorrow.
+Shift:
+Shift 1 (United States of America)
+Primary Location:
+US, Oregon, Hillsboro
+Additional Locations:
+Posting Statement:
+All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry,
+age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression,
+gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.
+Position of Trust
+N/A
+Benefits
+We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which
+include health, retirement, and vacation. Find out more about the benefits of working at Intel .
+The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Our standard internship
+rates are based on your degree, location, and the job role. Your recruiter can share more about the specific compensation range for your preferred location and
+job role during the hiring process.
+Work Model for this Role
+This role will require a
