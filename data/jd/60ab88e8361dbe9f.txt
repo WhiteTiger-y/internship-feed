@@ -1,0 +1,84 @@
+Position Type:
+Term - Casual (Fixed Term)
+Visa Sponsored Job:
+No
+Relocation Assistance Eligible:
+No
+Hiring Range:
+$23.41
+- Final salary and rates are based on education, experience, and skills relevant to the role.
+Application Closes at 11:59pm Mountain Time on:
+2027-01-19
+About The Role
+Great Internship opportunity for undergraduate students only.
+The NSF National Center for Atmospheric Research (NCAR) Earth Observing Laboratory (EOL) seeks undergraduate students to intern in the 2027 EOL Summer
+Undergraduate Program for Engineering Research (SUPER).
+SUPER Internship program runs for 11 weeks, from May 17-July 30, 2027
+Interns are expected to work full-time (40 hours per week) during the 11-week summer program
+Summer interns work hands-on alongside NSF-NCAR/EOL engineers to develop, test, and refine atmospheric observing systems—such as radar, lidar, and atmospheric
+sounding platforms—as well as the software used for data analysis, visualization, and management. Each intern is paired with a dedicated engineering mentor,
+collaborates with a cohort of summer peers, and concludes the program by presenting their work at a formal poster session.
+Because NSF-NCAR engineering needs evolve each year, we have not yet finalized specific summer projects. By submitting an application, you are entering a
+general candidate pool that allows us to match students with emerging engineering needs across our observational platforms. If you are not selected, it is
+likely due to project-matching alignment rather than the quality of your resume or qualifications.
+Most historical projects align with Computer Science, Computer Engineering, and Electrical Engineering, though limited opportunities occasionally arise for
+Mechanical and Optical Engineering students. We encourage students across all these disciplines to apply.
+Examples of Past Intern Projects
+- Designed object-oriented software for controlling particle analysis instruments
+- Developed wind profiling radar receivers and characterized their performance
+- Upgraded software for processing and quality control of atmospheric-sounding data * Evaluated amplifier components for ground-based LIDAR platforms
+- Designed and characterized multilayer aircraft radomes for atmospheric radar applications
+Housing Information: SUPER interns will reside together in EOL-paid apartments in Boulder, CO, within biking distance of the NSF NCAR Foothills Campus. Projects
+at EOL’s Research Aviation Facility(RAF) at the Rocky Mountain Metropolitan Airport (RMMA) will require the intern to have their own car or use public
+transportation. SUPER interns receive an hourly wage and travel support, if applicable. SUPER interns who are local to the Boulder area and lease their housing
+may receive a predetermined stipend to help cover leasing costs. Housing benefits are considered taxable income.
+For additional info about housing, please contact super-logistics@ucar.edu.
+Please note that ONLY APPLICATIONS SUBMITTED through the UCAR Career website will be considered.
+Eligibility Requirements:
+- Work Authorization - Interns must be authorized to work for the entire 11-week duration of the internship
+- Participants must be available full-time (40 hours per week), arrive in Boulder by May 16, and attend onsite daily.
+- Undergraduate only - The SUPER internship is designed specifically for undergraduate students at the time of application
+- Freshmen are not eligible - To qualify for SUPER, you must be a sophomore or above (must have completed at least one full academic year of college
+coursework); freshmen are not eligible;
+- GPA - Students must have some basic research and programming experience and have a cumulative GPA of 3.0 or higher (on a 5.0 scale)
+Job Description
+Responsibilities:
+- Research - Interns will be chosen to work on selected projects based on their skills and academic background. They will collaborate closely with EOL engineers
+to contribute to real-world research and development. Engineering projects at NCAR are unique each year
+- Reports and Presentations: At the conclusion of the summer program, each intern prepares and presents a poster describing their work
+- Community and Professional Behavior: SUPER interns work, reside together, and are part of a larger UCAR and NCAR summer interns community. SUPER interns are
+expected to contribute positively to the UCAR/NCAR community, conduct themselves appropriately and professionally, and adhere to UCAR’s Code of Conduct. Interns
+are expected to participate fully during regular office hours, SUPER functions, and while traveling for the internship
+Knowledge, Skills, and Abilities REQUIRED:
+- Ability to work full-time (40 hours per week) during the 11-week summer program.
+- Basic knowledge of engineering concepts through coursework.
+- Good problem-solving skills.
+- Ability and willingness to learn and use scientific and engineering computing tools and programs.
+- Ability to work with diverse staff.
+- Good oral and written communication skills.
+- Ability to interact with mentors and peers in a manner that supports collaboration and inquiry.
+- Working knowledge of basic office and communication software (e.g., G+ suite, email clients).
+- Ability and willingness to work within the organization's guidelines and policies and those of assigned work groups.
+Education and Experience (Required):
+- MUST be currently enrolled as an undergraduate student in sophomore year or above (no freshmen) in an accredited US university or college with a
+major/concentration in any of the following disciplines:
+- Computer Science or Software Engineering
+- Electrical Engineering
+- Optical Engineering
+- Mechanical Engineering
+- Other engineering or mixed engineering disciplines
+Most projects require skills typically found in computer science, computer engineering, and electrical engineering. However, interns with specialized knowledge
+in optical or mechanical engineering may have limited opportunities.
+Application Requirements
+Questionnaire, Resume/CV
+Submit all required application materials by 11:59 p.m. Mountain Time on the deadline. Only candidates with complete applications (including questionnaires,
+when required) will be considered.
+We recognize that no candidate will meet 100% of the listed qualifications. If you believe your background has prepared you for success in this role, we
+encourage you to apply.
+Candidates selected for hire will complete background checks and/or federal screenings.
+Additional Information
+UCAR is an Equal Opportunity Employer and welcomes all applicants. We do not discriminate based on race, age, sex, gender identity, disability, veteran status,
+or any other legally protected characteristic. You don’t need to include age-related information, such as birth or graduation dates, in your initial
+application.
+Applicants with disabilities may be entitled to reasonable accommodation under the Americans with Disabilities Act, the Colorado Anti-Discrimination Act, or
+local laws. A reasonable accommodation is 

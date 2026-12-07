@@ -1,0 +1,36 @@
+Job Title: IT Innovation & Research Intern (Summer 2027)
+Posting Start Date: 12/7/26
+Job Location (Long):
+Greenville, South Carolina United States
+Description
+Job Description:
+This is a position with the Innovation Lab that focuses on bringing innovations to different areas of BMW Group. The lab examines topics in the areas of
+artificial intelligence (such as machine/deep learning / genetic algorithms / generative AI /large language models), data science, cybersecurity, green IT and
+quantum computing.
+The qualified intern should expect to contribute & improve in the in the following functions:
+- Work in an area of innovation focusing on one to two projects for the duration of the internship. Projects will have a mentor in the Innovation Lab.
+- Analyze problems and implement solutions that can be proven to work. Continually refine and improve solutions.
+- Share in team meetings current progress and challenges.
+- Design and test algorithms using Python/R for local systems, GPU-based systems, and cloud solutions (AWS/Azure).
+- Update and track tasks with tools such as JIRA and Confluence.
+- Be open to learning new tools and technologies used by the Innovation Lab for data analytics (e.g. Tableau, Splunk, AWS).
+- Projects are dependent upon current tasks of the Innovation Lab as well as background and willingness of intern to learn new technologies and methods.
+Typical projects include deep learning classification / segmentation, data analytics using Python, Augmented and application development, experimenting with new
+IoT devices and design of algorithms suitable for next generation computers (e.g. quantum, neuromorphic, optical).
+Qualifications
+- Pursuing a degree in Computer Science, Computer Engineering, Mathematics, Statistics, or related discipline.
+- Possess a minimum cumulative GPA of 3.0 (not just in major).
+- Have enrolled student status at an accredited four-year college or university in the United States.
+- Completed at least 30 credit hours at time of application.
+- Ability to work full-time on-site (40 hours / week).
+- Transfer students must have a GPA from current university.
+- MUST ATTACH A COPY OF UNOFFICIAL TRANSCRIPT.
+- Complete and pass a substance abuse test before the work term.
+- Work dates from May 17, 2027 to August 6, 2027
+Benefits
+- Paid internship based on degree field of study.
+- Medical insurance coverage available.
+- Paid time off in addition to company paid holidays where eligible.
+- Housing stipend provided.
+BMW Manufacturing Company is an equal opportunity employer. It is the policy ofBMW MC to provide equal employment opportunity (EEO) to all qualified
+personsregardless of age, race, color, religion, sex, sexual orientation, gender identity,national origin, disability or veteran status.

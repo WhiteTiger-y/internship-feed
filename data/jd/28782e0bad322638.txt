@@ -1,0 +1,46 @@
+The Bosch Research and Technology Center North America with offices in Sunnyvale, California, Pittsburgh, Pennsylvania and Cambridge, Massachusetts is a part of
+the global Bosch Group, a company with over 90 billion euro revenue, 400,000 employees worldwide, a very diverse product portfolio, and a history spanning over
+125 years. The Research and Technology Center North America provides technologies and system solutions for various Bosch business fields, primarily in the field
+of artificial intelligence (for example, human-assisted AI, natural language processing, robotics, 3D perception, and AI platform), energy technologies,
+internet technologies, circuit design, semiconductors and wireless, as well as advanced MEMS design.
+The Bosch Research and Technology Center in Pittsburgh, PA is focused on the research and development of cutting-edge AI and sensing technologies that will
+shape the future of the company's products. This position is part of an ambitious effort to design and develop intelligent multi-modal sensing at the
+intersection of deep learning and signal processing, with diverse application domains ranging from physical security to intelligent and connected vehicles.
+Job Description
+We are looking for highly motivated students (spring/summer/fall 2027) to join our research team in developing new AI and Large Language Model (LLM) algorithms
+for real-world engineering applications, including but not limited to:
+- Large Language Models (LLMs) and agentic AI systems,
+- AI-driven software analysis, functional and security testing, and verification, and
+- Intelligent reasoning for cyber-physical and embedded systems.
+This internship role will focus on the following responsibilities:
+- Design, development, and implementation of novel LLM-based and agentic AI methods targeted towards automated software analysis, testing, and system validation
+across Bosch application domains such as mobility and embedded systems.
+- Technical discussions with the research team towards creation of new ideas and improvement upon existing solutions.
+- Clean, efficient, and well-documented implementation of new AI methods.
+- Code contributions to our internal AI and research frameworks.
+- Publish at leading conferences and ultimately shape the future of Bosch products and services.
+Qualifications
+Required Qualification:
+- Pursuing MS or PhD degree in Computer Science / Engineering, Electrical Engineering, Software Engineering, or a related field.
+- Strong foundation and broad knowledge of Machine Learning and Large Language Models (LLMs).
+- Programming experience in Python (familiarity with C/C++ is a plus).
+- Solid understanding of software engineering or embedded systems fundamentals.
+- Excellent communication skills.
+Desired Qualification:
+- Experience working on LLM agents, automated software/security testing, program analysis, or formal methods.
+- Hands-on experience with automotive embedded systems and in-vehicle communication networks (e.g., CAN, LIN, Automotive Ethernet).
+- Experience with hardware-software integration or system-level validation/debugging.
+- Established publication record in Machine Learning, Software, Systems, or Security venues.
+- Good coding practices, ability to write efficient and readable code.
+- Good writing and presentation skills.
+Additional Information
+Equal Opportunity Employer, including disability / veterans.
+*Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background
+check. Candidates who have been offered the position must pass both screenings before their start date.
+By clicking the link above or any third-party link within this posting, you are leaving this site and going to a third-party website where the third-party
+website's terms and privacy policy apply
+Job Location
+Google Maps requires functional cookies to be enabled
+I'm interested I'm interested
+Privacy Notice Imprint
+I'm interested Refer a friend

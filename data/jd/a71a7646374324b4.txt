@@ -1,0 +1,30 @@
+The objective of the Student Programs at Nexteer Automotive is to select students with high potential and provide them with "real world" work experiences. Work
+assignments expose students to many of the company’s products, processes and procedures. Assignments are designed to assimilate acquired classroom education
+with actual hands-on work experience in a technical environment. In addition, Nexteer Automotive gains the opportunity to find new talent to enhance
+productivity while providing students exposure to full-time career opportunities.
+We are seeking an Enterprise App Development and AI Integration Intern to support the Enterprise Architecture team in developing and integrating enterprise
+applications, APIs, and AI-enabled solutions for business and manufacturing operations. The internship involves application development, cloud and container-
+based deployments, and integration with enterprise platforms and services. The intern will explore emerging AI technologies, including large language models
+(LLMs) and AI agents, through proof-of-concept development and practical business use cases. Responsibilities include software development, testing,
+troubleshooting, technical documentation, and collaboration with IT and business teams.
+Requirements:
+- Candidate must be pursuing a Bachelor's or Master's degree in Computer Science (CS) or a related field.
+- Must be enrolled in a collegiate program the following fall
+- Must have cumulative 3.0 GPA on 4.0 scale
+- Candidate must be able to work onsite in Saginaw, MI.
+Special Skills Preferred:
+- Experience with Python, JavaScript/TypeScript, or C# for application development; familiarity with REST APIs, microservices, and enterprise system
+integration.
+- Basic understanding of large language models (LLMs), AI agents, and agentic workflows.
+- Exposure to agent development frameworks such as LangGraph, Microsoft Agent Framework, or similar technologies.
+- Familiarity with Model Context Protocol (MCP), tool calling, and agent orchestration is a plus.
+- Familiarity with Docker, Microsoft Azure, Git, and CI/CD practices.
+- General understanding of application security, authentication, testing, and observability.
+- Strong problem-solving skills, willingness to learn, and ability to work independently and collaboratively.
+Nexteer is an Equal Opportunity Employer Disabled/Minorities/Veterans/Women
+Nexteer is an E-Verify employer. E-Verify is an internet based system operated by the Department of Homeland Security (DHS) in partnership with the Social
+Security Administration (SSA) that allows participating employees to electronically verify the employment eligibility of their newly hired employees in the
+United States.
+Accessibility for Applicants with Disabilities: If you need a reasonable accommodation for the online application process due to a disability please email
+careers@nexteer.com. Please provide your contact information and details about the posted position of interest. Only inquiries regarding assistance for those
+who need an accommodation with the online application process due to a disability will be returned.

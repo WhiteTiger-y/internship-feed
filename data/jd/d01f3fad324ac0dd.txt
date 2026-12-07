@@ -1,0 +1,33 @@
+A Day In Your Life At MKS
+As a Data & Analytics Intern at MKS Inc., you will partner with the MKS Data & Analytics team to work on various ongoing and new initiatives across Data
+Engineering, Reporting, Data Analytics & Machine Learning.
+You Will Make An Impact Through
+- Data Visualization & Reporting: Assist in designing, developing, and maintaining interactive dashboards and reports using tools like SAP Business Objects,
+Power BI.
+- Data Exploration & Analysis: Perform exploratory data analysis (EDA) to identify trends, anomalies, and key performance patterns that help solve business
+problems.
+- Data Cleaning & Preparation: Support data engineering efforts by cleaning, transforming, and validating raw data datasets using SQL or Python/R.
+- Stakeholder Collaboration: Partner with cross-functional teams (Marketing, Finance, Product, Operations) to gather requirements and translate business
+questions into data requirements.
+- Documentation: Maintain and update data dictionaries, documentation for internal metrics, and standard operating procedures for reporting.
+Skills You Bring
+- Currently pursuing or recently graduated with a Bachelor’s or Master’s degree in Data Analytics, Computer Science, Information Systems, or a related
+quantitative field.
+- Strong foundational knowledge of SQL (joining tables, writing queries).
+- Familiarity with programming languages like Python or R for data manipulation (pandas, numpy).
+- Basic experience with BI tools (Power BI, Tableau, or similar).
+- Proficiency in Microsoft Excel (VLOOKUPs, Pivot Tables).
+- Strong problem-solving abilities and a highly analytical mindset.
+- Excellent written and verbal communication skills to present complex data findings simply.
+- Ability to work both independently and collaboratively within a fast-paced team.
+- High attention to detail and data integrity.
+Compensation And Benefits
+Hourly Pay Range: $26.00 to $37.00 per hour. This range is a good faith estimate of the expected salary range for this position, based on a wide range of
+factors including qualifications, experience and training, operational and business needs and other considerations permitted by law. At MKS, it is not typical
+for an individual to be hired at or near the top of the range for the role.
+Benefits: MKS offers a benefits package for interns/co-ops working at least 20 hours per week, including 11 paid holidays, sick time, and 15 paid vacation days
+accrued on a biweekly basis.
+The application period for the intern/co-op position is estimated to be through the end of March 2027; however, this may be shortened or extended depending on
+business needs and the availability of qualified candidates.
+MKS is an equal opportunity employer, including disability, veteran status and all categories protected by law. Please review our EOE statements for additional
+details.

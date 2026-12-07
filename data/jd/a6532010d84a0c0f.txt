@@ -1,0 +1,34 @@
+We are seeking a motivated and talented Software Developer Intern to join our Operational Excellence team. As an AI Intern at CNX, you will work closely with
+data scientists, software engineers, and operations teams to design, prototype, and test artificial intelligence and machine learning solutions. You will gain
+hands-on experience translating real-world business challenges into AI-driven workflows, testing large language models (LLMs), and helping integrate smart
+automation into everyday operations. The Operational Excellence Team provides support to teams across the CNX landscape, and the candidate will have
+opportunities to utilize and further enhance a broad range of skillsets.
+Target Responsibilities
+- Prototyping & Development: Assist in using our Ai tooling to build and test AI agents.
+- Data Management & Analysis: Support the collection, cleaning, preprocessing, and exploratory analysis of datasets to ensure high-quality training and
+evaluation data.
+- Workflow Automation: Identify repetitive or manual business processes and explore how low-code AI tools, scripts, or LLM APIs can streamline them. Research &
+Evaluation: Research emerging AI trends, open-source models, and industry best practices to evaluate potential use cases for the organization.
+- Collaboration & Documentation: Partner with cross-functional teams to document workflows, build demo materials, and present project findings to internal
+stakeholders.
+Minimum Requirements
+- Education: Currently enrolled in an accredited Bachelor’s or Master’s degree program in Computer Science, Data Science, Artificial Intelligence, Statistics,
+or a related technical field.
+- Technical Skills:
+- Proficiency in Python (and/or other core programming languages).
+- Foundational understanding of machine learning concepts, deep learning, or data structures.
+- Familiarity with data analysis libraries (e.g., Pandas, NumPy) and basic SQL.
+- AI/LLM Exposure: Academic or project experience working with machine learning frameworks (e.g., PyTorch, TensorFlow) or LLM/prompt engineering workflows.
+- Soft Skills: Strong analytical thinking, a fast-learning mindset, and clear communication skills to explain technical ideas to non-technical teammates.
+- Excellent problem-solving skills and attention to detail.
+- Ability to work effectively in a team environment.
+- Candidates must possess a strong work ethic and willingness to learn.
+- Live and demonstrate our CNX values of responsibility, ownership and excellence.
+Providing Equal Employment Opportunities
+CNX provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, gender, sexual orientation,
+national origin, age, disability, marital status or status as a covered veteran in accordance with applicable federal, state and local laws. CNX complies with
+applicable laws governing nondiscrimination in employment in every location in which the Company has facilities. This policy applies to all terms and conditions
+of employment, including, but not limited to, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training,
+except where a bona fide occupational qualification applies.
+CNX expressly prohibits any form of unlawful employee harassment based on race, color, religion, gender, sexual orientation, national origin, age, disability or
+veteran status. Violation of this EEO Policy by any individual employee or applicant will not be tolerated.

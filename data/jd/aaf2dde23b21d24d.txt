@@ -1,0 +1,45 @@
+Data Science Intern 12/7/26 Warrendale, Pennsylvania, USA, 15086 37511 Onsite Position
+Join Komatsu and Be Part of Something Big!
+Job Overview
+The data science internship will be based out of our Warrendale, PA office. Interested candidates who are enrolled for a graduate degree in computer data
+science and machine learning programs are welcome to apply. During the internship you will be part of the global team that is responsible for developing and
+researching machine learning and data analytics.
+This position will offer exciting experiences working in our Cloud-platform using Snowflake, Influx DB and Databricks. In 2027 the focus of this role will be on
+developing AI models and implementations within Palantir, as well as problem solving through Machine Learning, using Plotly and/or Streamlit in some of the
+projects.
+Key Job Responsibilities
+As a data scientist intern you will specialize and contribute to the development of analytics for our underground soft rock machinery. You will get exposure to
+work with live datasets that are hosted in our secure Cloud-based Mining Analytics platform (kmap.datasolutions.komatsu) and apply your knowledge to solving
+real-world problems through machine learning algorithms and reporting solutions. Focus will be on the design and implementation of analytic algorithms for large
+datasets. Key skills that you will further develop during your internship with us are (i) machine learning with large data sets, (ii) text mining, and (iii)
+applying statistical techniques.
+Qualifications/Requirements
+- Pursuing a graduate or postdoctoral degree in computational data science, computer science, machine learning or artificial intelligence
+- Proven strengths in data science and analytics development with large datasets
+Additional Information
+Company Benefits
+Komatsu provides an extensive and robust employee benefits package that is designed to enhance the well-being of our employees and family members. We embrace a
+positive and empowering employee experience with a culture that prides itself on a diverse and inclusive environment.
+- Health benefits: Medical, dental, vision, HSA, wellness programs, etc.
+- 401k and/or employee savings programs
+- Employee time off (vacation and designated holidays)
+- Employee and family assistance programs
+- Disability benefits
+- Life insurance
+- Employee learning and development programs
+Diversity & Inclusion Commitment
+At Komatsu, we come from diverse backgrounds, with unique perspectives, experiences, and contributions.  We are committed to creating a workforce that is
+reflective of the communities we work and live in. We believe that our people are part of our shared purpose. Connected by our core values of ambition,
+perseverance, collaboration and authenticity, we are committed to continually advancing in our support of diversity and inclusion. United, we are on a journey
+towards a sustainable future that creates value together.
+Company Information
+Komatsu develops and supplies technologies, equipment and services for the construction, mining, forklift, industrial and forestry markets. Headquartered in
+Tokyo, Japan, Komatsu employs more than 64,000 people worldwide, operating in more than 140 countries. For more than a century, the company has been creating
+value for its customers through manufacturing and technology innovation, partnering with others to empower a sustainable future where people, business and the
+planet thrive together. Since the company’s founding in 1921, Komatsu has been committed to supporting individuals and communities through job training, skills
+development and giving back. As a Komatsu employee, you will be encouraged to grow alongside our global company, contributing to a more sustainable future for
+all. If you are looking for a company that values your talent and potential, join Komatsu to be a part of something big and help advance modern society. Learn
+more at www.komatsu.com.
+EEO Statement
+Komatsu is an Equal Opportunity Workplace and an Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard
+to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.

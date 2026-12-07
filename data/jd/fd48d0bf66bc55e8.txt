@@ -1,0 +1,54 @@
+T-Mobile is synonymous with innovation–and you could be part of the team that disrupted an entire industry! We reinvented customer service, brought real 5G to
+the nation, and now we’re shaping the future of technology in wireless and beyond. Our work is as exciting as it is rewarding, so consider the career
+opportunity below as your invitation to grow with us, make big things happen with us, above all, #BEYOU with us. Together, we won’t stop!
+Get hands-on experience, training—and a leg up on a bright future.
+T-Mobile didn’t become a leader by following the playbook. We got here by breaking it. We’re a disruptor that now plays on a higher tier, and we’re still
+raising the bar for millions of customers nationwide. If you want to work somewhere that sets the standard instead of matching it, this is your place.
+This is an 11-week paid learning experience where you’ll do real work, not busywork. You’ll build relationships with other interns and leaders across the
+company, and you’ll be paired with mentors who will challenge you to grow skills that matter. We’ll give you hands-on projects with real stakes, and we expect
+your creativity and sharp ideas to make an immediate impact. You’ll work alongside T-Mobile employees who have your back and who still believe the best ideas
+can come from anyone.
+What It’s Like
+The Fiber BI team powers the growth of T-Mobile Fiber, one of the newest businesses at the Un-carrier. We’re small enough that your work gets seen and big
+enough that it shapes real decisions. Our forecasting, penetration, and market-scoring models guide where T-Mobile builds fiber, how fast markets ramp, and
+where sales and marketing focus. Our insights reach commercial, finance, strategy, marketing, and executive leadership, and we work across our fiber joint
+ventures and wholesale partners. A typical week mixes hands-on data work, modeling, and working sessions with your mentor and stakeholders.
+What You’ll Do
+You’ll build a simulation of a fiber market that lets T-Mobile test pricing and launch strategies before committing to them. Each simulated household chooses
+between T-Fiber, cable, and fixed wireless based on price, speed, word of mouth, and switching costs, and competitors can react with their own moves. You’ll
+tune it to match real adoption, use it to answer questions like “what if we launch at a lower price?” or “what if cable cuts prices six months after we
+arrive?”, and present your findings to leadership at the end of the summer. You’ll also hand off an interactive tool the team can keep using.
+Key Responsibilities
+- Pull and prepare adoption, competitor pricing, coverage, and household data using SQL and Python in Databricks.
+- Design and build an agent-based simulation with a household choice model and competitor responses.
+- Calibrate the simulation to real market adoption curves and validate it on markets held out of tuning.
+- Run pricing, speed tier, and competitor response scenarios.
+- Build an interactive tool the team can use after your internship ends.
+- Present results and recommendations to the team and leadership in plain business terms.
+What It Takes
+- Python and working knowledge of SQL.
+- Coursework or project experience in simulation (agent-based, Monte Carlo, or system dynamics) or consumer choice and demand modeling.
+- An understanding of how to calibrate and validate a model against real data.
+- Clear written and verbal communication, and the ability to explain technical results to a non-technical audience.
+- Curiosity, structured problem solving, and comfort turning a fuzzy question into a working model.
+- A habit of challenging assumptions and moving with urgency.
+- Bonus: a simulation or consumer choice model you tested against real data (for example an agent-based, diffusion, pricing, demand, or market simulation), or
+an interactive tool or dashboard others used (Plotly, Streamlit, or Tableau).
+Minimum Qualifications
+- At least 18 years of age
+- Legally authorized to work in the United States now and in the future
+- Must have one or more course(s) remaining in a Bachelors or Graduate degree program post internship
+- Employees of T-Mobile or Metro by T-Mobile are ineligible for external Summer Internships, please see Magenta Accelerator if interested
+Relocation assistance will be provided to program participants who reside more than 50 miles from the internship location.
+Intern wages range from $27/hour to $50/hour. The successful candidate’s actual pay will be based on education/STEM vs non-STEM designation.
+Never stop growing!
+As part of the T-Mobile team, you know the Un-carrier doesn’t have a corporate ladder–it’s more like a jungle gym of possibilities! We love helping our
+employees grow in their careers, because it’s that shared drive to aim high that drives our business and our culture forward. By applying for this career
+opportunity, you’re living our values while investing in your career growth–and we applaud it. You’re unstoppable!
+T-Mobile USA, Inc. is an Equal Opportunity Employer. All decisions concerning the employment relationship will be made without regard to age, race, ethnicity,
+color, religion, creed, sex, sexual orientation, gender identity or expression, genetic information, national origin, religious affiliation, marital status,
+citizenship status, veteran status, the presence of any physical or mental disability, or any other status or characteristic protected by federal, state, or
+local law. Discrimination, retaliation or harassment based upon any of these factors is wholly inconsistent with how we do business and will not be tolerated.
+Talent comes in all forms at the Un-carrier. If you are an individual with a disability and need reasonable accommodation at any point in the application or
+interview process, please let us know by emailing ApplicantAccommodation@t-mobile.com or calling 1-844-873-9500. Please note, this contact channel is not a
+means to apply for or inquire about a position and we are unable to respond to non-accommodation related requests.

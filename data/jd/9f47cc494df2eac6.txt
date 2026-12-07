@@ -1,0 +1,59 @@
+The Tactical Autonomy Group develops and delivers AI-enabled autonomy and robotic systems where it counts—at the tactical edge. As an FFRDC, we combine academic
+depth in algorithms, controls, and machine learning, the execution speed of industry, and direct mission pull from operational end-users to solve problems
+others can’t. We don’t stop at papers: we design, build, integrate, field-test, and transition autonomy stacks—spanning perception, decision-making, learning,
+and control—into real operations across the DoD and Intelligence Community.
+Position Description
+The Tactical Autonomy Group is seeking summer interns to support systems analysis activities for the next generation of autonomous and AI-enabled systems
+operating in challenging real-world environments. Interns will work alongside multidisciplinary teams of engineers, scientists, and researchers to apply
+rigorous, physics-based analysis methods to complex mission, system-design, and technology-development decisions.
+Depending on background and project needs, internship opportunities may include:
+- Mission and problem formulation: Define operational objectives, system requirements, measures of performance, measures of effectiveness, constraints,
+assumptions, and success criteria for autonomous and AI-enabled capabilities
+- Trade-space and architecture analysis: Identify and evaluate alternatives across system architectures, platforms, sensors, compute resources, communications,
+autonomy functions, human-system teaming approaches, and deployment concepts
+- Physics-based modeling and simulation: Develop analytical models, simulations, and experiments that capture relevant physical, operational, and technical
+factors affecting autonomous-system performance
+- Autonomy and AI performance assessment: Evaluate how autonomy algorithms and AI-enabled functions affect mission outcomes, robustness, resource use, safety,
+operator workload, and system-level performance across representative scenarios
+- Data analysis and visualization: Analyze simulation and experimental data; develop clear visualizations and technical products; and communicate findings,
+assumptions, limitations, and recommendations to technical and program stakeholders
+Projects include early-stage concept development, mission analysis, technology assessment, and prototype evaluation. Interns are encouraged to work across
+disciplinary boundaries, and specific assignments will be matched to individual interests, experience, and ongoing program needs.
+Position Requirements
+- Currently pursuing a BS, MS, or PhD in Applied Mathematics, Physics, Aerospace Engineering, Robotics, Operations Research, Mechanical Engineering, Electrical
+Engineering, or a related technical field
+- Strong analytical and quantitative problem-solving skills, including the ability to formulate engineering or mission problems using mathematical models,
+assumptions, constraints, and measurable objectives
+- Experience with one or more technical computing, simulation, or data-analysis environments, such as Python, MATLAB, Julia, C++, R, Modelica, or similar tools.
+- Interest in autonomous systems, robotics, AI-enabled systems, or complex multidisciplinary engineering problems
+- Ability to work effectively on multidisciplinary teams and apply technical skills to new and unfamiliar problems
+- Strong written and verbal communication skills
+Prior research, project, competition, or internship experience involving robotics, autonomous systems, AI/ML, embedded systems, or related technologies is
+desirable but not required.
+Summer Research Program Overview
+The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside
+leading scientists and engineers. As an SRP intern, you’ll engage in hands-on research, receive dedicated mentorship, and take part in professional development
+opportunities including workshops, tech talks, and networking events—all while building connections within a vibrant community of peers.
+- Internships are typically 10–12 weeks, with flexible start and end dates, typically May through early August.
+- Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation
+payment.
+- Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab.
+Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program
+Compensation
+Hourly pay rates are based on the highest academic year or degree completed before the internship start date.
+Freshman year completed: $25.50/hour
+Sophomore year completed: $27.50/hour
+Junior year completed: $29.50/hour
+4th year of 5-year program completed, no degree conferred: $32.50/hour
+Bachelors completed: $34.50/hour
+Bachelors + 1, one year of graduate study completed: $36.50/hour
+Bachelors + 2, two years of graduate study completed: $38.00/hour
+MS completed: $39.00/hour
+MS + 1, one year of graduate study completed after the MS: $41.00/hour
+MS + 2, two years of graduate study completed after the MS: $42.50/hour
+MS + 3, three years of graduate study completed after the MS: $43.50/hour
+Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance.
+MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be
+discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status,
+or genetic information; U.S. citizenship is required.
+Requisition ID: 43571

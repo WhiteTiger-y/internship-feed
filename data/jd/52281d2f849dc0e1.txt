@@ -1,0 +1,58 @@
+About InterDigital
+InterDigital is a global research and development company focused primarily on wireless, video, artificial intelligence (“AI”), and related technologies. We
+design and develop foundational technologies that enable connected, immersive experiences in a broad range of communications and entertainment products and
+services. We license our innovations worldwide to companies providing such products and services, including makers of wireless communications devices, consumer
+electronics, IoT devices, cars and other motor vehicles, and providers of cloud-based services such as video streaming. As a leader in wireless technology, our
+engineers have designed and developed a wide range of innovations that are used in wireless products and networks, from the earliest digital cellular systems to
+5G and today’s most advanced Wi-Fi technologies. We are also a leader in video processing and video encoding/decoding technology, with a significant AI research
+effort that intersects with both wireless and video technologies. Founded in 1972, InterDigital is listed on Nasdaq. InterDigital is a registered trademark of
+InterDigital, Inc. For more information, visit: www.interdigital.com.
+Position Summary
+InterDigital is seeking a highly motivated Ph.D. research intern for Summer 2027 to investigate semantic communications and information-value-native wireless
+networking for 6G and beyond. The intern will contribute to research aligned with InterDigital's research on Information Value-Native and Reasoning-Based
+Semantic Wireless Systems, with particular emphasis on translating task-level intelligence into practical radio access network (RAN) capabilities.
+The research explores how wireless networks can support networked Physical AI and Agentic AI systems including autonomous robots, UAVs, and collaborative
+intelligent agents - by jointly considering sensing, communication, inference, and control. The intern will design, implement, and evaluate algorithms and
+prototype mechanisms for task-aware QoS, information-value-driven scheduling, and resource-efficient semantic information exchange.
+Essential Duties And Responsibilities
+- Conduct research on semantic and task-aware wireless communications and investigate their application to radio access network (RAN) resource management,
+scheduling, and quality-of-service (QoS) optimization for 6G and beyond.
+- Design and evaluate AI/ML-enabled RAN algorithms and application-aware communication mechanisms that adapt network treatment to diverse traffic
+characteristics, service requirements, and application performance objectives.
+- Explore cross-layer wireless system design and optimization approaches that jointly consider communication, computation, and application requirements in
+dynamic network environments.
+- Investigate emerging wireless use cases involving distributed intelligence, collaborative applications, and connected autonomous systems, including the
+implications for RAN performance and efficiency.
+- Develop and extend simulation and proof-of-concept testbeds using appropriate wireless, networking, and AI/ML tools (e.g., Python/PyTorch, MATLAB, Sionna, or
+OpenAirInterface) to evaluate proposed approaches.
+- Benchmark proposed solutions against relevant baseline techniques using network-level metrics (e.g., latency, reliability, and resource utilization) and
+application-level performance measures.
+- Document research findings, present technical results, contribute to research papers and, as appropriate, support invention disclosures and technology-
+transfer activities.
+Required Qualifications
+- Currently enrolled in a Ph.D. program in Electrical Engineering, Computer Engineering, Computer Science, or a closely related discipline, with availability
+for a Summer 2027 internship.
+- Strong fundamentals in wireless communications, communication/networking systems, and optimization, with an understanding of radio access networks and
+relevant PHY/MAC or higher-layer protocols.
+- Hands-on experience developing and evaluating algorithms through simulation or experimental research, with proficiency in Python and/or MATLAB and familiarity
+with version control (e.g., Git).
+- Working knowledge of machine learning and the ability to implement, train, or evaluate models using a modern ML framework (e.g., PyTorch or TensorFlow).
+- Strong analytical, independent research, problem-solving, technical writing, and presentation skills; ability to collaborate effectively across research
+teams.
+Preferred Qualifications
+- Research experience in semantic or goal-oriented communications, information value, task-aware networking, or AI-native 6G systems.
+- Familiarity with world models, causal inference, reinforcement learning, digital twins, multi-agent learning, or embodied/Physical AI.
+- Experience with RAN scheduling, QoS, cross-layer optimization, 3GPP LTE/5G NR specifications, or OpenAirInterface/O-RAN experimentation.
+- Experience with Sionna, CARLA, AirSim, Isaac Sim, or comparable wireless/robotics simulation environments; experience with reproducible experiments and
+quantitative benchmarking.
+- Peer-reviewed research publications or demonstrated contributions to substantive research projects.
+Location: Manhattan, NY; Melville (Long Island), NY; Conshohocken, PA
+InterDigital is an equal employment opportunity employer. InterDigital will not engage in or tolerate unlawful discrimination with regard to any employment
+decision, policy or practice based on a person’s sex, gender, pregnancy (including childbirth, breastfeeding and related medical conditions), age, race, color,
+religion, creed, national origin, ancestry, citizenship, military status, veteran status, mental or physical disability, medical condition, genetic information,
+sexual orientation, gender identity or expression, or any other factor protected by applicable federal, state or local law. This policy applies to all terms and
+conditions of employment, including, but not limited to, recruiting, hiring, compensation, benefits, training, assignments, evaluations, coaching, promotion,
+discipline, discharge and layoff.
+A reasonable estimate of the current salary range specific to New York/CA is $45.00 - $55.00/hr and may include other forms of compensation components including
+benefits depending on the length of the assignment. Compensation for the role will depend on a number of factors, including a candidate’s qualifications,
+skills, competencies and experience and may fall outside of the range shown.

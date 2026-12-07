@@ -1,0 +1,8 @@
+PURPOSE & IMPACT Nabors’ Internship Program provides students with meaningful, role-based experience that connects academic learning to business and operational
+priorities. The Intern - Robotics/Mechatronics supports the Canrig Controls & Automation team in the design, development, testing, and deployment of robotic
+software and electromechanical systems for drilling applications, with defined project work on RZR robotic systems, while participating in structured learning,
+networking, and professional development activities.
+This role is robotics-software-centric: it covers ROS 2 and C++/Python development, perception and computer vision, motion planning and control, and exposure to
+machine learning approaches, including vision-language models, for robot task understanding. The intern works under the guidance of senior engineers on well-
+scoped projects, contributes code, experiments, and test results to the robotics team, and gains hands-on exposure to integrating software with sensors,
+actuators, and real robotic hardware in a safety-conscious environment.

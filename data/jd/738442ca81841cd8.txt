@@ -1,0 +1,67 @@
+Worker Type
+Supplemental
+Job Description
+Data Analytics and Generative AI Summer Intern
+Summer Internship Program
+Our paid Summer Internship Program is designed to provide students with an immersive, hands-on experience within the aerospace and defense industry. Interns
+work alongside AV team members on meaningful projects involving cutting-edge technology while developing professional relationships, strategic problem-solving
+skills, and practical experience in a full-time work environment.
+This is a 12-week, onsite program intended for highly motivated and passionate students who are currently enrolled in college or are recent graduates.
+Applicants must have a minimum 3.0 GPA, with a preference for students at the junior level or above.
+Position Summary
+We are seeking a curious, analytical Summer Intern to support data-driven initiatives and generative AI prototyping. Working alongside our business and
+technology teams, you will explore enterprise data, build actionable visualizations, experiment with AI-enabled workflows, and help improve operational
+efficiency and decision-making.
+Responsibilities
+- Collect, clean, and analyze structured and unstructured data from enterprise business systems and other sources.
+- Build dashboards, reports, and visualizations that clearly communicate actionable insights.
+- Assist with designing, testing, and evaluating generative AI prototypes—including retrieval-augmented generation (RAG), prompt engineering, and output quality
+testing.
+- Develop or support lightweight data pipelines, SQL queries, Python notebooks, and workflow automations.
+- Follow and help document data quality, governance, privacy, and security best practices for analytics and AI solutions.
+- Collaborate with technical mentors and business stakeholders to translate operational questions into analytical or AI-focused prototypes.
+- Document methods, findings, and recommendations, culminating in a final presentation to technical and business leadership.
+Basic Qualifications
+- Currently enrolled in a Bachelor’s (rising junior or senior preferred) or Master’s degree program in Data Analytics, Data Science, Computer Science,
+Information Systems, Statistics, Engineering, or a related field. Working familiarity with Python, SQL, and at least one analytics or visualization tool (e.g.,
+Power BI, Tableau, or Excel).
+- Foundational understanding of machine learning, natural language processing (NLP), or generative AI concepts through coursework or personal projects.
+- Strong analytical, problem-solving, and written/verbal communication skills.
+- Ability to learn quickly, manage multiple tasks, and collaborate effectively in a team environment.
+Preferred Qualifications
+- Exposure to cloud data or AI platforms (such as Azure, Oracle Cloud, AWS, Google Cloud, Databricks, or Snowflake).
+- Hands-on experience (academic or personal projects) with LLM APIs, vector databases, embedding models, or AI agent frameworks.
+- Coursework or projects involving data visualization, predictive analytics, process automation, or responsible AI/data governance.
+What You’ll Gain
+You will gain hands-on experience applying data analytics and generative AI to real-world enterprise challenges, receive direct mentorship from experienced
+technology leaders, and build a portfolio-ready project presented to company stakeholders.
+Clearance Level
+No Clearance
+The Salary Range For This Role Is
+$31 - $31
+AeroVironment considers several factors when extending an offer, including but not limited to, the location, the role and associated responsibilities, a
+candidate’s work experience, education/training, and key skills.
+ITAR Requirement
+This position requires access to information that is subject to compliance with the International Traffic Arms Regulations (“ITAR”) and/or the Export
+Administration Regulations (“EAR”). In order to comply with the requirements of the ITAR and/or the EAR, applicants must qualify as a U.S. person under the ITAR
+and the EAR, or a person to be approved for an export license by the governing agency whose technology comes under its jurisdiction. Please understand that any
+job offer that requires approval of an export license will be conditional on AeroVironment’s determination that it will be able to obtain an export license in a
+time frame consistent with AeroVironment’s business requirements. A “U.S. person” according to the ITAR definition is a U.S. citizen, U.S. lawful permanent
+resident (green card holder), or protected individual such as a refugee or asylee. See 22 CFR
+- 120.15. Some positions will require current U.S. Citizenship due to contract requirements.
+We also encourage you to review our company website at http://www.avinc.com to learn more about us.
+Principals only need apply. NO agencies please.
+About AV
+AV isn’t for everyone. We hire the curious, the relentless, the mission-obsessed. The best of the best.
+We don’t just build defense technology—we redefine what’s possible. As the premier autonomous systems company in the U.S., AV delivers breakthrough capabilities
+across air, land, sea, space, and cyber. From AI-powered drones and loitering munitions to integrated autonomy and space resilience, our technologies shape the
+future of warfare and protect those who serve.
+Founded by legendary innovator Dr. Paul MacCready, AV has spent over 50 years pushing the boundaries of what unmanned systems can do. Our heritage includes
+seven platforms in the Smithsonian—but we’re not building history, we’re building what’s next.
+If you're ready to build technology that matters—with speed, scale, and purpose—there’s no better place to do it than AV.
+We are proud to be an EEO/AA Equal Opportunity Employer, including disability/veterans. AeroVironment, Inc. is an Equal Employment Opportunity (EEO) employer
+and welcomes all qualified applicants. Qualified applicants will receive fair and impartial consideration without regard to race, sex, color, religion, national
+origin, age, disability, protected veteran status, genetic data, sexual orientation, gender identity or other legally protected status.
+ITAR
+U.S. Citizen, U.S. Permanent Resident (Green Card holder), asylee/refugee status as defined by 8 U.S.C. 1324b(a)(3) or a person approved for an export license
+from the appropriate governing agency.

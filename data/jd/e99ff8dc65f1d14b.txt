@@ -1,0 +1,52 @@
+XPENG is a leading smart technology company at the forefront of innovation, integrating advanced AI and autonomous driving technologies into its vehicles,
+including electric vehicles (EVs), electric vertical take-off and landing (eVTOL) aircraft, and robotics. With a strong focus on intelligent mobility, XPENG is
+dedicated to reshaping the future of transportation through cutting-edge R&D in AI, machine learning, and smart connectivity.
+About the Role
+We are seeking full-time Research Scientist Interns to advance XPENG's next-generation Vision-Language-Action (VLA) foundation model — the brain of our end-to-
+end autonomous driving system — together with the two systems that decide how fast that brain improves: a generative world model that renders driving futures,
+and a closed-loop reinforcement learning pipeline that trains the policy inside them.
+Imitation learning on logged driving can only reproduce what a driver did. It cannot tell a model what would have happened had it acted differently. Closing
+that loop is the problem we work on, and you will work on it with fleet-scale real data, industry-scale compute, and a short path from an experiment to a
+production vehicle.
+Research Directions
+Pick one — we do not expect all three.
+- VLA foundation models and reasoning. Multi-modal architectures for end-to-end driving; reasoning that measurably changes the trajectory rather than decorating
+it, under a hard real-time budget on automotive compute; distillation from large teacher VLMs into deployable students.
+- World models and neural simulation. Action-conditioned video generation (diffusion / flow matching) that stays multi-camera and temporally consistent; causal
+few-step generation, long-horizon memory and drift; fidelity measured by whether a policy behaves the same on rendered frames as on real ones.
+- Closed-loop RL and post-training. GRPO / AWR-style policy optimization inside a learned simulator; searching over candidate futures and deciding which are
+worth rendering; reward design for safety, navigation, efficiency and comfort — and the open question of making closed-loop scores predict on-road behavior.
+Key Responsibilities
+- Design and train large-scale multi-modal models (vision–language–action transformers, video generative models) for end-to-end autonomous driving.
+- Develop reasoning, alignment, and post-training methods — visual grounding, temporal reasoning, policy distillation, imitation and reinforcement learning.
+- Build and evaluate closed-loop training pipelines, from world-model rollout to reward design to policy update.
+- Collaborate with researchers and engineers across modeling and infrastructure, and contribute to top-tier AI/CV/ML publications.
+Minimum Qualifications
+- Enrolled in a Master's or Ph.D. program in Computer Science, Electrical/Computer Engineering, or a related field, specializing in CV/NLP/ML/Robotics.
+- Experience in at least one of multi-modal modeling, generative modeling (diffusion, flow matching, autoregressive video), or reinforcement learning, with a
+solid grasp of representation learning and temporal modeling.
+- Strong proficiency in PyTorch and modern transformer-based model design.
+- Able to design and interpret a controlled experiment, not only to train a model.
+Preferred Qualifications
+- Publications at top-tier AI conferences (CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, CoRL, RSS).
+- Experience with foundation or end-to-end driving models, or LLM/VLM architectures (ViT, BEVFormer, RT-2 / OpenVLA-style policies).
+- Experience with world models or video generation — diffusion and flow matching, causal or few-step distillation, neural rendering or 3D reconstruction (NeRF /
+3DGS).
+- Knowledge of RLHF / DPO / GRPO, reward modeling, trajectory prediction, or search-based planning.
+- Experience with reasoning in LLMs/VLMs (chain-of-thought training, process supervision, test-time compute) or with distributed training (DDP, FSDP) and
+inference optimization.
+What We Offer
+- Massive real-world data and industry-scale compute, in a collaborative, research-driven team.
+- Genuinely open problems — world-model fidelity, closed-loop reward design, reasoning under a latency budget — rather than incremental benchmark chasing.
+- A real validation loop: your model can be evaluated in closed-loop simulation and then driven on a real vehicle.
+- Competitive compensation, comprehensive benefits, meals, and team activities.
+What Do We Provide
+- A fun, supportive and engaging environment
+- Infrastructures and computational resources to support your work.
+- Opportunity to work on cutting edge technologies with the top talents in the field.
+- Opportunity to make significant impact on the transportation revolution by the means of advancing autonomous driving
+- Competitive compensation package
+- Snacks, lunches, dinners, and fun activities
+We are an Equal Opportunity Employer. It is our policy to provide equal employment opportunities to all qualified persons without regard to race, age, color,
+sex, sexual orientation, religion, national origin, disability, veteran status or marital status or any other prescribed category set forth in federal or state
+regulations.

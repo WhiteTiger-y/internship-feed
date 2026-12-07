@@ -1,0 +1,53 @@
+Overview
+Research Internships at Microsoft provide a dynamic environment for research careers with a network of world-class research labs led by globally-recognized
+scientists and engineers, who pursue innovation in a range of scientific and technical disciplines to help solve complex challenges in diverse fields, including
+computing, healthcare, economics, and the environment.
+Frontier AI models can now write computer-aided design (CAD) programs, slicer settings and G-code. They still cannot reliably predict what happens when that
+code meets a real material on a real machine. Benchmarks released this year show vision-language models struggling to respect dimensions and tolerances, and the
+most convincing recent systems work by handing geometry and physics to CAD kernels, simulators and validators instead of trusting the model. We think the gap
+between plausible-looking output and physically correct output is one of the central open problems for AI in the physical world. Digital fabrication is the
+place to study it: every design is a program, every machine is an interpreter, and every part is a measurement.
+We are seeking a small team of Research Interns for summer 2027 to work on this problem together. This is not a call for one-off demos or prompt wrappers. We
+want results that outlast the summer: representations that connect design intent, process and material; learning signals that come from simulation and from
+measuring real parts; and AI systems that improve because they can see what actually got made. While we anticipate that most of the team will be doctoral
+students, we also encourage master’s students to apply.
+The questions we want to answer
+How can AI models learn to reason about form, material and process from what actually gets made? Questions we find especially interesting include:
+- What should a model write when it designs for fabrication: CAD programs, native B-reps, typed intermediate representations that compile to G-code, knitting
+instructions or robot programs, or programs that live in the material itself? Can one representation span additive, subtractive, textile and robotic processes?
+- Can CAD kernels, kinematic and finite-element simulation, slicers and 3D scans of real parts act as verifiable rewards that teach spatial and mechanical
+reasoning, the way unit tests taught models to code? How do we keep models from gaming those rewards, and close the gap between simulated and measured outcomes?
+- Can we learn world models of how material flows, cuts, warps, knits or shrinks from inexpensive in-situ sensing, accurate enough to plan and control with, and
+able to transfer across machines and materials?
+- When should behavior be programmed into the controller, and when into geometry and matter: deployable and shape-morphing structures, compliant and multistable
+mechanisms, knitted and woven textiles, programmable and self-assembling materials? And how far can that go: can a collection of modules assemble itself, adapt
+to its surroundings and eventually fabricate some of its own parts, without a goal fixed in advance?
+- How should agents that operate machines detect, diagnose and recover from errors mid-job, calibrate themselves on a new material in a handful of trials, and
+keep a provenance record for the machine code they run?
+Possible projects
+The projects below are meant for one team of interns working together. Everyone shares a single design-to-part loop: AI-generated designs are compiled into
+process plans, made on real machines, measured, and fed back as data and reward. Each intern leads one project, or a proposal of their own that fits the agenda
+and contributes to what the whole team relies on: the testbed, a common benchmark of physical outcomes, and the data every project generates. Because the
+projects feed one another, we aim for at least one joint paper on the loop as a whole, alongside each intern's own work.
+- Mechanisms that work straight off the printer. Teach a model to write editable, parametric CAD programs for print-in-place hinges, snap-fits, gear trains and
+compliant or multistable joints whose clearances and tolerances survive fabrication. Rewards come first from a CAD kernel and kinematic simulation, then from
+measuring printed parts, which makes this a clean test of post-training with verifiable geometric and physical rewards. Extensions include whole parametric
+design spaces rather than single shapes, native B-rep generation, multi-material parts with embedded sensing and actuation, hybrid printed-and-machined parts,
+and models that can say when a specification cannot be built.
+- Machines that check their own work. Treat toolpaths and machine code as languages with semantics, and train models to write, verify and repair G-code and CAM
+programs against checkable rewards: simulated material removal, collision and kinematic checks, and in-situ sensing of the real job. Build the intermediate
+representation that compiles design intent into machine instructions, learn world models of extrusion, milling, cutting or knitting from inexpensive sensors,
+and let agents recover from errors mid-job and calibrate themselves to new materials. Hybrid additive-subtractive workflows, multi-axis machining, robotic
+assembly and formal checking of machine code are in scope; parts from the mechanisms project make a natural first workload.
+- Materials that carry the program. Design objects whose behavior lives in geometry and material rather than in a controller: deployable and shape-morphing
+structures, kirigami and curved-crease origami, metamaterial lattices, machine-knitted, woven or embroidered textiles, and 4D-printed, active or functionally
+graded materials. Combine differentiable simulation, neural surrogates and generative models for inverse design, then measure the real shape change and use the
+gap to improve the model. We are especially interested in materials that are hard to model, such as clay and ceramics, mycelium and other bio-based composites,
+and timber or reclaimed stock, where designing for reuse, disassembly and lower embodied energy is part of the problem.
+- A shared model of what actually gets made. Every project pairs designs and machine code with measurements of the result. Turn those pairs into the team's
+common benchmark and into reward and world models that predict fit, motion, strength, shape change and defects, so the other projects can test ideas before
+anything is made. This is also where the team studies how models learn to game their rewards. It suits someone in machine-learning evaluation, 3D vision or
+metrology.
+- Systems that assemble, adapt and build themselves. The projects above start from a problem we specify in advance: a part, a toolpath, a load case. There is
+room for one intern to ask what happens when we don't. Can a collection of physical modules assemble itself, reorganize as its surroundings change and keep
+working when damaged, so that useful function emerges instead of being specified? Can su

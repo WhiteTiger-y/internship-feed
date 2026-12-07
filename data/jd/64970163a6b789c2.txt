@@ -1,0 +1,74 @@
+Please review the job details below.
+Lanteris Space Systems is seeking a motivated Quality Engineering Intern to pioneer the integration of our new Claude AI system with legacy quality data
+systems. This role, located in our San Jose, or Palo Alto CA offices, will focus on bridging modern AI capabilities with existing manufacturing data
+infrastructure to unlock continuous improvement opportunities across our spacecraft manufacturing operations. The ideal candidate will have experience applying
+cutting-edge AI tools to our data systems.
+Key Responsibilities
+- Lead AI integration efforts: Design and implement strategies to connect Claude with multiple legacy quality data systems
+- Develop prompts, workflows, and integration approaches that enable Claude to analyze data from PLM/MES/QMS/ERP/MRP systems
+- Apply AI-assisted analysis to multiple nonconformance reports (NCRs) to identify patterns and improvement opportunities
+- Leverage Claude for automated Pareto analysis, trend identification, and root cause analysis across disparate datasets
+- Create AI-powered solutions to synthesize information from disconnected data sources
+- Develop and document best practices for using Claude 4.5 in quality engineering workflows
+- Support Control Plan development using AI-assisted data analysis
+- Collaborate with IT and Quality teams to overcome data format and accessibility challenges
+- Train quality team members on effective AI tool utilization
+Required Qualifications
+- Must be a U.S. citizen or permanent resident.
+- Currently enrolled in a bachelor’s degree program in engineering, physics or related discipline with completion of two years or more, or currently enrolled in
+a master's degree program.
+Preferred Qualifications
+- Currently pursuing a Bachelor's degree (senior year) or Master's degree in Industrial Engineering, Quality Engineering, Data Science, Computer Science, or
+related field
+- Demonstrated experience applying AI/LLM tools (Claude, ChatGPT, etc.) to real-world data analysis problems
+- Foundation in statistical analysis and quality engineering principles
+- Understanding of Pareto analysis, control charts, and statistical process control (SPC)
+- Experience with data wrangling, ETL processes, and data integration challenges
+- Proficiency in Python, SQL, or similar languages for data manipulation and API integration
+- Understanding of prompt engineering and AI workflow design
+- Direct experience with Claude AI (Anthropic) or similar large language models
+- Experience building data pipelines or integrations between modern and legacy systems
+- Lean Six Sigma certification (Yellow Belt or higher) or coursework
+- Familiarity with API integration and automation tools
+- Experience with data visualization tools (e.g., Power BI, Tableau, Python libraries)
+- Exposure to manufacturing or aerospace environments
+- Understanding of quality management systems (AS9100, ISO 9001)
+- Experience documenting AI use cases and building reproducible AI workflows
+- Passion for the space industry and spacecraft manufacturing
+Skills & Competencies
+- Creative problem-solver comfortable working with data
+- Strong analytical abilities with AI tool proficiency
+- Excellent communication skills to present technical findings and AI capabilities to non-technical audiences
+- Self-motivated with ability to experiment and iterate on AI integration approaches
+- Detail-oriented with commitment to data accuracy and validation of AI outputs
+- Adaptable and eager to learn new technologies and methodologies
+- Ability to bridge the gap between traditional quality engineering and modern AI capabilities
+What You'll Gain
+- Ground-floor experience implementing enterprise AI in aerospace manufacturing
+- Hands-on experience with Claude 4.5 in a production quality environment
+- Exposure to spacecraft production quality systems and legacy manufacturing data
+- Mentorship from experienced Quality and Engineering professionals
+- Opportunity to make meaningful impact on quality processes through AI innovation
+- Portfolio-building experience in practical AI application to industrial problems
+- Experience working in the dynamic space industry
+Key Projects May Include
+- Developing Claude-based analysis pipelines for NCR trend analysis
+- Creating AI-assisted dashboards that synthesize data from multiple legacy systems
+- Building prompt libraries and workflows for quality engineering use cases
+- Documenting ROI and effectiveness of AI integration initiatives
+- Prototyping solutions for automated quality data insights
+We offer a comprehensive package of benefits including paid time off, health and welfare insurance, and 401(k) to eligible employees. More information on our
+benefits will be shared with candidates as they move forward in the recruitment process.
+The application window is three days from the date the job is posted and will remain posted until a qualified candidate has been identified for hire. If the job
+is reposted regardless of reason, it will remain posted three days from the date the job is reposted and will remain reposted until a qualified candidate has
+been identified for hire.
+The date of posting can be found on the Lanteris Space Systems Career page at the top of each job posting.
+To apply, submit your application via the Lanteris Space Systems Career page.
+Lanteris Space Systems values diversity in the workplace and is an equal opportunity/affirmative action employer. All qualified applicants will receive
+consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected veteran
+status, age, or any other characteristic protected by law.
+This position may involve access to technology or technical data subject to U.S. export-control regulations, including the ITAR and EAR. The Company may
+therefore require additional information from applicants to assess applicable export-control requirements. An applicant’s non-U.S. person status will not
+automatically disqualify the applicant from employment, subject to applicable legal requirements.
+Applicants must be legally authorized to work in the United States. The Company is not able to provide employment-based visa sponsorship for this position,
+either now or in the future.
