@@ -1,0 +1,61 @@
+Department: Engineering
+Employment Type: Internship
+Location: Mount Laurel, NJ
+Compensation: $28.00 - $34.00 / hour
+Description
+About the Role
+Innovative Defense Technologies (IDT), a leading defense technology company, is seeking an AI Software Engineer Intern to join our engineering organization with
+openings in Mount Laurel, NJ and Arlington, VA.
+IDT accelerates the rapid delivery of mission-critical software and systems capabilities for the Department of Defense (DOD) through automated software testing,
+model-based systems engineering, and AI-enabled capabilities. As an AI Software Engineer Intern, you will work alongside experienced data scientists, AI
+researchers, and software engineers to prototype, evaluate, and integrate Artificial Intelligence and Machine Learning solutions. You will apply state-of-the-
+art AI techniques to mission-critical challenges—including automated test artifact generation, telemetry and tactical data parsing, AI code assistance
+evaluation, anomaly detection, and predictive analytics.
+Key Responsibilities
+What You Will Do
+- AI Engineering & Model Optimization: Design, implement, and evaluate deep learning architectures and LLM/GenAI pipelines utilizing state-of-the-art Python
+frameworks and MLOps best practices.
+- AI Tooling & Automation: Investigate and implement AI-assisted development tooling, generative AI workflows, agentic workflows, and automated test synthesis.
+- Data Pipelines: Build data ingest, preprocessing, and validation routines for structured and unstructured mission-critical datasets.
+- Backend AI Integration: Integrate machine learning models with core backend architectures using Java and Python, developing high-throughput RESTful APIs to
+deliver real-time model predictions.
+- API & Service Integration: Architect and build production-grade backend services in Java and Python, exposing trained models via performant REST APIs to
+ensure seamless application interoperability.
+- Benchmarking & Validation: Benchmark model inference speed, accuracy, explainability, and token/compute consumption; document experimental findings.
+- Collaborative Engineering: Participate in code reviews, sprint ceremonies, and team knowledge-sharing sessions while adhering to secure coding guidelines.
+Skills, Knowledge & Expertise
+Who You Are (Required)
+- Currently enrolled in an accredited undergraduate or postgraduate program (BS, MS, or PhD) in Computer Science, Artificial Intelligence, Data Science,
+Computer Engineering, Mathematics, or a related discipline.
+- Strong programming proficiency in modern systems or scripting languages (e.g., C++, Python, or Java) paired with practical experience applying core machine
+learning libraries and frameworks.
+- Foundational knowledge of core machine learning concepts, statistical analysis, and deep learning architectures.
+- Familiarity with Linux command-line environments and Git version control.
+- Demonstrated problem-solving capabilities and ability to manipulate complex data structures.
+- U.S. Citizenship with ability to obtain and maintain a Secret U.S. Security Clearance.
+- Ability to work on-site at either the Mount Laurel, NJ or Arlington, VA locations.
+What Makes You Stand Out
+- Experience with Generative AI architectures, Large Language Models (LLMs), RAG pipelines, or AI agents.
+- Hands-on experience containerizing models using Docker/Podman or deploying to Kubernetes.
+- Familiarity with relational databases (e.g., PostgreSQL, MongoDB, etc.) and RESTful API development.
+- Prior work or academic research in automated code generation, natural language processing (NLP), or computer vision.
+- Familiarity with DevSecOps and MLOps practices.
+Pay Range: $28.00 – $34.00 / Hour
+Pursuant to applicable state pay transparency laws (including NJ Senate Bill 2310), IDT discloses the hourly rate range. Compensation is determined by candidate
+education level, skills, and applicable project experience.
+Job Benefits
+Why IDT Internships
+- High-Impact Cohort Experience Dive into a structured, 10–12 week summer cohort (up to 40 hours/week) where you won't be doing busywork. You will build, test,
+and deploy actual software capabilities directly supporting the U.S. Department of Defense.
+- Strategic Domain & Protocol Expertise Gain deep, practical exposure to active tactical defense systems while mastering the rigorous compliance, security, and
+government contracting protocols that govern the defense industry.
+- 1-on-1 Architecture Mentorship Work side-by-side with practicing principal software architects and senior systems engineers. Our mentors are dedicated to your
+technical growth, guiding you through complex system design, low-level data decoding, and virtualized system-of-systems integration.
+- Premier East Coast Tech Hubs Work from our modern, state-of-the-art office workspace in bustling Burlington County NJ, designed for high-energy collaboration
+and local convenience. Enjoy outdoor campus spaces, regular catered team lunches, social outings, and seamless, rapid access to downtown Philadelphia. We keep
+your cohort fueled with stocked kitchens and regular team social activities.
+- Accelerated Career Runway Our internship is our primary pipeline for future leaders. Outstanding performance in the cohort positions you for accelerated full-
+time offers or return internship opportunities before your senior year.
+EEO Statement
+IDT is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, creed, sex,
+sexual orientation, gender identity, national origin, disability, or protected Veteran status.

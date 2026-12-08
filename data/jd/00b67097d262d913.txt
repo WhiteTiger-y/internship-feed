@@ -1,0 +1,47 @@
+The research intern will be trained in machine learning algorithms and their application to large national datasets and local registries. The intern will gain
+hands-on experience in data preprocessing, model development, and analysis of large-scale health datasets to uncover insights in areas such as epidemiology,
+public health, or clinical outcomes. The program focuses on the practical application of machine learning methods, such as supervised and unsupervised learning,
+deep learning, and data integration techniques, to solve real-world research problems.
+A key component of this role involves working with large, complex datasets, including national health databases and local health registries, to explore patterns
+and trends that can inform healthcare decision-making. The intern will collaborate with researchers and data scientists to develop, test, and refine machine
+learning models, contributing to impactful research initiatives.
+All duties and responsibilities are carried out in compliance with institutional policies, ethical research standards, and applicable federal and state
+regulations.
+LEARNING OBJECTIVES
+- Understanding Machine Learning Algorithms
+- Objective: Gain proficiency in applying machine learning algorithms to large datasets, including supervised and unsupervised learning techniques, deep
+learning, and model optimization.
+- Outcome: Develop the ability to implement and evaluate machine learning models, understanding how to choose the right algorithm based on data characteristics
+and research objectives.
+- Data Management and Analysis
+- Objective: Learn how to manage, clean, and preprocess complex datasets, ensuring data integrity and usability for machine learning applications.
+- Outcome: Develop hands-on expertise in data wrangling and analysis, preparing large national datasets and local registries for analysis and extracting
+meaningful insights.
+- Health Data Integration
+- Objective: Explore methods for integrating and analyzing data from multiple sources, including national health databases and local health registries, to
+create a comprehensive view of public health and clinical outcomes.
+- Outcome: Understand how to integrate diverse data sources to generate actionable insights that can inform healthcare decision-making.
+- Collaboration in Data Science and Public Health Research
+- Objective: Participate in collaborative research with data scientists, epidemiologists, and public health experts to tackle real-world problems in healthcare
+using machine learning.
+Eligibility Requirements
+- Education: Completion of a Master's degree (MS) or higher in a relevant scientific field, such as Biomedical Sciences, Molecular Biology,
+Bioinformatics/Computational Biology, Biotechnology, Systems Biology, Biochemistry, Pathology, or Data Science (with a focus on biological applications).
+- Research Interest: Strong interest in applying machine learning algorithms to large health datasets and registries for epidemiological, clinical, or public
+health research.
+- Technical Skills: Proficiency in programming languages (Python, R, or similar), familiarity with machine learning libraries (TensorFlow, Keras, Scikit-learn,
+etc.), and experience in handling large datasets.
+- Prior Experience: Previous coursework or research experience involving machine learning or data analysis is preferred but not required.
+- Motivation: Eagerness to learn and apply new technologies and techniques in machine learning and data science.
+- Collaboration Skills: Ability to work effectively in a multidisciplinary team environment, collaborating with clinicians, data scientists, and public health
+experts.
+POSITION INFORMATION
+Offsite work arrangements are subject to approval and may be modified or revoked at any time based on business needs, performance considerations, or regulatory
+requirements.
+This position may be responsible for maintaining the security and integrity of critical infrastructure, as defined in Section 113.001(2) of the Texas Business
+and Commerce Code and therefore may require routine reviews and screening. The ability to satisfy and maintain all requirements necessary to ensure the
+continued security and integrity of such infrastructure is a condition of hire and continued employment.
+It is the policy of The University of Texas MD Anderson Cancer Center to provide equal employment opportunity without regard to race, color, religion, age,
+national origin, sex, gender, sexual orientation, gender identity/expression, disability, protected veteran status, genetic information, or any other basis
+protected by institutional policy or by federal, state or local laws unless such distinction is required by law. http://www.mdanderson.org/about-us/legal-and-
+policy/legal-statements/eeo-affirmative-action.html

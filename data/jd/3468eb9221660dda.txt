@@ -11,6 +11,7 @@ Research Scientist Intern, Intelligent Camera Systems (PhD) Responsibilities:
 - Collaboration with and support of other researchers and engineers across various disciplines.
 - Communication of research agenda, progress and results.
 Minimum Qualifications:
+- Currently has, or is in the process of obtaining, a PhD in the fields of Computer Science, Electrical Engineering, Machine Learning, or related field
 - 2+ years of coding experience with programming languages such as Python/C++
 - Advanced experience with computer vision (CV) and modern deep learning research, including algorithm development and optimization
 - Experience with video understanding or vision-language models
@@ -20,6 +21,7 @@ Preferred Qualifications:
 - Experience with LLMs and their APIs is a strong plus
 - Experience with egocentric video or the full machine vision pipeline spanning cameras, ISPs, and high-level algorithms
 - Proven track record of achieving significant results in CV and ML research, as demonstrated by publications, grants, or fellowships
+- Intent to return to degree-program after the completion of the internship/co-op
 About Meta:
 Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
 Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like

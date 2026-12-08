@@ -1,0 +1,49 @@
+AI Engineer Intern - Agentic AI for Semiconductor Manufacturing (3-Month Contract)
+About the Role
+We are seeking an AI Engineer Intern to work on-site in Menlo Park from January through March 2027. Working closely with our U.S. hub leadership and R&D team in
+Seoul, you will build, test, and ship production-grade agentic AI workflows, multimodal analysis pipelines, and customer-facing technical demos supporting
+active U.S. semiconductor PoCs.
+What You’ll Do
+- Agentic AI & LLM Workflows: Build, orchestrate, and evaluate specialized multi-agent systems, engineering copilots, and human-in-the-loop reasoning pipelines
+for automated anomaly detection and root-cause analysis (RCA).
+- Applied ML & Multimodal Modeling: Prototype and benchmark machine learning, time-series, embeddings, or computer vision models on complex semiconductor
+process, metrology, and Virtual Fab synthetic datasets.
+- Software & Data Pipelines: Write clean, modular Python backend code, APIs, and data preprocessing/visualization workflows to turn raw engineering data into
+rapid, actionable insights.
+- PoC & Demo Execution: Translate research concepts into reliable, customer-ready prototypes and technical demonstrations for U.S. semiconductor partners.
+- Cross-Border Collaboration: Document experiments, model benchmarks, and system architectures clearly to stay aligned across our Menlo Park office and Seoul HQ
+R&D center.
+Required Qualifications
+- Pursuing (or recently graduated with) a BS, MS, or PhD in Computer Science, Artificial Intelligence, Machine Learning, Electrical/Computer Engineering, Data
+Science, or a closely related STEM discipline.
+- Strong software engineering and data fundamentals in Python, Git, Linux, REST APIs, and modern data tooling.
+- Hands-on project or research experience building agentic AI / LLM systems (tool use, RAG, multi-agent orchestration, structured reasoning) and/or deep
+learning & ML models (PyTorch, scikit-learn, XGBoost, multimodal or time-series modeling).
+- On-Site Commute Availability: Able to commute reliably to our Menlo Park, CA (94025) office starting January 2027.
+- U.S. Citizenship: Must be a U.S. citizen (student visas/CPT/OPT and other non-citizen work statuses are not eligible for this role).
+Preferred Qualifications (Nice to Have)
+- Prior exposure to semiconductor manufacturing, physics-informed ML, industrial time-series/sensor data, anomaly detection, or computer vision.
+- Experience building interactive engineering dashboards or full-stack AI prototypes (e.g., FastAPI, React/TypeScript, Docker, cloud/on-prem deployment).
+- Bilingual proficiency in English and Korean is a plus for seamless technical collaboration with our Seoul R&D headquarters (not required).
+Summary
+- Role: AI Engineer Intern
+- Employment Type: Paid Contract Internship (3 Months: January – March 2027)
+- Schedule: 20 hrs/week (flexible around winter break/school schedule; on-site presence expected)
+- Workplace & Location: On-site in Menlo Park, CA (Candidates must currently reside within daily commuting distance of Menlo Park; limited hybrid flexibility
+may be considered later in the contract depending on project milestones)
+- Eligibility: U.S. citizen required
+- Compensation: $20 / hour
+Hiring Process
+- Resume Review (12/12/2026 deadline, early application strongly encouraged)
+- Technical & Team Interview (with U.S. Office & Leadership)
+- Final Offer & January 2027 Onboarding
+About SemiAI
+Where human intuition ends, our AI begins.
+SemiAI builds an Agentic AI platform for semiconductor manufacturing—unifying observation, causal reasoning, and proactive control in a single AI stack. Founded
+by Dr. Taekwon Jee (UC Berkeley Ph.D., with 15+ years of semiconductor leadership across SK hynix, ASML, Samsung, and Lam Research) alongside veteran fab
+process and AI research leads, SemiAI solves the industry’s hardest bottlenecks in yield optimization and defect analysis speed.
+Rather than wrapping generic off-the-shelf models, we build domain-first, physics-informed AI and multi-agent architectures validated on real fab workflows. Our
+flagship SMILE platform and solution suite (PRISM, INFER, Virtual Fab, Semi-Brain, and Semi-Vision) compress root-cause analysis from days into minutes, predict
+wafer-level yield risks, and enable human-in-the-loop autonomous fab operations. Backed by top venture investors, published at SPIE Advanced Lithography (2025 &
+2026), a member of NVIDIA Inception, and named a 2026 Lam Capital Venture Competition Top 10 Finalist, we are scaling our Menlo Park, CA U.S. hub to deliver
+high-impact Proof-of-Concept (PoC) deployments for global semiconductor customers.

@@ -1,0 +1,51 @@
+Job title: 2027 US Co op Analytical Chemistry AI in NMR
+- Grade: Co-op
+- Location: Cambridge, MA
+- Duration: 6 months
+About The Job
+Looking to launch your career at the cutting edge of healthcare? Join Sanofi for a chance to develop with mentoring and guidance from inspirational leaders
+while helping to make an impact on the lives of countless people worldwide. We are seeking a highly motivated Summer Co-Op to join our Analytical Chemistry AI
+Team.
+We are seeking a highly motivated co-op student to assess the most powerful AI tools available for NMR data analysis and their incorporation into our NMR
+analysis workflow. A successful candidate will have the opportunity to work with cutting-edge AI applications, real pharmaceutical molecules, and experienced
+analytical scientists.
+You'll gain understanding of the role modern analytical instrumentation plays in pharmaceutical discovery and development. This experience combined with
+improved understanding of emerging AI/ML technologies will set you apart as you launch your career.
+Ready to grow your skills while helping shape the future of healthcare? At Sanofi, you’ll be empowered to learn, ask questions, and bring your ideas to life all
+while supported by inspiring mentors and collaborative teams.
+About Sanofi
+We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune
+system and innovative pipeline enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the
+miracles of science to improve people’s lives.
+Main Responsibilities
+- Working with senior scientists to identify AI tools designed for NMR data analysis
+- Establish performance criteria and assess the performance characteristics of identified tools
+- Make adaptation and develop Agentic AI tools to automate the NMR data analysis and compound confirmation/identification process
+- Collaborate with medicine and process chemists to implement the AI tools in the NMR analysis workflow
+About You
+Basic Qualifications:
+- Currently pursuing a bachelor’s or master’s degree in chemistry, physics, computer science, or related field with plans to graduate by Summer 2029.
+- Must be permanently authorized to work in the U.S. and not require sponsorship of an employment visa (e.g., H-1B or green card) at the time of application or
+in the future. Students currently on CPT, OPT, or STEM OPT usually require future sponsorship for long term employment and do not meet the Internal requirements
+for this program unless eligible for an alternative long-term status that does not require company sponsorship.
+- Must be enrolled in an accredited college or university throughout the duration of the co-op/internship.
+- Must be able to relocate to the office location and work 40hrs/week, Monday to Friday for the full duration of the co-op/internship.
+Preferred Qualifications
+- Understanding of machine learning (ML) and deep learning concepts as applied to spectral data analysis
+- Basic proficiency in data science tools (Python, R, or equivalent) for reviewing model performance metrics
+- Ability to evaluate AI/ML model outputs (predictions, confidence scores, uncertainty quantification) against expert NMR interpretation
+- Good oral and written communication skills
+- Coursework in NMR spectroscopy (1D and 2D techniques: ¹H, ¹³C, COSY, HSQC, HMBC, NOESY, etc.)
+- Familiarity with pharmaceutical drug substance (DS) and drug product (DP) characterization workflows
+- Experience with or knowledge of AI-assisted NMR tools (e.g., ACD/NMR, NMRshiftDB, Mnova AI, or equivalent platforms)
+- Understanding of machine learning (ML) and deep learning concepts as applied to spectral data analysis
+- Basic proficiency in data science tools (Python, R, or equivalent) for reviewing model performance metrics
+- Ability to evaluate AI/ML model outputs (predictions, confidence scores, uncertainty quantification) against expert NMR interpretation
+- Good oral and written communication skills
+Why Choose Us
+- Bring the miracles of science to life alongside a supportive, future focused team.
+- Stretch your skills through apprenticeships, internships, graduate programs, and international experiences that grow with you.
+- Learn from inspiring mentors and collaborative teams while contributing to real projects that shape the future of healthcare.
+- Build your future with access to the latest tools, digital innovation, and continuous learning that keep you ahead of the curve.
+Compensation The salary range for this position is $36-$47 hourly. All compensation will be determined commensurate with demonstrated experience.
+#vhd

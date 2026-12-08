@@ -1,0 +1,47 @@
+Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our
+mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society.
+Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test
+course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to
+execute, and together, we’re working toward one bold goal: a world with zero accidents and enhanced well-being for all.
+TEAM
+At Woven by Toyota, the World Understanding team works on a diverse set of core challenges across automated driving ML. Our domain spans 3D geometric computer
+vision, visual-inertial odometry (VIO), vehicle ego-motion perception, dynamic scene understanding, automated data labeling, and novel foundation models for
+perception, prediction, and motion planning. We explore end-to-end driving paradigms alongside modern post-training and alignment techniques to build robust,
+scalable intelligence for real-world deployment.
+The team is looking for a highly motivated intern with a strong background in computer vision, deep learning, sensor fusion, and automated driving systems.
+During the internship, you will work alongside world-class machine learning engineers to push the boundaries of automated driving ML. Your future colleagues are
+experts who have developed and deployed state-of-the-art models across the software stack. This is an excellent opportunity to conduct research, refine large-
+scale models, and make an impact on safe mobility and society at Toyota scale.
+What We’ll Give You
+The objective of this internship is to acquire hands-on industry experience and conduct research across key automated driving frontiers. You will leverage our
+infrastructure and petabyte-scale datasets to research and build innovative models, ranging from foundation model pre-training and alignment to sensor fusion,
+VIO, autolabeling pipelines, and end-to-end driving architectures. The ultimate focus is on evaluating and validating your work for real-world deployment on
+prototype autonomous vehicles. Together, we will shape the future of one of the world's most trusted brands and ship tangible tech to millions of people
+worldwide.
+Woven by Toyota internships are structured to ensure you grow both technically and professionally. You will get a chance to work on real projects that affect
+future key results of our mission, while receiving constant feedback, with clear goals. You'll be supported by mentors and managers throughout your internship.
+At the end of the internship, you will share the results of your project with the team, and others that may be interested in your work.
+Responsibilities
+- Research and develop automated driving ML models, exploring foundation architectures, end-to-end driving formulations, VIO, and multi-modal perception and
+prediction techniques.
+- Build and scale autolabeling workflows and post-training refinement pipelines to improve dataset quality and model alignment.
+- Own model development end-to-end with a strong focus on execution and a "get things done" mindset—from initial research through optimization, metric-based
+validation, and vehicle testing.
+- Serve as a collaborative team player, working closely with cross-functional autonomy teams (Perception, Planning, Infrastructure) to integrate and benchmark
+novel ML methods.
+- Summarize experimental findings in a technical report and present results to the autonomy team and broader organization.
+Minimum Qualifications
+- Currently pursuing a Master's or PhD degree in Computer Science, Robotics, Electrical Engineering, or a related field with a focus on Deep Learning, Computer
+Vision, or Automated Driving.
+- Strong programming skills in Python and ML development with PyTorch
+- Demonstrated background or research experience in areas such as foundation models, end-to-end driving, visual-inertial odometry (VIO), vehicle motion
+estimation, autolabeling systems, or post-training/fine-tuning methodologies.
+- Extensive experience in deep learning
+- Strong communication skills and ability to communicate concepts clearly and precisely
+- Passionate about self driving car technology and its potential for humanity
+The base pay for this position ranges from $30 - $55 per hour.
+This internship is a temporary, non-permanent position designed to provide practical experience and learning opportunities. The duration of the internship is 12
+weeks. The total compensation offered to an intern will be dependent upon the individual's skills, experience, qualifications, location, and level.
+Our Commitment
+・We are an equal opportunity employer and value diversity.
+・Any information we receive from you will be used only in the hiring and onboarding process. Please see our privacy notice for more details.

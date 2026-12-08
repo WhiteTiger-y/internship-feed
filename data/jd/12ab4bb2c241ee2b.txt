@@ -1,6 +1,6 @@
-At Toyota Research Institute (TRI), we’re on a mission to improve the quality of human life. We’re developing new tools and capabilities to amplify the human
-experience. To lead this transformative shift in mobility, we’ve built a world-class team advancing the state of the art in AI, robotics, driving, and material
-sciences.
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
 This is a paid 12-week internship opportunity and is a hybrid, in-office role.
 Here’s a glimpse into the Internship experience from some of our TRI interns!
 The Opportunity
@@ -30,7 +30,7 @@ Experience with SLAM and robot mapping/localization/navigation in real-world env
 Experience with task-level reasoning or agentic methods for robot behavior composition.
 Experience with robotics simulation, real-world robot learning, or robot data collection and evaluation systems.
 Relevant research contributions demonstrated through publications, open-source projects, or substantial research projects.
-The pay range for this position at commencement of employment is expected to be between $40 and $58/hour for Massachusetts-based roles. Base pay offered will
+The pay range for this position at commencement of employment is expected to be between $40 and $63/hour for Massachusetts-based roles. Base pay offered will
 depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
 offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
 details regarding these benefit plans will be provided if an employee receives an offer of employment.

@@ -1,0 +1,65 @@
+What Your Job Will Be Like
+We are seeking to hire an Intern Summer, R&D, Graduate to join our SERRI program.
+The Radiation Effects Experimentation and Analysis Department is seeking a motivated graduate summer intern to participate in the Science of Extreme
+Environments Research & Innovation (SEERI) Program. The SEERI Program philosophy is to foster the search for future researchers, engineers, and operators in
+radiation effects, pulsed power, and high energy density sciences. SEERI works to help cultivate an environment to excite and attract talented future
+scientists, physicists, and engineers by maximizing engaging opportunities that contribute to the nation through a unique access to facilities, resources, and
+broad programs found only at Sandia National Laboratories.
+In this position, you will work alongside staff members conducting leading-edge research and analysis of radiation induced effects in electronics, materials,
+and other test objects. The goal is to deepen our knowledge of radiation effects physics (e.g., Single Event Effects, Total Ionizing Dose, Displacement Damage,
+Dose Rate, and EMP effects) in advanced microelectronics and systems through Test & Evaluation (T&E), Modeling & Simulation (M&S), and analysis. Our experiments
+may range from fundamental investigations into radiation effects in cutting-edge technologies to the response of electronic piece-parts, subsystems, and systems
+to natural space-based and/or man-made radiation environments. You will work in a collaborative environment with a diverse team and have access to some of the
+world¿s most powerful tools.
+On any given day, you may be called on to:
+- Investigate radiation effects in electronics and/or the interaction of radiation with materials and other test objects.
+- Develop or use numerical simulations to better understand single event, total ionizing dose, displacement damage, or dose rate effects on electronics and
+materials.
+- Team with other specialists to design experiments, analyze results, and present new insights or observations.
+- Develop, field, and analyze radiation diagnostics that are used to characterize the radiation environments produced at our state-of-the-art facilities.
+This SEERI position will offer flexible, challenging, interesting, and cutting-edge research opportunities while being mentored by Sandia National Laboratories
+scientists and engineers. These hands-on experiences will be supplemented with technical seminars and facility tours which will expose you to the broad range of
+scientific disciplines represented at Sandia. You will also be provided the opportunity and encouraged to present your work and accomplishments to your peers
+and the Sandia scientific community at the end of the summer.
+Due to the nature of the work, the selected applicant must be able to work onsite.
+Salary Range
+At Sandia, we value the important work done by our interns and its contribution to National Security. Because of this, our interns earn competitive pay rates.
+Our pay structure is based on earned credit hours, classification, and degree level. Your pay rate will be determined during the hire process and included in
+your offer package. You can view the Intern Pay Rate chart here (https://www.sandia.gov/app/uploads/sites/51/2024/12/Student-Rate-Sheet-2025.docx) .
+Qualifications We Require
+You bring the confidence and skills to be eligible for the job by meeting these minimum requirements:
+- Earned bachelor's degree
+- Currently attending and enrolled full time in the spring term immediately preceding the internship (or scheduled to graduate in the spring) in an accredited
+science, engineering, or math graduate program
+- Minimum cumulative GPA of 3.0/4.0
+- Ability to work up to 40 hours per week during the summer
+- U.S. citizens, legal permanent residents, asylees or refugees in the U.S.
+Note: If you have not yet started your graduate program, please apply to an undergraduate intern position.
+Qualifications We Desire
+- Majoring in the following: Electrical Engineering, Materials Science, Nuclear Engineering, Physics
+- Analog, digital, or RF devices and circuits, including circuit analysis, design, or characterization
+- Radiation effects in semiconductor devices and circuits, including radiation-induced parameter changes or transient upsets
+- RF measurements, electromagnetic interference, or simulation tools such as ADS or HFSS
+- Laboratory instrumentation, automated measurements, or instrument control using Python, LabVIEW, or similar tools
+- Data analysis, visualization, and management of experimental measurements
+- Technical writing and presentation of research results
+- Characterization of polymers, conformal coatings, or electrical insulating materials, particularly under radiation exposure
+Posting Duration
+This posting will be open for application submissions for a minimum of three (3) calendar days, including the 'posting date'. Sandia reserves the right to
+extend the posting date at any time.
+About Our Team
+The Radiation Effects Experimentation and Analysis Department is committed to ensuring the operational capability of the nation¿s nuclear stockpile in radiation
+and electromagnetic environments. Our work spans a diverse range of activities, from fundamental radiation effects research to the qualification of electronic
+components, subsystems, and systems against both natural and man-made radiation environments, including those produced by nuclear detonations. We accomplish our
+mission by conducting both basic and applied radiation effects research on materials, electronics, and surrogate test objects. This includes rigorous testing
+and evaluation using advanced photon, ion, neutron, electron, and laser sources located at Sandia National Laboratories and other facilities across the United
+States. In addition to experimental work, we develop critical radiation, electrical, and plasma diagnostics to accurately characterize our test environments. We
+also perform simulations to analyze how electronics and other test objects respond to radiation. A key focus of our department is the design, measurement,
+analysis, and simulation of response data from surrogate test articles. This work is crucial for validating Advanced Simulation and Computing (ASC) computer
+codes, which are utilized to qualify weapon and satellite electronic systems against various pulsed radiation environments and effects. Additionally, our
+personnel provide expert guidance to electronic designers, ensuring the implementation of effective design techniques to mitigate the harmful effects of
+radiation. We also conduct qualification assessments of nuclear weapon hardware for each of Sandia¿s production groups, reinforcing our commitment to
+maintaining the integrity and reliability of the nation¿s nuclear capabilities.
+About Sandia
+Sandia National Laboratories is the nation’s premier science and engineering lab for national security and technology innovation, with teams of specialists
+focused on cutting-edge work 

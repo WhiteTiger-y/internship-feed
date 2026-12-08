@@ -1,0 +1,57 @@
+2027 Summer Intern - Quantitative Modeling
+Overview/Summary
+KBRA is seeking a Quantitative Modeling Intern to join its Quantitative Modeling (QM) team. The QM team develops and maintains quantitative models and
+analytical frameworks used to support KBRA's credit rating methodologies across a broad range of asset classes, including structured finance, corporate credit,
+and other sectors.
+The team operates at the intersection of quantitative finance, statistical modeling, data science, and credit analysis. Its responsibilities span credit risk
+model development, financial and cash flow modeling, quantitative research, and the development of innovative analytical tools and capabilities.
+This internship offers an opportunity to apply quantitative methods and modern analytical tools to real-world financial and credit risk problems while working
+closely with experienced quantitative modelers and credit analysts. The successful candidate will contribute to a variety of projects, explore emerging
+technologies, and help advance KBRA's quantitative analytical capabilities.
+Key Responsibilities May Include
+- Model Development: Support the development, testing, and enhancement of quantitative credit risk models, including models employing statistical regression,
+Monte Carlo simulation, and other quantitative techniques.
+- Financial and Cash Flow Modeling: Contribute to the development of innovative approaches to financial and cash flow modeling, including structured finance
+payment waterfalls, collateral performance, credit losses, and stress scenarios.
+- Quantitative Research: Conduct research and statistical analyses related to credit risk, financial markets, and the impact of economic and financial
+conditions on credit performance.
+- Data Science and Analytics: Work with financial and credit datasets using R, Python, SQL, and other analytical tools to support model development, research,
+and analytical initiatives.
+- AI and Emerging Technologies: Leverage AI-assisted tools, such as GitHub Copilot and Claude Code, to enhance analytical workflows, accelerate model
+development, and explore new approaches to quantitative problem-solving, while exercising sound judgment and critically evaluating AI-generated outputs.
+- Analytical Innovation: Explore, prototype, and evaluate new quantitative methods, tools, and approaches that improve the efficiency, reproducibility, and
+sophistication of KBRA's analytical processes.
+- Model Testing and Documentation: Evaluate model performance, conduct sensitivity and scenario analyses, and prepare clear documentation of methodologies,
+assumptions, and results.
+- Collaboration: Work alongside QM team members and KBRA's analytical teams to translate financial and credit analysis questions into quantitative solutions.
+Interns will have the opportunity to take ownership of meaningful analytical and modeling assignments and present their findings to colleagues.
+About You
+You excel in a fast-paced, intellectual, and collaborative environment. You have a natural aptitude for quantitative problem-solving, a strong appetite for
+learning, and a willingness to roll up your sleeves to tackle challenging analytical problems.
+You are intellectually curious, adaptable, and comfortable working on problems that may not have a predefined solution. You enjoy learning new technologies and
+analytical techniques and identifying opportunities to apply them to practical business problems.
+Successful Candidates Will Possess The Following
+- Current enrollment in a master’s degree program or higher is required, with a concentration in Financial Engineering, Quantitative Finance, Statistics,
+Applied Mathematics, Economics, Data Science, or a closely related quantitative discipline.
+- Strong foundation in statistics, probability, financial modeling, and quantitative methods.
+- Proficiency in R and/or Python for quantitative analysis and modeling.
+- Experience working with financial or other complex datasets, including data manipulation, statistical analysis, and visualization.
+- Interest in financial markets, credit risk, structured finance, and quantitative research.
+- Interest in and willingness to actively leverage AI-assisted tools in quantitative research, programming, and model development.
+- Exceptional attention to detail and a commitment to producing accurate, reproducible, and well-documented analytical work.
+- Strong oral and written communication skills, including the ability to explain quantitative concepts to nontechnical audiences.
+- Ability to take initiative, learn independently, and adapt to a variety of analytical assignments while working effectively in a collaborative environment.
+- Familiarity with Generative AI tools such as ChatGPT for research, data insights, and general productivity is a plus.
+Preferred Skills And Experience
+- Previous experience in credit analysis, structured finance, financial modeling, or quantitative risk management.
+- Familiarity with credit risk concepts such as probability of default (PD), loss given default (LGD), expected loss, and stress testing.
+- Experience with regression modeling, Monte Carlo simulation, machine learning, or other statistical modeling techniques.
+- Exposure to financial cash flow modeling, structured finance waterfalls, or loan-level credit analysis.
+- Experience with AI-assisted coding and research tools.
+- Familiarity with SQL, Git, and collaborative, reproducible analytical workflows.
+Base Pay
+The anticipated base pay rate for the role will be $37.50/hour at the commencement of employment. However, base pay if hired will be determined on an
+individualized basis by factors such as experience, level of education, skills, geography and other job-related factors.
+KBRA does not provide immigration-related sponsorship for this role. This includes direct company sponsorship, entry of KBRA as the immigration employer of
+record on a government form, and any work authorization requiring a written submission or other immigration support from the company (e.g., H-1B, OPT, STEM OPT,
+CPT, TN, J-1, etc.)

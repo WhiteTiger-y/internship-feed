@@ -1,0 +1,53 @@
+Join our Team
+Location: Santa Clara, California
+Duration: 12 Weeks
+Start Date: June 7th, 2027
+About this opportunity:
+Join Ericsson’s Advanced Development & Research team for a 12-week internship starting June 7, 2027. Our team researches physical-layer design for 6G, Wi-Fi 9
+and beyond, and related areas including AI, extended reality (XR), sensing, satellite communications, fixed wireless access (FWA), and spectrum sharing. Its
+work spans concept development, technical evaluation, intellectual property, publications, and technology transfer to our development units. You’ll work with
+researchers in a collaborative, multidisciplinary environment and receive mentorship throughout the internship.
+This opportunity is for a graduate student interested in conceptual research and prototyping in one or more areas such as wireless technology, physical-layer
+design, AI/ML, integrated sensing and communications, digital twins, non-terrestrial networks, FWA, or IoT. The work may contribute to a conference or journal
+publication.
+What you will do:
+- Develop and evaluate research concepts, solutions, simulation tools, and algorithms.
+- Run simulations and experiments; analyze results and refine approaches.
+- Document your work in a final technical report and present concepts and findings.
+- Collaborate with Ericsson researchers and, where suitable, support publications or support patent creations.
+The skills you bring:
+- Actively enrolled in an accredited PhD program in Electrical Engineering, Computer Science, Telecommunications, or a related field.
+- Strong grounding in one or more relevant areas is required, such as wireless communications, optimization, AI/ML, error-correction coding, integrated sensing
+and communications, digital twins, or FWA.
+- Analytical and programming skills, and the ability to work independently and collaboratively.
+- Strong written and verbal communication skills; a publication record is preferred.
+- Experience with MATLAB, Python, or similar simulation and prototyping tools is required. Familiarity with deep-learning toolchains such as JAX/Flax is a plus.
+- Familiarity with or openness to AI-assisted tools and workflows, and interest in growing in an AI-augmented environment
+- Must be actively enrolled on a full-time basis at an accredited 4-year college or university at the time of the internship
+You’ll gain hands-on telecom R&D experience in 5G Advanced, 6G, and Wi-Fi; learn from Ericsson researchers; and gain exposure to standards and cross-functional
+collaboration. Continued collaboration or future employment opportunities may be possible.
+Why join Ericsson?
+At Ericsson, you´ll have an outstanding opportunity. The chance to use your skills and imagination to push the boundaries of what´s possible. To build solutions
+never seen before to some of the world’s toughest problems. You´ll be challenged, but you won’t be alone. You´ll be joining a team of diverse innovators, all
+driven to go beyond the status quo to craft what comes next.
+What happens once you apply?
+Click Here to find all you need to know about what our typical hiring process looks like.
+Ericsson uses a merit-based hiring approach that values people with different experiences, perspectives and skillsets. We truly believe this approach drives
+innovation, which is essential for our future growth. We encourage people from all backgrounds to apply and realize their full potential as part of our Ericsson
+team. Ericsson is proud to be an Equal Opportunity employer, learn more.
+If you need assistance or to request an accommodation due to a disability, please contact Ericsson at hr.direct.americas@ericsson.com.
+DISCLAIMER: The above statements are intended to describe the general nature and level of work being performed by employees in this position. They are not an
+exhaustive list of all responsibilities, duties and skills required for this position, and you may be required to perform additional job tasks as assigned.
+Primary country and city: United States (US) || Santa Clara (Country/ City)
+Job details: Researcher
+Compensation And Benefits At Ericsson
+At Ericsson, we know that our people are the key to our success. We offer a competitive package to help with your individual needs and goals.
+Your Pay
+The salary range for this position is dependent on various factors including, but not limited to, location, and the candidate’s combination of job-related
+knowledge, qualifications, skills, education, training, and experience.
+The salary range for this position is
+- California: $48/hr - $57/hr
+Ericsson uses Eightfold.AI’s matching technology to assess how closely applications align with job requirements set by the hiring team. The resulting match
+score supports the hiring team’s screening process but does not determine the outcome of your application. Selection and hiring decisions are made by Ericsson’s
+talent acquisition teams and hiring managers, and the insights generated by the AI tool do not replace those human decisions. Learn more about Ericsson’s use of
+AI in recruiting and your rights, including how to request an alternative process: Link

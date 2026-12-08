@@ -1,0 +1,56 @@
+of what’s possible at the intersection of technology and finance.
+Key features of our Summer 2027 Internship:
+- Become a key member of the iCapital team, driving initiatives, contributing to projects, and potentially jumpstart your career with us after graduation.
+- Immerse yourself in an inclusive company culture where we create a sense of belonging for everyone.
+- Gain exclusive access to the AltsEdge Certificate Program, our award-winning alternative investments education curriculum for wealth managers.
+- Attend recurring iLearn seminars and platform demos where you will learn the latest about our products.
+- Participate in an intern team project, culminating in an end-of-summer presentation to a panel of senior executives.
+- Join senior executive speaker seminars that provide career development, guidance, and access to the leaders at iCapital.
+About the role:
+iCapital's Data Platform team is building a centralized Data Lakehouse that combines scalable structured and semi-structured data. This team is the core and
+base of iCapital’s Data Governance, Engineering and Analytics group. The team focuses on building data that is consistent, secure, scalable and flexible, with
+the structure and governance of a data warehouse.
+The team sources data from various databases (internal and external, structured and unstructured), external vendor feeds, and REST APIs into the Data Lakehouse
+and build data models that are leveraged by downstream teams like Data Science and Machine Learning, BI & Growth Analytics, Platform Product, and other CRM
+based Integrations.
+This individual will be working in a collaborative team environment across product management, and data engineering teams.
+- Working with data platform engineers on projects that apply cutting edge Data Warehouse solutions to business problems
+- Implementing ETL and Modeling techniques in production and deploy to our cloud infrastructure
+- Collaborate with various data engineers to understand the data flows, validations, and testing
+Qualifications:
+- Passionate about Data and Data Warehouse development
+- Possesses a solid understanding of Agile development, object-oriented design, and programming languages
+- Able to provide code examples of production ready code
+- Experienced in Python, SQL
+- Experience with modern cloud infrastructure is highly preferred
+Valued qualities and key skills :
+- Highly inquisitive, collaborative, and a creative problem solver
+- Possess foundational knowledge of and/or genuine interest in the financial markets
+- Able to thrive in a fast-paced environment
+- Able to adapt to new responsibilities and manage competing priorities
+- Technologically proficient in Microsoft Office (Excel, PowerPoint)
+- Strong verbal and written communication skills
+What we offer:
+- Outings with iCapital team members and fellow interns to build connections and grow your network.
+- Corporate culture and volunteer activities in support of the communities where we live and work.
+- Rooftop Happy Hours showcasing our impressive views of NYC.
+Eligibility:
+- A rising junior (graduating 2029) or senior (graduating 2028) in a U.S. college/university bachelor’s degree program
+- Must be available to work the duration of the program from June 9th through August 6th to be eligible
+- Committed to working five days a week in the New York City office for the entire duration of the internship
+- Authorized to work in the United States*
+*We are unable to offer any type of employment-based immigration sponsorship for this program
+Pay Rate: $55.00 per hour + relocation stipend and transportation stipend
+iCapital in the Press:
+We are innovating at the intersection of technology and investment opportunity, but don’t take our word for it. Here’s what others are saying about us:
+- Two consecutive years on the CNBC World’s Top Fintech Companies list
+- Two consecutive years listed in Top 100 Fastest Growing Financial Services Companies
+- Four-time winner of the Money Management Institute/Barron’s Solutions Provider of the Year
+For additional information on iCapital, please visit https://www.icapitalnetwork.com/about-us X: @icapitalnetwork | LinkedIn:
+https://www.linkedin.com/company/icapital-network-inc | Awards Disclaimer: https://www.icapitalnetwork.com/about-us/recognition/
+iCapital is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national
+origin, gender, sexual orientation, gender identity, age, status as a protected veteran, status as an individual with a disability, or other applicable legally
+protected characteristics.
+Create a Job Alert
+Interested in building your career at iCapital? Get future opportunities sent straight to your email.
+Create alert
