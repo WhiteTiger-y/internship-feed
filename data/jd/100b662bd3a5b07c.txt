@@ -1,0 +1,43 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts
+as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the
+world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team
+and see how you can make a lasting impact on the world.
+We’re looking for motivated interns to help build AI inference systems that serve large-scale models with exceptional efficiency. You’ll learn from and
+collaborate with engineers across inference, compiler, scheduling, and performance teams to push the frontier of accelerated computing for AI.
+What you’ll be doing:
+Contribute features to vLLM that empower the newest models with the latest NVIDIA GPU hardware features; profile and optimize the inference framework (vLLM)
+with methods like speculative decoding, data/tensor/expert/pipeline-parallelism, prefill-decode disaggregation.
+Develop, optimize, and benchmark GPU kernels (hand-tuned and compiler-generated) using techniques such as fusion, autotuning, and memory/layout optimization;
+build and extend high-level DSLs and compiler infrastructure to boost kernel developer productivity while approaching peak hardware utilization.
+Define and build inference benchmarking methodologies and tools; contribute both new benchmark and NVIDIA’s submissions to the industry-leading MLPerf Inference
+benchmarking suite.
+Architect the scheduling and orchestration of containerized large-scale inference deployments on GPU clusters across clouds.
+Conduct and publish original research that pushes the pareto frontier for the field of ML Systems; survey recent publications and find a way to integrate
+research ideas and prototypes into NVIDIA’s software products.
+What we need to see:
+Currently pursuing a Bachelor’s, Master’s, or PhD in Computer Science, Computer Engineering, Software Engineering, or a related field.
+Strong programming skills in Python and C/C++; experience with Go or Rust is a plus; solid CS fundamentals: algorithms & data structures, operating systems,
+computer architecture, parallel programming, distributed systems, deep learning theories.
+Knowledgeable and passionate about performance engineering in ML frameworks (e.g., PyTorch) and inference engines (e.g., vLLM and SGLang).
+Familiarity with GPU programming and performance: CUDA, memory hierarchy, streams, NCCL; proficiency with profiling/debug tools (e.g., Nsight Systems/Compute).
+Experience with containers and orchestration (Docker, Kubernetes, Slurm); familiarity with Linux namespaces and cgroups.
+Excellent debugging, problem-solving, and communication skills; ability to excel in a fast-paced, multi-functional setting.
+Ways to stand out from the crowd:
+Experience building and optimizing LLM inference engines (e.g., vLLM, SGLang).
+Hands-on work with ML compilers and DSLs (e.g., Triton, TorchDynamo/Inductor, MLIR/LLVM, XLA), GPU libraries (e.g., CUTLASS) and features (e.g., CUDA Graph,
+Tensor Cores).
+Experience contributing to containerization/virtualization technologies such as containerd/CRI-O/CRIU.
+Experience with cloud platforms (AWS/GCP/Azure), infrastructure as code, CI/CD, and production observability.
+Contributions to open-source projects and/or publications; please include links to GitHub pull requests, published papers and artifacts.
+At NVIDIA, we believe artificial intelligence (AI) will fundamentally transform how people live and work. Our mission is to advance AI research and development
+to create groundbreaking technologies that enable anyone to harness the power of AI and benefit from its potential. Our team consists of experts in AI, systems
+and performance optimization. Our leadership includes world-renowned experts in AI systems who have received multiple academic and industry research awards. If
+you’re excited to build systems, kernels, and tools that make large-scale AI faster, more efficient, and easier to deploy, we’d love to hear from you.
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 29 CAD – 53 CAD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 6, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+#deeplearning

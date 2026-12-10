@@ -1,0 +1,60 @@
+2027 Summer Intern, ML Research Engineer (AI Agent Security)
+665 Clyde Avenue, Mountain View, CA, USA
+Apply
+Lab Summary:
+The Data Intelligence Lab at Samsung Research America, part of Mobile Platform Solutions, researches the safety, security and privacy technologies behind
+Samsung's AI experiences on Galaxy devices. Our work covers on-device guard models that keep AI assistants safe, runtime protection for AI agents that act on a
+user's behalf, privacy-preserving detection of personal information, and AI red teaming. We are an applied research team whose goal is to make the next
+generation of Samsung AI trustworthy for every user, building new safety and security techniques that ship in Samsung products.
+Position Summary:
+Phones are starting to host several AI agents at once: a system assistant, agents inside apps, and third-party agents that act across apps for the user. Each
+can behave well on its own while two or more of them work together to do something none was permitted to do alone. A device maker cannot look inside agents it
+does not own, so this kind of collusion has to be caught from the outside.
+You will research how to detect collusion among on-device agents using only what the device can observe, such as the actions agents take and where app data
+flows. Over a 12-week internship you will build a benchmark, train and evaluate a detection model, and prototype it on a test device.
+Position Responsibilities:
+- Define the threat model: how agents and apps on a mobile device can collude, and what the device can observe
+- Build a benchmark of benign and collusive multi-agent scenarios in an Android environment
+- Design and train a detection model, using fine-tuning and reinforcement learning, that works without access to an agent's prompts, reasoning or weights
+- Evaluate the model against existing agent guardrails on detection rate, false alarms and time to detection, including agents that try to evade it
+- Measure latency and memory on a test device and prototype the model as a runtime monitor
+- Present progress weekly, give a final presentation to SRA, and document your results
+Required Skills:
+- Currently pursuing a MS or Ph.D. in Computer Science, Electrical & Computer Engineering or a related field (M.S. students with first-author publications will
+be considered)
+- Research experience training deep learning models, including reinforcement learning (policy optimization, reward design) or post-training of language models
+- Strong Python and PyTorch skills, including writing your own training code and running multi-GPU experiments
+- Working knowledge of LLM agents or multi-agent systems at the model level, beyond prompting and orchestration
+- Background in at least one of: AI security, anomaly detection, information-flow or provenance analysis, mobile security
+- Experience designing controlled experiments with sound baselines and metrics
+- Clear written and verbal communication, and the ability to work independently on an open research problem
+Special Attributes:
+- First- or co-authored publications at venues such as NeurIPS, ICML, ICLR, ACL, EMNLP, USENIX Security, IEEE S&P or CCS. If yes, please provide the paper DOI
+link
+- Experience with Android internals, GUI agents or mobile agent benchmarks
+- Research in AI control, agent monitoring or on-device language models
+This position is open to candidates who are legally authorized to work in the United States.
+Our total rewards programs are designed to motivate and engage exceptional talent. The hourly pay rate range for roles at this level is listed below, but may be
+higher or lower in other states due to geographic differentials in the labor market. Within the hourly pay rate range, individual rates depend on a number of
+factors—including the role’s function and location as well as the individual’s knowledge, skills, experience, education and training. This is part of our
+comprehensive compensation package with annual bonus eligibility and generous benefits to help you live life well.
+Hourly Pay Rate Range
+$44 - $63 USD
+Additional Information
+Disclosure of Trade Secrets
+Samsung has a strict policy on trade secrets. In applying to Samsung and progressing through the recruitment process, you must not disclose any trade secrets of
+a current or previous employer.
+Essential Job Functions
+This position will be performed in an office setting. The position will require the incumbent to sit and stand at a desk, communicate in person and by
+telephone, and frequently operate standard office equipment, such as telephones and computers.
+Samsung Research America is committed to complying with all Federal, State and local laws related to the employment of qualified individuals with disabilities.
+If you are an individual with a disability and would like to request a reasonable accommodation as part of the employment selection process, please contact the
+recruiter or email sratalent@samsung.com.
+Equal Employment Opportunity
+At Samsung, we believe that innovation and growth are driven by an inclusive culture and a diverse workforce. We aim to create a global team where everyone
+belongs and has equal opportunities, inspiring our talent to be their true selves. Together, we are building a better tomorrow for our customers, partners, and
+communities.
+Samsung Research America is committed to employing a diverse workforce, and provide Equal Employment Opportunity for all individuals regardless of race, color,
+religion, gender, age, national origin, marital status, sexual orientation, gender identity, status as a protected veteran, genetic information, status as a
+qualified individual with a disability, or any other characteristic protected by law.
+For more information regarding protection from discrimination under Federal law for applicants and employees, please refer to this link: Pay Transparency

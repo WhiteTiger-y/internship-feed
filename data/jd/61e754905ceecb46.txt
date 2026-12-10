@@ -1,11 +1,7 @@
+Skip to main content
 Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start
-Location :
-San Jose
-Employment Type :
-Intern
-Job Code :
-A30235A
-Apply to this job Share this listing:
+Operations San Francisco Intern
+Apply Now
 Responsibilities
 The TikTok AI Data Service and Operations (ADSO) team advances AI across TikTok by turning human expertise and real-world insight into data for model training,
 evaluation, and improvement. We work with product and algorithm teams to develop data standards, build evaluation datasets, and identify opportunities to
@@ -29,8 +25,8 @@ We're looking for curiosity about LLMs and AI agents, hands-on experience using 
 Python, and clear written and spoken English. We welcome early-career candidates who have demonstrated project ownership through internships, research,
 coursework, startups, open-source contributions, or independent work. You'll gain practical experience in agent evaluation, post-training data, and automated
 quality assurance, develop product judgment and technical understanding, and see your impact through measurable improvements in what AI agents can accomplish.
-You will contribute to impactful short-term projects and gain hands-on experience in a fast-paced, professional environment. This internship offers the
-opportunity to develop practical skills, apply your knowledge to real-world challenges, and explore your career interests.
+As a Project Intern, you will contribute to impactful short-term projects and gain hands-on experience in a fast-paced, professional environment. This
+internship offers the opportunity to develop practical skills, apply your knowledge to real-world challenges, and explore your career interests.
 Applications are reviewed on a rolling basis, so we encourage you to apply early.
 Responsibilities
 - Help design evaluations grounded in real user needs. Work with teammates to define scenarios, task context, and available tools. Write and test tasks with
@@ -43,14 +39,13 @@ address review feedback, and flag quality or timeline risks early.
 and reference examples, and use spreadsheets or scripts to check data completeness and consistency.
 - Turn findings into measurable improvements. Summarize recurring failure patterns with supporting examples, contribute targeted training data, and run held-out
 evaluations to check whether later versions improve.
-Qualifications
+Requirements
 Minimum Qualification(s):
 - Currently pursuing a graduate degree. Relevant backgrounds include data science, computer science, or other related science and engineering majors.
 - Hands-on experience using AI assistants or LLM tools for multi-step tasks.
 - Ability to use spreadsheets, SQL, or Python to inspect data, identify patterns, and conclusions.
 - Write understandable instructions, explain findings, and collaborate with technical and nontechnical teammates.
 - Curiosity about AI agents and a willingness to test assumptions, learn from feedback, and take responsibility for a defined deliverable.
-- Proficiency in spoken and written English and Mandarin Chinese to support content-related work and collaboration with Mandarin-speaking technical teams;
 Preferred Qualification(s):
 - Experience creating evaluation tasks, scoring rubrics, reference examples, or training data through research, coursework, hackathons, open-source
 contributions, or personal projects.
@@ -66,4 +61,6 @@ half of year). Interns who are not working 100% remote may also be eligible for 
 The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
 For Los Angeles County (unincorporated) Candidates:
 Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los
-Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal his
+Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and
+negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:
+1. Inter

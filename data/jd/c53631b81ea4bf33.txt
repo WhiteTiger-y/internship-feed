@@ -1,0 +1,54 @@
+About Absci
+Absci is a clinical-stage biotechnology company advancing novel therapeutics using generative AI. Our Integrated Drug Creation™ platform combines cutting-edge
+AI models with a synthetic biology data engine, enabling the rapid design of innovative therapeutics that address challenging therapeutic targets.
+Absci is a global company headquartered in Vancouver, WA, and maintains offices in New York City and Switzerland. Learn more at www.absci.com or follow us on
+LinkedIn ( @absci ), X ( @Abscibio ), and YouTube .
+About the internship
+Absci is looking for AI Research Interns to join our AI Research and Engineering team in summer 2027 and advance protein design models for antibody drug design.
+Each intern leads one research project during the internship, mentored by an AI Scientist.
+We are looking for undergraduate and graduate students with backgrounds in deep learning, protein design and engineering, structure prediction, or molecular
+modeling to develop innovative approaches to creating and assessing therapeutic antibodies in silico .
+This position is onsite at our New York City office.
+Why Absci’s AI team?
+Absci offers AI Research Interns a unique opportunity to develop novel machine learning methods and see them applied directly to the generation of candidate
+antibody therapeutics. In particular we:
+Provide our AI Scientists and interns with access to industry-leading compute resources, enabling large-scale experimentation for model training and deployment
+Maintain our own Wet Lab, enabling AI Scientists to validate novel modeling methods via rapid design > build > test > learn cycles
+Developed and are growing our own pipeline of clinical-stage assets, enabling AI Scientists to see their work directly translated into therapeutic impact for
+patients
+Pair every intern with a dedicated AI Scientist mentor, with an end-of-internship presentation to the AI team. Where results allow, we support publishing
+internship work.
+Responsibilities
+Partner with team members across AI Research, AI Engineering, Computational Biology, Protein Engineering, and Wet Lab Screening on a scoped research project
+along one of the following axes:
+Novel test-time compute strategies that maximize the quality and efficiency of our design pipelines
+Multi-objective optimization of therapeutic design goals
+AI-driven solutions to key challenges of per-target design specification
+In silico evaluation: better ways to score, rank, and validate designed antibodies
+Design, implement, and benchmark models in Python and PyTorch on our GPU compute
+Analyze in silico and in vitro validation results to iteratively improve design and evaluation methodologies
+Invest in ensuring your work is accessible and interpretable to scientists with other domain expertise, and present your findings to the AI team at the end of
+the internship
+Learn new technical skills as the project requires
+Qualifications
+Currently enrolled in an undergraduate or graduate degree program in Machine Learning, Computer Science, Statistics, Computational Biology, Computational
+Chemistry, Biophysics, or a related field
+Research experience applying deep learning to proteins, molecules, or another scientific domain, shown through a thesis, publications, or substantial projects
+Fluency in Python and hands-on experience training models in PyTorch
+Solid grounding in deep learning fundamentals, including model design, training, and rigorous evaluation
+Hands-on experience using AI agents and AI coding assistants to accelerate research and engineering work, with good judgment in verifying their output
+Ability to drive an open-ended research problem with guidance, and to work collaboratively in an ambitious, fast-paced, interdisciplinary environment
+Clear communication of technical work to audiences with diverse backgrounds
+Must be able to work onsite at our NYC office.
+Preferred qualifications
+Research experience in protein design, protein structure prediction, or molecular modeling
+Experience with generative models for proteins or molecules, such as diffusion or flow-matching models, protein language models, or inverse folding
+Familiarity with antibody structure and engineering, or with drug discovery
+Experience training or running inference at scale on multi-GPU clusters
+Publications at leading machine learning conferences (e.g., NeurIPS, ICML, ICLR) or in high-impact journals
+Experience working with experimental collaborators or wet-lab data
+Legal authorization to work in the United States is required. Absci is committed to equal employment opportunity and non-discrimination for all employees and
+qualified applicants without regard to a person's race, color, sex, sexual orientation, gender identity or expression, age, religion, national origin, ancestry,
+ethnicity, disability, veteran status, genetic information, marital status, or any characteristic protected under applicable law. Any applicant requiring an
+accommodation in connection with the hiring process and/or to perform the essential functions of the position for which they have applied should make a request
+to the recruiter or hiring manager, or contact hiring@absci.com.

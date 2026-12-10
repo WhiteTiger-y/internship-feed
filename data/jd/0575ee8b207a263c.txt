@@ -1,0 +1,23 @@
+NVIDIA is at the forefront of AI, Deep Learning, Robotics, and Autonomous Vehicles. We are looking for a highly motivated Applied Deep Learning Algorithm Intern
+to join our team.
+You will support NDAS Alpamayo model and program/carline adaptation, working with experienced engineers to identify and close data, model, and driving-
+performance gaps for real-world customer programs. You will also help develop reusable solutions that scale across carlines, regions, and ODDs.
+What You’ll Be Doing:
+- Support NDAS Alpamayo model and program/carline adaptation, identifying and closing data, model, and driving-performance gaps across customer programs.
+- Analyze vehicle issues and model failures, perform root-cause analysis, and develop learning-based solutions to improve driving performance.
+- Fine-tune and optimize driving models using supervised fine-tuning, imitation learning, reinforcement learning, and other learning-based approaches.
+- Mine challenging and long-tail scenarios and improve training data through generation, filtering, balancing, and curation.
+- Evaluate and validate model improvements through offline metrics, simulation, closed-loop testing, and real-world vehicle testing.
+- Develop reusable model adaptation, data, evaluation, and engineering solutions that scale across carlines, regions, and ODDs.
+What We Need to See:
+- Currently pursuing a Master’s or PhD in Computer Science, AI, Robotics, Mathematics, or a related field.
+- Strong Python skills and hands-on experience with PyTorch or another deep learning framework.
+- Good understanding of deep learning, Transformers, model training, fine-tuning, optimization, and dataset analysis.
+- Hands-on experience in deep learning, generative AI, autonomous driving, robotics, or computer vision.
+- Strong analytical and debugging skills with the ability to turn real-world problems into practical solutions.
+- Proficient English communication skills and able to work at least three days per week.
+Ways to Stand Out from the Crowd:
+- Experience with end-to-end LLM-based autonomous driving or robotics systems.
+- Experience with SFT, imitation learning, reinforcement learning, VLMs, VLAs, or multimodal foundation models.
+- Experience with autonomous driving datasets, vehicle logs, scenario mining, simulation, or closed-loop evaluation.
+- Strong C++ skills or relevant experience in model deployment, GPU optimization, open-source projects, publications, or competitions.

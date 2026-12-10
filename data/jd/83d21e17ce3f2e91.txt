@@ -1,0 +1,40 @@
+Prime Air is looking for an exceptional intern. Our Drone Vehicle Design, Modelling, and Test team within Flight Sciences is looking for an Applied Scientist
+Intern to help configure, design, analyze, and model innovative drone vehicles. Working under the mentorship of experienced scientists and engineers, you will
+bring depth in one or more flight sciences domain areas along with breadth across vehicle design, and apply both to a focused internship project.
+Key job responsibilities
+- Develop and improve the physics-based models and multi-disciplinary optimization (MDO) tools our team builds across aircraft design disciplines
+- Run optimization and simulation studies that explore new and novel drone vehicle conceptual designs, in both focused and wide-open design spaces, to meet
+customer requirements
+- Help define the testing requirements that guide wind tunnel test, flight test, and other validation campaigns, grounding them in rigorous physics-based
+analysis
+- Work closely with vehicle subsystem teams to support integrated designs that meet performance, reliability, operability, and cost requirements
+- Present your findings and recommendations to leadership and the Chief Program Engineer
+About the team
+Our Flight Sciences Vehicle Design, Modelling, and Test organization includes teams that span the following disciplines: Aerodynamics, Performance, Stability &
+Control, Configuration & Spatial Integration, Loads, Structures, Mass Properties, Multi-disciplinary Optimization (MDO), Wind Tunnel Testing, Noise Testing,
+Flight Test Instrumentation, and Rapid Prototyping.
+Core Technical Areas
+- Flight Sciences / Flight Physics
+- Sub-domains: Aerodynamics, Performance, Stability & Control, Loads, Vehicle design
+- Are 18 years of age or older
+- Can relocate to where the internship is based
+- Currently enrolled in a Master's degree program in Aerospace Engineering or a related field, with at least one quarter/semester remaining after the
+internship.- Candidates may be in the senior year of an undergraduate program who have started a Master's degree (e.g., combined/accelerated BS–MS tracks), or
+otherwise matriculated into a Master's program.
+- Background in aerospace engineering
+- Foundational knowledge in flight sciences / flight physics with exposure to one or more of: aerodynamics, performance, loads, or vehicle design.
+- Must be eligible for and available for full-time (40 hours per week) internship for the whole duration of the internship - Emerging depth in at least one
+flight sciences domain paired with breadth across the discipline.
+- Experience building or applying physics-based tools for modeling, optimization, or simulation (coursework, research, or projects all count).
+- Familiarity with aerodynamic analysis methods (e.g., CFD, panel methods), performance analysis, loads analysis, or vehicle configuration/design.
+- Experience participating in or leading an engineering design competition team
+- Programming/scripting experience (e.g., Python, MATLAB, C++) for scientific computing and tool development.
+- Ability to translate analysis results into testing requirements and design guidance.
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or
+adjustment during the application and hiring process, including support for the interview or onboarding process, please visit
+https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your
+Recruiting Partner.
+The starting pay for this position is listed below. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k)
+matching. Learn more about our benefits at https://hiring.amazon.com/why-amazon/benefits .
+Seattle, WA, USA - 136,800.00 USD Annually

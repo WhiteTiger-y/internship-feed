@@ -1,0 +1,26 @@
+Job Mission We have an exciting opportunity for a Summer Intern to join the Virtual Source team within the Source Research Department. The Virtual Source team
+develops next-generation modeling and simulation capabilities that accelerate research and technology development for future EUV source systems. Our mission is
+to combine first-principles physics, experimental data, and artificial intelligence to create predictive virtual representations of complex source behavior,
+enabling faster learning and more informed technology decisions. Responsibilities Develop physics-based models of complex engineering and scientific systems
+using analytical, numerical, and simulation techniques. Perform model calibration, verification, uncertainty quantification, and validation against experimental
+measurements. Build reduced-order and surrogate models that enable faster system-level analyses and trade studies. Apply machine learning and AI techniques to
+augment traditional physics models and extract insights from large experimental datasets. Integrate simulation, experimental, and metrology data into model
+development workflows. Develop data pipelines and computational tools for processing, visualization, and analysis of research data. Collaborate with
+researchers, engineers, and data scientists to improve model fidelity and predictive capability. Present technical findings through reports, presentations, and
+research reviews. Education and Experience Studying towards a PhD degree in Physics, Engineering, Scientific computing or a related technical discipline
+Experience with multiscale or multiphysics simulation and modeling. Experience developing reduced-order models, surrogate models, or digital twins. Experience
+with one or more programming languages, including Python, MATLAB, Julia, or C/C++. Experience with machine learning frameworks (PyTorch, TensorFlow, JAX) and an
+interest in physics-informed machine learning, scientific AI, or surrogate modeling. Knowledge of optimization, Bayesian inference, or uncertainty
+quantification methods. Familiarity with computational tools such as, OpenFOAM, COMSOL, ANSYS, Custom scientific simulation environments Exposure to plasma
+physics, fluid dynamics, heat transfer, optics, controls, or semiconductor manufacturing is a plus. Inclusion and diversity ASML is an Equal Opportunity
+Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit, hire, train and promote
+persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual orientation, or gender
+identity. We recognize that inclusion and diversity is a driving force in the success of our company. Need to know more about applying for a job at ASML? Read
+our frequently asked questions. Thank you for your interest in ASML! This is your personal dashboard where you can easily check the status of your
+application(s), view jobs that match your profile, and change or delete your personal information. You'll also receive notifications through this dashboard
+about any additional information we may need from you or to let you know when tasks are ready for you to complete as part of our hiring process. ASML is a
+leading supplier of lithography equipment, used by the world’s top chipmakers to print microchips that are increasingly powerful, fast and energy efficient.
+Working at ASML is inspiring, no matter what field you're in. That’s because we push the boundaries of technology: if it’s moving the world forward, chances
+are, we’re behind it. In fact, we’re probably a part of the electronic device you’re using right now. We’re a global team of more than 32,000 people from 122
+different nationalities and counting. Headquartered in Europe’s top tech hub, the Brainport Eindhoven region in the Netherlands, our operations are spread
+across Europe, Asia and the US.

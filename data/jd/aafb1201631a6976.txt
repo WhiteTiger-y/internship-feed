@@ -1,0 +1,40 @@
+drive true business value.
+Are you passionate about Data Science, Machine Learning and Artificial Intelligence (AI) methods? Would you like a chance to apply what you have learned on a
+critical project? Redapt is offering the opportunity to join our Advanced Analytics team as a Data Scientist Intern. As an intern you will have the opportunity
+to help implement modern Machine Learning solutions on the cloud for a diverse set of customers and industries.
+If you’re interested in using modern Machine Learning (ML) and Artificial Intelligence (AI) methods to help customers solve their complex business problems,
+we’d like to hear from you! The ideal candidate would have hands-on experience working with Python, and basic understanding of statistics and common machine
+learning methods. Redapt is a Microsoft Gold Certified Partner, so often projects are focused on delivering business solutions utilizing Microsoft Technologies
+(on Azure).
+Responsibilities
+- Learn to write Python code for Machine Learning algorithms.
+- Learn to deploy the models in Azure cloud (Machine Learning Studio, PySpark).
+- Build POCs (Proof-Of-Concept) of ML training and inference pipelines.
+- Deploying models (as endpoints, into SQL database, into PowerBI).
+- Continuous Integration / Continuous Delivery setup.
+Skills you bring with you
+- You have a passion and some experience with statistical methods.
+- You have basic experience or knowledge of Python an/or Pandas.
+- You have taken a course and/or some experience with SQL and an interest in working in databases.
+- Ability to prepare and deliver presentations, communicating complex solutions to audience with varying technical backgrounds.
+- You excel at converting ambiguous problems into clear step-by-step solutions.
+- You have a broad understanding of modern ML & AI technologies and how to match the right technologies to solutions.
+- You have experience with analytics in key competencies such as supply chain, marketing, biostatistics, or finance.
+Qualifications
+- A current student enrolled in at a university or college pursuing a Bachelors or Master’s Degree in Computer Science, Data Analytics, Information System, or
+related disciplines.
+- Approaching their Senior year (if pursuing a Bachelors) or beyond at the time of the internship (ie. one summer left before graduation).
+- Available for a 12-week internship between June and September of 2027.
+Additionally, you will showcase the following
+- Experience with Data Science modeling techniques and platforms.
+- Hands-on experience with predictive modelling using Python or R, model evaluation.
+- Experience with data preparation and feature engineering.
+- Deploying ML & AI solutions into production. Model quality monitoring.
+- Linux or Unix experience would be great.
+Travel required
+- Travel typically 5% or more a month.
+Equal Employment Opportunity
+Redapt is an equal opportunity employer. Applicants will not be discriminated against because of race, color, creed, sex, sexual orientation, gender identity or
+expression, age, religion, national origin, citizenship status, disability, ancestry, marital status, veteran status, medical condition, or any protected
+category prohibited by local, state, or federal laws. All employment is decided based on qualifications, merit, and business need.
+LI-MW1

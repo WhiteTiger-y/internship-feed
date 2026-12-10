@@ -1,0 +1,80 @@
+Data Science Intern
+In Brief
+We're a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save
+lives. We're looking for a graduate student with hands-on machine learning experience who wants to make an impact in healthcare, and we'll also consider an
+exceptional undergraduate with research experience. You'll own a scoped project with real clinical data, a clear deliverable, and a mentor on our data science
+team, and you'll work alongside the clinicians, engineers, and data scientists who build our platform.
+Who We Are
+Bayesian Health's mission is to improve patient outcomes by empowering clinicians with the insights they need to make the right decision for the right patient
+at the point of care. We're a diverse team of clinicians, engineers, AI experts, product designers, and performance improvement leaders committed to enabling
+smarter, patient-specific care delivery through unlocking the power of data.
+We're funded by top tier tech and biotech investors: Obvious Ventures, Andreessen Horowitz, American Medical Association's venture arm, Catalio Partners, and
+LifeForce Capital. Recent recognitions include Forbes AI Top 50, World Economic Forum Tech Pioneer, Time Best Inventions, and BioTech AI Company of the Year.
+Read more about our peer-reviewed research in Nature Medicine associating our products with improved patient outcomes.
+What You'll Own
+Project Ownership
+Own a scoped project from data exploration through final evaluation, with a mentor on our data science team. Typical projects include extracting clinical
+signals from notes with large language models, building outcome labels for new clinical modules, and evaluating foundation models on EHR data.
+Modeling on Clinical Data
+Develop and evaluate machine learning models on large-scale, multimodal EHR data, including vitals, labs, medications, and clinical notes.
+LLMs on Clinical Text
+Apply large language models to clinical text, for example to extract signals or labels from notes, and validate the results against clinician-reviewed data.
+Evaluation Rigor
+Design rigorous evaluations, including label definitions, leakage checks, subgroup analyses, and calibration.
+Collaboration and Communication
+Work closely with data scientists, clinicians, product managers, and software engineers. Present your work to the team and company leadership at the end of the
+internship.
+What You'll Bring
+Current enrollment in a PhD or master's program in machine learning, computer science, biomedical engineering, biostatistics, or a related quantitative field
+(exceptional undergraduates with research experience will also be considered)
+Hands-on experience developing and evaluating machine learning models in Python
+Proficiency in SQL and comfort working with large, complex datasets
+Clear communication of technical results to both technical and clinical audiences
+Comfort with ambiguity and ownership of your work from start to finish
+A collaborative approach to working on a cross-functional, remote-first team
+Nice to Haves
+Experience with real-world health data, such as EHR data, claims, or clinical notes
+Experience with large language models or NLP, including prompting, retrieval, fine-tuning, or evaluating model outputs
+Experience with sequence or transformer models on longitudinal patient data
+Publications in machine learning, clinical informatics, or related venues
+Familiarity with cloud environments such as AWS, or with Snowflake
+Life at Bayesian
+We're a small, mission-driven team building AI tools that help clinicians catch life-threatening conditions earlier. We work remotely but stay closely connected
+in real time. We believe that closer collaboration helps us move faster for the hospitals and patients who depend on us.
+Our values guide how we work every day:
+Patients at the center. We hold ourselves to a high bar for excellence and impact.
+Hard problems, real breakthroughs. We pursue new ideas even when it's uncomfortable.
+No surprises, clear signals. We communicate clearly and honestly, so teams and customers can trust us.
+Whole people, shared respect. We treat teammates with respect and make space to grow.
+Truth seekers, stronger together. We debate openly and align around shared goals.
+Internship Details
+Timing: Summer 2027, 10-12 weeks. Start dates are finalized at the time of offer.
+Hours: Full-time, 40 hours per week. Overtime requires advance approval from your manager.
+Work authorization: This internship is open to students who are legally authorized to work in the United States for the duration of the internship, including
+through CPT or OPT. Please confirm eligibility with your school's international student office, and indicate your expected graduation date (month/year) in your
+application. We are not able to provide visa sponsorship for this internship or for future full-time employment requiring employer sponsorship.
+Confidentiality and publication: Work product is confidential and owned by Bayesian Health. Interns sign a confidentiality and IP agreement, and external
+publication or presentation requires prior written approval.
+How to apply: Apply through our careers page. A resume is required, and links to GitHub, research, or publications are welcome.
+What We Offer
+Time Off: Paid sick time and paid Bayesian holidays.
+Equipment: Company-provided equipment. Partial reimbursement for monthly home internet and mobile phone costs.
+Team: Data Science
+Reports to: Sr. Director of AI/ML
+Level: Intern
+Internship Term: Summer 2027, 10-12 weeks, 40 hours per week
+Employment Classification: Fixed-Term without Benefits
+FLSA Status: Non-Exempt
+Location: Remote, within the continental US
+Pay: $30 per hour
+Equity: Not eligible for this role
+Synchronous Hours: 11a-5p ET (10a-4p CT / 8a-2p PT)
+Bayesian Health provides equal employment opportunities to all employees and applicants without regard to race, color, religion, sex, sexual orientation, gender
+identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable federal,
+state, or local law.
+Bayesian Health is committed to providing reasonable accommodations to qualified individuals, including for disability, pregnancy-related conditions, and
+religious practice. If you need accommodation during the application or interview process, contact careers@bayesianhealth.com.
+Candidates must be authorized to work in the United States for the duration of the internship. Bayesian Health does not provide visa sponsorship for this
+position. Bayesian Health participates in E-Verify.
+This job posting describes the general nature of the role. Employment with Bayesian Health, if offered, is at-will, and duties may evolve over time.
+Document last reviewed: December 2026.

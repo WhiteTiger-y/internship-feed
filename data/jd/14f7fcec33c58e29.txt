@@ -1,0 +1,40 @@
+Forward was founded in 2013 by four Stanford Ph.D.s, building the industry's first network digital twin: a mathematically accurate model of the production
+network. It's the foundation for autonomous networking, giving engineers and AI agents the ability to know the impact of every change before it touches
+production. That founding instinct still defines how we work. We're accurate and evidence-driven, relentless about clarity, and we'd rather be certain than
+comfortable, building a groundbreaking platform that transforms how teams run and secure networks across every major cloud and vendor environment.
+Global leaders like Goldman Sachs, PayPal, S&P Global, IBM, and Dell trust Forward, alongside fast-growing enterprises and government agencies, realizing an
+average of $14.2 million in annual benefits, according to IDC. Backed by top-tier investors, including A. Capital, Andreessen Horowitz, Goldman Sachs, MSD
+Partners, Omega Venture Partners, Section 32, and Threshold Ventures, and headquartered in Santa Clara, we're most proud of our team: curious people who'd
+rather build what doesn't exist than accept how things have always been done.
+About the Role
+Forward is building the AI layer on top of the industry’s most accurate network digital twin: agents that reason over a mathematically precise model of
+production networks so engineers can ask hard questions and trust the answers.
+As an AI Engineering Intern, you’ll own a project on the AI team’s roadmap, with support from a dedicated manager and guidance from experienced engineers.
+You’ll work in Forward’s product codebase and partner with networking experts to understand what a correct answer looks like. Networking experience is optional,
+and the team will help you learn the concepts you need for your project.
+For example, you might optimize retrieval so the agent finds the network evidence it needs, build a new capability into the agent, or investigate why the agent
+exhibits incorrect behavior. You’ll work with networking experts to build test cases with known answers and measure how reliably the agent completes the task.
+What You’ll Do
+- Review agent runs to understand what the model saw, which tools it used, and where it went wrong. Work with networking experts to turn recurring failures into
+evaluation cases with clear expected results.
+- Design, implement, and test targeted improvements to prompts, retrieval, tools, or application code. Take your changes through code review with the team.
+- Design and run experiments that isolate the effect of each change. Track what you tested and report results with statistical rigor, quantify uncertainty in
+your results, and discuss any tradeoffs in latency or cost.
+- Add regression tests and document your experiments, design decisions, and any runbooks teammates need to reproduce or maintain your work.
+What You Need to Succeed
+- You’re enrolled full time in Computer Science, Computer Engineering, or a related field as a rising undergraduate senior or a master’s student, or you have
+equivalent experience.
+- You can write, test, and debug code in a general-purpose language such as Python, Java, C++, or JavaScript.
+- You’ve worked on a hands-on AI or software evaluation project and can explain what you contributed, how you investigated a problem, and how you judged the
+result. Coursework, research, internships, hackathons, open source, and personal projects all count.
+- You communicate clearly in writing and in conversation, have a habit of documenting what you build, and collaborate well with experts in technical domains
+you’re learning.
+Preferred Qualifications
+The following experiences can help you succeed in this role.
+- Built an LLM agent that calls tools or handles multi-step tasks, or built an LLM evaluation harness or benchmark.
+- Built and shipped software end to end, such as an API, service, or command-line tool. Public code samples on GitHub are welcome.
+- Designed an experiment or pursued a technical question and documented what you learned. Examples include a publication, a technical blog post, an ablation
+study, or a self-directed project with quantified results.
+- Used AI coding tools such as Claude Code, Cursor, or Codex to work faster, while reviewing the code they help produce and can talk through how it works as if
+you’d written it yourself
+This is a full-time, paid summer internship based in Santa Clara, with an hourly rate of $40.

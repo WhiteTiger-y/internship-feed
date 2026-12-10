@@ -1,0 +1,41 @@
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers,
+robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an
+NVIDIAN, you’ll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can
+make a lasting impact on the world.
+Help advance MONAI-Physio, an open-source toolkit that combines medical imaging, physical simulation, and AI to model human physiology. Our research explores
+how the heart and lungs move, how blood flows, and how medical devices interact with anatomy. A central goal is to train AI models that approximate complex
+physical simulations, making physiological modeling faster and more accessible. Our work is informed by collaborations with children’s hospitals, academic
+researchers, and medical technology developers, with applications in disease detection, surgical planning, device evaluation, and simulation-based training.
+Working with NVIDIA’s Healthcare and Life Sciences team, the intern will develop a focused research project and contribute reusable software, experiments, and
+examples to the open-source community.
+What you’ll be doing:
+- Develop a workflow connecting physical simulations, training data, and AI models for a focused problem in cardiac motion, respiratory motion, brain perfusion,
+blood flow, or other physiological processes.
+- Train AI surrogate models—models that approximate simulation results—and evaluate their accuracy and computational performance.
+- Assess model reliability by comparing predictions with reference simulations or experimental measurements, including previously unseen cases.
+- Contribute tested Python code, reproducible experiments, documentation, and tutorials to MONAI-Physio.
+- Collaborate with NVIDIA researchers, industry leaders, and clinical or academic partners to translate a research question into a useful demonstration and
+clearly documented findings.
+What we need to see:
+- Pursuing an MS or PhD in computer science, biomedical engineering, applied mathematics, computational science, or a related field, or equivalent program area.
+- Python programming, AI-assisted code development, and high-quality software development experience demonstrated through software project contributions,
+coursework, or research.
+- Experience developing and evaluating machine-learning models using MONAI, PyTorch, or a comparable framework.
+- Coursework or project experience in numerical methods, physical simulation, or scientific machine learning.
+- Critical thinking, experiment design, and scientific communication skills demonstrated by publications or project presentations.
+Ways to stand out from the crowd:
+- Contributions to open-source software through code, tests, documentation, or reproducible examples.
+- Experience with medical imaging, three-dimensional geometry, biomechanics, fluid dynamics, or physiological modeling.
+- Familiarity with NVIDIA Warp, PhysicsNeMo, GPU programming, or AI methods for approximating physical systems.
+- Interest in working with clinical researchers and developing accessible research tools with applications in children’s healthcare.
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in
+the world working for us. If you're creative and autonomous, we want to hear from you!
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 86 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 12, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

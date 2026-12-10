@@ -1,0 +1,67 @@
+Apply
+Lab Summary: The Standards & Mobility Innovation (SMI) Lab is committed to developing technologies that enable ubiquitous access to information and provide
+immersive multimedia experiences for mobility users. Our research focuses on:
+- Wireless standards and technology including 5G/6G, Wi-Fi, FiRa/UWB, MPEG, AOM, CSA Matter, CSA ACWG, CCC, etc.
+- RF & fast prototyping of 5G and IEEE 802 wireless systems and/or use cases
+- Multimedia standards and technology including VR, HDR, All-IP delivery
+- IoT standards and Smart Home connectivity/sensing technology
+- Generative AI and agentic AI, and their applications for Samsung business
+Position Summary: Join the SMI Lab at Samsung Research America in Plano, Texas, to incubate the next generation of wireless connectivity and AI technologies for
+phones, wearables, smart glasses and other emerging devices. Working alongside SMI researchers, you will contribute new ideas, build proof-of-concept testbeds,
+run experiments and analyze the results. The specific project will be defined based on the lab's priorities and your background; possible areas include AI
+agents that manage the connectivity layer of smart devices, security frameworks that mitigate the new risks introduced by AI agents, and novel Wi-Fi, cellular
+and Bluetooth Low Energy (BLE) connectivity techniques. Strong results can lead to patent filings, publications and standards contributions.
+Position Responsibilities:
+- Develop and investigate new ideas in one or more of the following areas, depending on the assigned project:
+- Wireless connectivity: new Wi-Fi, cellular, BLE and other short-range techniques for phones, wearables, smart glasses and emerging device form factors
+- Connectivity agents: AI agents that autonomously manage the connectivity layer of smart devices, such as radio/link selection, roaming, power-performance
+trade-offs, device discovery, pairing and onboarding, and multi-device coordination
+- Agent security and privacy: frameworks that identify, model and mitigate new risks introduced by AI agents with access to connectivity and device resources
+(e.g., prompt injection, unauthorized actions, data leakage and agent-to-agent trust)
+- Build proof-of-concept testbeds that integrate AI models (e.g., LLMs, on-device ML) with real wireless hardware, software stacks and commercial devices
+- Design and conduct experiments, collect and analyze data, and quantitatively compare results against baselines
+- Document findings in technical reports and presentations and, where applicable, contribute to patent filings, publications and standards proposals
+- Work with cross-functional, cross-divisional teams to move promising ideas from concept toward products and services
+Required Skills:
+- Currently pursuing a PhD in EE, ECE, CS or a related field
+- Solid background in wireless communications and networking, with working knowledge of one or more of Wi-Fi (IEEE 802.11), cellular (LTE / 5G NR) and Bluetooth
+/ BLE, including PHY, MAC and protocol-stack concepts
+- Hands-on experience building wireless proof-of-concept testbeds, such as with software-defined radios, embedded/IoT development boards, Android or Linux
+devices, and open-source protocol stacks, including packet capture and over-the-air measurement
+- Working knowledge of modern AI/ML, ideally including LLMs and agentic AI (tool use, agent protocols such as MCP and A2A) or reinforcement learning, with
+strong Python skills and experience in frameworks such as PyTorch or TensorFlow
+- Programming experience in at least one systems or embedded language (C/C++, Java/Kotlin, Rust or similar) in addition to Python
+- Demonstrated ability to work independently on open-ended problems: develop original ideas, define requirements and evaluation criteria, design experiments,
+statistically analyze data and draw sound conclusions, ideally evidenced by publications, patents or a project portfolio
+- Excellent verbal communication and technical writing skills, and the ability to work effectively in cross-functional teams
+Special Attributes:
+- Background in security: threat modeling, authentication and secure pairing, applied cryptography, or LLM/agent security (e.g., red-teaming, guardrails,
+sandboxing)
+- Experience with Android (AOSP), wearable or XR/smart-glasses platforms, or on-device / edge AI deployment (e.g., model quantization and optimization)
+- Familiarity with standards bodies and specifications such as IEEE 802.11, 3GPP, Bluetooth SIG and CSA Matter
+- Prior experience with wireless sensing, power/latency profiling, or multi-device and IoT systems
+This position is open to candidates who are legally authorized to work in the United States.
+Our total rewards programs are designed to motivate and engage exceptional talent. The hourly pay rate range for roles at this level is listed below, but may be
+higher or lower in other states due to geographic differentials in the labor market. Within the hourly pay rate range, individual rates depend on a number of
+factors—including the role’s function and location as well as the individual’s knowledge, skills, experience, education and training. This is part of our
+comprehensive compensation package with annual bonus eligibility and generous benefits to help you live life well.
+Hourly Pay Rate Range
+$44 - $59 USD
+Additional Information
+Disclosure of Trade Secrets
+Samsung has a strict policy on trade secrets. In applying to Samsung and progressing through the recruitment process, you must not disclose any trade secrets of
+a current or previous employer.
+Essential Job Functions
+This position will be performed in an office setting. The position will require the incumbent to sit and stand at a desk, communicate in person and by
+telephone, and frequently operate standard office equipment, such as telephones and computers.
+Samsung Research America is committed to complying with all Federal, State and local laws related to the employment of qualified individuals with disabilities.
+If you are an individual with a disability and would like to request a reasonable accommodation as part of the employment selection process, please contact the
+recruiter or email sratalent@samsung.com.
+Equal Employment Opportunity
+At Samsung, we believe that innovation and growth are driven by an inclusive culture and a diverse workforce. We aim to create a global team where everyone
+belongs and has equal opportunities, inspiring our talent to be their true selves. Together, we are building a better tomorrow for our customers, partners, and
+communities.
+Samsung Research America is committed to employing a diverse workforce, and provide Equal Employment Opportunity for all individuals regardless of race, color,
+religion, gender, age, national origin, marital status, sexual orientation, gender identity, status as a protected veteran, genetic information, status as a
+qualified individual with a disability, or any other characteristic protected by law.
+For more information regarding protection from discriminat

@@ -1,0 +1,55 @@
+Job Title: Intern, Perception Engineer
+Department: Robot Software
+Employment Type: Internship
+FLSA Status: Non-Exempt
+Location: Houston, TX or Pensacola, FL
+Travel: None
+Who We Are
+Persona is building humanoid robots for the most demanding environments in heavy industry — shipyards, steel mills, fabrication facilities, and offshore
+platforms — performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly
+difficult to staff.
+We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States, and Singapore.
+Korea is the center of gravity for our early commercial strategy, anchored by relationships with the world’s leading shipbuilders and steelmakers. Our work
+spans both the robot platform itself and the systems, partners, and playbooks required to deploy it at scale.
+Why Join Persona?
+We offer competitive compensation, 100% employer covered medical benefits for most healthcare plans, paid sick leave, and a one-week, company-wide paid winter
+break.
+You’ll shape technology that’s redefining the possibilities of robotics and human interaction.
+Work alongside passionate teammates who value creativity, and continuous learning.
+About the Role
+As a Perception Engineering Intern, you'll join Persona's Perception team and help our humanoid robots see and understand the industrial environments they work
+in, from the cameras and depth sensors on the robot to the algorithms that turn that data into something the robot can act on.
+This is a hands-on internship. You'll work closely with senior engineers, test your work on real sensors and robots, and get mentorship and regular feedback
+along the way.
+If you want to see your computer vision and robotics coursework and research running on a humanoid robot, this internship is for you.
+What You Will Be Doing
+Help bring up, calibrate, and characterize cameras, depth sensors, and IMUs on the robot.
+Contribute to perception algorithms such as object detection, segmentation, pose estimation, and 3D reconstruction from camera and depth data.
+Help build and test sensor data pipelines on NVIDIA Jetson, with attention to latency and time synchronization across sensors.
+Support calibration and validation tooling, including intrinsics/extrinsics and automated bench tests.
+Run tests in simulation and on real hardware, and help analyze the results.
+Work with the manipulation, locomotion, and autonomy teams on what the perception stack needs to deliver.
+What We Are Looking For:
+Currently pursuing a BS, MS, or PhD in Computer Science, Robotics, Electrical Engineering, or a related field.
+Coursework, lab research, or project experience in computer vision, 3D perception, or sensor processing.
+Programming proficiency in C++ and/or Python.
+Familiarity with tools such as OpenCV, PyTorch, ROS, or point cloud libraries through coursework or projects.
+A strong desire to learn quickly and contribute in a fast-paced startup environment.
+Bonus Skills:
+Experience with camera or depth sensor bring-up, calibration, or drivers.
+Exposure to NVIDIA Jetson, CUDA, or GPU-accelerated pipelines.
+Experience with sensor fusion or time synchronization across sensors.
+Published research related to perception or computer vision.
+Our Internship Program
+At Persona, our internship program gives you direct, hands-on experience building cutting-edge humanoid robotics alongside industry experts. We offer full-time
+term opportunities across three upcoming cohorts:
+Spring 2027: January – May
+Summer 2027: May – August
+Fall 2027: August – December
+As an intern, you’ll be paired 1:1 with a senior engineer mentor to accelerate your growth and guide your technical contributions. You will bond with your
+cohort through intern group lunches, gain cross-functional perspective during company-wide learning lunches, and unwind with fun team activities throughout the
+term. Whether you're working on advanced motion planning or real-world system testing, you'll tackle meaningful engineering challenges while immersing yourself
+in our collaborative startup culture.
+Persona is an Equal Opportunity Employer.
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender
+identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law.

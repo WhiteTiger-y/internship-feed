@@ -1,0 +1,46 @@
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers,
+robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an
+NVIDIAN, you’ll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can
+make a lasting impact on the world.
+We are looking for a Physical AI System Hardware Applications Engineering Intern to join our Santa Clara team. Physical AI brings sensing, computing, and
+actuation together in machines that interact with the real world. In this role, you will help customers adopt and integrate NVIDIA automotive and robotics
+platforms into their products. Working alongside experienced applications engineers, you will support customers across the product lifecycle—from pre-sales
+evaluation and design-in through manufacturing, production, and sustaining. You will assist in responding to technical inquiries, reviewing customer designs,
+and reproducing and troubleshooting board- and system-level issues, helping translate lab findings into clear, actionable guidance for customers.
+What you’ll be doing:
+- Support customers adopting NVIDIA automotive and robotics platforms from pre-sales evaluation and design-in through manufacturing, production, and sustaining,
+assisting in responding to technical inquiries professionally and effectively.
+- Review customer schematics, PCB layouts, and system designs against NVIDIA design guidelines; help identify risks in power supplies, clocks, and interfaces,
+and communicate actionable recommendations.
+- Help customers bring up, validate, and troubleshoot their hardware by reproducing reported issues and using lab measurements to investigate board- and system-
+level behavior, collaborating with system, silicon, and software engineers to drive issues to resolution.
+- Help develop and maintain customer-facing technical documentation, including design guides, application notes, and troubleshooting procedures, translating
+engineering findings into clear, accurate, and actionable guidance.
+- Develop scripts, lightweight tools, and AI-assisted workflows to improve the efficiency of customer support, hardware debugging, test data analysis, and
+customer documentation, while validating outputs for technical accuracy.
+What we need to see:
+- Pursuing a BS or MS in Electrical Engineering, Electronics Engineering, or a closely related field with substantial electrical and electronics coursework, or
+an equivalent program area.
+- Strong fundamentals in circuit analysis, digital and analog electronics, and power supplies, with hands-on schematic and PCB layout experience through
+coursework, research, internships, or personal projects.
+- Working knowledge of signal integrity concepts such as controlled impedance, differential pairs, and return paths, plus familiarity with at least one board-
+level interface such as PCI Express (PCIe), Ethernet, USB, I2C, or SPI.
+- Hands-on hardware debugging experience using an oscilloscope and digital multimeter to form hypotheses, perform measurements, and test potential causes
+methodically.
+- Proficiency in using AI tools for technical research, engineering problem-solving, and technical writing, with the ability to craft effective prompts,
+critically evaluate outputs, and protect confidential and customer information.
+Ways to stand out from the crowd:
+- Experience bringing up a processor- or system-on-chip (SoC)-based board and debugging power-up, clock, reset, or interface issues
+- Experience analyzing signal or power integrity through simulation and correlating results with lab measurements.
+- Interest in physical AI demonstrated through hands-on projects, such as autonomous vehicles or robots that integrate sensors and embedded computing.
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in
+the world working for us. If you're creative and autonomous, we want to hear from you!
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 86 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 4, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
