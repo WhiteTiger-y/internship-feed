@@ -1,0 +1,55 @@
+At Basecamp Research we're looking for an AI for Biology Fellow to join our team!
+Full-time, 3–6 months · Spring/Summer 2027 Start · Boston
+About us
+Basecamp Research is building frontier AI for therapeutic design. We believe the future of medicine lies in reprogramming the body to repair itself, and we
+design the models and the medicines to teach it how.
+Our EDEN models are trained on BaseData, the world's largest proprietary genomic dataset, with over 10B genes collected through partnerships in more than 30
+countries across all seven continents. This gives our AI models access to genetic diversity that doesn't exist in public databases, and enables EDEN to design
+cell and gene therapies, enzymes, and peptides directly from information about a disease. Our pipeline of EDEN-designed therapeutics, beginning with in vivo
+cell therapy, is advancing towards clinical development.
+In September 2026 we closed an oversubscribed $140M Series C led by S32, with participation from NVIDIA, Anthropic's Anthology Fund, Catalio, European Tech
+Collective, Firebrand River Capital, King Philanthropies, NATO Innovation Fund, NVentures (NVIDIA's venture arm), Redalpine, Rockefeller Foundation, Singular,
+Sovereign AI and True Ventures. We have offices and labs in London and Boston, we partner with biopharma companies and academic institutions worldwide, and our
+work has been recognised by Fast Company's Top 10 Most Innovative Companies in Biotech, the FT-backed Sifted AI100 list of Europe's leading AI startups as well
+as Barclays Eagle Labs Ones to Watch, AI100.
+At Basecamp Research, we pride ourselves on being a lean, collaborative and global team with extremely specialist and unique skills. Our biologists, engineers,
+ML scientists and field explorers are united by a sense of adventure and the belief that AI, biology and data will result in new medicines for patients who have
+few options today.
+The Fellowship
+Basecamp Research is launching its first AI for Biology Fellowship for scientists who want to build AI models that design new medicines. Fellows spend 3–6
+months embedded in our team, working with BaseDataTM, the world's largest evolutionary genomics dataset, and EDEN, the largest biological model ever trained.
+EDEN has already designed a peptide that matched a last-line antibiotic in a mouse model and programmed cells that cleared tumour cells in vivo.
+You'll propose a project, shape it with our researchers, and work towards a public output such as a paper, tool or benchmark. Our website has more on the
+program, the data and the models here .
+What you could work on
+Build new informatics tools: Develop new ways to search, annotate and analyse BaseData. Build tools that connect sequences with their genomic and ecological
+context, and make that information useful for research and model training.
+Develop new biological models: Explore new architectures, training methods and biological representations. Train on BaseData, study how models scale and
+generalise, and build evaluations in BaseBench that reveal new capabilities.
+Design new molecules and therapies: Use EDEN to design therapeutic peptides and proteins, or develop components for cell and gene therapies. Take existing
+models into new applications and work with our biologists to test what they generate.
+Advance biosafety and biosecurity: Develop capability evaluations and test safeguards for biological AI. Explore methods for early pathogen detection and
+biosurveillance, or use AI to accelerate vaccines and other medical countermeasures.
+Who we’re looking for
+We welcome postgraduates, researchers, PhD students and postdoctoral researchers with a deep interest in biological AI and a strong background in machine
+learning, computational biology or related fields. We also welcome AI researchers bringing methods from other disciplines.
+This fellowship could be right for you if you:
+Have a clear idea of what you want to build or understand, and why it matters;
+Take initiative on a hard problem and follow through on it, with support from our researchers;
+Enjoy working alongside biologists and engineers as well as other ML researchers.
+Not sure you meet every requirement? Apply anyway and tell us what you'd bring!
+What we offer in return
+Fellowship Stipend : $4500 - $10000 pcm depending on skills and experience.
+Impactful Mission: This is a rare chance to do work that genuinely matters. You'll join a talented, fast-moving team, work with unique biological datasets at
+scale, and see your contributions shape real breakthroughs in AI and curative therapeutics.
+Collaborative Culture: You'll be surrounded by world-class engineers, scientists, and researchers who care deeply about their work and about each other, with
+direct mentorship from our AI researchers, biologists and engineers. With offices in London and Boston, we've built a flexible, cross-functional environment
+where personal development and real ownership aren't just talking points.
+Data, Models and Lab Access: Work with BaseData and our EDEN foundation models on Basecamp-provided hardware in a secure research environment, with support for
+lab testing of your designs.
+Support to Publish: We support publication so that your research contributes to the wider field, with terms agreed upfront.
+Apply for the fellowship
+Applications close on 19th February, 2027 .
+Do you want to join our team as our AI for Biology Fellow? Then we'd love to hear about you!
+We are committed to equal opportunity employment regardless of ethnic or national origin, race, religion, sex, age, citizenship, sexual orientation, marital
+status, disability, gender identity or any other basis. If you have a disability or additional need that needs accommodating do let us know.

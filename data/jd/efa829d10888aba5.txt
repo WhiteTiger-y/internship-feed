@@ -1,0 +1,116 @@
+We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies
+necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to
+improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able
+to offer may be impacted if you do not accept all cookies.
+Modify Cookie Preferences
+Accept All Cookies
+Skip to main content
+- Home
+About
+- About Us
+- Capabilities
+- Leadership
+- IUVP
+- Careers
+Search by Keyword
+Search by Location
+- Home
+About
+- About Us
+- Capabilities
+- Leadership
+- IUVP
+- Careers
+Log in / View Profile
+Search by Keyword
+Search by Location
+Select how often (in days) to receive an alert:
+Create Alert
+×
+Select how often (in days) to receive an alert:
+ADAS Perception & ML Engineering Intern (Internship - Summer 2027)
+Apply now »
+Date: Dec 10, 2026
+Location:
+Superior Charter Township, MI, US, 48198
+Company:
+Hyundai Motor Company
+ADAS Perception & ML Engineering Intern
+Hyundai America Technical Center, Inc. (HATCI) is seeking an engineering intern to join the Perception and Data Team of the Autonomous Driving Software
+Department
+The Team:
+The Autonomous Driving Software Department is an engineering and data science team that focuses on improving performance and expanding ADAS features and
+services concerning Hyundai, Kia, and Genesis vehicles for the North American (NA) market. Autonomous Driving Software oversees efforts pertaining to the
+following areas:
+- New Technology Introduction: Spearhead new technology conceptualization for future-generation ADAS/AD experiences for the NA market through in-house
+development as well as strategic partnerships with key technology partners, such as universities, automotive suppliers, startups, and research labs
+- Software Development: Expand Hyundai, Kia, and Genesis ADAS/AD capabilities in coordination with R&D headquarters and other internal/external project partners
+- Prototyping and Demonstration: Develop prototypes and proof-of-concept demonstrations for various global teams within Hyundai Motor Group for new ADAS/AD
+functions targeted for the NA market
+- Software Strategy and Planning: Identify market trends and customer needs for key ADAS/AD experience themes and selection of new concept ideas
+- Data Collection and Curation for Production Applications: Support development of data-driven machine learning models with NA data
+The Position:
+The ADAS Perception & Machine Learning (ML) Engineering Intern would gain hands-on experience developing models for environment perception (2D/3D object
+detection, depth estimation, scene understanding, etc.) and contribute to the processing, curation, and analysis of large-scale multimodal sensor datasets
+(cameras, LiDAR, IMU, RTK, etc.) to enable robust perception capabilities across multiple driving scenarios
+What You Will Do:
+Collaborate with perception engineers in designing, training, evaluating, and optimizing AI/ML models for autonomous driving applications
+- Analyze model outputs, identify failure cases, and provide recommendations for improving accuracy, robustness, scalability, scene-understanding performance,
+and overall perception
+- Support training, testing, and benchmarking deep learning models for tasks such as 2D/3D object detection, multi-object tracking, lane detection, semantic
+segmentation, depth estimation, and/or scene understanding
+- Conduct experiments and benchmark perception algorithms against established performance metrics and key performance indicators (KPIs)
+- Prepare technical reports, presentations, and documentation to communicate methodologies, experimental results, and engineering recommendations
+What You Will Bring to the Role:
+- Currently pursuing a full-time engineering degree in computer science, computer engineering, data science, electrical engineering, robotics, or a related
+field of study
+- A minimum GPA of 3.0
+- Experience with deep learning frameworks (e.g., PyTorch, TensorFlow, etc.)
+- Solid understanding of machine learning fundamentals, including model training, validation, metrics, evaluation, and deployment
+- Experience with open-source vision toolboxes and libraries (e.g., OpenCV, OpenMMLab, Ultralytics, Hugging Face, etc.)
+- Willingness to learn or expand one's understanding of machine learning, deep learning, computer vision, and artificial intelligence (AI) concepts
+- Interest in autonomous vehicles, ADAS technologies, and real-world AI applications
+- Sound analytical, problem-solving, data-analysis, and technical documentation skills
+- Strong written, oral, and interpersonal skills
+What Hyundai Can Offer You:
+- A Global Environment that Fosters Diversity
+- Competitive Internship Compensation
+- Flexible Work Hours
+- Hands-on Automotive Experience Through Meaningful Projects
+- Opportunities to Learn/Add Valuable Skills
+Other Details:
+- Candidates applying for positions with Hyundai KIA must be legally authorized to work in the United States. Verification of employment eligibility will be
+required at the time of hire.
+- HATCI is an Equal Opportunity Employer including Disabled and Veteran. VEVRAA Federal contractor.
+Nearest Major Market: Ann Arbor
+Nearest Secondary Market: Detroit
+Apply now »
+Find similar jobs:
+- Jobs By Location
+- Applicant Privacy Notice
+Opens in a new tab.
+©2025 Hyundai America Technical Center, Inc.
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you
+can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to
+offer.
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these

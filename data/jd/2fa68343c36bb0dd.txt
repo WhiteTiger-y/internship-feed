@@ -1,0 +1,82 @@
+Welcome to Planet. We believe in using space to help life on Earth.
+Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of
+empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a
+space company and data company all rolled into one.
+Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.
+As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from
+a variety of domains.
+We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for
+growth. Join Planet and be a part of our mission to change the way people see the world.
+Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia,
+and The Netherlands.
+Internships at Planet:
+Planet’s Summer 2027 internships are full-time, paid 10-week positions located in our San Francisco Office.
+Program Dates:
+- June 7th - Aug 13th, 2027
+- June 21st - Aug 27th, 2027
+About the Role:
+At Planet Labs, we deliver daily global satellite imagery and geospatial insights that empower businesses, researchers, and humanitarian organizations across
+the globe. The Enterprise AI team is building an elite Center of Excellence driving AI enablement, agentic workflow automation, and enterprise developer
+velocity and productivity.
+We are seeking an ambitious, curious Software Engineer Intern – Enterprise AI to join us for an impactful 10-week internship. In this role, you will work side-
+by-side with senior AI engineers and XFN business partners to design, build, and deploy production-ready intelligent agents used daily by hundreds of colleagues
+across the company.
+This is a full-time, hybrid role which will require you to work from our San Francisco office 3 days per week.
+Impact You'll Own:
+- Build General-Purpose Agents: Develop and test 3 to 5 modular, general-purpose AI agents (e.g., knowledge identification, workflow automation, meeting
+intelligence) leveraging platforms like Gemini Enterprise Agent Platform, Google ADK, Claude, and Cursor.
+- Integrate with Enterprise AI Infrastructure: Connect agents to our centralized AI Gateway and catalog them in the internal Agent Registry to ensure consistent
+routing, observability, and cost controls.
+- Collaborate Cross-Functionally: Partner with business teams, IT, and SWE’s to gather requirements, iterate on agent outputs, and conduct user testing.
+- Implement Quality & Safety Guardrails: Design automated evaluation benchmarks to assess response accuracy, hallucination rates, and prompt injection
+resilience.
+- Evangelize AI Best Practices: Document agent architectures, draft developer runbooks, and showcase agent capabilities through live demos for technical and
+non-technical teams.
+What You Bring:
+- Currently enrolled in a Bachelor’s, Master’s, or accelerated degree program in Computer Science, Software Engineering, Data Science, or a related technical
+discipline (expected graduation within 1–2 years).
+- Proficiency in Python and foundational understanding of software engineering fundamentals (data structures and version control with Git).
+- Hands-on experience with modern LLM APIs (e.g., Google Gemini and Anthropic Claude) through academic projects, hackathons, or personal open-source
+repositories.
+- Familiarity with foundational AI/data concepts, such as prompt engineering, Retrieval-Augmented Generation (RAG), vector embeddings, and basic SQL.
+- A proactive learning mindset, intellectual curiosity, and effective verbal and written communication skills to articulate technical ideas clearly.
+What Makes You Stand Out:
+- Experience building multi-step agentic workflows using frameworks such as LangChain.
+- Hands-on familiarity with Google Cloud Platform (GCP) or AWS.
+- Experience integrating with enterprise APIs (Slack, Jira, GWS).
+Application Deadline:
+11:45p / 23:45 PT on the date stated below. Applications are reviewed on a rolling basis. This posting may be removed earlier than projected if a suitable pool
+of applications has been received. For this reason, we recommend applying as soon as you are able to.
+EAR/ITAR Requirements:
+This position requires access to export-controlled information, and as such, employment (or hiring of a contractor) is contingent upon the candidate’s ability
+to access all applicable export-controlled information without additional export licensing being required by the Bureau of Industry and Security and/or the
+Directorate of Defense Trade Controls.
+Benefits While Working at Planet:
+These offerings are dependent on employment type and geographical location, based upon applicable law or company policy.
+- Commuter Benefits
+- Paid time off for holidays and company-wide days off
+- Internet reimbursement
+- Access to LinkedIn Learning
+Compensation:
+The US hourly rates listed below are based on education level actively in progress and are non-negotiable. Your recruiter can share more about the specific
+salary range for your preferred location during the hiring process.
+The following rates apply based on education level actively in progress and are non-negotiable.
+Undergraduate Rate
+$40 — $40 USD
+Master's Rate
+$50 — $50 USD
+PhD Rate
+$60 — $60 USD
+San Francisco Fair Chance Ordinance
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+Why we care so much about Belonging.
+We’re dedicated to helping the whole Planet, and to do that we must strive to represent all of it within each of our offices and on all of our teams. That’s why
+Planet is guided by an ultimate north star of Belonging—dreaming big as we approach our ongoing work. If this job intrigues you, but you’re thinking you might
+not have all the qualifications, please... do apply! At Planet, we are looking for well-rounded people from around the world who can contribute to more ways
+than just what is listed in this job description. We don’t just fill positions, we aspire to fulfill people’s careers, most excited about folks who are
+motivated by our underlying humanitarian efforts. We are a few orbits around the sun before we get to where we want to be, so we hope you’re excited to come
+along for the ride.
+EEO statement:
+Planet is committed to building a community where everyone belongs and we invite people from all backgrounds to apply. Planet is an equal opportunity employer,
+and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental
+disability, medical condition, genet

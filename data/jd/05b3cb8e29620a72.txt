@@ -1,0 +1,67 @@
+About Lucid
+At Lucid, we are creating exceptional mobility experiences through innovation to drive the world forward. Built on Lucid’s proprietary technology and software-
+defined vehicle architecture, our award-winning vehicles bring our “Compromise Nothing™” approach to the global automotive market. That means refusing to choose
+between performance and sustainability, design and engineering, ambition and integrity. In Lucid Air and Lucid Gravity, we have designed and built vehicles that
+have redefined their segments, combining exceptional range, performance, design, and expansive space in a single experience.
+We achieve this through deep vertical integration, with design, engineering, and production happening in-house across our global offices and manufacturing
+facilities. Our teams come from industries around the world, united by a shared commitment to excellence. By refusing to settle, you can help redefine what’s
+possible and shape the future of mobility.
+Lucid’s mission is to inspire the adoption of sustainable energy by creating the most captivating luxury electric vehicles, centered around human experience. We
+constantly seek talented, motivated individuals possessing a proven track record of excellence to join our team. Become part of a once-in-a-lifetime opportunity
+to transform the automotive and mobility industry.
+We are seeking an ADAS Product Benchmarking & Analytics Intern to support the development and evaluation of advanced driver assistance and automated driving
+features, spanning L1 through L3 systems. This role focuses on competitive benchmarking, customer experience, product analytics, and feature performance
+evaluation.
+The intern will work closely with the ADAS Product and Cross-Functional teams across three key areas:
+- Competitive Benchmarking: Evaluate competitor ADAS systems, to stay current with emerging technologies and market trends. Support customer experience
+assessments, KPI definition, vehicle behavioral subjective and objective evaluation, and use-case and testing scenario generation.
+- Product Analytics: Develop ADAS feature dashboards to monitor customer experience, feature adoption, utilization, performance, and key product KPIs.
+- Feature Attributes & Benchmark Studies: Conduct comparative studies of L2/L2++/L3 ADAS features, evaluating system capabilities, customer-facing
+functionality, and performance attributes.
+Our ideal candidate has strong analytical and problem-solving skills, an interest in automotive technology and automated driving, and hands-on experience with
+data analysis, visualization, and scripting. The role offers opportunities to work with real-world vehicle data, multi-sensor data pipelines, and advanced ADAS
+technologies in a fast-paced, cross-functional environment.
+Role and Responsibilities
+- Benchmark competitive L2++/L3 ADAS systems, to evaluate customer experience, system capabilities, performance, and emerging market technologies.
+- Define and analyze ADAS performance and customer experience KPIs for Driving, Active Safety and Parking features.
+- Develop and maintain ADAS product analytics dashboards to track feature metrics, faults, and customer experience across software releases.
+- Support feature definition and performance target development through competitive benchmarking, customer experience assessments, and data-driven analysis.
+- Conduct competitive studies of L1 through L3 ADAS features, evaluating operational design domains (ODD), driver monitoring, HMI, driving behavior, safety,
+comfort, and feature limitations.
+- Analyze and visualize multi-sensor vehicle data, including perception, localization, vehicle dynamics, and system states, to evaluate feature behavior and
+performance.
+- Develop representative highway and urban driving scenarios, including lane changes, merges, intersections, traffic lights, cut-ins, and driver interventions.
+- Support scenario-based testing, test procedure development, and automation to enable repeatable and objective competitive benchmarking.
+- Collaborate with cross-functional teams, including ADAS engineering, validation, UX/UI, and product management, to identify opportunities for feature
+improvements and enhanced customer experience.
+- Present benchmarking results, performance insights, and recommendations to support product development and feature roadmap decisions.
+Must Have Skills
+- Understanding of ADAS fundamentals, including SAE L1 through L3 driving automation, vehicle dynamics, and automotive sensor technologies.
+- Interest in automotive technology, automated driving, and customer-facing ADAS features.
+- Analytical and problem-solving skills, including statistical analysis, KPI development, and data interpretation.
+- Understanding of data visualization techniques and the ability to translate complex datasets into actionable insights.
+- Familiarity with Python for data analysis and scripting, and working knowledge of SQL for querying, and analyzing large datasets.
+- Excellent communication skills and ability to present technical findings clearly to cross-functional teams.
+- Self-motivated, detail-oriented, and comfortable working in a fast-paced, collaborative environment.
+Nice to Have Skills
+- Experience with ADAS/AD systems, autonomous driving projects, or automotive validation and testing.
+- Familiarity with competitive ADAS technologies, and L2+/L3 driving systems.
+- Experience with Bi tools and cloud-based data analytics platforms.
+- Familiarity with ADAS feature development, functional requirements, and performance evaluation.
+- Understanding of ADAS safety and regulatory frameworks, including ISO 26262, ISO 21448 (SOTIF), and relevant NCAP assessment protocols.
+- Participation in autonomous vehicle, robotics, Formula SAE, or related university engineering projects.
+Education
+- Field(s) of study : Computer Science, Data Science, Electrical/Computer Engineering, Mechanical Engineering, Robotics, Automotive Engineering or related
+technical fields.
+- Currently enrolled in a Bachelor’s or Master’s Degree program at an accredited university
+- Proof of enrollment in current or into next program (MS, PhD)
+Program Information
+- Timing : May-August, or June-September pending class schedules.
+- Duration of Internship : Our internship program is 12 weeks; the end date is flexible based on individual needs.
+- Work Location & Environment : This position will be in Newark, CA, and is fully in-person. You must be prepared to start onsite for your first day of
+employment. The working environment will be a mix of lab & office work.
+- Compensation : Student compensation is based on location and current degree level, non-negotiable ranging from $53 to $72 (subject to changes).
+- Relocation : May be provided on a case-to-case basis.
+- Housing/Transportation : You must provide your own living arrangements and transportation in the local area.
+- Background Check : All offers of employment are contingent on clearing a background check.
+- Drug Screening : All offers of e

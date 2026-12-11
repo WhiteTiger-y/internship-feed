@@ -1,0 +1,60 @@
+Who We Are
+BioMarin is a leading rare disease biotechnology company focused on genetically defined conditions.
+Guided by our purpose to develop medicines that make a profound impact on people’s lives, our global teams have delivered a portfolio of therapies since our
+founding in 1997. Our revolutionary treatments for conditions like achondroplasia (the most common form of dwarfism), PKU (phenylketonuria), CLN2, a form of
+Batten disease, and a number of forms of MPS (mucopolysaccharidosis) offer new possibilities for patients and families who previously had few, if any, available
+options. More recently, with the close of the Amicus acquisition, our portfolio has expanded to include therapies for Fabry disease and Pompe disease, expanding
+our ability to reach more people living with rare genetic conditions.
+Our success comes from our unwavering commitment to excellence, our deep understanding of patient needs, our scientific expertise, and our world-class
+manufacturing capabilities. At the heart of BioMarin is a dedicated team of the brightest minds in the industry working together to deliver innovative therapies
+to patients and families around the world.
+BioMarin’s Summer Internship Program offers a unique chance to gain hands-on experience in the biotechnology and pharmaceutical industry. Interns are embedded
+within key corporate and scientific teams, working alongside experienced professionals on projects that matter. Over a period of 10 to 12 weeks, over the summer
+months, interns are exposed to real-world challenges and are empowered to apply classroom knowledge in a dynamic setting. Roles are designed to foster
+continuous learning, professional development, and exposure to corporate culture, processes, and values.
+Interns will receive guidance from designated supervisors and mentors, who provide regular feedback, answer questions, and facilitate professional growth.
+Supervisors set goals, monitor progress, and encourage open communication throughout the internship period.
+BioMarin Global Data Science (GDS) is responsible for designing, capturing, analyzing, and presenting data that support key decisions across Clinical
+Development, Medical Affairs, and other areas of BioMarin. Within GDS, Data Management Science (DMS) provides complete, correct, consistent, and analyzable
+clinical data and supporting documentation in accordance with applicable standards, Good Clinical Practice, and regulatory expectations. DMS is also advancing
+responsible use of AI-enabled capabilities to improve clinical data processes, knowledge sharing, and operational efficiency.
+Job Description
+The intern will work with DMS colleagues and cross-functional stakeholders to establish a practical foundation for governing, discovering, and reusing
+internally developed AI skills and agents. The primary project will include an inventory of existing capabilities, a lightweight governance and lifecycle
+framework, and a prototype searchable Skill & Agent Library. The work will help DMS make AI capabilities more visible and reusable while clarifying ownership,
+documentation, maintenance, intended use, limitations, and appropriate controls, particularly for clinical and regulated workflows.
+Specific responsibilities and projects may include:
+- Inventory DMS-developed AI skills and agents and document their purpose, owner, platform, intended users, access method, status, version, last review, data
+considerations, limitations, and related capabilities.
+- Engage DMS and cross-functional stakeholders to understand current development, sharing, review, maintenance, and reuse practices and identify common
+governance and discoverability gaps.
+- Define a lightweight governance and lifecycle framework covering intake, documentation, classification, ownership, review, sharing, versioning, maintenance,
+change control, and retirement of AI skills and agents.
+- Propose practical risk-based considerations for intended use, data sensitivity, human oversight, testing, and additional controls for clinical or regulated
+workflows, aligned with applicable BioMarin policies and governance.
+- Design and build a searchable Skill & Agent Library prototype using an appropriate approved Microsoft 365 or Power Platform solution.
+- Develop user guidance, process documentation, and recommendations for sustaining and scaling the library after the internship.
+- Summarize findings, prototype outcomes, and recommendations in a final presentation and poster.
+Required Skills:
+- Familiarity with governance, product lifecycle management, data privacy, information architecture and change control.
+- Experience with generative AI, Microsoft Copilot, Copilot Studio, AI agents, prompt design, or automation tools, or similar platforms.
+- Experience with Microsoft SharePoint, Lists, Power Apps, Power Automate, Dataverse, or similar platforms used to build searchable catalogs or lightweight
+digital products.
+- Strong analytical and problem-solving skills, with the ability to organize complex information into clear structures and recommendations.
+- Strong information-management skills and attention to detail, including the ability to create and maintain inventories and structured documentation.
+- Effective written and oral communication skills and the ability to synthesize stakeholder input for technical and nontechnical audiences.
+- Ability to work independently, collaborate across functions, manage priorities, and deliver work within established timelines.
+- Proficiency with Microsoft Office applications, particularly Excel, Word, and PowerPoint.
+- Interest in responsible AI, digital governance, knowledge management, or product and process design.
+Desired Skills:
+- Exposure to biotechnology, pharmaceutical development, clinical research, regulated environments, or clinical data management is beneficial but not required.
+- Experience conducting stakeholder interviews, requirements gathering, user-centered design, prototype testing, or process mapping.
+Qualifications/Eligibility:
+- Master level degree candidate or a rising senior working towards a bachelor’s degree; in information science, information systems, computer science, data
+science, business analytics, knowledge management, library and information science, digital product management, or a related discipline, with demonstrated
+academic, internship, or project experience in AI-enabled solutions, information management, governance, or digital product development. Candidates from life
+sciences or other disciplines with substantial relevant AI, information-management, or governance experience are also encouraged to apply.
+- Must be currently enrolled as a full-time student at an accredited university and enrolled in the fall term after the completion of the internship OR have
+graduated within 1 year of the start of the program.
+- Available to work full time (40 hours per week) for the duration of the internship.
+- Able to relocate and work onsite at designated location or in a hybrid capacity, 

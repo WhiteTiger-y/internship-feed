@@ -1,0 +1,46 @@
+Job Description
+IGM Financial Inc. is a leading wealth and asset management company in Canada, managing approximately $271 billion in assets. It offers financial planning and
+investment services to over two million Canadians through IG Wealth Management and Mackenzie Investments.
+Mackenzie Investments, founded in 1967, is a key part of IGM's business model, serving as a comprehensive asset-management partner for Canadian financial
+advisors and their clients.
+At Mackenzie Investments You Can Build Your Career with Confidence. We are proud to be recognized as one of Canada’s Top 100 Employers for the fourth
+consecutive years and one of Canada’s Best Diversity Employers. Our vision and strategy aim to innovate the industry and support Canadians in achieving their
+financial goals.
+Join our team to engage in continuous learning and skill development in a supportive environment. Experience the best of both worlds with our hybrid work
+environment, where you spend three days a week in the office, connecting, collaborating, and enjoying quality time with your amazing colleagues! Our Values: Be
+better; we strive for improvement in everything we do. Be accountable; we foster clarity and are empowered to act responsibly. Be a team; we are united to drive
+collective impact to achieve our goals.
+Position
+We are currently hiring a Data Engineering Intern for a summer term position (May to August 2027). Candidates must be enrolled in an undergraduate program and
+returning to school after the internship.
+Responsibilities
+- Build and maintain ETL data pipelines: Support existing data workflows, implement enhancements, debug defects, and deploy reliable solutions.
+- Ensure data integrity: Investigate, troubleshoot, and resolve data quality issues across data assets.
+- Collaborate on technical solutions: Partner with cross-functional technology team members to analyze complex problems and design effective solutions.
+- Communicate findings: Summarize and present investigation details, root-cause analyses, and status updates to team members and business stakeholders
+- Participate in Agile delivery: Actively contribute to sprint planning sessions, daily stand-ups, retrospectives, and sprint reviews.
+- Maintain technical documentation: Author and update Confluence documentation to support development, testing, and ongoing operational support processes.
+Requirements:
+- Academic standing: Currently enrolled in an undergraduate program in Computer Science, Information Systems, Engineering, Data Analytics, or a related field,
+and returning to school in September 2027.
+- Technical assets: Hands-on experience or coursework with SQL, Python, Jira, GitHub, and Agile delivery practices is considered a strong asset.
+- AI & modern tooling: Familiarity with AI-enabled productivity tools (e.g., coding assistants, enterprise AI tools), with curiosity and interest in applying
+them to business and technology problems.
+- Problem-solving mindset: Strong analytical and troubleshooting skills with high attention to detail.
+- Communication & collaboration: Excellent written, verbal, and presentation skills, with the ability to work both independently and collaboratively in a hybrid
+team environment.
+To apply, please include a resume and transcripts (full unofficial version) by January 24, 2027, at 11:59 pm EST.
+The expected annual base salary range (prorated for the term) for this role is $49,000 - $51,000 , which is determined based on year of study, IGM program,
+geographic location and candidate’s skills, knowledge and experience. In addition to base salary, this role is eligible for paid time off.
+IGM is a diverse workplace committed to doing business inclusively - this starts with having a representative workforce! We encourage applications from all
+qualified candidates that represent the diversity present across Canada – including racialized persons, women, Indigenous persons, persons with disabilities,
+2SLGBTQIA+ community, gender diverse and neurodiverse individuals, as well as all who may contribute to the further diversification of ideas.
+Mackenzie Investments is an accessible employer committed to providing barrier-free recruitment experience. If you require accommodation or this information in
+an alternate format at any stage of the recruitment process, please reach out to the Talent Acquisition team who will work with you to meet your needs.
+How to Apply: Interested candidates are invited to submit their resume and a cover letter detailing their qualifications and experience to
+https://www.mackenzieinvestments.com/en/careers .
+Artificial Intelligence in Recruitment: As part of our Talent Acquisition process, we may use artificial intelligence and automated tools to support activities
+such as candidate sourcing, application review, and interview scheduling. These tools support the recruitment process; all hiring decisions are made by people.
+We thank all applicants for their interest in Mackenzie Investments; however, only those candidates selected for an interview will be contacted.
+#LI-JS2
+#LI-Hybrid

@@ -1,0 +1,30 @@
+Position Summary... What you'll do... The Walmart Automated Pick and Delivery (APD) Internship is an 11-week program held during the summer of 2027. It is open
+to students graduating with a Master's Degree between December 2027 and August 2028. This paid internship will prepare associates for a career with Walmart APD.
+Interns will work on meaningful projects, network with industry experts, and develop their skills while having an enriching summer experience.   About Automated
+Pickup & Delivery (APD): Automated Pickup & Delivery (APD) centers are Walmart’s automated grocery fulfillment facilities that combine robotics, software
+systems, and in-store operations to fulfill online grocery orders at scale. These systems sit at the intersection of physical automation, software platforms,
+and store operations, and are a critical part of Walmart’s long-term eCommerce and grocery strategy. APDs are designed to: Increase daily order throughput per
+store Improve labor productivity (Units Per Labor Hour – UPLH) Deliver reliable, fast pickup experiences for customers As a master’s intern, you will work with
+data, simulation, and analytical models to evaluate fulfillment automation systems, identify opportunities for improvement, and support engineering decisions.
+What you’ll do Simulation Modeling: Support the development and visualization of simulation models and digital twins to identify bottlenecks and improvement
+opportunities. Advanced Analytics: Extract, manipulate, analyze, and visualize data to generate insights and communicate findings. Data Modeling and
+Optimization: Support the development of data models and optimization algorithms to evaluate process flows, asset utilization, throughput, and system and
+associate performance. Simulation Strategy: Provide business and system inputs and help evaluate model outputs and business outcomes. Emerging Technologies:
+Explore applications of technologies such as artificial intelligence and machine learning in modeling and simulation. What you’ll bring Currently pursuing a
+master’s degree in Industrial Engineering, Operations Research, Computer Science, Data Science, or a related field, with an expected graduation date between
+Fall 2027 and Spring 2028. Experience using Python or a similar programming language through coursework, research, internships, or other projects. Familiarity
+with data analysis and visualization. Understanding of process flows and an interest in simulation and optimization. Ability to communicate technical findings
+clearly. Preferred qualifications Exposure to discrete-event simulation tools such as FlexSim, SIMIO, AnyLogic, or Enterprise Dynamics. Experience with SQL and
+Python libraries such as Pandas, NumPy, or SimPy. Familiarity with optimization methods or tools such as Gurobi or PuLP. Fundamental understanding of machine
+learning concepts. Qualifications: Currently pursuing a Master's degree in Engineering (Industrial, Mechanical, Electrical, Computer, Systems, or related field)
+Expected graduation date between December 2027 and May 2028 Strong analytical and problem-solving skills Interest in automation, robotics, operations, or large-
+scale systems Comfortable working with data (Excel/Sheets required; coding or simulation tools a plus) Clear written and verbal communication skills IMMIGRATION
+SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE ㅤ ㅤ ㅤ ㅤ ‎ Minimum Qualifications... Outlined below are the required minimum qualifications for this position. If none
+are listed, there are no minimum qualifications. Preferred Qualifications... Outlined below are the optional preferred qualifications for this position. If none
+are listed, there are no preferred qualifications. Primary Location... 802 Respect Dr, Bentonville, AR 72716, United States of America Walmart and its
+subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This
+policy applies to all employees and aims to create a safe and productive work environment. About Walmart: Fifty years ago, Sam Walton started a single mom-and-
+pop shop and transformed it into the world's biggest retailer. Since those founding days, one thing has remained consistent: our commitment to helping our
+customers save money so they can live better. Today, we're reinventing the shopping experience and our associates are at the heart of it. You'll play a crucial
+role in shaping the future of retail, improving millions of lives around the world. This is that place where your passions meet purpose. Join our family and
+create a career you're proud of.
