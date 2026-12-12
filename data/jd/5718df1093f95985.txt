@@ -1,0 +1,64 @@
+Job Subcategory
+Intern (Technical-Engineering)
+Hire Type
+Intern
+Remote Eligible
+No
+Base Salary Range: $0 - $ 0
+Descriptions & Requirements
+Job Description and Requirements
+We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver
+industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of
+industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow.
+Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams
+worldwide—and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your
+opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path.
+Join us and start shaping your future today!
+Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what’s possible,
+strive for excellence in the value we deliver, and build trust through how we work with one another. We’re creating a culture where people can thrive, bold
+ideas can grow, and together we can shape what’s next.
+What You’ll Be Doing:
+- Design and implement agentic LLM systems that plan, backtrack, and orchestrate verification engines (simulators, formal property checking, SAT/SMT solvers,
+fuzzers) via tool interfaces such as the Model Context Protocol (MCP), leveraging deterministic engines for search and the LLM for strategy.
+- Own a scoped summer research problem at the intersection of AI agents and digital design/verification—targeting hard, high-impact challenges like closing
+last-mile coverage holes and improving bug-finding effectiveness.
+- Build evaluation harnesses with verifiable, engineering-relevant metrics (e.g., coverage closure, bug discovery rate, assertion effectiveness, time-to-signal)
+to ensure results are measurable and reproducible.
+- Analyze and mitigate failure modes of agent-based approaches (e.g., vacuous results, reward hacking, proxy-metric over-optimization), and implement safeguards
+and validation checks.
+- Collaborate and communicate with R&D engineers, document learnings, and contribute to an internal or external publication—projects are designed to produce a
+measurable research outcome within one summer.
+What You’ll Need:
+- Education: Currently enrolled in an MS/PhD program in Computer Science, Electrical Engineering, Computer Engineering, or a related field focused on machine
+learning, AI agents, formal methods, or hardware verification (advanced BS students may also apply).
+- Agentic LLM expertise: Strong background in LLMs and agent design, including tool use, planning, multi-step reasoning, and evaluation of agent behavior.
+- Programming: Strong Python skills; working knowledge of C++ or another systems language.
+- Frameworks & APIs: Hands-on experience with LLM APIs and at least one agent framework (e.g., LangGraph, Google ADK, Claude Agent SDK).
+- Rigor in evaluation: Ability to evaluate ML systems using baselines, ablations, held-out test sets, and significance testing.
+- Research mindset: Strong problem-solving skills and comfort working independently on open-ended research questions.
+- Collaboration: Clear communication and teamwork skills, including documenting results and sharing insights with cross-functional partners.
+- Preferred (nice to have):
+- Familiarity with Verilog/SystemVerilog, SystemVerilog Assertions (SVA), and UVM.
+- Experience with simulation, formal verification, coverage closure, or mutation-based functional qualification (including exposure to commercial verification
+tools).
+- Background in one or more of: test pattern generation, SAT/SMT solving, fuzzing, mutation testing, or knowledge graphs.
+- Experience with prompt/agent optimization or reinforcement learning from verifiable rewards.
+- Publications at venues such as DAC, ICCAD, MLCAD, DVCon, ICLAD, or major ML conferences.
+Key Program Facts:
+- Program Length: 12-weeks
+- Location: Sunnyvale, CA
+- Working Model: In-office
+- Full-Time/Part-Time: Full-time
+- Start Date: May 2027
+Equal Opportunity Statement:
+Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age,
+color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other
+characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us.
+At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment
+without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability.
+In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health,
+wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related
+factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The
+base salary range for this role is across the U.S.
+Back to job list
+Apply

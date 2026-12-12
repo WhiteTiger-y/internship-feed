@@ -1,0 +1,28 @@
+2027 Summer Intern - AIBT Department Summary AIBT is a department within CS CoE that focuses on developing and applying machine learning methods to impact
+biological discovery, with the ultimate goal of impacting drug discovery and human health. This internship position is located in South San Francisco, on-site.
+The Opportunity The intern will lead the development of a novel lab-in-the-loop modeling approach for biological discovery, leveraging ideas from large language
+models and generative modeling. There will be opportunities to apply the method on novel data collected in the lab, targeting dedicated biological questions.
+The intern will produce weekly reports of his progress and compile their findings in a final project report that could be used as a basis for a machine learning
+conference paper submission. The intern will continuously suggest new experiments and modeling strategies based on previous results. Opportunity to shape the
+research agenda of the project Program Highlights Intensive 12-weeks, full-time (40 hours per week) paid internship. Program start dates are in May/June
+(Summer). A stipend, based on location, will be provided to help alleviate costs associated with the internship. Ownership of challenging and impactful
+business-critical projects. Work with some of the most talented people in the biotechnology industry. Who You Are (Required) Required Education : Must be
+pursuing a PhD (enrolled student). Required Majors: Computer Science, Electrical Engineering, Math, Statistics, Computational Biology or related field Required
+Skills Experience with large scale deep learning training infrastructure. Strong foundations in ML theory Familiarity with language models training, generative
+models (flow matching, diffusion models,...), and or adaptive experimental design strategies. Excellent academic presentation and writing skills Preferred
+Knowledge, Skills, and Qualifications Excellent communication, collaboration, and interpersonal skills. Complements our culture and the standards that guide our
+daily behavior & decisions: Integrity, Courage, and Passion. Relocation benefits are not available for this job posting. The expected salary range for this
+position based on the primary location of South San Francisco is $47.00-$52.00 per hour. Actual pay will be determined based on experience, qualifications,
+geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off benefits. Genentech is an equal
+opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the basis of merit,
+qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the basis of Protected
+Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws. If you have a disability and need an accommodation
+in relation to the online application process, please contact us by completing this form Accommodations for Applicants. Who We Are Genentech, a member of the
+Roche group and founder of the biotechnology industry, is dedicated to pursuing groundbreaking science to discover and develop medicines for people with serious
+and life-threatening diseases. To solve the world's most complex health challenges, we ask bigger questions that challenge our industry and the boundaries of
+science to transform society. Our transformational discoveries include the first targeted antibody for cancer and the first medicine for primary progressive
+multiple sclerosis. The next step is yours. To apply today, click on the "Apply for this job" button. Genentech is an equal opportunity employer. It is our
+policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the basis of merit, qualifications, and competence. The
+company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the basis of Protected Veteran status, individuals with
+disabilities status, and consistent with all federal, state, or local laws. If you have a disability and need an accommodation in relation to the online
+application process, please contact us by completing this form Accommodations for Applicants.

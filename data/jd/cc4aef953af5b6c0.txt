@@ -1,0 +1,32 @@
+At Bose Corporation, we believe sound is the most powerful force on earth — and for over 60 years, we have been a company built on innovation, excellence, and
+independence. Privately owned, fiercely customer-focused, and driven by our values, we continue to lead industries and transform lives through sound. Today,
+Bose Corporation is entering an exciting new era. Across multiple global Business Units and Global Functions, we are shaping the future of audio technology,
+automotive, luxury, and premium experiences. We invite you to join us in this transformation. Job Description ABOUT BOSE CORPORATION At Bose Corporation, we
+believe sound is the most powerful force on earth — and for over 60 years, we have been a company built on innovation, excellence, and independence. Privately
+owned, fiercely customer-focused, and driven by our values, we continue to lead industries and transform lives through sound. Today, Bose Corporation is
+entering an exciting new era. Across multiple global Business Units and Global Functions, we are shaping the future of audio technology, automotive, luxury, and
+premium experiences. We invite you to join us in this transformation. THE ROLE The goal of our team is to develop novel AI-powered audio processing algorithms.
+The twist is that our algorithms must run in real-time, on physical devices, for applications such as voice pickup, hearing augmentation and ones we haven't
+even thought of yet. As part of the team, you will work with experts in machine learning (ML), digital signal processing (DSP), software engineering and
+psychoacoustics to prototype and implement new algorithms. Bose has a strong history of combining creative thinking with cutting-edge technology in the audio
+domain. We are looking for candidates passionate about machine learning and audio to help us shape the next chapter in the future of Bose! Responsibilities:
+Most of your time will be devoted to prototyping, implementing and evaluating ML algorithms, curating and developing internal resources, and presenting your
+findings. You will integrate your novel solutions into existing systems and platforms to showcase new (proof of concept) solutions. You will be able to
+contribute to projects that may ship to Bose customers, apply for patents, and/or submit papers to top-tier AI and signal processing conferences (e.g., NeurIPS,
+ICASSP, Interspeech, etc.). Education: Pursuing or recently finished a graduate-level degree in ML, Computer Science, Electrical Engineering, Music Technology
+or a related field. Skills: Practical knowledge of: Applied audio ML (TensorFlow/PyTorch; TFLite/ONNX is a plus) Audio DSP (Python, Matlab and/or C/C++) Hands-
+on experience in at least one of the following research topics: Audio scene classification / sound event detection Audio source separation or speech enhancement
+Microphone array / multi-channel signal processing Tiny ML Self-supervised or audio-language representation learning Familiarity with spatial audio, binaural
+processing and/or room acoustics simulation/analysis is a plus. Strong communication skills. You will be presenting your work to a large interdisciplinary
+community. This role is a full-time role based in Framingham, MA. This role does not include housing or relocation assistance. TIMEFRAME - June 7- August 20,
+2027 At Bose, you're inspired to be and do your best and are rewarded for your unique talents! Our compensation is thoughtfully tailored to your skills,
+experience, education, and location, and goes beyond base salary. The hiring range for this position in the primary work location of Framingham, Massachusetts
+is: $40.00-$51.25 per hour.The hiring range for other Bose work locations may vary. In addition to competitive base pay we offer rewards including bonus
+programs, comprehensive health and welfare benefits, a 401(k) plan, plus exclusive perks designed to support your wellbeing, and a generous employee discount
+where you can immerse yourself in our products and experiences. We are a proudly independent company—driven by purpose, guided by our values, and united by a
+belief in the power of sound. As the world leader in audio experiences, we’re creating what’s next—pushing boundaries and delivering transformative sound
+experiences for people everywhere. Join us and make your next career move a mic-drop. Let’s Make Waves. ‎ Candidate Privacy Notice Candidate Terms & Conditions
+Cookie Notice We’re a company built on disruptive innovation—having the courage to challenge the status quo, an unwavering commitment to our customers, and the
+fundamental belief that anything is possible. We never settle; we have a passion for discovering better ways to help people enjoy the things they love. We need
+people like you, people with better solutions. If you join us, you’ll find the opportunity to do your best work and the freedom to enjoy it. Here, every
+employee has the opportunity to build their own success and contribute to ours. It’s an atmosphere of trust, collaboration, high expectations, and great reward.

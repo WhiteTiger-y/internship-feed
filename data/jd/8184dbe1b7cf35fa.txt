@@ -1,0 +1,45 @@
+At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our
+purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and
+meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work
+that transforms the lives of patients, and the careers of those who do it. Position Summary Data Science interns (4) will work to extract insight from complex
+clinical, translational and real-world data. They will have the opportunity to work on complex data science problems including modeling techniques to interpret,
+infer and recommend based on insights from data. The full-time internship will take place in the summer of 2027 (Jun – Aug 2027). Position 1: LLM-Based
+Information Extraction from Regulatory Documents [hybrid (50%) position in Madison, NJ] in Applies Large Language Models to extract and structure information
+from public biomedical documents. The intern will build and evaluate an extraction pipeline to support clinical development decisions.   Position 2: Foundation
+Models for Medical Image Analysis [remote position] Involves finetuning large scale vision foundation models to extract quantitative features from medical
+scans. The intern will develop and evaluate deep learning methods to support prognostic modeling in oncology. Position 3: Agentic AI for Biomarker Analysis
+(focusing on neuroscience) [hybrid (50%) position in Boston, MA] Explores how AI agents can support data analysis while keeping results reproducible and
+reviewable. The intern will develop and evaluate an agent-based toolkit for biomedical data analysis.  Position 4: Genomic Analysis of Liquid Biopsy and Tissue
+Data in Oncology [hybrid (50%) position in Princeton, NJ] Applies statistical and machine-learning methods to clinico-genomic and transcriptomic data from real-
+world and clinical-trial sources to answer research questions in oncology.  Key Responsibilities -Formulates, implements, tests, and validates predictive models
+and implements efficient automated processes for producing modeling results at scale -Creates robust models based on statistical and data mining techniques to
+provide insights and recommendations based on large complex data sets. -Presents stories told by data in a visually appealing and easy to understand manner.
+Qualifications & Experience -Currently in a quantitative sciences graduate program (Computer Science, Math's, Computational Biology, Data Science, Biomedical
+Informatics, Statistics or related fields), and should not have graduated from the program before the end of internship (Aug 2027) -Proven data driven problem
+solving capabilities using AI/ML approaches -All candidates must be authorized to work in the US both at the time of hire and for the duration of their
+employment (Jun – Aug 2027) -Please note that immigration or visa sponsorship is not available for this position -Prior internship or FTE work experience in
+data science or biopharma spaces a plus -Demonstrated passion for healthcare and/or biopharma Core Competencies -Strong knowledge of programing languages, with
+a focus on machine learning (Python, Spark, R, TensorFlow, Sagemaker, etc.) with good knowledge of machine learning libraries (scikit in Python, mlr3 in r,
+etc.) -Experience in agentic code/API/app creation workflows using Claude, Copilot, etc. Specific competencies are additionally sought for the individual
+projects: -Position 1: Solid Python skills and hands-on experience building with LLM APIs (e.g., prompt engineering, structured outputs). Experience with
+information extraction, NLP, or evaluating model outputs (precision/recall, error analysis) is a plus, as is interest in drug safety or clinical development
+-Position 2: Experience in medical image analysis, deep learning, self-supervised learning, foundation model fine-tuning, and multimodal model development for
+biopharmaceutical and clinical applications. Strong programming skills in Python and PyTorch, including experience with distributed multi-GPU training and
+large-scale deep learning workflows.  -Position 3: Strong programming skills in Python; Experience with LLM APIs and Agent Harness (e.g., Claude Agent SDK/Deep
+Agents, Model Context Protocol, tool use, prompt and context engineering), design of evaluations and benchmarks for Agentic AI systems -Position 4: Experience
+with next generation sequencing (omics) translational data analysis. Strong programming skills in R and/or Python and working knowledge of SQL. Prior exposure
+to NGS variant data (VCF/MAF, variant allele frequency) or RNA-seq/pathway analysis is a plus but not required. If you come across a role that intrigues you but
+doesn’t perfectly line up with your resume, we encourage you to apply anyway. You could be one step away from work that will transform your life and career. We
+hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.
+Compensation Overview: $36-$45/hour Pay for this internship/co‑op position is provided in accordance with local market practices and applicable laws. Pay may be
+offered as an hourly rate and/or monthly stipend, or other locally compliant structure. Pay is determined based on objective factors such as academic level,
+relevant experience, skills, and work location. Interns and co‑op participants may be eligible for limited benefits depending on program structure, work
+location, and local requirements. Eligibility and offerings are governed by applicable policies and employment regulations. This is a temporary, time‑bound
+position intended for the duration of the internship or co‑op program and does not guarantee continued or permanent employment following program completion. How
+We Work Where you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models:
+site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at
+https://careers.bms.com/ways-of-working. Supporting People with Disabilities BMS is dedicated to ensuring that people with disabilities can excel through a
+transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable
+workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in
+any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal
+Employment Opportunity statement. Candidate Rights BMS will conside

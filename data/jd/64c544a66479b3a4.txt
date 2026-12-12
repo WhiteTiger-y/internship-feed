@@ -1,0 +1,64 @@
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+The Mission
+This internship falls within the Harmonious Communities Department in the Human-Centered AI Division (HCAI). Our research aims to understand, simulate, and
+shape wellbeing in complex, real-world systems, including workplaces, communities, and organizations. We study how wellbeing emerges, is distributed, and
+changes over time across groups, and how organizational structures, technologies, and policies can support collective outcomes now and into the future.
+The Team
+We are an integrated team of behavioral scientists, machine-learning researchers, and human-computer interaction experts. Our research leverages real-world use
+cases to advance the state of the art in disciplinary thinking.
+The Opportunity
+We are looking for a Human-Computer Interaction (or related field) intern to explore how organizations navigate difficult workplace conversations; how emotion,
+uncertainty, and identity shape whether and how people feel heard; and how AI is adopted to support individual skill development, self-development, and
+organizational learning.
+Situated within our conversational AI research initiative, this project engages foundational questions at the intersection of organizational behavior, affective
+science, sociotechnical systems, and AI. It will involve conceptual work, quantitative and/or qualitative analysis, and system design, with an emphasis on
+multilevel thinking that connects individual experiences to team dynamics and organization-level change.
+Research terrains guiding the work include:
+AI adoption, trust, and worker well-being
+Skill transfer from simulated to real-world settings
+Organizational learning from aggregate behavioral data
+Cultural variation in workplace communication
+Emotions, uncertainty, identity, and workplace dynamics
+The strongest candidates will be generalists and flexible problem solvers. This internship is well-suited for candidates who are excited to build prototype
+solutions and take on high-risk, high-reward challenges outside of the traditional academic research setting. Bonus points for experience in Future-of-Work
+research or organizational behavior.
+Over the course of the project, in addition to Harmonious Communities group meetings, you will participate in all Human-Centered AI Division meetings and
+broader TRI events. You will be exposed to how interdisciplinary industrial research works and learn from our team and other interns in our division. You will
+also engage in strategy discussions about how your internship research connects to business impact at Toyota.
+Responsibilities
+In close collaboration with your TRI mentor:
+Scope a research project aligned with Harmonious Communities’ HCI, Conversational AI, and Organizational Behavior research agenda.
+Evaluate an existing conversational AI platform and, where gaps are identified, design and prototype alternative or supplementary solutions.
+Drive the end-to-end research plan, with regular feedback from your mentor and teammates.
+Present findings in research meetings to the Harmonious Communities Department, the HCAI Division, TRI leadership, and Toyota business group partners.
+Produce work that informs internal strategy and is aimed at publication in an academic journal or conference.
+Qualifications
+Currently enrolled in a PhD program.
+Track record of implementing research projects from start to finish.
+Demonstrated experience with prototype design, as well as mixed-methods research design and analyses.
+Familiarity with messy, real-world data, and evidence of critical, creative thinking about how this impacts study design and insights.
+Ability to reason across multiple levels of analysis and translate research insights into implications for organizational decision-making.
+Desire to work on challenging, open-ended research projects.
+Desire to be part of a highly interdisciplinary team and understanding of how this will improve your work.
+Demonstrated ability to work autonomously while proactively soliciting feedback.
+Interest in wellbeing, organizational behavior, emotional labor, and/or the future of work.
+Please add links to Google Scholar, GitHub, etc., and include a full list of publications and presentations when submitting your CV.
+The pay range for this position at commencement of employment is expected to be between $45 and $70/hour for California-based roles. Base pay offered will
+depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
+offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
+details regarding these benefit plans will be provided if an employee receives an offer of employment.
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or
+apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal
+information.
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an
+innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to
+provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation,
+national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status
+protected under federal, state or local laws.
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with
+arrest and conviction records for employment.

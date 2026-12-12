@@ -1,0 +1,25 @@
+Research Interns put inquiry and theory into practice. Alongside fellow doctoral candidates and some of the world's best researchers, Research Interns learn,
+collaborate, and network for life. Research Interns not only advance their own careers, but they also contribute to exciting research and development strides.
+During the 12-week internship, Research Interns are paired with mentors and expected to collaborate with other Research Interns and researchers, present
+findings, and contribute to the vibrant life of the community. Research internships are available in all areas of research, and are offered year-round, though
+they typically begin in the summer. Formulate research hypotheses and propose, implement, and evaluate novel AI models, algorithms, or agentic systems within
+your project area. Design rigorous benchmarks, evaluation metrics, and controlled experiments to measure quality, reliability, and compute or latency
+efficiency. Build and curate realistic training and evaluation datasets, including privacy-preserving synthetic data and interaction traces. Conduct thorough
+error analyses and, where relevant, empirical user studies to verify that modeling improvements translate into meaningful gains for real users. Collaborate with
+mentors and peers to refine ideas, prototype promising approaches at scale, and write up your work for publication at top-tier conferences. Currently enrolled
+in a Doctorate Degree program in Computer Science, Electrical/Computer Engineering, Data Science, Statistics, Human-Computer Interaction, or a related field,
+with at least one quarter or semester remaining after the internship. In addition to the qualifications below, you'll need to submit a minimum of two reference
+letters for this position as well as a cover letter and any relevant work or research samples. After you submit your application, a request for letters may be
+sent to your list of references on your behalf. Note that reference letters cannot be requested until after you have submitted your application, and
+furthermore, that they might not be automatically requested for all candidates. You may wish to alert your letter writers in advance, so they will be ready to
+submit your letter. Proficient foundation in machine learning and artificial intelligence, with hands-on experience in modern deep learning (such as
+transformers, large language models, reinforcement learning, or multimodal models). Experience in AI-assisted development, with the ability to ideate,
+prototype, debug, and run experiments efficiently. Ability to formulate clear research hypotheses, drive open-ended experiments independently, and communicate
+findings effectively in a collaborative team. Track record of research impact through publications or substantial open-source projects in areas such as Natural
+Language Processing (NLP), information retrieval, AI agents, reinforcement learning, computer vision, multimodal AI, or human-centered AI. Hands-on experience
+training, post-training, or scaling large models, including reinforcement learning, distributed training, or inference and compute efficiency. Research
+experience with AI agents, continual or long-term memory, long-context architectures, neural retrieval, multimodal vision-language models, or AI-mediated
+science, automated experimentation, and self-improving agents. Demonstrated craft in evaluation and data, including designing clean ablations and benchmarks,
+diagnosing model failure modes, or working with noisy, large-scale datasets. Experience with privacy-preserving machine learning, synthetic data generation,
+grounding and factuality, or permission-aware systems for personal and enterprise settings. Background in human-centered AI, HCI, personalization, user
+modeling, or designing and running empirical user studies.

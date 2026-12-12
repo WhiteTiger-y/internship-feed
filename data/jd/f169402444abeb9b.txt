@@ -1,0 +1,28 @@
+Overview
+The Philadelphia Gas Works (PGW) is the largest municipally-owned gas utility in the nation, supplying gas service in the City of Philadelphia to over 500,000
+customers. From its humble beginnings in 1836, PGW has grown into the large, modern facility that exists today. As one of the nation's leading natural gas
+providers, PGW prides itself on stability and continual growth. PGW is dedicated to becoming the Greenest Natural Gas Delivery Company in the region.
+The Engineering Services Department at the Philadelphia Gas Works (PGW) is seeking a Data Science Intern to assist with organizing department data and
+developing insights to guide business decisions. This opportunity will only be available during the 2027 Summer months.
+Pay Range: $16.00-$21.00/hr
+The PGW Internship Program is designed for students currently enrolled FULL-TIME at an accredited college or university with a sophomore classification or above
+ONLY.
+Responsibilities
+Analyze natural gas data to build a forecasting model.
+Build dashboards using Tableau to present department data related to project management.
+Organize and prepare data sources for future analysis.
+Use Microsoft SharePoint automation's and integration's to optimize department processes.
+Document department practices by developing workflows and procedures.
+Assist engineers with project management efforts as needed.
+Qualifications
+Be a full-time student currently enrolled in an accredited university or college;
+Pursuing a degree in Data Science or related field;
+Have a sophomore classification or above;
+Be in good academic standing;
+Previous internship experience is preferred;
+Be able to work independently and with minimal guidance;
+Strong analytical and computer skills.
+PGW is proud to be an Equal Opportunity and Affirmative Action Employer, M/F/D/VAAP/EEO.
+Location: 800 W Montgomery Ave, Philadelphia, PA 19122
+While we appreciate all responses, only those who are uniquely qualified will be contacted. Local candidates will be given preference – interview expenses are
+not funded

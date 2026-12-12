@@ -1,0 +1,33 @@
+About The Clearing House: The Clearing House is a U.S.-based banking trade association and payments company that operates critical payment infrastructure,
+clearing and settling more than $2 trillion on an average business day through its CHIPS® wire-transfer system, EPN® ACH service, check image exchange platform,
+and RTP® instant payment network. For more than 170 years, The Clearing House has helped to shape the payments landscape by providing safe, reliable, and
+efficient payment services and advocating for the banking industry on important payments issues. To advance our vision of a connected economy where modern
+payments make life easier, we continue to innovate. In 2017, we launched the RTP network, introducing the first new payment rail in more than 40 years. Today,
+we are building on that legacy of innovation through our On-Chain Money Initiative, which will extend trusted commercial bank money into emerging digital
+financial ecosystems and connect on-chain activity with established payment infrastructure. About TCH Data & AI Office: The Data & AI department is responsible
+for advancing The Clearing House’s enterprise data strategy and artificial intelligence capabilities to drive innovation, operational efficiency, and informed
+business decision-making. The department leads the implementation and adoption of enterprise AI technologies, including generative AI (GenAI), ChatGPT, and
+cloud-based AI solutions, while establishing robust data and AI governance frameworks to ensure security, compliance, and responsible use. A significant
+engineering effort is underway to build an enterprise data lakehouse and operationalize data governance, with the vision of enabling self-service data
+capabilities and empowering business users to access and leverage trusted data more efficiently. About TCH Data & AI Summer Internship Program: TCH Data & AI
+Summer Internship Program is a 10-week experience for rising college juniors and seniors interested in the field of Data & AI management. Interns will be in
+either New York City or Winston-Salem, NC. Over the course of the 10-week program, interns will have the opportunity to partner with stakeholders to identify
+opportunities where Data and AI can improve processes, decision-making, or product capabilities. While working within one of our core Data & AI Office
+departments, each intern is assigned a hands-on project, which culminates in a presentation to Data & AI Office senior leadership. Opportunities for the 2027
+Summer Internship Program will have a focus on, but not limited to, the following capabilities: Develop and support data pipelines and analytical workflows
+using AWS technologies such as Glue, Glue Data Quality, Iceberg, and Athena Utilize tools such as SnapLogic to connect systems and enable data and AI workflows
+across platforms Contribute to the development of reusable assets, patterns, and best practices for AI and data use across the organization Support the
+evaluation, testing, and responsible deployment of AI solutions, including prompt design, workflow orchestration, and performance monitoring Assist in
+documenting solutions, creating internal guides, and sharing knowledge to improve AI literacy and data proficiency across teams Skills, Experience, and
+Qualifications Required: Currently enrolled, rising junior or senior, pursuing a bachelor’s degree in Computer Science, Software Engineering, or a related
+discipline Strong technical and PC skills (MS Office applications); strong analytical skills and attention to detail Ability to work both independently and in a
+collaborative environment Demonstrated effective communication skills – both written and verbal Physical demands and work environment: Work is generally
+sedentary in nature. The working environment is generally favorable. Lighting and temperature are adequate, and there are no hazardous or unpleasant conditions
+caused by noise, dust, etc. Work is generally performed within an office environment, with standard office equipment available. Employees in this position will
+report to the office 3 days per week. Onsite work requirements may change at any time. New York Salary Announcement: The anticipated hourly wage rate for this
+position is $23.00 - $25.00. Hourly wages will be determined by role, experience, skill set and location. The Clearing House operates U.S-based payments
+networks that clear and settle more than $2 trillion each day through wire, ACH, check image, and real-time payments. It is the nation’s most experienced
+payments company, with a long track record of providing secure and reliable systems, payments innovation, and strategic thought leadership to financial
+institutions. In 2017, The Clearing House revolutionized U.S. payments by introducing the RTP® network, which supports the immediate clearing and settlement of
+payments, along with the ability to exchange related payment information across the same secure channel. These RTP capabilities enable all financial
+institutions to offer safer, faster, and smarter digital transaction services for their corporate and retail customers. Learn more at www.theclearinghouse.org.
