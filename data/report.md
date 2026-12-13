@@ -1,21 +1,27 @@
-# Scan report: 2026-12-12 03:22 UTC
+# Scan report: 2026-12-13 02:00 UTC
 
-163 companies, 137 scanned OK, 259 open matching roles, 152 recently closed kept.
+163 companies, 131 scanned OK, 197 open matching roles, 212 recently closed kept.
 
-Job descriptions read: 410 of 411 company-board roles; SimplifyJobs roles 785 of 1037 (252 pages had no readable description).
+Job descriptions read: 408 of 409 company-board roles; SimplifyJobs roles 801 of 1033 (232 pages had no readable description).
 
 LinkedIn: paused. Apify usage $4.36 of $5.00 this month; paused until it resets.
 
-Description texts stored for Claude fit scoring: 2075.
+Description texts stored for Claude fit scoring: 2089.
 
 | Company | Status | Detail |
 |---|---|---|
+| Adobe | error | HTTPError: HTTP Error 429: Too Many Requests |
+| Autodesk | error | HTTPError: HTTP Error 429: Too Many Requests |
+| Boston Dynamics | error | HTTPError: HTTP Error 429: Too Many Requests |
+| Disney | error | HTTPError: HTTP Error 429: Too Many Requests |
 | GE HealthCare | error | HTTPError: HTTP Error 429: Too Many Requests |
 | Intel | error | HTTPError: HTTP Error 429: Too Many Requests |
 | Mastercard | error | HTTPError: HTTP Error 429: Too Many Requests |
 | Microsoft | error | HTTPError: HTTP Error 429: Too Many Requests |
+| Moderna | error | HTTPError: HTTP Error 429: Too Many Requests |
 | NVIDIA | error | HTTPError: HTTP Error 429: Too Many Requests |
 | Pfizer | error | HTTPError: HTTP Error 429: Too Many Requests |
+| Workday | error | HTTPError: HTTP Error 429: Too Many Requests |
 | Anysphere (Cursor) | unresolved | no public Greenhouse/Ashby/Lever board found |
 | Applied Intuition | unresolved | no public Greenhouse/Ashby/Lever board found |
 | Aurora Innovation | unresolved | no public Greenhouse/Ashby/Lever board found |
@@ -38,23 +44,20 @@ Description texts stored for Claude fit scoring: 2075.
 | Wayfair | unresolved | no public Greenhouse/Ashby/Lever board found |
 | 1X Technologies | ok | Ashby: 131 postings, 0 matching |
 | Abridge | ok | Ashby: 34 postings, 0 matching |
-| Adobe | ok | Workday: 143 postings, 4 matching |
 | Affirm | ok | Greenhouse: 222 postings, 1 matching |
 | Agility Robotics | ok | Greenhouse: 58 postings, 0 matching |
 | Aidoc | ok | Greenhouse: 35 postings, 0 matching |
 | Airbnb | ok | Greenhouse: 179 postings, 0 matching |
 | Amazon | ok | Amazon Jobs: 15 postings, 7 matching |
-| Anduril | ok | Greenhouse: 2637 postings, 2 matching |
-| Anthropic | ok | Greenhouse: 716 postings, 0 matching |
+| Anduril | ok | Greenhouse: 2635 postings, 2 matching |
+| Anthropic | ok | Greenhouse: 718 postings, 0 matching |
 | Apptronik | ok | Greenhouse: 77 postings, 0 matching |
 | Asana | ok | Greenhouse: 116 postings, 0 matching |
-| Autodesk | ok | Workday: 2 postings, 0 matching |
 | Baseten | ok | Ashby: 112 postings, 0 matching |
 | Betterment | ok | Greenhouse: 19 postings, 0 matching |
 | Black Forest Labs | ok | Ashby: 17 postings, 0 matching |
 | BlackSky | ok | Greenhouse: 31 postings, 0 matching |
 | Bosch | ok | SmartRecruiters: 1000 postings, 14 matching |
-| Boston Dynamics | ok | Workday: 91 postings, 0 matching |
 | Brex | ok | Greenhouse: 285 postings, 0 matching |
 | Butterfly Network | ok | Greenhouse: 15 postings, 0 matching |
 | Capital One | ok | Workday: 400 postings, 2 matching |
@@ -62,16 +65,15 @@ Description texts stored for Claude fit scoring: 2075.
 | Character.AI | ok | Ashby: 13 postings, 0 matching |
 | Chime | ok | Greenhouse: 74 postings, 0 matching |
 | Cleerly | ok | Greenhouse: 14 postings, 0 matching |
-| Cloudflare | ok | Greenhouse: 553 postings, 0 matching |
-| Cohere | ok | Ashby: 114 postings, 0 matching |
-| Coinbase | ok | Greenhouse: 243 postings, 3 matching |
+| Cloudflare | ok | Greenhouse: 551 postings, 0 matching |
+| Cohere | ok | Ashby: 117 postings, 0 matching |
+| Coinbase | ok | Greenhouse: 245 postings, 3 matching |
 | Collaborative Robotics | ok | Ashby: 11 postings, 0 matching |
-| CoreWeave (Weights & Biases) | ok | Greenhouse: 331 postings, 0 matching |
+| CoreWeave (Weights & Biases) | ok | Greenhouse: 330 postings, 0 matching |
 | Databricks | ok | Greenhouse: 802 postings, 2 matching |
 | Datadog | ok | Greenhouse: 405 postings, 2 matching |
-| Dexterity | ok | Lever: 10 postings, 0 matching |
+| Dexterity | ok | Lever: 9 postings, 0 matching |
 | Discord | ok | Greenhouse: 28 postings, 0 matching |
-| Disney | ok | Workday: 3 postings, 0 matching |
 | DoorDash | ok | Greenhouse: 401 postings, 3 matching |
 | Dropbox | ok | Greenhouse: 91 postings, 0 matching |
 | DRW | ok | Greenhouse: 144 postings, 2 matching |
@@ -108,14 +110,13 @@ Description texts stored for Claude fit scoring: 2075.
 | May Mobility | ok | Greenhouse: 32 postings, 0 matching |
 | Midjourney | ok | Ashby: 12 postings, 0 matching |
 | Modal | ok | Ashby: 63 postings, 1 matching |
-| Moderna | ok | Workday: 157 postings, 2 matching |
 | MongoDB | ok | Greenhouse: 450 postings, 1 matching |
 | Motional | ok | Greenhouse: 74 postings, 0 matching |
 | Nextdoor | ok | Greenhouse: 26 postings, 0 matching |
 | Niantic | ok | Ashby: 0 postings, 0 matching |
 | Notion | ok | Ashby: 172 postings, 0 matching |
 | Nuro | ok | Greenhouse: 90 postings, 0 matching |
-| OpenAI | ok | Ashby: 905 postings, 0 matching |
+| OpenAI | ok | Ashby: 904 postings, 0 matching |
 | Oscar Health | ok | Greenhouse: 164 postings, 0 matching |
 | Owkin | ok | Ashby: 6 postings, 0 matching |
 | Palantir | ok | Lever: 309 postings, 2 matching |
@@ -125,9 +126,9 @@ Description texts stored for Claude fit scoring: 2075.
 | Perplexity | ok | Ashby: 146 postings, 1 matching |
 | Physical Intelligence | ok | Ashby: 43 postings, 1 matching |
 | Pika | ok | Ashby: 17 postings, 1 matching |
-| Pinterest | ok | Greenhouse: 131 postings, 5 matching |
+| Pinterest | ok | Greenhouse: 130 postings, 5 matching |
 | Plaid | ok | Ashby: 139 postings, 0 matching |
-| Planet Labs | ok | Greenhouse: 121 postings, 1 matching |
+| Planet Labs | ok | Greenhouse: 120 postings, 0 matching |
 | Point72 | ok | Greenhouse: 199 postings, 12 matching |
 | Poolside | ok | Ashby: 4 postings, 0 matching |
 | Quora | ok | Ashby: 7 postings, 0 matching |
@@ -143,7 +144,7 @@ Description texts stored for Claude fit scoring: 2075.
 | Roblox | ok | Greenhouse: 259 postings, 2 matching |
 | Runway | ok | Ashby: 3 postings, 0 matching |
 | Salesforce | ok | Workday: 400 postings, 0 matching |
-| Samsara | ok | Greenhouse: 314 postings, 0 matching |
+| Samsara | ok | Greenhouse: 313 postings, 0 matching |
 | Saronic | ok | Ashby: 322 postings, 1 matching |
 | Scale AI | ok | Greenhouse: 162 postings, 1 matching |
 | Schonfeld | ok | Greenhouse: 64 postings, 1 matching |
@@ -156,18 +157,17 @@ Description texts stored for Claude fit scoring: 2075.
 | Squarespace | ok | Greenhouse: 22 postings, 0 matching |
 | Stability AI | ok | Greenhouse: 5 postings, 0 matching |
 | Stack AV | ok | Greenhouse: 12 postings, 1 matching |
-| Stripe | ok | Greenhouse: 733 postings, 4 matching |
+| Stripe | ok | Greenhouse: 732 postings, 4 matching |
 | Together AI | ok | Greenhouse: 83 postings, 4 matching |
 | Toyota Research Institute | ok | Lever: 53 postings, 36 matching |
 | Twelve Labs | ok | Ashby: 9 postings, 0 matching |
-| Twilio | ok | Greenhouse: 109 postings, 0 matching |
+| Twilio | ok | Greenhouse: 111 postings, 0 matching |
 | Visa | ok | SmartRecruiters: 0 postings, 0 matching |
 | Viz.ai | ok | Ashby: 17 postings, 0 matching |
 | Voleon | ok | Ashby: 61 postings, 2 matching |
 | Waymo | ok | Greenhouse: 332 postings, 34 matching |
 | Wayve | ok | Ashby: 143 postings, 1 matching |
-| Western Digital | ok | SmartRecruiters: 80 postings, 1 matching |
-| Workday | ok | Workday: 197 postings, 0 matching |
+| Western Digital | ok | SmartRecruiters: 79 postings, 1 matching |
 | World Labs | ok | Ashby: 8 postings, 0 matching |
 | Writer | ok | Ashby: 49 postings, 0 matching |
 | Zipline | ok | Greenhouse: 286 postings, 2 matching |
