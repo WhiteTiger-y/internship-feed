@@ -1,0 +1,37 @@
+2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences Department Summary This intern position is in the
+Translational Pharmacokinetics & Pharmacodynamics (tPKPD) Department within Development Sciences. The tPKPD department applies preclinical, experimental, and
+computational models to determine the pharmacokinetics and pharmacodynamics of therapeutics. This work informs the selection of lead molecules, the optimization
+of dosing regimens, and the translation of molecules from research into early clinical development. As part of this work, the department uses predictive tools
+and New Approach Methodologies (NAMs), including in silico and in vitro models, to predict the clinical immunogenicity and pharmacokinetics of novel drugs.
+Contributing to that goal, this project combines AI/computer vision and virtual cell modeling to extract mechanistic cellular insights from high-content
+imaging. This internship position is in South San Francisco, on-site. The Opportunity In this position, you will: Build and benchmark computer vision pipelines
+using open-source vision foundation models to segment subcellular structures from fluorescence microscopy data. Extract deep image embeddings and morphological
+features from imaging datasets, applying machine learning to quantify intracellular localization and phenotypic patterns. Collaborate with tPKPD scientists to
+explore how imaging-derived readouts can inform virtual cell frameworks and quantitative models of cellular trafficking dynamics. Actively participate in group
+and departmental meetings to present and discuss your findings. Program Highlights Intensive 12-week, full-time (40 hours per week) paid internship. Program
+start dates are in May or June 2027. A stipend, based on location, will be provided to help alleviate costs associated with the internship. Work with some of
+the most talented people in the biotechnology industry. Final presentations of project work to senior leaders and an organization-wide intern poster session.
+Who You Are (Required) Required Education You must meet one of the following criteria: Must be pursuing a bachelor’s degree (enrolled student). Must be pursuing
+a master’s degree (enrolled student). Must be pursuing a PhD (enrolled student). Must be pursuing an MD (enrolled student). Required Majors: Bioinformatics,
+Computational Biology, Biomedical Data Science, Computer Science, Bioengineering, or a related quantitative discipline. Required Skills Proficiency in Python,
+including experience with libraries such as NumPy, SciPy, pandas, and scikit-learn; familiarity with R and the tidyverse ecosystem is a plus. Strong
+understanding of statistical principles, feature selection, and regression/classification modeling. Excellent written and verbal communication skills, with the
+ability to collaborate effectively in a multidisciplinary team environment. Preferred Knowledge, Skills, and Qualifications We welcome candidates with any of
+the following qualifications. You don’t need to have all of them. Experience with deep learning or image analysis libraries (e.g., PyTorch, scikit-image,
+OpenCV). Familiarity with pretrained vision foundation models (e.g., DINOv2/MAE, SAM, Cellpose, StarDist) or self-supervised/multimodal AI workflows.
+Foundational biology background or exposure to fluorescence microscopy, high-content imaging, live-cell assays, or cell biology concepts. We value Integrity,
+Courage, and Passion, and look for candidates who bring these values to their work and decisions. Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $28.00-$53.00 per hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits. Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants
+on the basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on
+the basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws. If you have a disability and
+need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for Applicants. Who We Are
+Genentech, a member of the Roche group and founder of the biotechnology industry, is dedicated to pursuing groundbreaking science to discover and develop
+medicines for people with serious and life-threatening diseases. To solve the world's most complex health challenges, we ask bigger questions that challenge our
+industry and the boundaries of science to transform society. Our transformational discoveries include the first targeted antibody for cancer and the first
+medicine for primary progressive multiple sclerosis. The next step is yours. To apply today, click on the "Apply for this job" button. Genentech is an equal
+opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the basis of merit,
+qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the basis of Protected
+Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws. If you have a disability and need an accommodation
+in relation to the online application process, please contact us by completing this form Accommodations for Applicants.

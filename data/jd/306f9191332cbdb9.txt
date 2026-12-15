@@ -1,0 +1,45 @@
+Job Description Kickstart Your Career at Vertex!  Are you ready to make a real impact? At Vertex, our mission is to tackle serious diseases and to change lives,
+for the better, for the future. Our aim is to give you the skills, insights, and career guidance to be an important part of that future; to turn your potential
+into progression. As a Vertex intern or co-op, you’ll work on meaningful projects, collaborate with talented teams, and learn from industry
+leaders. We’re passionate about innovation, inclusion, and supporting your growth—inside and outside the lab.  Why Vertex?  Real Projects: You’ll work on
+assignments that make a real impact, not just busy work.  Mentorship & Networking: Connect with leaders and peers who want to see you succeed through
+professional networks, connections, and collaborations that will shape your longer-term career.  Flexible & Supportive: We offer flexible work options with Flex
+@ Vertex and prioritize your wellbeing.  Inclusive Culture: Collaboration and inclusion are embedded in everything we do.  Career Launchpad: Build skills,
+explore career paths, and get guidance for your future career.  Your Impact The Vertex Statistical Programming Internship is an 11-week experiential training
+program for students enrolled in a degree program. If you are passionate, collaborative, and growth-minded, an intern at Vertex will help you gain meaningful
+experience in our Statistical Programming functional areas and serve as a launchpad for your career. The application deadline for this internship is January
+15th. Please note that Vertex reviews applications on a rolling basis and reserves the right to close this job posting prior to the listed deadline. Applicants
+can expect to receive an update about their application before or shortly after the application deadline. Ready to apply? Submit your application and let’s turn
+possibilities into reality!  What you will be doing:  Vertex Pharmaceuticals is a global biotechnology company that invests in scientific innovation to create
+transformative medicines for people with serious diseases. The biostatistics department provides statistical support for all phases of clinical development and
+real-world evidence studies. In this 11-week summer Internship program, the SP intern will work closely with Statistical Programmers and biostatisticians,
+especially Biometrics AI_working_group for AI and ML in Clinical Trials, such as interactive and automated CSR QC Agent, the biometrics E2E_R_automator
+Automation / AI APP for tables/listings, Dummy analysis Datasets based on SAP/Protocol, etc. The SP intern will also have opportunities to be exposed to the
+drug development process and daily work of Statistical Programmers or biostatisticians in a fast-paced biotechnology company. Key Responsibilities: Retrieval-
+Augmented Generation (RAG) / Tool Calling / Function Calling Prompt Engineering / Semantic Search / Context Retrieval LLM Agent / AI Agent / LLM APIs (OpenAI,
+Azure OpenAI) Chatbot Development (internal tools) / Embedding Models R Shiny Present research results and learnings to the Statistical Programming department
+and broader audience at departmental seminars and/or company poster sessions. Summarize the work for future departmental use and potentially produce a peer-
+reviewed publication. Attend seminars and other company activities to enhance the understanding of the drug development process and daily work of either
+statistical programmers or biostatisticians in a biotechnology company. Qualifications: Currently enrolled in a graduate-level curriculum leading to a Ph.D. in
+Computer Science, Statistics or Biostatistics or other quantitative science (e.g., data science, etc.), Currently enrolled in a Master degree in Computer
+science, Statistics or Biostatistics or other quantitative science (e.g., data science, etc.) Be in good academic standing within your graduate program and at
+your university. Preferred Qualifications: Possess a tracked record of accomplishment, including publications, awards, presentations, coding projects.
+Experience with natural language processing and python is preferred but not required. Have excellent communication, presentation, and leadership skills. Have
+actual project experience in software development. Demonstrated experience with cross-disciplinary application of statistical methods. Genuine interest in
+clinical development and regulatory affairs. This role requires applied LLM systems tied to R-based analytics tools (shiny app). Focus on models, not usage
+Basic software engineering skills will be a plus, such as the ability to implement key UI features including: File upload/download (Excel, Word, RTF). Dropdown
+menus, text input fields, editable tables. Dynamic code editor panel (e.g., via {shinyAce}). Workflow navigation (tabs or step-by-step). (Complementary skills)
+Knowledge of Clinical Data Flow or Pharma Context, knowledge of data science, SAS, R, or Python, (Complementary skills) NLP, Semantic Search, Embeddings, APIs,
+Git/GitHub Enjoy exploring programming details and learning know technologies Legal authorization to work in the United States, now and in the future. Please
+note that Vertex does not provide sponsorship for internships/co-ops or entry level roles within this part of the organization. You must be enrolled in an
+advanced degree program if graduating before August 2027 You must be available to work full-time, 40 hours per week from May – August 2027 Program Details:  
+Full-time, paid internship $33.00 – 50.00 USD/hour  Program Dates: May – August 2027  Application Deadline: January 15th, 2027 Recruitment Process & Timeline
+Our recruitment process follows a rolling timeline, with the following anticipated dates: Application Review: December – January Interviews: January – April
+Offers Extended: January – April Please note that timelines may vary depending on the position and hiring team. At Vertex, we believe that when you feel your
+best, you can perform at your best. That’s why our US benefits and global well-being resources are designed to support you. Free 24/7 onsite gym access and free
+access to group exercise classes  Subsidized commuter benefits- transit and parking  Provided meals—free breakfast daily!  Career development opportunities and
+events, including C Suite engagement  Social events—both intern-only and company-wide  Location-specific perks and extras!  Recognition of National Intern Day 
+Our Ways of Working  Flex Designation: Hybrid - Boston Flex Eligibility Status:  Hybrid: work three days per week on-site with ad hoc flexibility.  Note: The
+Flex status for this position is subject to Vertex’s Policy on Flex @ Vertex Program and may be changed at any time.   This job posting is for a temporary role
+with a third-party agency partner that provides services to Vertex.  The individual selected for this role will be offered the role as an employee of that
+third-party agency; compensation, medical benefits, fringe benefits and other terms 

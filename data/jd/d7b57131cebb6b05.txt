@@ -1,0 +1,68 @@
+Who We Are
+BioMarin is a leading rare disease biotechnology company focused on genetically defined conditions.
+Guided by our purpose to develop medicines that make a profound impact on people’s lives, our global teams have delivered a portfolio of therapies since our
+founding in 1997. Our revolutionary treatments for conditions like achondroplasia (the most common form of dwarfism), PKU (phenylketonuria), CLN2, a form of
+Batten disease, and a number of forms of MPS (mucopolysaccharidosis) offer new possibilities for patients and families who previously had few, if any, available
+options. More recently, with the close of the Amicus acquisition, our portfolio has expanded to include therapies for Fabry disease and Pompe disease, expanding
+our ability to reach more people living with rare genetic conditions.
+Our success comes from our unwavering commitment to excellence, our deep understanding of patient needs, our scientific expertise, and our world-class
+manufacturing capabilities. At the heart of BioMarin is a dedicated team of the brightest minds in the industry working together to deliver innovative therapies
+to patients and families around the world.
+BioMarin’s Summer Internship Program offers a unique chance to gain hands-on experience in the biotechnology and pharmaceutical industry. Interns are embedded
+within key corporate and scientific teams, working alongside experienced professionals on projects that matter. Over a period of 10 to 12 weeks, over the summer
+months, interns are exposed to real-world challenges and are empowered to apply classroom knowledge in a dynamic setting. Roles are designed to foster
+continuous learning, professional development, and exposure to corporate culture, processes, and values.
+Interns will receive guidance from designated supervisors and mentors, who provide regular feedback, answer questions, and facilitate professional growth.
+Supervisors set goals, monitor progress, and encourage open communication throughout the internship period.
+BioMarin Global Data Science (GDS) is responsible for designing, capturing, analyzing, and presenting data that can drive key decisions for Clinical
+Development, Medical Affairs, and other business areas of BioMarin. With a quality-by-design culture, GDS builds quality data that is fit-for-purpose to support
+statistically sound investigation of critical scientific questions. The GDS team develops solid analytics that are visually relevant and impactful in supporting
+key data-driven decisions across BioMarin.
+The GDS Data Management Science (DMS) group contributes to Global Data Science by providing complete, correct, and consistent analyzable data at data, data
+structure and documentation levels following international standards and GCP. The Data Quality Innovation (DQI) group within DMS are responsible for driving
+seamless data flow, quality by design, centralized monitoring and innovation.
+JOB DESCRIPTION/PROJECT:
+This intern position will join a group of clinical data scientists and subject matter experts within DMS to develop AI powered solutions including prompt,
+agents, skills, vibe coding, for a variety of applications across GDS, including the various DMS specification documents, test scripts, and automation of QC of
+programming for Protocol Deviation and data validation listing. The intern will also provide their AI learnings from the projects or the latest AI techniques to
+GDS audience. Responsibility of the role includes:
+- Contribute to the development of AI applications in clinical development.
+- Prepare training data (documents) for the latest AI development, such as skill development, vibe coding, loop engineering.
+- Develop workflows and prompts in various BioMarin AI platforms.
+- Write Python code for various applications.
+Required Skills:
+- Passionate about science, collaboration, and learning new techniques.
+- Experience in AI and machine learning models.
+- Strong oral and written communication skills.
+- Proficient programming skills in Python for data analysis and data wrangling.
+- Consistent, detail-oriented, communicative, and dedicated to doing a job well done.
+- Proficiency in the use of Microsoft Office Suite of tools (Outlook, Word, Excel, etc.)
+Desired Skills:
+- Proficient in Python programming.
+- Experience using LLM and prompt engineering.
+- Experience development agents, agent skills.
+Qualifications/Eligibility:
+- Master level degree candidate or a rising senior working towards a bachelor’s degree; in a quantitative discipline (e.g., computer science, data science,
+statistics, or similar), or another scientific degree from accredited University.
+- Must be currently enrolled as a full-time student at an accredited university and enrolled in the fall term after the completion of the internship OR have
+graduated within 1 year of the start of the program.
+- Available to work full time (40 hours per week) for the duration of the internship.
+- Able to relocate and work onsite at designated location or in a hybrid capacity, as required by the role.
+Program Highlights:
+- Intensive 10 to 12-week, full-time (40 hours per week) paid internship.
+- Program start dates are between May and June 2027.
+- Formal presentation via a poster session at the end of the program.
+Benefits of a BioMarin Internship:
+- Collaborate with team members, contribute to ongoing initiatives, and assist with daily operations.
+- Develop and present a project summary to the BioMarin community at the conclusion of the program.
+- Engage in professional development, networking opportunities, and company-wide
+- Opportunities to learn about different business areas and connect with industry professionals
+- Paid company holidays and sick time.
+- Access to professional development events, employee resource groups, and corporate amenities.
+Note: This description is not intended to be all-inclusive, or a limitation of the duties of the position. It is intended to describe the general nature of the
+job that may include other duties as assumed or assigned.
+Equal Opportunity Employer/Veterans/Disabled
+An Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual
+orientation, gender identity, national origin, or protected veteran status and will not be discriminated against on the basis of disability.
+The salary range for this position is: $24/hr to $50/hr. BioMarin considers a variety of factors when determining base compensation, including experience,
+qualifications, and geographic location. These considerations mean actual compensation will vary.

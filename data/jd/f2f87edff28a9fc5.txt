@@ -1,0 +1,52 @@
+Go to the main content section.
+| My Account Options
+| Sign In
+This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes.
+Click OK to reset the timer to {0} minutes.
+You have been signed out.
+This service is set to sign out after {0} minutes of inactivity.
+Job Search
+- My Job Page
+- Job Search
+- |
+- Advanced Search
+- |
+- My Submissions
+- |
+- My Job Cart
+- |
+- My Saved Searches
+- |
+Beginning of the main content section. Return to the home page
+Printable Format
+Return to previous position on page
+- ( )
+Description
+Qualifications
+:
+Primary Location
+:
+Job
+:
+Agency
+:
+Schedule
+:
+Shift
+:
+Job Posting
+:
+Number of Openings
+:
+Salary
+: -
+: -
+:
+:
+:
+Refer a candidate for this job
+Refer a candidate
+Refer a candidate
+Submit a candidate's profile
+Guides
+© 2017 Commonwealth of Massachusetts. Mass.Gov® is a registered service mark of the Commonwealth of Massachusetts.

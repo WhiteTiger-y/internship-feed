@@ -1,0 +1,72 @@
+Innovation: We look to our employees to implement new ideas and improve the way we do things
+Collaboration: Students work as part of global teams, enabled by collaborative technology
+Sustainability: We uphold strong ethics, reduce our impact on the environment and empower employees to give back to the community with two paid days off per
+year to volunteer
+Development opportunities: including soft skills courses, innovation projects and mentorship
+Networking: Strategically build your professional network to advance your career and deepen relationships across your peers and colleagues.
+Fun: Our interns have the opportunity to participate in fun activities including intern social events, Celestica’s charitable initiatives and our Spirit Week
+activities
+About this opportunity:
+Joining the Growth Enablement and Commercial Excellence team within Celestica’s Advanced Technology Solutions (ATS) business, the AI Agent Developer and Sales
+Enablement Intern bridges commercial strategy and applied AI execution across our 5 segments.
+You will design, build, test, and scale AI agents, reusable skills, and automated commercial workflows that power how our global sales and business development
+teams research accounts, qualify opportunities, assess supply-chain and commercial fit, and engage customers. Alongside agentic development, you will translate
+new AI capabilities and CRM processes into practical sales enablement assets, training materials, and data-driven commercial insights.
+Preferred Skills:
+- Strong aptitude for applied generative AI, including prompt engineering, context/persona design, and building or iterating on multi-step AI agents and
+workflows
+- Analytical and technical curiosity, with comfort working across structured spreadsheets, CRM databases (such as Microsoft Dynamics 365 or Salesforce),
+Markdown/HTML outputs, or light scripting and API concepts (formal software engineering experience is a bonus, not required)
+- Strong business acumen and critical research skills, with the ability to verify financial filings, market data, and internal CRM records so AI outputs remain
+grounded and executive-ready
+- Experience with Google Workspace including Gmail, Docs, Sheets, Slides, Meet and Chat
+- Must be proficient in Microsoft Excel, PowerPoint and Word
+- Possess business research acumen
+- Knowledge of data collection methods, data manipulation, data warehousing and mining
+- Ability to simplify information and effectively summarize and present
+- Manage multiple projects spanning quantitative and qualitative disciplines
+- Comfortable with ambiguity and able to work autonomously
+- Flexibility to adapt to changing priorities and multiple tasks
+- Ability to take initiative and must have the confidence to learn in a “live” environment
+Activities:
+- AI Agent and Workflow Development – design, configure, test, and refine multi-step AI agents, subagent architectures, and reusable skills (using platforms
+such as Glean and Google Gemini) to automate account intelligence.
+- Stakeholder Discovery and Output Validation – partner directly with Sales, Business Development, Engineering, and After-Market Services leaders to scope
+business problems, curate controlled knowledge bases and role personas, stress-test agent reasoning against live opportunities, and ensure high factual accuracy
+- Commercial Systems and Data Integration – synthesize structured and unstructured data across Dynamics 365 CRM, Google Workspace, internal trackers, and public
+financial/market filings to power unified account views (such as our Account 360 Hub), live outreach trackers, and pipeline analytics
+- Sales Enablement and Change Adoption – translate AI tools, prompt frameworks, and CRM quoting or governance workflows into clear, user-friendly slide decks,
+short walkthrough videos, standard operating procedures (SOPs), and updates to the Sales Learning Portal and LMS
+- Commercial Operations and Data Integrity – support CRM funnel hygiene, executive reporting quality checks, tool adoption tracking, and ad-hoc strategic
+workshop or go-to-market analyses
+Physical Demands, duties of this position are varied and will include:
+- Duties of this position are performed in a normal office environment.
+- Duties may require extended periods of sitting and sustained visual concentration on a computer monitor or on numbers and other detailed data.
+- Repetitive manual movements (e.g., data entry, using a computer mouse, using a calculator, etc.) are frequently required.
+Salary
+The range described in this posting is an estimate by the Company, and may change based on several factors, including but not limited to a change in the duties
+covered by the job posting, or the credentials, experience or geographic jurisdiction of the successful candidate.
+The hourly wage is determined by the years of study completed and is non-negotiable as per company policy.
+Hourly Wage: $23-30 CAD/hr
+Additional Details
+Area: Growth Enablement / Commercial Excellence (Marketing & Business Development)
+Start Date: May 2027
+Location: Remote, with occasional travel to 5140 Yonge St., Toronto, ON
+Vacancies: 1 position
+Experience: No Formal Experience Required.
+Education: Enrolled in a University program and working toward the completion of their 3rd year of a 4-year program or 4th year of a 5-year program. This role
+is ideal for students who are studying Business, Marketing, Market Research, Economics or Engineering.
+To apply, please visit www.celestica.com . Please provide a copy of your transcript with your application. Please include your student email address in your
+application.
+Celestica is an equal opportunity employer. All qualified applicants will receive consideration for employment and will not be discriminated against on any
+protected status (including race, religion, national origin, gender, sexual orientation, age, marital status, veteran or disability status or other
+characteristics protected by law).
+At Celestica we are committed to fostering an inclusive, accessible environment, where all employees and customers feel valued, respected and supported. Special
+arrangements can be made for candidates who need it throughout the hiring process. Please indicate your needs and we will work with you to meet them.
+COMPANY OVERVIEW:
+Celestica, Inc. (NYSE: CLS; TSX: CLS) is a technology leader dedicated to driving customer success and market advancements. With deep expertise in design,
+engineering, manufacturing, supply chain, and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and
+advances technologies in high-growth markets. With a talented team and a strategic global network, Celestica helps its customers achieve competitive advantages.
+Today, Celestica delivers innovative supply chain solutions globally to customers in strategic two operating and reporting segments: Advanced Technology
+Solutions (ATS) and Connectivity and Cloud Solutions (CC):
+ATS: This segment serves customers in complex,

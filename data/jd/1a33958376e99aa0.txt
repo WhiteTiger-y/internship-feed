@@ -1,0 +1,76 @@
+Innovation: We look to our employees to implement new ideas and improve the way we do things
+Collaboration: Students work as part of global teams, enabled by collaborative technology
+Sustainability: We uphold strong ethics, reduce our impact on the environment and empower employees to give back to the community with two paid days off per
+year to volunteer
+Development opportunities: including soft skills courses, innovation projects and mentorship
+Networking: Strategically build your professional network to advance your career and deepen relationships across your peers and colleagues.
+Fun: Our interns have the opportunity to participate in fun activities including intern social events, Celestica’s charitable initiatives and our Spirit Week
+activities
+About this opportunity:
+Students who excel in this position enjoy creating/fixing processes and tools to support global Engineering Teams (Design of Hardware, Software, Test and other
+Solutions) and create/maintain systems and tools needed to drive our services business, tools and analytics/reporting.
+This role supports our ATS Engineering Services group, which designs and develops products and tests solutions for our internal and external customers. The
+Engineering Intern will collect and analyze data, build interactive reports and dashboards, develop, document and communicate business requirements and
+processes, and work with various engineering teams to improve project management efficiency and administer solutions. The Intern will enjoy a stimulating and
+challenging work environment in a highly motivated team. We are looking for a team player who is able to learn quickly, is self-motivated, and has excellent
+analytical abilities. The candidate will have the opportunity to learn and contribute to several key enabling functions in the Global Engineering Services
+Organization, including Business Intelligence Development, Tool Development Projects, Data Analytics & Reporting, Google Apps Script Development, and Tools
+enabling Project Management of Engineering Projects.
+The Intern should be familiar with data analytics with excel and experience with PowerBI is an asset. A strong programming background (on various software
+platforms) is an asset.
+Preferred Skills:
+Strong understanding of Excel/Google Sheets
+Strong knowledge of programming (Javascript preferred)
+Excellent analytical, technical, troubleshooting and problem solving skills
+Ability to manage time, be organized, and work with minimal supervision
+Detail oriented with a quality mindset
+Ability to manage multiple, complex priorities within demanding time frames with attention to detail
+Experience with PowerBI is an asset. We are prepared to provide full training for those without prior experience. It is expected that at the end of the
+internship, the intern will be a fully trained PowerBI data analyst.
+Experience with SQL is highly desirable, but not required.
+Experience developing custom Google App Scripts is an asset, but not required.
+Strong communication skills
+Strong self-motivation
+Activities:
+Data analytics of rich datasets streaming from multiple sites in a multinational organization.
+Work with business owners and team leaders to create business requirements for the creation and update of PowerBI dashboards, other data analytics, and monthly
+reports.
+Administer Global Database platform and analytic dashboards including development and continuous improvement.
+Usage/Creation of AI agents/automations to improve efficiency
+Interpretation of data for monthly executive reviews.
+Work closely in cross-functional Engineering and IT teams, as well as business partners to deliver solutions.
+Create & provide system training to end users.
+Participate in various IT/Engineering tool projects as required.
+Physical Demands, duties of this position are varied and will include:
+Duties of this position are performed in a normal office environment.
+Duties may require extended periods of sitting and sustained visual concentration on a computer monitor or on numbers and other detailed data.
+Repetitive manual movements (e.g., data entry, using a computer mouse, using a calculator, etc.) are frequently required.
+Salary
+The range described in this posting is an estimate by the Company, and may change based on several factors, including but not limited to a change in the duties
+covered by the job posting, or the credentials, experience or geographic jurisdiction of the successful candidate.
+The hourly wage is determined by the years of study completed and is non-negotiable as per company policy.
+Hourly Wage: $23-30 CAD/hr
+Area: Global Engineering & Product Development
+Start Date: May 2027
+Location: 5140 Yonge St, Toronto, ON
+Vacancies: 3
+Experience: No Formal Experience Required.
+Education: Enrollment in a University Internship/Co-op program, completing 3rd year of an Engineering or Computer Science Program.
+***As this position involves work that is subject to the Canadian Government's Controlled Goods Program (CGP), your employment offer is conditional upon the
+successful completion of a security assessment by Celestica and/or its authorized agents, per the Controlled Goods Regulations.
+To apply, please visit www.celestica.com . Please provide a copy of your transcript with your application. Please include your student email address in your
+application.
+Celestica is an equal opportunity employer. All qualified applicants will receive consideration for employment and will not be discriminated against on any
+protected status (including race, religion, national origin, gender, sexual orientation, age, marital status, veteran or disability status or other
+characteristics protected by law).
+At Celestica we are committed to fostering an inclusive, accessible environment, where all employees and customers feel valued, respected and supported. Special
+arrangements can be made for candidates who need it throughout the hiring process. Please indicate your needs and we will work with you to meet them.
+COMPANY OVERVIEW:
+Celestica, Inc. (NYSE: CLS; TSX: CLS) is a technology leader dedicated to driving customer success and market advancements. With deep expertise in design,
+engineering, manufacturing, supply chain, and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and
+advances technologies in high-growth markets. With a talented team and a strategic global network, Celestica helps its customers achieve competitive advantages.
+Today, Celestica delivers innovative supply chain solutions globally to customers in strategic two operating and reporting segments: Advanced Technology
+Solutions (ATS) and Connectivity and Cloud Solutions (CC):
+ATS: This segment serves customers in complex, regulated and high-reliability markets such as Industrial & Smart Energy, Aerospace & Defense, Semiconductor
+Capital Equipment, and HealthTech. It is engineering led, with deep expertise in design, manufacturing and lifecycle solutions.
+CCS: This segment focuses o

@@ -1,0 +1,45 @@
+Union Tank Car Company As a part of the global industrial organization Marmon Holdings—which is backed by Berkshire Hathaway—you’ll be doing things that matter,
+leading at every level, and winning a better way. We’re committed to making a positive impact on the world, providing you with diverse learning and working
+opportunities, and fostering a culture where everyone’s empowered to be their best. Position Summary: The AI Development Intern will join Marmon Rail’s Data
+Services team to develop the Data Catalog Assistant, an AI-powered tool that answers questions about company data tables, fields, business rules, and legacy-to-
+new data mappings with source citations. The intern will build and evaluate AI tools, contribute to the internal Data Services Portal, and collaborate with
+engineering and ERP teams. This role provides practical experience in enterprise AI development, software engineering, data platforms, and responsible AI
+practices. This internship is a full-time hybrid-based position requiring 4 days in the Chicago office. Primary responsibilities and/or essential functions
+include, but are not limited to: · Build the Data Catalog Assistant using Claude Code, Claude models on Azure AI Foundry, and Model Context Protocol (MCP)
+tools. · Develop metadata-retrieval tools to find fields, describe tables, explain business rules, and map legacy fields to the canonical data model, with
+citations for each answer. · Create and maintain an evaluation set of approximately 100 questions and expected answers with Data Services engineers and the ERP
+data-mapping team. · Implement an evaluation harness to measure answer accuracy and citation correctness, establish a baseline, and track improvements. · Build
+an Intern Program page and a role-gated Ask page in the Data Services Portal using Next.js and TypeScript. · Follow the team’s software development workflow,
+including Jira tickets, Git branches, pull requests, code review, tests, and development-environment deployments. · Package the assistant’s capabilities as an
+installable Claude Code skill and document the solution for handover. · Participate in daily standups, provide end-of-day updates, and demonstrate progress at
+weekly team meetings. · Collaborate with Data Services, ERP data-mapping and ERP Reporting teams, including the ERP Reporting intern. · Prepare a capstone
+presentation with a live demonstration, accuracy results, accomplishments, and next steps. · Follow company AI usage, confidentiality, access-control, data-
+sensitivity, and software security requirements; use internal-tier metadata only, without restricted data or production writes. Project Charter: Project Title:
+Data Catalog Assistant Objective: Build a source-citing AI assistant for Marmon Rail metadata and measure answer accuracy and citation correctness. Business
+Need: Make information across the Data Services catalog, NADB dictionary, ontology, mapping workbooks, and legacy ETL analysis easier to locate and understand.
+Scope: Deliver a metadata-only MCP server, evaluation harness, role-gated Portal Ask page, and installable Claude Code skill; exclude restricted data and
+production writes. Expected Deliverable: Week 2: Intern Program page; week 6: MCP server and first accuracy baseline; week 10: Ask page, approximately 100
+evaluation questions, skill, documentation and handover; week 11: capstone demonstration. Success Measure: Core capabilities delivered by week 6 and target
+capabilities by week 10; measured accuracy and citation correctness improvements, reviewed code and tests, development deployment, and engineer-accepted
+handover. Required Qualifications: · Currently enrolled in a bachelor’s or master’s degree program in Computer Science, Software Engineering, Data Science, or a
+related field. · Programming experience in Python or TypeScript/JavaScript and familiarity with Git. · Clear written and verbal communication skills, including
+the ability to explain technical work to non-technical colleagues. · Curiosity about AI agents, willingness to learn new tools, and ability to collaborate
+across teams. · Ability to work on-site in the Chicago office from June 1 through August 13, 2027. Preferred Qualifications: Academic, personal, or professional
+projects using large language model APIs, retrieval systems, or AI agents. Web development experience with React or Next.js, or experience working with REST
+APIs. Knowledge of SQL and basic data modeling concepts. Experience using AI coding assistants such as Claude Code, GitHub Copilot, or Cursor. Examples of
+sharing technical knowledge through presentations, writing, tutorials, or open-source contributions. Interest in software testing and evaluation of AI answer
+quality and correctness. Skills and Experience the Intern will Gain: · Building AI agent tools with MCP and Claude models on Azure AI Foundry. · Implementing
+retrieval over documentation and structured metadata with traceable source citations. · Designing AI evaluation question sets, automated scoring, and accuracy
+reports. · Full-stack development using Next.js and TypeScript in a role-based enterprise application. · Experience with Jira, Git, pull requests, code reviews,
+testing, and deployments. · Knowledge of railcar leasing and repair data, ERP migration, and cross-location technical collaboration. · Responsible use of AI
+coding agents, verification of generated output, and enterprise data sensitivity policies. Intern Supervision and Support: The hosting supervisor, Michael
+Whang, IT Delivery Manager, Data Services, will meet with the intern at least weekly to review progress, priorities, and support needs. The intern will work on-
+site in Chicago with a local contact, while the manager provides daily guidance via Teams from Oakville, Ontario. A Data Services engineer will serve as
+technical mentor. The supervisor will provide clear goals, training, feedback, capstone support, and career development conversations. Work Environment and
+Physical Requirements: · Ability to work on-site in a professional office environment in Chicago for the scheduled summer internship period. · Ability to
+perform computer-based software development, documentation, virtual meetings, and collaborative technical work. · Ability to communicate and collaborate with
+colleagues across locations using Microsoft Teams and other approved tools. · Ability to follow applicable workplace safety, information security,
+confidentiality, and data-access policies. Disclaimer: The duties and responsibilities listed above are not intended to be an exhaustive list of all work
+performed in this role. Assignments may change based on business and project needs. Reasonable accommodations may be made to enable qualified individuals to
+perform the essential functions of the position. Pay Range: 23.40 - 28.60 We offer a comprehensive benefits package that may include medical, dental, vision,
+401k matching, and more! Following receipt of a conditional offer of employment, candidates

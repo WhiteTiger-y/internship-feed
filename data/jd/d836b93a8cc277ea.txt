@@ -1,0 +1,95 @@
+18928
+Job Location(s):
+Broomfield, CO, US, 80021
+Time in Office:
+Onsite
+At Crocs, Inc., every career offers a chance to make a real impact. No two journeys look the same. And that's exactly how we like it. Whether you’re welcoming
+customers into our stores, collaborating with global teams at our headquarters, or keeping operations moving at our distribution centers, your impact is real
+and valued. At Crocs, Inc. you’re not expected to fit a mold. You’re encouraged to break it and create something better.
+Overview
+Crocs, Inc. internships provide an inclusive and comprehensive experience that equips early career professionals with the tools to align their passions with
+meaningful work. Our 10 week summer internship program offers hands on learning, personal and professional networking opportunities, and exposure to projects
+that directly impact the business. We are building the future of the business, and we want you to be a part of it!
+As part of our Applied AI Team, interns will help identify opportunities to automate work and improve employee experiences by building practical AI
+solutions—especially AI agents—using the best available tools for the job (for example: AgentForce, Microsoft Copilot Studio, Atlassian Rovo Dev, and other
+emerging platforms). You’ll partner with business teams to understand real workflows, design and test solutions, and deliver capabilities that create measurable
+impact.
+Our 2027 summer internship program will run from June 7 through August 13.
+What You'll Do
+- Partner with business stakeholders to understand workflows, pain points, and repeatable tasks; translate them into clear automation / agent opportunities.
+- Prototype, build, and iterate AI agents using platforms such as AgentForce, Microsoft Copilot Studio, Atlassian Rovo Dev, and other tools as appropriate.
+- Design high-quality prompts, conversation flows, and tool/function integrations (e.g., APIs, knowledge sources, and internal systems) to enable reliable agent
+behavior.
+- Evaluate agent performance and safety through testing and response validation; document findings and recommend improvements to increase accuracy and
+usability.
+- Curate and maintain supporting knowledge (FAQs, SOPs, process maps) so agents have trustworthy, up-to-date context.
+- Create documentation, enablement materials, and demos to support rollout, training, adoption, and ongoing improvement.
+- Collaborate with Applied AI Team members and cross-functional partners, demonstrating strong communication, curiosity, and a bias toward action.
+What You'll Bring to the Table
+- Currently pursuing or recently completed a degree in Computer Science, Software Engineering, Data Science, Information Technology, Business Analytics, or a
+related field (expected graduation between May 2027 - May 2028 preferred)
+- Strong analytical thinking, technically curious, and comfortable learning new tools quickly in a fast-paced environment.
+- Strong communication and collaboration skills; able to work with non-technical partners to understand processes and identify what can be automated.
+- Experience (academic, personal, or internship) with one or more of: LLMs, prompt engineering, agent frameworks, conversational design, RAG, or workflow
+automation.
+- Basic programming/scripting ability (e.g., Python or JavaScript) and familiarity with APIs and data formats (e.g., JSON) is a plus.
+- Strong problem-solving skills, attention to detail, and ability to prioritize, manage, and meet deadlines.
+- Must permanently reside and work in the U.S.
+- Must be open to relocating to the Broomfield, CO or Westwood, MA area upon graduation for consideration for full-time in office position.
+#LI-AF1
+Crocs is an Equal Opportunity Employer committed to a diverse and inclusive work environment.
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national
+origin, or disability, or any other classification protected by law.
+Title: Applied AI Intern
+Salary or Pay Range: $27/hr
+Pay offered will vary based on job-related factors such as location, experience, training, skills, and abilities.
+At Crocs, Inc. we believe in the power of a blend of in-person and virtual collaboration to drive creativity and strengthen relationships. Your participation in
+this flexible schedule plays a key role in building a connected and successful team. In-office requirements vary by our work personas: Resident (5 days),
+Collaborator (4 days), Connector (2-3 days), Explorer (fully remote). This role has been aligned to the Collaborator persona.
+The application window is 45 days, but applicants are encouraged to apply as soon as possible after the posting date in order to ensure optimal consideration.
+The posting will be removed if the job is filled before the application window deadline.
+This organization participates in E-Verify .
+Job Category: Corporate
+Nearest Major Market: Denver
+Apply now »
+Find similar jobs:
+Crocs Inc Jobs
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you
+can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to
+offer.
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these cookies.
+Consent to all Functional Cookies
+Show More Details
+Functional Cookies
+Provider
+Description
+Enabled
+Vimeo
+Vimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or
+interact with Vimeo videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider Vimeo
+YouTube
+YouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. 

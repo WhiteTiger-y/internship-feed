@@ -1,0 +1,45 @@
+Union Tank Car Company As a part of the global industrial organization Marmon Holdings—which is backed by Berkshire Hathaway—you’ll be doing things that matter,
+leading at every level, and winning a better way. We’re committed to making a positive impact on the world, providing you with diverse learning and working
+opportunities, and fostering a culture where everyone’s empowered to be their best. Position Summary: The ERP Data Reporting Intern will support the ERP
+Reporting team within Digital Transformation & IT Delivery as Marmon Rail transitions leasing, finance, and repair operations to Microsoft Dynamics 365 and a
+new data platform. The intern will build the first version of the Enterprise KPI Catalog, establishing consistent, traceable definitions for key business
+measures. This role offers practical experience in reporting logic, data governance, analytics, AI-assisted development, and cross-functional business
+collaboration. This internship is a full-time hybrid-based position requiring 4 days in the Chicago office. Primary responsibilities and/or essential functions
+include, but are not limited to: · Review legacy Cognos report specifications, SQL, and reporting inventories to identify how business measures are calculated.
+· Use Claude Code, an AI coding agent, to support extraction of report logic while verifying results and maintaining an audit trail. · Identify duplicate or
+conflicting KPI calculations and document differences in a conflicts register. · Draft plain-language KPI definitions, including formulas, grain, dimensions,
+ownership, source, and sensitivity. · Review proposed definitions with Leasing, Finance, Commercial, and Data Services stakeholders and record endorsement
+status. · Build and maintain a traceable Enterprise KPI Catalog, beginning with Leasing measures and expanding to a second domain as time permits. · Document a
+repeatable method for extracting KPI definitions from legacy reports for future ERP reporting phases. · Track assignments in Jira, participate in daily
+standups, provide end-of-day updates, and demonstrate progress weekly. · Coordinate with the ERP Reporting Lead, Data Services technical mentor, functional
+leads, and AI Development intern. · Prepare a final capstone presentation covering catalog results, definition conflicts, extraction methodology, and
+recommendations; follow company data-security and AI usage policies. Project Charter: Project Title: Enterprise KPI Catalog v1 Objective: Document consistent
+KPI definitions traced to legacy reports, starting with Leasing. Business Need: Resolve conflicting legacy calculations for trusted Power BI and AI reporting.
+Scope: Extract Cognos/SQL logic; document KPI fields, conflicts, approvals, and repeatable method. Exclude restricted and production data. Expected Deliverable:
+Week 6: ~40 Leasing KPIs and conflicts register. Week 10: 75+ KPIs, repeatable method and handover. Week 11: capstone. Success Measure: KPIs traced to reports;
+conflicts recorded; reviews completed; steward can repeat extraction. Required Qualifications: · Currently pursuing a bachelor’s or master’s degree in Data
+Science, Information Systems, Computer Science, Statistics, Business Analytics, or a related field. · Working knowledge of SQL or data analysis using Python,
+Excel, or Power BI. · Clear written and verbal communication skills, including the ability to ask questions of business stakeholders. · Curiosity about business
+performance measures and willingness to learn new technologies, including AI agents. · Ability to work on-site in the Chicago office from June 1 through August
+13, 2027. · Ability to organize work, validate findings, document decisions, and collaborate effectively with technical and business partners. Preferred
+Qualifications: Experience with Python, Power BI, or another business intelligence tool. Coursework or projects involving data modeling, databases, or financial
+or operational reporting. Experience using AI coding assistants or large language model tools in academic or personal projects. Experience sharing technical
+findings through presentations, tutorials, or written reports; interest in leasing, transportation, finance, or industrial operations. Skills and Experience the
+Intern will Gain: · Experience reverse-engineering SQL and report specifications to explain business metrics. · Understanding of data modeling, measures, grain,
+dimensions, and certified Power BI semantic models. · Practical use of Claude Code and AI-assisted workflows, including prompt planning, output verification,
+and audit trails. · Knowledge of KPI governance, data stewardship, sensitivity tiers, and ERP transformation in railcar leasing, finance, and repair. ·
+Experience with Jira, Git, peer reviews, stakeholder alignment, weekly demonstrations, and presenting results to leadership. Intern Supervision and Support: The
+hosting supervisor, ERP Reporting Lead Stephanie Webb, will hold a one-on-one meeting with the intern at least weekly to review progress, priorities, and
+support needs. The supervisor and technical mentor will provide training, feedback, clear deliverables, and support for the capstone project, while discussing
+the intern’s career interests and development opportunities. Work Environment and Physical Requirements: · Ability to work on-site in a professional office
+environment in Chicago during the 2027 summer internship program. · Ability to use a computer and standard office equipment for extended periods while reviewing
+reports and data. · Ability to attend meetings, communicate with stakeholders, and participate in virtual or in-person demonstrations. · Ability to comply with
+company confidentiality, information-security, data-access, and responsible AI requirements. Disclaimer: The duties and responsibilities listed above are not
+intended to be an exhaustive list of all work performed in this role. Assignments may change based on business and project needs. Reasonable accommodations may
+be made to enable qualified individuals to perform the essential functions of the position. Pay Range: 23.40 - 28.60 We offer a comprehensive benefits package
+that may include medical, dental, vision, 401k matching, and more! Following receipt of a conditional offer of employment, candidates will be required to
+complete additional job-related screening processes as permitted or required by applicable law. We are an equal opportunity employer, and all applicants will be
+considered for employment without attention to their membership in any protected class. If you require any reasonable accommodation to complete your application
+or any part of the recruiting process, please email your request to careers@marmon.com, and please be sure to include the title and the location of the position
+for which you are applying. Welcome to the biggest small business you’ll ever find. Part of Berkshire Hathaway, Marmon is a global industrial organization made
+of 11 industry groups with 30K employees and $12 billion i

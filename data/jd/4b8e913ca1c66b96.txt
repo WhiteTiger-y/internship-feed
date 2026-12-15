@@ -1,0 +1,47 @@
+Description
+Propio Language Services is a provider of the highest quality interpretation, translation, and localization services. Our people take pride in every resource we
+offer, and our users always have access to the best technology, support, and experience. We are driven by our passion for innovation, growth, and connecting
+people. If you believe in the transformative power of technology-driven solutions and meaningful communication, Propio could be the ideal place for you.
+Propio’s Summer Internship Program is a nine+ week experience that offers students the opportunity to engage in real-world client work while receiving
+mentorship from industry-leading professionals. As an intern, you’ll make meaningful contributions from day one because we believe you are the future of our
+business.
+Program Benefits:
+- Onsite experience that promotes hands-on learning, team engagement, and a deeper understanding of our company culture
+- Competitive hourly pay
+- One-on-one mentorship with experienced professionals
+- Ongoing learning and development
+- Networking opportunities and social events with peers and professionals
+- Potential for full-time employment upon graduation
+Position Overview
+We are seeking a motivated and ambitious AI Engineering Intern to join our team. This internship provides hands-on experience in various software engineering
+functions including software development, DevOps, and quality assurance. In this role, you will gain exposure to the full suite of AI engineering operations and
+contribute to meaningful projects in a fast-paced environment.
+Responsibilities:
+- Assist in the design, development, testing, and deployment of production AI systems
+- Collaborate with internal teams on real-world projects
+- Write clean, maintainable, and well-documented code under the guidance of senior engineers
+- Participate in code reviews, debugging sessions, and sprint planning meetings
+- Help identify bugs and performance issues through testing and troubleshooting
+- Support the development of internal tools, features, or enhancements based on team needs
+- Contribute to documentation of technical processes, APIs, and system designs
+- Learn and apply best practices in version control (e.g., Git), agile development, and DevOps processes
+- Stay up to date with emerging technologies, programming languages, and software development trends
+- Take ownership of a small project or feature from concept to completion, with mentorship from the team
+Requirements
+Qualifications:
+- Currently pursuing a degree in Computer Science, or Computer Systems degree or a related field
+- Minimum of a 3.0 GPA strongly preferred
+- Active involvement in campus, community, or other volunteer activities and/or organizations preferred
+- Strong written and verbal communication skills
+- High level of confidentiality and professionalism
+- Excellent attention to detail and organizational skills
+- Basic knowledge of Microsoft Office Suite (Word, Excel, Outlook, PowerPoint)
+- Interest in learning and contributing to programming languages and frameworks (LangChain, PyTorch, etc)
+- Prior internship or office experience a plus, but not required
+- Candidates must be legally authorized to work in the United States on a full-time basis without requiring future sponsorship for employment visa status
+What You’ll Gain
+- Exposure to real-world software development processes and systems
+- Experience working with cross-functional teams
+- Mentorship and support from industry leading software engineering professionals
+- Opportunities to make meaningful contributions to organizational projects
+- A stronger understanding of career paths within software development and engineering

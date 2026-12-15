@@ -1,0 +1,58 @@
+Job Category
+Interns/Temp
+Job Subcategory
+Intern (Technical-Engineering)
+Hire Type
+Intern
+Base Salary Range: $0 - $ 0
+Descriptions & Requirements
+Job Description and Requirements
+Introduction:
+We Are: "Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver
+industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of
+industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow."
+Internship Experience: "At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams
+worldwide—and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your
+opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path.
+Join us and start shaping your future today!"
+Mission Statement: "Our mission is to empower innovators to drive human advancement . Together, we embrace agility, have the courage to challenge what’s
+possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We’re creating a culture where people can thrive,
+bold ideas can grow, and together we can shape what’s next."
+What You’ll Be Doing:
+- Explore, prototype, and evaluate AI algorithms and AI-driven solutions for engineering use cases, with support from experienced engineers and mentors.
+- Prepare and analyze project data—checking quality, documenting assumptions, and following applicable data protection and security requirements.
+- Develop, test, and debug AI prototypes and supporting software components using Java, Go (Golang), or TypeScript (and other approved tools/frameworks as
+needed).
+- Compare AI approaches against project requirements and baseline results; document strengths, limitations, and opportunities for improvement.
+- Collaborate with engineering and product partners to integrate promising AI capabilities into software and workflows, contributing reusable code and clear
+documentation.
+What You’ll Need:
+- Currently pursuing a Master’s degree (preferred) or Bachelor’s degree in Artificial Intelligence, Computer Science, Data Science, Computer Engineering,
+Software Engineering, Electrical/Electronic Engineering, or a related technical field (final-year students preferred; strong penultimate-year candidates may be
+considered).
+- Proficiency in at least one programming language: Java , Go (Golang) , or TypeScript , including the ability to write, test, and debug code.
+- Strong understanding of computer science and software engineering fundamentals.
+- Foundational understanding of AI or machine learning concepts demonstrated through coursework, academic projects, or practical experience.
+- Analytical approach to working with data, evaluating results, and investigating unexpected outcomes.
+- Ability to collaborate with experienced software engineers and AI architects; strong communication skills and willingness to learn.
+- Preferred: Familiarity with databases and database technologies; exposure to AI agents/agentic AI, intelligent automation, and AI-enabled workflows;
+familiarity with cloud computing and cloud-based applications (including exposure to cloud-based simulation technologies); and prior hands-on experience through
+academic projects, internships, or other practical software development work.
+Key Program Facts:
+- Program Length: 12 weeks
+- Location: Sunnyvale, United States
+- Working Model: Hybrid
+- Full-Time/Part-Time: Full-Time.
+- Start Date: May 2027
+Equal Opportunity Statement:
+"Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age,
+color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other
+characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us."
+At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment
+without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability.
+In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health,
+wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related
+factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The
+base salary range for this role is across the U.S.
+Back to job list
+Apply

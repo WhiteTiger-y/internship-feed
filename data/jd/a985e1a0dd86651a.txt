@@ -1,0 +1,64 @@
+Description
+Do you enjoy solving challenging scientific problems at the intersection of quantum computing, physics, and computational science?
+Are you eager to develop innovative approaches that advance quantum computing and explore its potential for solving real-world problems?
+Do you want to collaborate with a multidisciplinary team of quantum scientists and engineers conducting cutting-edge research?
+If you are studying physics, computer science, mathematics, engineering, or a related field and want to develop your research and computational skills in
+quantum information science, we'd love to have you join our team!
+We are seeking motivated undergraduate and graduate interns to help us advance the theory, modeling, and computational methods underlying quantum computing. As
+a member of our team, you'll contribute to research spanning quantum algorithms, quantum error correction, quantum characterization, noise modeling and control,
+and quantum software development. This includes developing theoretical and computational approaches, implementing numerical simulations, and investigating
+strategies for improving the performance and reliability of quantum computing systems. You will work closely with experienced quantum scientists and engineers
+on challenging research problems, gaining hands-on experience in fundamental and applied quantum computing research. We strive to cultivate an environment of
+collaboration, mentorship, and innovation, where interns can make meaningful contributions to ongoing research efforts.
+Qualifications
+You meet our minimum qualifications for the job if you...
+- Are pursuing a Bachelor's, Master's, or PhD degree in Physics, Computer Science, Mathematics, Electrical Engineering, Quantum Engineering, or a closely
+related field.
+- Have foundational knowledge of quantum mechanics or quantum computing through coursework, independent study, or research experience.
+- Have experience with scientific programming or software development using Python, C++, Julia, or a similar programming language.
+- Have familiarity with mathematical and computational methods relevant to quantum computing, including linear algebra, numerical methods, or probability and
+statistics.
+- Are interested in developing research skills in quantum information science, including quantum algorithms, quantum error correction, quantum dynamics, or
+quantum software development.
+- Have strong analytical and problem-solving skills and a desire to work in an interdisciplinary, collaborative research environment.
+- Have effective written and verbal communication skills and an eagerness to learn from and contribute to a team of researchers.
+- Have a minimum overall GPA of 3.0/4.0.
+- Are a U.S. citizen. U.S. citizenship is required to access APL's networks and facilities, subject to applicable laws.
+You'll go above and beyond our minimum requirements if you…
+- Have completed coursework or participated in research involving quantum computing, quantum information theory, quantum algorithms, or quantum error
+correction.
+- Have experience developing or simulating quantum circuits using quantum programming frameworks such as Qiskit, Cirq, PennyLane, or similar software tools.
+- Have experience with scientific computing libraries such as NumPy, SciPy, or related numerical simulation and optimization tools.
+- Have familiarity with either near-term or fault-tolerant quantum algorithms
+- Have knowledge of quantum error correction, fault-tolerant quantum computing, or approaches for mitigating errors in quantum systems.
+- Have experience modeling quantum dynamics, open quantum systems, or the effects of noise and decoherence on quantum computing devices.
+- Have experience with numerical simulation techniques, high-performance computing, or computational methods for studying quantum systems.
+- Have participated in undergraduate or graduate research projects, contributed to scientific publications or presentations, or demonstrated an ability to
+conduct independent technical investigations.
+About Us
+Why Work at APL?
+The Johns Hopkins University Applied Physics Laboratory (APL) brings world-class expertise to our nation’s most critical defense, security, space and science
+challenges. While we are dedicated to solving complex challenges and pioneering new technologies, what makes us truly outstanding is our culture. We offer a
+vibrant, welcoming atmosphere where you can bring your authentic self to work, continue to grow, and build strong connections with inspiring teammates.
+At APL, we celebrate our differences of perspectives and encourage creativity and bold, new ideas. Our employees enjoy generous benefits, including a robust
+education assistance program, unparalleled retirement contributions, and a healthy work/life balance. APL’s campus is located in the Baltimore-Washington metro
+area. Learn more about our career opportunities at https://www.jhuapl.edu/careers .
+All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, gender identity or expression, sexual
+orientation, national origin, age, physical or mental disability, genetic information, veteran status, occupation, marital or familial status, political
+opinion, personal appearance, or any other characteristic protected by applicable law. APL is committed to providing reasonable accommodation to individuals of
+all abilities, including those with disabilities. If you require a reasonable accommodation to participate in any part of the hiring process, please contact
+Accessibility@jhuapl.edu .
+The referenced pay range is based on JHU APL’s good faith belief at the time of posting. Actual compensation may vary based on factors such as geographic
+location, work experience, market conditions, education/training and skill level with consideration for internal parity. For salaried employees scheduled to
+work less than 40 hours per week, annual salary will be prorated based on the number of hours worked. APL may offer bonuses or other forms of compensation per
+internal policy and/or contractual designation. Additional compensation may be provided in the form of a sign-on bonus, relocation benefits, locality allowance
+or discretionary payments for exceptional performance. APL provides eligible staff with a comprehensive benefits package including retirement plans, paid time
+off, medical, dental, vision, life insurance, short-term disability, long-term disability, flexible spending accounts, education assistance, and training and
+development. Applications are accepted on a rolling basis.
+Minimum Rate
+$22.60 Hourly
+Maximum Rate
+$47.95 Hourly
+Do you enjoy solving challenging scientific problems at the intersection of quantum computing, physics, and computational science?
+Are you eager to develop innovative approaches that advance quantum computing and explore its potential for solving real-world problems?
+Do you want to collaborate with a multidisciplinary team of quantum scientists and engineers 

@@ -1,0 +1,83 @@
+Job Title:
+Engineering Automation and AI Intern
+Location:
+San Diego, CA, US, 92121
+Business Unit:
+Energy Conversion Solutions
+Posting Date:
+Dec 10, 2026
+Job Description:
+About Us:
+Join AMETEK Programmable Power , a leader in cutting-edge programmable power solutions and systems. We specialize in designing and delivering precision AC and
+DC programmable power supplies, electronic loads, power subsystems, and compliance test solutions. If you're ready to work at the forefront of differentiated
+power technologies, this is your opportunity to make an impact in a fast-paced, high-tech environment!
+Ideal candidate will be able to work full-time during the Summer Break (8 weeks) and part-time when school returns.
+Internship Details:
+Detailed Description of Project:
+The AI Internship will support the Engineering department by developing software tools that automate engineering change (EC) release and bill of materials (BOM)
+creation. The effort reduces manual review, prevents the use of obsolete or non-compliant parts, shortens order-to-release lead time, and gives non-engineering
+teams a simple way to generate accurate BOMs.
+Project 1 – EC Release Development Tool.
+- The intern will develop a tool that supports the release of engineering changes (EC). Before formal approval, the tool will automatically run an analysis
+against the Silicon Expert database for the parts on the change, flagging components that are obsolete or not recommended for new designs (NRND) so they are not
+introduced into new designs. The tool will also check the database for all product certifications and block the use of an alternate part when the part appears
+in the critical components file, so that certification status is preserved. Results will be presented as a clear pass/fail report with flagged items for the
+engineer and approver to review before the EC is approved.
+Project 2 – Automated BOM Creation Tool.
+- The intern will automate BOM creation and build the tool to be simple enough that Sales Administration personnel can generate a BOM directly from a customer
+order without engineering involvement. The tool will eliminate delays in the order-to-release cycle and automatically start the release process once the BOM is
+generated. Scope includes defining business rules and configuration logic with Engineering, validating generated BOMs against released product data, building a
+user-friendly interface, testing with Sales Administration users, and producing user guides and process documentation.
+- Expected deliverables: working EC analysis tool integrated with the Silicon Expert data; ARAS; critical-components and certification checks from TUV, CE, cSA,
+UL; automated BOM generation tool with release workflow trigger; test results; and user documentation and training for Engineering and Sales Administration.
+Project 3: Critical Component Risk Management Tool.
+- The intern will build an AI-driven tool that monitors critical components and immediately identifies potential replacement parts. For each part, it will
+calculate the probability of supply risk, check worldwide stock and lead times, and cross-reference lifecycle/NRND data, product certifications, and the
+critical components file. The tool will be linked to incoming supplier obsolescence notices. It will extract the affected part numbers and key dates, compare
+them with AMETEK usage, quantify the exposure, and alert Engineering, Procurement, and Planning with recommended actions. This gives early warning of
+obsolescence, prevents procurement issues, and protects production schedules from delays.
+Preferred concentrations: Computer Science, Software Engineer, Electrical/Computer Engineering
+Knowledge, Skills, and Competency Requirements: Programming (e.g., Python, SQL), database and API integration, data analytics, automation/workflow development,
+Power BI and ARAS (prefer).
+Prior Experience: Student
+Schedule: Monday through Friday
+Compensation
+Employee Type:
+Hourly
+Currency:
+USD
+Salary Minimum:
+55,000
+Salary Maximum:
+65,000
+Incentive:
+No
+Disclaimer: Where a specific pay range is noted, it is a good faith estimate at the time of this posting. The actual salary offered will be based on experience,
+skills, qualifications, market / business considerations, and geographic location.
+For more information on AMETEK's competitive benefits, please click here .
+AMETEK, Inc. is a leading global provider of industrial technology solutions serving a diverse set of attractive niche markets with annual sales over $7.5
+billion.
+AMETEK is committed to making a safer, sustainable, and more productive world a reality. We use differentiated technology solutions to solve our customers’ most
+complex challenges. We employ 22,000 colleagues, in 35 countries, that are grounded by our core values: Ethics and Integrity, Respect for the Individual,
+Inclusion, Teamwork, and Social Responsibility. AMETEK is a component of the S&P 500. Visit https://www.ametek.com/careers for more information.
+We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, national origin,
+religion, sexual orientation, gender identity, status as a veteran, and basis of disability or any other federal, state or local protected class. Individuals
+who need a reasonable accommodation because of a disability for any part of the employment process should call 1 (866) 263-8359.
+Nearest Major Market: San Diego
+Apply now »
+Find similar jobs:
+Internships & Apprenticeships,
+Energy Conversion Solutions
+- HOME PAGE
+- TERMS OF USE
+- ABOUT US
+- PRIVACY
+- COOKIES
+- CCPA APPLICANT PRIVACY NOTICE
+- DO NOT SELL OR SHARE MY PERSONAL INFORMATION
+- VIEW ALL JOBS
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+©2024 AMETEK.Inc. All rights reserved.
