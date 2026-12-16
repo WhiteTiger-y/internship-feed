@@ -1,0 +1,42 @@
+RETHINK MANUFACTURING
+The only way to ignite change is to build the best team. At Bright Machines, we’re innovators and experts in our craft who have joined together to manufacture
+the AI and data center infrastructure at the edge. We believe unifying software, intelligent automation, and data is the answer to delivering quality and
+flexibility at scale. We deliver products to meet the demands of today while continuously investing in our Bright Factory model to take advantage of what comes
+next.
+Working with us means you’ll have the opportunity to make lasting, impactful changes for our company and our customers. If you’re ready to apply your
+exceptional skills to a brighter way of manufacturing AI infrastructure, we’d love to speak with you.
+About The Role
+As a Robotics Engineering Intern on the Smart Robotics team at Bright Machines, you will work alongside experienced engineers to prototype and validate 6-DOF
+industrial robotic systems. You will gain hands-on exposure to robot control, 3D navigation, motion planning, visual inspection, and applied machine
+learning—helping build and test novel solutions for next-generation manufacturing automation.
+What You’ll Do
+- Prototype and validate robotic systems involving 6-DOF manipulators, end-effectors
+- Assist with machine learning workflows for visual inspection (defect detection, classification) and vision-based navigation (pose estimation, visual servoing)
+- Support motion planning, control, and 3D navigation pipelines (path planning, localization, obstacle avoidance)
+- Design, execute, and document test plans to validate software and hardware performance
+What We Want To See
+- Pursuing a BS or MS in Mechanical Engineering, Mechatronics, Robotics, Electrical Engineering, Aerospace Engineering, Computer Science, or a related field
+- Experience with programming and applied math (e.g., Python, C++, Matlab)
+- Coursework or project experience in robotics, controls, or machine learning
+- Strong communication skills and attention to detail
+- Examples of projects showing your problem-solving approach
+IT WOULD BE GREAT IF YOU HAD
+- Experience with motion planning and controls (e.g., ROS/ROS2, MoveIt)
+- Experience with deep learning frameworks (e.g., PyTorch) for vision or navigation tasks
+- Exposure to 3D navigation, SLAM, visual odometry, or sensor fusion
+- Experience programming robots.
+- Design team experience. (for example: Formula SAE, robotics clubs, etc.)
+- Mechanical design/build experience for fixtures.
+- Experience with metrology, kinematics, and precision mechanisms.
+$40 - $45 an hour
+BE EMPOWERED TO CHANGE AN INDUSTRY
+Bright Machines is a next-generation, AI-enabled manufacturer focused on data center infrastructure production. Bright Machines uses its proprietary AI-based
+robotics and software to assemble AI infrastructure hardware products (i.e., data center servers) for hyperscalers, neoclouds, and leading Original Equipment
+Manufacturers (OEMs) to reduce their time to revenue. With its Bright Factory model, Bright Machines builds higher quality data center infrastructure at scale,
+addresses increasing market demands for computing power due to the surge of AI, and answers the call to the U.S. national mandate to reshore manufacturing.
+Bright Machines is headquartered in the San Francisco Bay Area, California, and has an integration center in Guadalajara, Mexico. The company has been
+recognized as one of Forbes’ AI 50, awarded “Best AI-based Solution for Manufacturing” by AI Breakthrough, named a “Technology Pioneer” by the World Economic
+Forum, and highlighted by several other leading technology and innovation organizations.
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses.
+These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more
+information about how your data is processed, please contact us.

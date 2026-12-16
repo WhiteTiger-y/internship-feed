@@ -1,0 +1,23 @@
+Brewer Science, Inc. is a major innovator of high-technology solutions for the semiconductor / microelectronics markets. We are currently seeking a purpose-
+driven candidate with an ownership mentality to fill an open position as an AI R&D Intern (part-time, 15-20 hours per week). This position will be remote.
+- This position will close on 12/17/2026.
+Summary:
+Develops and implements LLM and AI agent workflows to support scientific research, hypothesis generation, and new-material candidate prioritization. Integrates
+experimental data and computational tools to support R&D initiatives, while prototyping and validating AI-driven solutions in collaboration with scientists.
+Responsibilities:
+- Develop reusable LLM/agent workflows for scientific literature synthesis, hypothesis generation, and new-material candidate prioritization.
+- Integrate experimental datasets and domain-specific computational tools to support research and development activities.
+- Implement evaluation benchmarks, provenance tracking, and human-review checkpoints to ensure accuracy, reliability, and transparency.
+- Prototype and validate an R&D pilot to evaluate the effectiveness and application of AI-driven workflows.
+- Collaborate with scientists and other technical team members to support development and implementation.
+- Maintain code, technical documentation, and workflow processes.
+- Present quantitative results, project findings, and limitations to relevant stakeholders.
+Credentials and Education:
+- A student pursuing a Ph.D. with a research focus on Large Language Models (LLMs).
+Benefits:
+At Brewer Science, we are a Top Workplace, Certified Employee-Owned, Certified B Corp™, and GreenCircle Certified Zero Waste to Landfill. By joining Brewer
+Science, you will be eligible to receive benefits including:
+- Immediately: employee assistance program, paid leave (including community service, wellness breaks, and other special leave)
+- Internship/Co-op/Temp Role Extending more than 90 days: medical, dental, and vision
+Application Process: To apply for this position please complete the online application. This position is open until filled. Screening will begin immediately.
+Equal Employment Opportunity - M/F/Disability/Veterans

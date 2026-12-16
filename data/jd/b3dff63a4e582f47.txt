@@ -1,0 +1,42 @@
+The Position
+Department Summary
+Advances in AI, data, and computational sciences are transforming drug discovery and development. The Computational Sciences Center of Excellence (CS CoE) is a
+single group spanning Genentech Research & Early Development (gRED) and Roche Pharma Research & Early Development (pRED). Its goal is to use data and AI to help
+our scientists deliver new medicines for patients worldwide. Within the CS CoE, AI Biology & Translation (AIBT) develops and applies machine learning across
+many kinds of biological and clinical data to advance target discovery, therapeutic design, and translational decisions. We work closely with biologists,
+clinicians, and engineers across Research to turn our models into scientific and therapeutic impact.
+This internship position is located in South San Francisco, CA, on-site.
+The Opportunity
+- Develop and train deep learning models that predict RNA splicing from DNA sequence.
+- Benchmark the models against existing state-of-the-art methods.
+- Apply the models to interpret the effects of genetic variants, working with members of the department and collaborators across Research.
+- Present research findings to the team, and contribute to publications or conference presentations where appropriate.
+Program Highlights
+- Intensive 12-weeks, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June 2027.
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education: Must be pursuing a PhD (enrolled student).
+Required Majors: Computational Biology, Computer Science, Biology, or related computational field.
+Required Skills
+- Fluent in Python and experienced with a modern deep learning framework (e.g., PyTorch, TensorFlow).
+- Hands-on experience training and evaluating deep learning models.
+- Previous educational exposure to genomics or molecular biology.
+Preferred Knowledge, Skills, And Qualifications
+- Experience with DNA/RNA sequence models (e.g., SpliceAI, Borzoi, AlphaGenome) or variant effect prediction.
+- Familiarity with RNA splicing, gene regulation, or related biological processes.
+- Experience processing and analyzing large-scale genomic or transcriptomic datasets.
+- Experience using AI coding agents or assistants for research or software development.
+- Experience training models on GPU clusters or cloud infrastructure.
+- Excellent communication and collaboration skills, evidenced by publications, public code repositories, or equivalent.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $47.00-$52.00 per hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

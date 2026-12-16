@@ -1,0 +1,45 @@
+Are you excited about robotics, AI, and building real systems that operate in the physical world? Do you enjoy learning by doing and collaborating with
+engineers who turn ideas and research into real-world impact? Our growing robotics startup is looking for a Software Engineering Intern to join our Software
+team.
+In this role, you will work closely with experienced engineers across our software organization, gaining hands-on exposure to building and improving the
+software that powers our robots. Depending on team needs and your interests, your work may span robotics software, autonomy-related systems, data and tooling,
+or machine learning–enabled features. You’ll contribute to real projects while learning how modern software and AI techniques are applied to robots operating in
+dynamic, real-world environments.
+Join us to reimagine the future of human-robot interaction.
+Collaborative Robotics is a team of innovators and builders redefining the future of human-robot interaction. We are working to realize a world where robots are
+a trusted extension of your surroundings. They work, adapt, and react around you — not the other way around.
+This role is located at our Santa Clara, CA headquarters.
+This is a full-time, 3-month (12-week) internship running Summer 2027 (May or June start)
+Key Responsibilities
+- Build AI-powered agents and tools that work with our robotics stack to improve autonomy and performance of our robot
+- Connect agents to robot capabilities through well-defined tool and service interfaces.
+- Set up evaluation for agent behavior in simulation and on real robots, including test scenarios, success metrics and regression tracking.
+- Prototype agent-assisted developer and operations workflows, such as automated test runs, deploy/debug loops and fleet log analysis.
+- Write production-quality Python/C++ with tests, take part in code review, and demo results to the team.
+- Document designs, failure modes and limits so the work can keep going after the internship.
+Minimum Qualifications
+- Currently pursuing a BS in Computer Science, Robotics, EE, ME or a related field.
+- Strong programming skills in Python/C++. Comfortable reading and working in a large existing codebase.
+- Hands-on experience with LLM APIs or agent frameworks (tool/function calling, prompt design, structured outputs).
+- Familiarity with Linux, git and command-line development.
+- Ability to debug systems end to end and explain tradeoffs clearly.
+- Highly motivated teammate with excellent oral and written communication skills.
+- Enjoy working in a fast paced, collaborative and dynamic start-up environment as part of a small team.
+- Able to work full-time (around 40 hours/week) onsite in Santa Clara, CA for the duration of the internship.
+- Must have and maintain US work authorization.
+Preferred Qualifications
+- Experience with ROS/ROS 2 (nodes, topics, services, actions) or another robotics middleware.
+- C++ experience.
+- Background in mobile robotics: navigation, planning, task scheduling or perception.
+- Experience building evals or test harnesses for LLM/agent systems.
+- Experience with simulation (Gazebo, Isaac or a custom sim) or with running code on physical robots.
+- Projects, research or open-source work that combines AI agents with real-world systems.
+- Comfort working in a fast-moving, ambiguous environment and owning a project from start to finish.
+The non-exempt hourly range for this intern position is $35-40/hr. Our ranges are determined by role and experience level. The range reflects the minimum and
+maximum target for intern rates for the position in Santa Clara, CA. Within the range, individual pay is determined by additional factors, including job-related
+skills, experience, and relevant education or training. Candidates may also be eligible for a relocation stipend.
+Cobot is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics.
+We are committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations
+due to a disability, please let your recruiter know.
+To all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is
+not responsible for any fees related to unsolicited resumes.

@@ -1,0 +1,38 @@
+About Powerus
+Powerus is building a next-generation American autonomous systems platform designed to move, protect, and sustain critical assets in high-consequence
+environments. The company combines advanced autonomy, manufacturing capability, operational expertise, and strategic acquisitions to support defense, national
+security, critical infrastructure, and commercial operations globally.
+Mission
+Our mission is to deliver resilient autonomous technologies that strengthen national security, improve operational safety, and expand the capabilities of
+organizations operating in complex environments.
+Why Join Powerus
+Powerus develops perception, autonomy, and machine learning software for its unmanned systems in Rock Hill, SC. Models are trained on flight and sensor data and
+deployed to onboard compute.
+This internship places a student on the autonomy and machine learning team for a scoped project with a defined deliverable, reviewed by a senior engineer.
+Position Overview
+Powerus is seeking a Machine Learning and Autonomy Intern to develop and evaluate perception, autonomy, and machine learning software.
+Key Responsibilities
+- Train and evaluate machine learning models for detection, tracking, and classification on sensor data
+- Build and curate datasets, including labeling and quality checks
+- Optimize models for onboard compute, including quantization and TensorRT
+- Develop and test autonomy behaviors in simulation
+- Write evaluation scripts and report model performance against defined metrics
+- Present project results to the engineering team at the end of the internship
+Qualifications
+- Must be located in the United States, within commuting distance of Rock Hill, SC
+- Currently enrolled in a bachelor's, master's, or PhD program in computer science, electrical engineering, robotics, aerospace engineering, or a related field
+- Coursework or project experience in machine learning, computer vision, or robotics
+- Proficiency in Python and experience with PyTorch or TensorFlow
+- U.S. Person status required (U.S. citizen, lawful permanent resident, or protected individual under 8 U.S.C. 1324b(a)(3)); this role involves access to ITAR-
+and EAR-controlled technical data
+Preferred Qualifications
+- Experience with C++
+- Experience with ROS or ROS 2, Gazebo, or another robotics simulator
+- Experience with OpenCV, sensor fusion, or SLAM
+- Publications or competition results in robotics or computer vision
+What We Look For
+Candidates should be able to describe a model or autonomy project they built, the data it used, and how they measured its performance.
+Equal Opportunity Statement
+Powerus is an equal opportunity employer committed to building a diverse and mission-driven workforce. All qualified applicants will receive consideration for
+employment without regard to race, color, religion, sex, national origin, disability status, protected veteran status, or any other characteristic protected by
+applicable law.

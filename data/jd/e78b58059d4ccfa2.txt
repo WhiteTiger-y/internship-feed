@@ -1,0 +1,43 @@
+Description
+Whisker is redefining what it means to live with cats—designing intelligent systems that remove friction, elevate the everyday, and celebrate the quiet
+brilliance of feline companionship. Today, Litter-Robot leads the category. Tomorrow, an entire ecosystem that expands what’s possible for cats and the people
+who love them. We believe the future is feline. And we’re imagining that future today.
+We work onsite with our team based in Auburn Hills, Michigan, and Juneau, Wisconsin. Our team of 700+ passionate pet people thrives on collaboration,
+innovation, and the occasional office cameo from a four-legged friend.
+Internship anticipated to occur in May, 2027 through August, 2027.
+What You’ll Do:
+Supports Whisker’s Data team by helping build, train, and evaluate machine learning models on sensor, telemetry, and camera data from our connected pet-care
+products. Works alongside ML and data engineers on the Databricks lakehouse to turn experiments into reliable, production-ready features.
+Essential Duties and Responsibilities:
+This list of duties and responsibilities is not all-inclusive and may be expanded to include other duties and responsibilities as deemed necessary.
+- Supports the ML Engineering team in building, training, and evaluating models on sensor, event, and camera data from connected pet-care products
+- Cleans, explores, and engineers features from device telemetry and event data in the Databricks lakehouse using Python and SQL
+- Runs and documents experiments, including cross-validation, hyperparameter tuning, and baseline comparisons, tracked in MLflow
+- Performs error analysis on model results (precision, recall, F-score, failure modes by device and environment) and summarize findings for the team
+- Helps prepare models for deployment, including packaging, validation, and handoff for ML Engineering review and sign-off
+- Writes clear documentation of data, methods, and results, and present findings to the Data team
+- Follows team standards for version control, code review, and data governance
+- Will perform additional responsibilities when required
+Requirements
+What You’ll Bring:
+- Currently pursuing (or recently completed) a BS or MS in a STEM field, such as Computer Science, Data Science, Statistics, Mathematics, Engineering, or
+Physics. A STEM degree is required
+- Proficiency in Python and its data science and ML libraries (e.g., pandas, NumPy, scikit-learn)
+- Working knowledge of core machine learning concepts, including supervised learning, model evaluation, and overfitting
+- Working knowledge of SQL and version control (Git)
+- Strong analytical and communication skills, with the ability to explain technical results clearly
+- Maintains confidentiality of proprietary information
+- Ability to maintain a professional atmosphere in a fast-paced environment with numerous interactions and interruptions
+- A high degree of initiative, self-motivation, and ability to motivate others
+- Ability to establish and maintain cooperative working relationships with Team Members and colleagues
+- Comfortable with office pets (cats, dogs)
+Not Required but Nice to Have!
+- Experience with XGBoost, PyTorch, or TensorFlow
+- Familiarity with Databricks, Spark, MLflow, or dbt, and with AWS
+- Coursework or projects in time-series or sensor data, computer vision, or embedded/edge ML
+- Prior internship, research, or open-source ML project experience
+Statement of Inclusivity:
+We believe different perspectives make Whisker better and strive to create a place where everyone has equal opportunities to thrive.
+While Whisker is an AI-forward organization, we will not ask you to interview with an AI agent. We lead with a human first approach for hiring. We ask that you
+refrain from using an AI tools during any interview.
+Please ensure to regularly check your email spam folder for any communication from Whisker to avoid missing important updates regarding your application status.

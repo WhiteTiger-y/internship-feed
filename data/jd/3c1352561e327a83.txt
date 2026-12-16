@@ -1,0 +1,13 @@
+- Develop, train, test, and evaluate machine learning models.
+- Assist in building AI-powered applications and intelligent automation solutions.
+- Collect, clean, preprocess, and analyze structured and unstructured datasets.
+- Implement machine learning algorithms for classification, regression, and clustering.
+- Work with supervised and unsupervised learning techniques.
+- Develop predictive models using Python and machine learning libraries.
+- Apply deep learning techniques to real-world problems.
+- Work with Natural Language Processing (NLP) and Large Language Models (LLMs).
+- Assist in developing generative AI applications using modern AI frameworks.
+- Evaluate model performance using appropriate metrics.
+- Collaborate with data engineers and software developers to integrate AI models into applications.
+- Document experiments, model results, and development processes.
+- Participate in code reviews, technical discussions, and Agile development meetings.

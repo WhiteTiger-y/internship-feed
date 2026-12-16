@@ -1,0 +1,41 @@
+Introduction
+As an intern, you will work with R&D engineers and test prototyping computer vision and deep learning algorithms help SEM defect inspection tasks for various
+patterns/layers, improve system throughput and computation efficiency.
+Role and Responsibilities
+As a Algorithm/Deep Learning Intern, you will support research and development activities focused on AI-driven defect inspection and image analysis.
+- Develop and evaluate few-shot learning approaches for semiconductor defect classification using foundation model features such as DINOv2.
+- Benchmark machine learning solutions against existing automated defect classification baselines and performance metrics.
+- Investigate synthetic data generation and augmentation techniques to improve model accuracy and robustness.
+- Evaluate object detection architectures such as YOLO, RTMDet, and other foundation-model-based approaches.
+- Compare model performance, computational efficiency, inference speed, and resource utilization across multiple solutions.
+- Design and execute experiments to assess model accuracy, scalability, and production feasibility.
+- Document findings and communicate technical recommendations through reports, presentations, and technical discussions.
+Education and Experience
+- Currently pursuing a master's degree or PhD in Computer Science, Electrical Engineering, Computer Engineering, Data Science, Artificial Intelligence, or a
+related technical field.
+- Bachelor's degree candidates with substantial research, academic project, or internship experience in machine learning and computer vision are encouraged to
+apply.
+- Experience with machine learning, deep learning, computer vision, or image analysis through research, projects, publications, or internships.
+- Strong programming experience using Python.
+- Hands-on experience with deep learning frameworks such as PyTorch or equivalent machine learning libraries.
+- Familiarity with scientific experimentation, model development, and performance analysis.
+Skills
+Working at the cutting edge of tech, you'll always have new challenges and new problems to solve – and working together is the only way to do that. You won't
+work in a silo. Instead, you'll be part of a creative, dynamic work environment where you'll collaborate with supportive colleagues. There is always space for
+creative and unique points of view. You'll have the flexibility and trust to choose how best to tackle tasks and solve problems.
+To thrive in this job, you'll need the following skills:
+- Apply machine learning and deep learning techniques to computer vision and image analysis challenges.
+- Develop and optimize convolutional neural networks and modern foundation-model-based solutions.
+- Utilize Python and PyTorch to build, train, and evaluate machine learning models.
+- Implement computer vision techniques including classification, object detection, feature extraction, and transfer learning.
+- Design experiments and evaluate results using metrics such as precision, recall, F1 score, mean Average Precision (mAP), accuracy, and inference latency.
+- Analyze model trade-offs involving accuracy, robustness, throughput, and computational efficiency.
+- Communicate technical findings clearly through reports, presentations, and technical documentation.
+- Collaborate effectively with researchers, engineers, and multidisciplinary technical teams.
+- Demonstrate strong analytical thinking and structured problem-solving abilities.
+- Show initiative, scientific curiosity, and the ability to independently investigate complex technical challenges.
+Inclusion and diversity
+ASML is an Equal Opportunity Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit,
+hire, train and promote persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual
+orientation, or gender identity. We recognize that inclusion and diversity is a driving force in the success of our company.
+Need to know more about applying for a job at ASML? Read our frequently asked questions.

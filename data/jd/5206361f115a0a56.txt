@@ -1,0 +1,59 @@
+Job Details
+Job Description:
+The Role and Impact
+As an Agentic AI - Data Science and Analytics Graduate Intern, you will play a pivotal role in supporting Intel's data-driven decision-making processes. You
+will contribute to the collection, analysis, and interpretation of large datasets, leveraging statistical tools and programming techniques to uncover actionable
+insights. Your work will directly help optimize Intel platforms and improve user experiences, setting the foundation for impactful business strategies.
+Business group
+You will join Intel Foundry, a global organization committed to driving innovation and excellence in semiconductor manufacturing. This group focuses on
+delivering advanced solutions that support Intel's broader business goals, including optimizing platforms and enhancing product performance. Here, you'll
+collaborate with a highly motivated team to contribute to meaningful, data-driven projects in a dynamic and collaborative environment.
+Key Responsibilities
+- Collate, process, and analyze large datasets to uncover patterns and insights.
+- Build statistical models, dashboards, and visualizations to support business decision-making.
+- Collaborate with data scientists, analysts, and engineers on data-driven projects.
+- Assist in storytelling through compelling data insights that support Intel platform optimization.
+- Apply coding and analytical skills to contribute to ongoing and future projects in alignment with Intel's business objectives.
+- Develop agentic pipelines, skills, and tools that automate the workflows described above.
+Qualifications
+Minimum Qualifications
+- Master's degree or PhD in computer Science, Software Engineering, Computer Engineering, or a related field
+- Strong practical programming ability.
+- Familiarity with Git/GitHub, software testing, and AI/agentic systems is required
+- Clear problem-solving, documentation, and communication skills.
+- Proficiency in programming languages such as Python, R, or SQL.
+- Familiarity with data visualization tools, such as Tableau or Power BI.
+- Understanding of statistical methods and data analysis techniques.
+- Basic knowledge of data modeling and machine learning concepts.
+Preferred Qualifications
+- Strong analytical and problem-solving skills with the ability to translate data into actionable insights.
+- Excellent communication and collaboration skills to work effectively within cross-functional teams.
+- Enthusiasm for learning and exploring innovative data science methods and tools.
+- Prior experience in contributing to team projects or internships in data analysis or related fields.
+Embark on your professional journey with Intel and make a meaningful impact by shaping the future of technology through data-driven insights. Apply now to
+unlock growth, development, and exciting career opportunities in a collaborative environment.
+Please note, the duration for this internship opportunity is 6 months. Location is Hillsboro, Oregon and relocation assistance is available on a case-by-case
+basis.
+Shift
+Shift 1 (United States of America)
+Primary Location:
+US, Oregon, Hillsboro
+Additional Locations:
+Posting Statement
+All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry,
+age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression,
+gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.
+Position of Trust
+N/A
+Benefits
+We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which
+include health, retirement, and vacation. Find out more about the benefits of working at Intel.
+The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Our standard internship
+rates are based on your degree, location, and the job role. Your recruiter can share more about the specific compensation range for your preferred location and
+job role during the hiring process.
+Work Model for this Role
+This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-
+site. * Job posting details (such as work model, location or time type) are subject to change.
+ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our
+hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you
+are asked to pay any fees during our hiring process, please report this immediately to your recruiter.

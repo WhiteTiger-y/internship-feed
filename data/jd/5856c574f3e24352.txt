@@ -1,0 +1,41 @@
+Join Collaborative Robotics this summer as an AI Research Engineer Intern to evaluate modern AI approaches for bimanual robotic manipulation. You’ll be part of
+a research team focused on understanding how AI methods perform on real hardware: identifying where they succeed, where they struggle, what scales well, and
+what practical adjustments help. This will involve diving deep on data pipelines and data quality, iterating on experiments with coding agents, reading academic
+papers, and evaluating results to present in team meetings.
+This role is well-suited for graduate students (M.S. or Ph.D.) or strong undergraduate seniors who want hands-on exposure to agentic software engineering for
+robotics AI and experience training models on physical and simulated robots in an industry setting. We are seeking candidates who embody kindness, curiosity,
+and a “let’s make it happen” attitude.
+Join us to reimagine the future of human-robot interaction.
+Collaborative Robotics is a team of innovators and builders redefining the future of human-robot interaction. We are working to realize a world where robots are
+a trusted extension of your surroundings. They work, adapt, and react around you — not the other way around.
+This role is located at our Seattle, WA office.
+This is a full-time, 3-month (12-week) internship for Summer 2027, with a start date in May or June.
+KEY RESPONSIBILITIES:
+- Build data pipelines and obsess over data quality.
+- Review and present learnings from ML research papers on robotic manipulation.
+- Use coding agents in the research process.
+- Train ML models and run evaluations.
+- Take part in team standups and demos, to see how industry research is conducted.
+MINIMUM QUALIFICATIONS:
+- Currently enrolled in a master’s or PhD program, or in the final year of an undergraduate program, in a relevant scientific discipline (e.g., Computer
+Science, AI/ML, Mathematics, Physics, Engineering, or a related field).
+- Demonstrated capability in software engineering, including Python and agentic coding
+- Experience with implementation of ML research models and methods.
+- Experience training ML models in Pytorch, Jax, or similar.
+- Eagerness to learn and collaborate with others.
+- Highly motivated teammate with excellent oral and written communication skills.
+- Enjoy working in a fast paced, collaborative and dynamic start-up environment as part of a small team.
+- Able to work full-time (around 40 hours/week) onsite in Seattle, WA for the duration of the internship.
+- Must have and maintain US work authorization.
+PREFERRED QUALIFICATIONS:
+- Understanding of scaling laws, imitation learning, reinforcement learning, transformer models, and diffusion models.
+- Published papers in relevant AI / robotics fields.
+- Open-source contributions to AI / robotic learning code projects, and/or agentic code tooling.
+The non-exempt hourly range for this intern position is $50-$55/hr. Our ranges are determined by role and experience level. The range reflects the minimum and
+maximum target for intern rates for the position in Santa Clara, CA. Within the range, individual pay is determined by additional factors, including job-related
+skills, experience, and relevant education or training. Candidates may also be eligible for a relocation stipend.
+Cobot is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics.
+We are committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations
+due to a disability, please let your recruiter know.
+To all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is
+not responsible for any fees related to unsolicited resumes.

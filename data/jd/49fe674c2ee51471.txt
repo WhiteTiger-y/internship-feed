@@ -1,0 +1,49 @@
+We're transforming the grocery industry
+At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it
+together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We
+work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings
+opportunities to Instacart Personal Shoppers.
+Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work
+of your life, come join our table.
+Instacart is a Flex First team
+There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from
+home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible
+approach to where we work.
+ABOUT THE ROLE
+We are looking for interns to join Instacart’s Economics team. The ideal candidate for this role will bring a combination of experience in both economics and
+machine learning. We are in particular looking for current or recently graduated PhD students in economics or related fields like marketing, finance, or
+operations research. Candidates should bring relevant research experience, typically in computationally intensive empirical topics, as well as some exposure to
+machine learning coursework and applications and hands-on experience with modern AI tools and frameworks.
+ABOUT THE TEAM
+The Economics team at Instacart works on a range of challenging problems at the intersection of machine learning and economics, from aligning the incentives in
+our multi-sided marketplace to analyzing the impact of behavioral nudges on our customers’ and shoppers’ decisions. Some of the core areas of focus for our team
+include online advertising, uplift and long term value modeling, logistics, marketplace optimization (consumers, shoppers, retailers), and general causal
+inference. You can find more information in our blog post that introduces the team and the type of work we do.
+ABOUT THE JOB
+You will help design and build end-to-end machine learning solutions.You will be working in small and cross-functional product teams, with great opportunities
+for growth and ownership of projects.You will be an active member of an internal community, including economists, data scientists, operations research
+scientists and machine learning engineers, sharing learnings, best practices and research across many domains.You will develop high impact solutions to support
+Instacart's ambitious growth plans.You will work closely with engineers, product managers, other teams, and both internal and external stakeholders, owning a
+large part of the process from problem understanding to recommending a solution and testing it in controlled experiments.You will have the freedom to suggest
+and drive organization-wide initiatives.
+ABOUT YOU
+MINIMUM QUALIFICATIONS
+- Current or recently graduated PhD student in economics or a related field with focus on data-intense problems.
+- A blend of economic theory, applied econometrics, and business acumen that let you jump into a fast-paced environment and contribute from day one.
+- Expertise in causal inference with observational and experimental data.
+- Expertise in the use of modern AI tools and frameworks.
+- Expertise in Python and fluency in data manipulation (SQL, Pandas) and machine learning (scikit-learn, XGBoost, Keras/Tensorflow) tools.
+- Self-motivation and a strong sense of ownership.
+#LI-Remote
+Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for
+a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here .
+Offers may vary based on many factors, such as candidate experience and skills required for the role. Please rea d more about our benefits offerings here .
+For US based candidates, the base pay ranges for a successful candidate are listed below.
+CA, NY, CT, NJ
+$40 — $45 USD
+WA
+$38.46 — $42.98 USD
+OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI
+$36.92 — $40.96 USD
+All other states
+$33.08 — $37.54 USD

@@ -1,0 +1,50 @@
+Apply
+Description
+Position at MTA Headquarters
+Department: Strategic Initiatives
+Location: 2 Broadway, New York, NY
+Position Title: Open Data Engineer, Emerging Talent Intern
+Hourly Rate: $21.00 (Graduate)
+All internship positions are onsite and require regular, in-person attendance at the designated work location, with a minimum of 20hrs per a week.
+OVERVIEW OF DEPARTMENT:
+As part of the Strategic Initiatives Department, Data & Analytics is the MTA’s center of excellence in the management, usage and sharing of data. Our three main
+functions are aggregating the MTA’s many data sources, devising and automating creative analyses that uncover the valuable insights, and sharing these products
+and skills. The MTA is the gold standard for transit open data. Our interns contribute to automated data pipelines that ensure data stays up to date on the open
+data portal.
+RESPONSIBILITIES:
+- Write Python code to support and improve open data pipelines and data infrastructure projects
+- Design and document datasets for publication on data.ny.gov
+- Create data visualizations pulling data from the open data API
+- Carry out tasks to prepare access to data products
+- Prepare user documentation
+- Ensure timeliness and sustainable quality in products
+- Set up on portal interface
+- Other tasks as assigned to achieve the goals of the team
+PROJECTS:
+- Creating new datasets to publish on data.ny.gov
+- Creating data pipelines to ensure automated refreshes of data
+- Creating data visuals on metrics.mta.info
+REQUIRED QUALIFICATIONS:
+- Proficiency in Microsoft Office Suite is a must.
+- The candidate should possess organizational, analytical and communication skills.
+- The candidate should be able to work well under pressure and prioritize tasks effectively.
+- The candidate should have a keen eye for detail and be able to work independently while being an active team player.
+REQUIRED EDUCATION:
+- Matriculated in a graduate program in good standing with at least 2.8 GPA
+- Major(s) Preferred: Computer Science, Public Policy, Urban Planning, or related field.
+All applicants must be authorized to work in the United States at the time of application. Students’ transcript must be submitted.
+Equal Employment Opportunity
+MTA and its subsidiary and affiliated agencies are Equal Opportunity Employers, including with respect to veteran status and individuals with disabilities. The
+MTA encourages qualified applicants from diverse backgrounds, experiences, and abilities, including military service members, to apply.
+Disclaimer
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses.
+These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more
+information about how your data is processed, please contact us.
+Apply
+Apply Later
+← Back to Current Openings
+Share
+LinkedIn
+Facebook
+Twitter
+Email

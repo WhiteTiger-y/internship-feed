@@ -1,0 +1,58 @@
+Carnegie Mellon University is a private, global research university that stands among the world’s most renowned education institutions. With ground-breaking
+brain science, path-breaking performances, creative start-ups, big data, big ambitions, hands-on learning, and a whole lot of robots, CMU doesn’t imagine the
+future, we invent it. If you’re passionate about joining a community that challenges the curious to deliver work that matters, your journey starts here!
+The Biomedical Engineering (BME) Department at Carnegie Mellon University is renowned for its interdisciplinary approach to solving complex healthcare
+challenges. Located within CMU's College of Engineering, the department emphasizes the integration of engineering principles with biomedical sciences to address
+pressing medical and biological issues. The department is characterized by its focus on creating impactful technologies and therapies that improve patient care
+and advance biomedical innovation globally.
+The Output Layer Lab in the Department of Biomedical Engineering studies spinal motoneurons as a window into the state of the central nervous system. The lab
+combines human electrophysiology recordings and biophysical modeling to study how the nervous system controls movement in health and after neurological injury.
+The Undergraduate Research Intern will support ongoing human studies in the lab by assisting with data collection, signal processing, and analysis of
+neurophysiological data.
+Responsibilities
+- Assist with the collection of experimental data from human participants under the direction of the principal investigator, following approved IRB protocols.
+- Process and analyze physiological data using established lab software and procedures.
+- Maintain accurate and organized records of data, analyses, and experimental procedures.
+- Prepare and maintain research equipment and laboratory materials.
+- Participate in weekly lab meetings and present progress on assigned projects.
+- Support human electrophysiology recordings and motor unit analysis for studies of motoneuron behavior in healthy individuals and people with neurological
+injury.
+- Develop, test, and document analysis code (Python or MATLAB) for motor unit discharge data, contributing to the lab’s analysis pipelines.
+- Assist with participant setup and data quality checks during experimental sessions.
+- Other duties as assigned.
+Flexibility, excellence, and passion are vital qualities within Carnegie Mellon University. Inclusion, collaboration and cultural sensitivity are valued
+competencies at CMU. Therefore, we are in search of a team member who is able to effectively interact with a varied population of internal and external partners
+at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work.
+Qualifications
+- High School Diploma/GED required; Bachelor's degree preferred.
+- 0-1 year of experience
+- Current enrollment in an undergraduate engineering or science degree program (e.g., biomedical engineering), with coursework or project experience in
+programming (Python or MATLAB) and signal processing.
+- Prior research experience with human participants or electrophysiological recordings is preferred but not required.
+- A combination of education and relevant experience from which comparable knowledge is demonstrated may be considered.
+Joining the CMU team opens the door to an array of exceptional benefits.
+Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous
+retirement savings program with employer contributions. Unlock your potential with tuition benefits, take well-deserved breaks with ample paid time off and
+observed holidays, and rest easy with life and accidental death and disability insurance.
+Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center
+access, and much more!
+For a comprehensive overview of the benefits available, explore our Benefits page.
+At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable
+work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us
+is about more than just a job; it’s about finding the perfect fit for your professional growth and personal aspirations.
+Are you interested in an exciting opportunity with an exceptional organization?! Apply today!
+Location
+Pittsburgh, PA
+Job Function
+Non-CMU Students
+Position Type
+Staff – Fixed Term (Fixed Term)
+Full Time/Part time
+Full time
+Pay Basis
+Hourly
+More Information
+- Please visit “Why Carnegie Mellon” to learn more about becoming part of an institution inspiring innovations that change the world.
+- Click here to view a listing of employee benefits
+- Carnegie Mellon University is an Equal Opportunity Employer/Disability/Veteran.
+- Statement of Assurance

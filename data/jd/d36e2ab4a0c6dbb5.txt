@@ -1,0 +1,52 @@
+Siemens Industry Software Inc.
+Strategic Student Program (SSP)
+Discover your career with us at Siemens Industry Software!
+We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation— helping innovative global manufacturers
+design better products, faster! With the resources of a large company, and the energy of a software start-up, we have fun together while creating a world class
+software portfolio. Our culture encourages creativity, welcomes fresh thinking and focuses on growth, so our people, our business, and our customers can achieve
+their full potential.
+We’re currently recruiting students for our Summer 2027 Strategic Student Program. Our intern positions will allow you to find a career path that most inspires
+you. Here, you will apply your education to solve real-world problems and turn theory into practice. At Siemens, our goal is to empower our students to become
+the next leaders of our company.
+Baseline Requirements:
+- Currently enrolled as a university student (undergraduate or graduate) in their Sophomore year or above.
+- Minimum 3.0 GPA
+- Available to work Full-time starting Summer 2027
+- Authorized to work in the United States without the need for current or future sponsorship by the company
+- Hybrid – Mason, OH
+Perks:
+- Potential for full-time offers after university graduation and completion of the program
+- Mentorship from senior engineers
+- Individual career development planning
+- Networking with our global leaders
+- Professional and technical workshops
+- Leadership opportunities
+- Energetic student community
+- Paid volunteer time off
+- Employee discounts at our top customer sites
+For more information regarding our Early Career programs and the Strategic Student Program please visit our website: Student Programs and Early Careers
+AI Software Development Intern
+About The Role
+We are looking for a motivated and analytical AI Software Development Intern to join our software development team. In this role, you will work closely with
+experienced software developers to help build, validate, and scale cutting-edge AI capabilities and software solutions. If you are passionate about software
+craftsmanship, integrating AI capabilities, and rigorous testing methodologies, we want to hear from you.
+Key Responsibilities
+- Code & Validation: Write, validate, and maintain clean, efficient code across software components.
+- Testing & Automation: Test written code thoroughly and design automated testing pipelines to ensure high reliability and software quality.
+- Version Control: Collaborate effectively using source code repositories and Git workflows (branching, merging, pull requests)
+- Deliverable Validation & Reporting: Validate software deliverables against technical requirements and report development status, progress, and key metrics to
+the broader team.
+Required Skills
+- Programming Proficiency: Demonstrated proficiency in at least one core programming language (such as Java, C++, or Python).
+- Fundamentals: Strong understanding of data structures, algorithms, and object-oriented programming principles.
+- Problem-Solving: Analytical mindset with a strong drive for troubleshooting and debugging.
+Preferred Qualifications
+- AI & LLMs: Prior experience or hands-on projects working with Large Language Models (LLMs) and prompt engineering techniques.
+- Cloud Platforms: Familiarity with cloud services and infrastructure on AWS or Microsoft Azure.
+- CI/CD & Tooling: Exposure to continuous integration tools, containerization (e.g., Docker), or agile development environments.
+- Scaled Agile Framework (SAFe): Familiarity with SAFe methodology is beneficial but not required.
+The hourly range for this position is $18.00 to $50.00. Siemens offers a variety of health and wellness benefits to employees. The actual compensation offered
+is based on the successful candidate’s work location, as well as degree type and relevant education. Details regarding our benefits can be found here:
+www.benefitsquickstart.com. In addition, this position is eligible for time off in accordance with Company policies, including paid sick leave and paid
+volunteer time off.
+18 50

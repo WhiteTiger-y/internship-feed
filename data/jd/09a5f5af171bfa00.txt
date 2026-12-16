@@ -1,0 +1,35 @@
+Are you excited about robotics, AI, and building real systems that operate in the physical world? Do you enjoy learning by doing and collaborating with
+engineers who turn ideas and research into real-world impact? Our growing robotics startup is looking for a Software Engineering Intern to join our Software
+team.
+In this role, you will work closely with experienced engineers across our software organization, gaining hands-on exposure to building and improving the
+software that powers our robots. This role specifically is looking to hire in the Autonomy Team with a focus on localization. You’ll contribute to real projects
+while learning how modern software and AI techniques are applied to robots operating in dynamic, real-world environments.
+Join us to reimagine the future of human-robot interaction.
+Collaborative Robotics is a team of innovators and builders redefining the future of human-robot interaction. We are working to realize a world where robots are
+a trusted extension of your surroundings. They work, adapt, and react around you — not the other way around.
+This role is located at our Santa Clara, CA headquarters.
+This is a full-time, 3-month (12-week) internship for Summer 2027, with a start date in May or June.
+KEY RESPONSIBILITIES
+- Prototype features that support or implement localization methods that don't rely on site infrastructure
+- Demonstrate effectiveness on Proxie
+- Collaborate with autonomy team to release features to production
+MINIMUM QUALIFICATIONS
+- Robotics experience - working with a robot to implement and prototype algorithms
+- Linux familiarity
+- C++ and python development experience
+- Highly motivated teammate with excellent oral and written communication skills.
+- Enjoy working in a fast paced, collaborative and dynamic start-up environment as part of a small team.
+- Able to work full-time (around 40 hours/week) onsite in Santa Clara, CA for the duration of the internship.
+- Must have and maintain US work authorization.
+PREFERRED QUALIFICATIONS
+- ROS2 experience
+- Prior localization experience - implementing kalman filters, factor graphs
+- Hands on experience with working with cameras and lidars
+This internship is paid hourly at $35-$40/hr and includes daily learning opportunities, direct mentorship from experienced engineers, and a fun, collaborative
+work environment. Please note: relocation assistance is not provided – applicants must already be located within commuting distance of Santa Clara, CA.
+Candidates may also be eligible for a relocation stipend.
+Cobot is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics.
+We are committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations
+due to a disability, please let your recruiter know.
+To all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is
+not responsible for any fees related to unsolicited resumes.

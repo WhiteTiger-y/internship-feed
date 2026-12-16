@@ -1,0 +1,90 @@
+Siemens Digital Industries Software
+Strategic Student Program
+Discover your career with us at Siemens Digital Industries Software!
+We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation— helping innovative global manufacturers
+design better products, faster! With the resources of a large company, and the energy of a software start-up, we have fun together while creating a world class
+software portfolio. Our culture encourages creativity, welcomes fresh thinking and focuses on growth, so our people, our business, and our customers can achieve
+their full potential.
+Currently we’re recruiting interns for our summer 2027 Strategic Student Program. Our internship program will allow you to find a career path that most inspires
+you. Here, you will apply your education to solve real-world problems, and turn theory into practice. At Siemens, our goal is to empower our students to become
+the next leaders of our company.
+We have positions available in Product Engineering Software – our development group focused on Designcenter, a 3D modeling software. More information on our
+specific roles are included in this document.
+Baseline Requirements:
+- Currently enrolled as a university undergraduate student
+- Minimum 3.0 GPA
+- Authorized to work in the United States without the need for future or current sponsorship by the company
+- Able to work from Costa Mesa, CA without relocation assistance
+- Preferred sophomore or pre-junior status
+- Perks:
+- Paid volunteer time off
+- Employee discounts at our top customer sites
+- Networking with our global leaders
+- Mentorship from senior engineers
+- Individual career development planning
+- Professional and technical workshops
+- Leadership opportunities
+- Potential for full time offers after university graduation and completion of the program
+About The 3D Visualization & Rendering Intern
+Lightwork Design has been a leading force in the computer graphics industry for over 25 years. Our products can be used in the form of a software development
+toolkit (SDK) for integration into leading CAD applications, as the rendering engine for an end-user focused visualization application, and for use within major
+corporate organizations that have a demand for very high-quality ray-tracing. Our new Slipstream product allows large manufacturing companies to automate the
+translation of CAD data to games engines and therefore take advantage of the move to reviewing designs in virtual reality (VR).
+The role has two primary objectives:
+- To assist in the creation of stunning images, animations and marketing materials for internal and external customers.
+- To generate content to support the VR and SDK products, this includes content such as material libraries, backplate images, HDRIs and 3D environments.
+We undertake 3D visualization work for external customers. This work is primarily done using the Iray for 3ds Max render plugin, but not exclusively. Other
+modelling and rendering applications may be used depending on the client’s requirements. We require a self-motivated individual with a creative flair and
+knowledge to take projects from a customer brief, estimate time required and liaise with the Senior 3D Artist throughout the project, and deliver the final
+results in a timely manner and to the highest standards.
+We also generate content to support our marketing team in selling our services, applications and products. Content is in the form of images, animations,
+realistic materials, HDRIs for lighting, and images for backplates – for use across the SDK and Slipstream products.
+It is expected that the individual will become an internal user of new products based around both the rendering engine and Slipstream, and provide testing and
+feedback to the development teams. As such, this role will form part of the commercial support team and will be involved in all the above usage cases, but also
+work closely with the company's development teams.
+KEY TASKS:
+- Assist in creation of stills and animations for external clients.
+- Assist in creation of marketing support materials and presentations for use by the
+commercial team – still images and animations.
+- Generation of content for use within the shipped products.
+- 3D modelling.
+- Internal power user of applications built on the rendering engine.
+- Creation of content for VR experiences.
+- Testing and user feedback on new products developed around the rendering engine.
+- Awareness and benchmarking of competitive products.
+- Attend exhibitions, conferences and user groups as required
+- Be an advocate of our products to the wider visualization community.
+Essential Qualifications
+SKILLS, EXPERIENCE AND QUALIFICATIONS
+- Undergraduate degree in computer science, user experience/design, mechanical engineering, or a degree in a relevant technical or creative field
+- 3D modelling and re-modelling
+- Autodesk3dsMax experience
+- Adobe Creative Suite
+- Experience of working in a customer focused technical and developmental environment
+- Fast learner and adaptable to range of projects at concept and detail level
+- Understanding of work-flow of taking CAD data through to high-end imagery
+- Excellent communication skills both oral and written
+- Self-motivated
+- Focused
+- Able to prioritise
+- Able to multi-task
+- Deadline driven
+- Excellent team worker
+- Must be interested in CAD and the rendering market
+- Enthusiastic and creative
+Desirable Qualifications
+- A second language
+- Use of high-end rendering/visualization products
+- Worked within a task-oriented environment
+- Customer presentations
+- Travel and remote working
+- Ability to communicate with both software engineers and commercial staff
+- Autodesk Maya, Chaos Vray
+- Unreal Engine, Unity and Substance Designer
+- Understanding of CAD usage and CAD data
+- Commercially astute
+The hourly range for this position is $18.00 to $50.00. Siemens offers a variety of health and wellness benefits to employees. The actual compensation offered
+is based on the successful candidate’s work location, as well as degree type and relevant education. Details regarding our benefits can be found here:
+www.benefitsquickstart.com. In addition, this position is eligible for time off in accordance with Company policies, including paid sick leave and paid
+volunteer time off.
+18 50

@@ -1,0 +1,57 @@
+Siemens Digital Industries Software
+Strategic Student Intern Program (SSP)
+Discover your career with us at Siemens Digital Industries Software!
+We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation— helping innovative global manufacturers
+design better products, faster! With the resources of a large company, and the energy of a software start-up, we have fun together while creating a world class
+software portfolio. Our culture encourages creativity, welcomes fresh thinking and focuses on growth, so our people, our business, and our customers can achieve
+their full potential.
+Currently we’re recruiting interns for our summer 2027 Strategic Student Program. Our internship program will allow you to find a career path that most inspires
+you. Here, you will apply your education to solve real-world problems, and turn theory into practice. At Siemens, our goal is to empower our students to become
+the next leaders of our company.
+Baseline Requirements
+- Currently enrolled as a university graduate or PhD student
+- Minimum 3.0 GPA
+- Authorized to work in the United States without the need for future or current sponsorship by the company
+- Able to work from Livonia, MI without relocation assistance
+About The Role
+The Tecnomatix Process Simulate Human team is at the forefront of digital manufacturing, ergonomic simulation, and advanced human modeling. Our products provide
+customers with the industry’s most comprehensive workplace ergonomics solution. There are many capabilities that make up the technology, including the
+biofidelic definition of the human figures, the automated generation of realistic human simulations, and the evaluation of human performance, all integrated
+into powerful simulation and virtual reality host applications. As the landscape of manufacturing evolves with the introduction of humanoid robots alongside
+human workers, we are expanding our R&D efforts into the simulation, control, and training of humanoid robots in industrial environments.
+We are seeking a Master’s or PhD Student to join our development and research initiative. In this role, you will help bridge the gap between advanced humanoid
+research and commercial industrial software, focusing on simulating humanoids, motion planning and leveraging AI/simulation pipelines for humanoid training in
+manufacturing scenarios.
+Key Responsibilities
+- Research & Prototyping: Investigate, protype, and assess state-of-the-art algorithms for humanoid motion planning, inverse kinematics, control, and physics-
+based simulation.
+- Simulation and Training Workflows: Explore and develop simulation-based workflows for humanoid robot training in manufacturing scenarios such as assembly,
+logistics, and material handling.
+- Evaluation and Testing: Define experiments and quantitative measures to evaluate prototype performance, computational efficiency, and physical plausibility.
+- Collaboration: Work closely with senior software engineers and product manager during the design and implementation of prototype work into the Process
+Simulate framework.
+- Documentation & Presentation: Document architectural designs and research findings. Benchmark and prototype results, and present them to technical
+stakeholders.
+Qualifications & Skills
+Education
+- Master’s and PhD Candidates will be considered. Currently enrolled in Computer Science, Robotics, Mechanical Engineering, Electrical Engineering, or related
+discipline.
+- Strong academic track record with a focus on human motion simulation, robotics, machine learning and AI.
+Ideal Qualifications
+- Experience with robotics simulation frameworks such as NVIDIA Isaac Sim/Isaac Lab, MuJoCo, Gazebo, or similar tools.
+- Familiarity with ROS/ROS2, URDF, USD, or robotic model integration workflows.
+- Knowledge of robot dynamics, balance, or locomotion.
+- Practical exposure to reinforcement learning, imitation learning, humanoid kinematics, or learning-based robot control.
+- Prior robotics research, independent technical projects, or experience with physical robotics systems.
+- Exposure to software development and coding:
+- Experience with use of AI tools (Github CoPilot, Claude Code) for coding, review, testing.
+- Familiarity with one or more of the following languages: C#, Python, C++
+Professional Skills
+- Analytical Mindset: Strong problem-solving skills with a passion for tackling complex challenges at the intersection of software and hardware.
+- Independent & Proactive: Ability to drive research tasks independently while collaborating effectively within an international agile team.
+- Communication: Excellent written and verbal communication skills in English.
+The hourly range for this position is $18.00 to $50.00. Siemens offers a variety of health and wellness benefits to employees. The actual compensation offered
+is based on the successful candidate’s work location, as well as degree type and relevant education. Details regarding our benefits can be found here:
+www.benefitsquickstart.com. In addition, this position is eligible for time off in accordance with Company policies, including paid sick leave and paid
+volunteer time off.
+18 50

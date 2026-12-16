@@ -1,0 +1,47 @@
+EnerSys is a global leader in stored energy solutions helping industrial, infrastructure and defense customers address critical power and operational needs. The
+company delivers integrated solutions that combine energy storage technologies, power electronics, software-enabled intelligence, technical expertise and
+comprehensive global customer support. EnerSys supports customers across communications networks, data centers, energy infrastructure, material handling,
+transportation, aerospace and defense — including applications where power continuity is essential. Serving customers in more than 100 countries, EnerSys helps
+organizations manage energy more reliably, efficiently and intelligently in complex operating environments where uptime, safety and resilience matter.
+Powering Our Operations Through Specialized Business Platforms and Global Functions
+- Network & Infrastructure Solutions (NIS) - Powering the connected world with trusted reserve power and critical infrastructure solutions.
+- Industrial Mobility Solutions (IMS) - Powering industrial vehicles and equipment that keep essential goods and industries moving around the world.
+- Precision Power Solutions (PPS) - Powering advanced, reliable, high-performance solutions for defense, aerospace, and specialized applications.
+- Global Functions & Enterprise Support (G&A) - Enabling our business platforms through strategic expertise and shared capabilities across People & Culture,
+Finance, Information Technology, Legal, and other essential corporate functions.
+What We Offer!
+We offer a competitive benefits package designed to support your health, well-being, financial future, and career growth.
+- Health & Wellness – Medical, dental, and vision coverage for employees and eligible dependents
+- Save for Your Future – 401(k) with 100% company match on contributions up to 6%, plus an employee stock purchase plan
+- Spending & Savings Accounts – FSA options and an HSA with a company contribution
+- Benefits at No Cost to You – Short-term disability, life insurance, virtual physical therapy, eligible medical expense reimbursement, condition management,
+virtual urgent care, identity theft protection, and more
+- Time Off & Holidays – Paid time off and paid holidays
+- Learning & Development – Tuition reimbursement to help you continue learning and growing
+Job Purpose
+EnerSys®, a NYSE-listed company, is seeking a highly motivated AI SQ Data Engineer Intern to support the development of an AI-based Risk Scoring System. This
+internship offers hands-on experience applying data analytics and machine learning techniques to real-world supplier quality and supply chain risk challenges.
+This paid 10-12-week internship offers hands-on experience in Hands-on experience developing an AI-driven business solution. The intern will collaborate with
+Supplier Quality, Supply Chain, and Data teams to analyze supplier performance data, develop predictive risk indicators, and help deliver actionable insights
+that support supplier management and sourcing decisions.
+Essential Duties And Responsibilities
+- Develop and implement the automated Supplier approval process using Smartsheet.
+- Collect, clean, and analyze supplier data related to quality, delivery, audits, corrective actions, and performance trends.
+- Analyze historical supplier performance data to identify leading risk indicators
+- Collaborate with cross-functional stakeholders to translate business risk requirements into analytical solutions.
+- Assist in the development and testing of AI/ML models used to assess and score supplier risk
+Qualifications
+Basic Qualifications
+- Currently pursuing a bachelor’s or master’s degree in one of the following fields or related disciplines: Data Science, Computer Science, Industrial or
+Systems Engineering, Supply Chain Management, Statistics, Mathematics, or Analytics
+- Experience with or coursework in data analysis and basic machine learning concepts.
+- Exposure to data visualization tools (Power BI, Tableau, Python visualization libraries, or similar).
+- Strong analytical, problem-solving, and organizational skills.
+- Ability to communicate findings clearly to both technical and non-technical audiences
+General Job Requirements
+- This position will work in an office setting, expect minimal physical demands.
+EnerSys provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without
+regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or
+expression, or any other characteristic protected by federal, state or local laws.
+Know Your Rights
+Know Your Rights (Spanish)

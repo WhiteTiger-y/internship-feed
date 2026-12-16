@@ -1,0 +1,11 @@
+Explore and reproduce state-of-the-art human detection methods, identifying limitations within the agreed research scope. Design and evaluate novel approaches
+to accurate multi-person detection, investigating human-structure or pose cues where beneficial. Benchmark against leading methods, analyze failure modes, and
+assess detection accuracy, robustness and practical efficiency. Provide regular team updates with clear results, well-articulated problems and blockers, and
+proposed next steps. Partner with researchers and engineers to address business-relevant failure cases, document reproducible experiments, and prepare findings
+for publication. Currently enrolled in a PhD or MSc program in Computer Science, Electrical or Computer Engineering, Applied Mathematics, or a related field.
+Hands-on experience implementing and training computer vision or deep learning models. Comfortable using AI assistants for research and coding, with the ability
+to understand and critically assess their outputs and validate results. Programming experience in Python and practical experience with PyTorch or a comparable
+deep learning framework. Research experience in object or human detection, instance segmentation, pose estimation, multi-object tracking, or related human-
+centric vision tasks. Experience with DETR-based architectures or related detection models, training and optimization, loss-function design, or knowledge
+distillation. First-author publications at CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR or comparable leading research venues. Evidence of research capability through
+publications, research projects or open-source contributions, with clear analytical and communication skills.

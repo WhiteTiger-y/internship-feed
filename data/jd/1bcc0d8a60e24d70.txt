@@ -1,0 +1,50 @@
+The Position
+2027 Summer Intern - AI Biology & Translation, Data Science & Statistics
+Department Summary
+The AI Biology & Translation (AIBT) department develops AI models that learn from large-scale biological data to generate insights for disease biology, target
+discovery, and translational research at Genentech. Within the AIBT department, the Data Science & Statistics (DSS) group utilizes data visualization,
+statistical modeling, and experimental design to translate massive, complex datasets (such as perturbation screening data) into useful resources for predictive
+and causal modeling.
+This internship position is located in South San Francisco, on-site.
+The Opportunity
+Recent advances in high-throughput molecular profiling enable the generation of massive single-cell transcriptomic datasets spanning diverse genetic and
+chemical perturbations, cellular contexts, and donors. Interpretation of these data requires disentangling biological heterogeneity from technical variation and
+distinguishing sources of variation shared across studies from those specific to individual datasets. The goal of the internship is to develop and evaluate a
+broadly applicable analysis workflow to identify and characterize shared and dataset-specific effects. A complementary goal is to assess strategies for
+adjusting for identified technical variation while preserving biological signals.
+Responsibilities will include:
+- Running and adapting bioinformatics pipelines to generate analysis-ready datasets, including processing raw sequencing reads, generating count matrices,
+followed by statistical processing including QC and normalization
+- Applying and benchmarking statistical and machine learning methods to identify shared and dataset-specific sources of variation, with an emphasis on latent
+factor models and multi-dataset integration.
+- Producing a reproducible computational framework for cross-dataset program analysis, an annotated map of shared biological and technical factors, and an
+evaluation of how identification and appropriate adjustment affect perturbation-specific signals and downstream analyses.
+- Communicating project progress and results to collaborators through presentations and thoughtfully written summary reports and guidance.
+Program Highlights
+- Intensive 12-weeks, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June (Summer).
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are (Required)
+Required Education:
+- Must be pursuing a PhD (enrolled student).
+Required Majors: Statistics, Computer Science, Computational Biology, or a related field.
+Required Skills
+- Strong background in computational biology, statistics, or machine learning
+- Experience analyzing high-dimensional transcriptomic data
+- Proficiency with R or Python
+Preferred Knowledge, Skills, And Qualifications
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+- Familiarity with latent-variable models, single-cell RNA-seq analysis, and sequencing data processing
+- Interest in both methodological development and biological interpretation.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of South San Francisco is $47.00-$52.00 per hour. Actual pay will be determined based
+on experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

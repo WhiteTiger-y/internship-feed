@@ -1,0 +1,61 @@
+T-Mobile is synonymous with innovation–and you could be part of the team that disrupted an entire industry! We reinvented customer service, brought real 5G to
+the nation, and now we’re shaping the future of technology in wireless and beyond. Our work is as exciting as it is rewarding, so consider the career
+opportunity below as your invitation to grow with us, make big things happen with us, above all, #BEYOU with us. Together, we won’t stop!
+Get hands-on experience, training—and a leg up on a bright future.
+T-Mobile didn’t become a leader by following the playbook. We got here by breaking it. We’re a disruptor that now plays on a higher tier, and we’re still
+raising the bar for millions of customers nationwide. If you want to work somewhere that sets the standard instead of matching it, this is your place.
+This is an 11-week paid learning experience where you’ll do real work, not busywork. You’ll build relationships with other interns and leaders across the
+company, and you’ll be paired with mentors who will challenge you to grow skills that matter. We’ll give you hands-on projects with real stakes, and we expect
+your creativity and sharp ideas to make an immediate impact. You’ll work alongside T-Mobile employees who have your back and who still believe the best ideas
+can come from anyone.
+Summer 2027 AI Engineering Internship
+T-Mobile | IntentCX AI Agents Team
+Build AI that makes a difference. Join T-Mobile’s AI Agents team this summer and work on real products that customers use every day. You’ll design and build
+intelligent agents for customer support or sales, solve business problems with real data, and see the direct impact of your work.
+Internship Details
+- Location: Bellevue, Washington (T-Mobile headquarters).
+- Duration: An 11-week paid internship.
+- Schedule: Full time, 40 hours per week.
+- Pay: $26–$47 per hour, based on experience and location.
+- Relocation: Reimbursement may be provided for participants who live more than 50 miles from the internship location.
+Responsibilities
+- Assist in building and improving agentic AI systems that support T-Mobile’s customer service or sales experiences
+- Integrate T-Mobile APIs and MCP servers into your agent’s context and prompts
+- Assist in building and improving an AI agent memory system that captures and stores details about past customer interactions, activity and preferences and
+which AI agents can draw on when responding to the customer
+- Develop and maintain supporting software components, scripts, and pipelines to enable AI model deployment, testing, evaluation, and monitoring
+- Integrate your agents into IntentCX’s multi-agent framework
+- Connect your agents to T-Mobile’s T-Life app, website, or customer support phone channel.
+- Own initiatives from start to finish while collaborating with mentors, engineers, product partners, and business teams.
+Knowledge, Skills, And Abilities
+- Coding experience, particularly in Python
+- Understanding of multi-agent systems and agentic AI concepts like skills, MCP and RAG
+- Experience with LLMs, prompt engineering, or chatbot frameworks
+- Experience with AI evaluation techniques, including test sets, synthetic data generation, and interactive testing.
+- Understanding of how APIs work
+- Familiarity with data analysis or machine learning fundamentals
+- Comfort working with large datasets
+- Problem-solving mindset focused on customer needs
+- Ability to explain technical work to nontechnical stakeholders
+- Ability to collaborate across product, engineering, and business teams
+- Familiarity with Agile development environments to facilitate rapid AI prototyping and iterations
+- Comfort navigating ambiguity
+Eligibility
+- You must be at least 18 years old.
+- You must be legally authorized to work in the United States.
+- You must have a high school diploma or GED.
+- You must be actively enrolled in a degree program or have graduated within the past year.
+- Current T-Mobile and Metro by T-Mobile employees are ineligible for the internship.
+- T-Mobile does not sponsor work visas for this position, including future sponsorship for F-1 students after graduation.
+Connect with fellow interns and company leaders, learn from mentors, and gain hands-on experience building AI that serves T-Mobile customers.
+Never stop growing!
+As part of the T-Mobile team, you know the Un-carrier doesn’t have a corporate ladder–it’s more like a jungle gym of possibilities! We love helping our
+employees grow in their careers, because it’s that shared drive to aim high that drives our business and our culture forward. By applying for this career
+opportunity, you’re living our values while investing in your career growth–and we applaud it. You’re unstoppable!
+T-Mobile USA, Inc. is an Equal Opportunity Employer. All decisions concerning the employment relationship will be made without regard to age, race, ethnicity,
+color, religion, creed, sex, sexual orientation, gender identity or expression, genetic information, national origin, religious affiliation, marital status,
+citizenship status, veteran status, the presence of any physical or mental disability, or any other status or characteristic protected by federal, state, or
+local law. Discrimination, retaliation or harassment based upon any of these factors is wholly inconsistent with how we do business and will not be tolerated.
+Talent comes in all forms at the Un-carrier. If you are an individual with a disability and need reasonable accommodation at any point in the application or
+interview process, please let us know by emailing ApplicantAccommodation@t-mobile.com or calling 1-844-873-9500. Please note, this contact channel is not a
+means to apply for or inquire about a position and we are unable to respond to non-accommodation related requests.
