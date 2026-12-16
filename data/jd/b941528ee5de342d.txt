@@ -1,0 +1,42 @@
+NVIDIA’s invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing.
+More recently, GPU deep learning ignited modern AI — the next era of computing — with the GPU acting as the brain of computers, robots, and self-driving cars
+that can perceive and understand the world. We're looking to grow our company, and form teams with the most inquisitive people in the world. Join us at the
+forefront of technological advancement.
+NVIDIA’s deep learning and HPC platforms have made a major impact across many fields and are broadly used across leading academic institutions, research labs,
+start-ups, and industry, including the world’s largest companies. Physics-AI and AI for science are helping accelerate innovation in fields such as computer-
+aided engineering, computational fluid dynamics, and semiconductor design and manufacturing, as well as in the automotive and aerospace industries. We are
+looking for a passionate, hard-working and creative intern to help us take on more of these unique opportunities in HPC and deep learning solutions.
+What you'll be doing:
+- Work with some of the brightest minds in a leading AI company to research, develop and implement Physics-AI methods for real-world scientific and engineering
+problems.
+- Stay up to date with the latest research and innovations in deep learning techniques, publish papers, and collaborate with internal and external research
+teams, product teams, user-facing collaborators, and end users to demonstrate thought leadership in Physics-AI and AI for science.
+- Develop and maintain a large codebase to accelerate the adoption of the latest research methods on state-of-the-art NVIDIA accelerators.
+What we need to see:
+- Pursuing a MS or PhD in mechanical, aerospace, or civil engineering, computational science or engineering, computer science, or a related technical field.
+- Strong programming background, including Python.
+- Deep expertise in state-of-the-art Physics-AI models and methods, such as physics transformer architectures, diffusion models, graph neural networks,
+equivariant architectures, active learning, and uncertainty quantification.
+- Strong knowledge of computational science, including partial and ordinary differential equations, numerical methods for solving them, geometry, and
+optimization.
+- Strong research and publication track record.
+- Hands-on experience developing generative AI models.
+- Experience with solving and using machine learning for real world problems involving scientific/engineering simulations (e.g. CFD, structural and solid
+mechanics, electromagnetics, physics, optics, acoustics, sensor/imaging data, etc.) and/or scientific visualization is a big plus
+Ways to stand out from the crowd:
+- Expertise in training very large models on very large datasets using massive GPU resources.
+- Expertise across multiple domains mentioned above, bringing a unique perspective shaped by your background and experience.
+- Familiarity with NVIDIA libraries and frameworks for Physics-AI, such as PhysicsNeMo, Earth2Studio, and Warp.
+- Expertise in CUDA C++ and low-level GPU optimization.
+With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some
+of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our exclusive engineering teams are rapidly
+growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you!
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 94 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 19, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

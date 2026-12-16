@@ -1,0 +1,49 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts
+as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the
+world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the
+team and see how you can make a lasting impact on the world.
+We are looking for an ambitious, innately curious person to join us as an AI Operations Technical Program Manager (TPM) Intern for Deep Learning Software. You
+will work with Senior TPMs, Engineering and Product leaders to build the operating model, tooling and reporting that keep NVIDIA's large-scale deep learning
+programs predictable and visible. Your work will give leadership a single, trusted view of what the DL PMO does and how our programs are performing, and will
+help NVIDIA's customers receive industry-leading AI and ML software across nearly every industry.
+What you'll be doing:
+- Help define and document a single operating model for the DL TPM organization: roles, cadences, processes and artifacts that every program follows.
+- Create a clear "what and how" onboarding guide and checklist for TPMs starting a new program, from kickoff through release.
+- Audit and clean up Confluence: archive stale pages, fix structure and naming, remove duplicates and standardize templates.
+- Help build and maintain the DL PMO Central Hub, so all program information lives in one place and accurately represents what we do.
+- Build and maintain dashboards and trackers (Jira, Aha!, Confluence, spreadsheets) that measure release health, predictability and achievements.
+- Generate regular program reports for senior management, summarizing status, risks and key issues.
+- Help teams follow software development life cycle principles for deep learning projects.
+- Help coordinate efforts between development teams, product managers and solution architects, and facilitate meetings with engineering and product team
+members.
+What we need to see:
+- Pursuing a BS/MS in CE, CS, Information Systems or a related field.
+- Excellent communication and presentation skills, with a proven ability to articulate a value proposition to technical and non-technical audiences.
+- Strong organizational and documentation skills, and ability to use project management and knowledge tools (Jira, Confluence, Aha!) and distributed version
+control systems (Git).
+- Ability to build dashboards, trackers and reports that turn raw program data into clear status for leadership.
+- Ability to multitask, quickly switch context and be thorough.
+- Strong problem-solving skills and a process-improvement mindset.
+- Programming or scripting experience in any modern language.
+- Understanding of software engineering principles, continuous integration/development and quality assurance.
+Ways to stand out from the crowd:
+- Technical background with machine learning and deep learning algorithms/frameworks and open-source software.
+- Experience with reporting technologies (pivot tables, charts, JQL, macros, Confluence dashboards), Jupyter Notebooks or alternatives, and Markdown, YAML or
+LaTeX.
+- Experience automating reporting or documentation workflows with scripts or AI tools.
+- Previous experience with Agile methodologies (Scrum, Kanban, SAFe, LeSS, Business Agility).
+- Prior experience building a PMO, operating model or internal knowledge hub.
+NVIDIA is widely considered to be one of the technology world’s most desirable employers, constantly striving to redefine the limits of technology. We have some
+of the most forward-thinking and talented people in the world working for us. If you're creative and passionate about developing AI/ML solutions to solve some
+of humanity’s greatest problems, we want to hear from you!
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 71 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 15, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+#deeplearning

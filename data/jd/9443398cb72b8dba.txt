@@ -1,0 +1,50 @@
+About HUD
+HUD 's mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the
+labs that train on it. Our team is a quickly growing group of researchers, engineers and operators building the economy that shapes what AI will become. Backed
+by $16M from top VCs and YC (W25), our marketplace and platform are used by startups, Fortune 500 companies and frontier labs.
+About the role
+We're looking for Research Engineer Interns to join us for Summer 2027 and help build the technical foundation for training and evaluating frontier AI agents.
+You won't be given a toy project: you'll work alongside our research engineers on real environments, tasks, and evals used by frontier labs, and own a
+meaningful piece of that work end to end.
+This is a general internship across our research areas (QC Automation, Benchmarks, and Synthetic Data). We'll match you to a focus based on your interests and
+strengths.
+What you'll do
+Build and improve systems for creating, running, and evaluating agent training environments
+Design and run experiments to understand model behavior, agent failure modes, and data quality issues
+Turn real-world workflows into tasks, rubrics, and benchmarks that are realistic, gradable, and useful for RL training
+Build tools that help researchers, engineers, and data vendors produce higher-quality tasks and trajectories
+Present your work to the team at the end of the internship
+Experience
+You may be a good fit if you:
+Are currently pursuing a Bachelor's, Master's, or PhD in Computer Science, Math, Physics, or a related field, graduating in 2027 or 2028
+Are proficient in Python and comfortable with Docker and Linux
+Have hands-on experience with LLMs, agents, evals, or RL, through research, coursework, or your own projects
+Have strong attention to detail and can spot subtle issues in data, model behavior, or task design
+Can work independently and make progress without a fully prescribed roadmap
+Strong candidates may also have:
+Research experience or publications in ML, RL, or evaluation
+Prior internships at AI labs or early-stage startups
+A background in competitive programming, Olympiad medaling, or unusually strong independent projects
+Experience building research infrastructure, data pipelines, or internal tools
+We prioritize technical aptitude and learning potential over years of experience. Motivated candidates are encouraged to apply even if they don't meet all
+criteria.
+Team & company details
+Team Size : ~50 people currently, mostly full-time in-person, but some remote.
+Our team: Our team brings together five International Olympiad medalists across IOI, ILO and IPhO, researchers published at NeurIPS and ICLR, and engineers and
+researchers from Google DeepMind, Amazon, AWS, Meta, Qwen, GLM, and Mercor. It also includes operators from BCG and Uber, the first security hire at one of the
+largest crypto exchanges, serial AI startup founders, former quant researchers, artists and the former #1 ranked Catan player in the world.
+Company stage: We have 8 figures in funding and are scaling profitably and quickly to meet very strong demand.
+Logistics
+Employment : Summer 2027 internship
+Location : San Francisco, Singapore, or remote
+Return offers : Strong interns may receive a full-time offer after graduation
+Timeline : Applications are rolling.
+What we offer
+Competitive pay
+Lunch and dinner in the office
+Unlimited* access to tokens for ChatGPT, Claude Code, Cursor, etc. *By unlimited, we mean no one on our token usage leaderboard has ever hit a limit. So we have
+no idea what the limit is.
+Top-floor offices in San Francisco's Union Square and Singapore's Raffles Place
+Direct mentorship from researchers published at NeurIPS and ICLR and engineers from Google DeepMind, Meta, Qwen, and more
+Due to high volume, we may not actively respond to every application, but feel free to contact us at recruiting@hud.so or elsewhere if we missed your
+application!

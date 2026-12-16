@@ -1,0 +1,29 @@
+Join NVIDIA to help develop KHAI, an agentic AI platform succeeding TAO. KHAI turns natural-language requests into guided, reproducible workflows for selecting,
+adapting and evaluating computer vision and multimodal models. Its mission is to reduce manual configuration and experimentation through agents that use tools,
+analyze model failures and improve training data.
+Based in Hanoi/HCM City, Vietnam, you will work with researchers and engineers on agent workflows, data refinement, model integration and evaluation. You will
+contribute to a focused workstream with mentorship, building practical AI systems and testing their value through measurable results.
+What you'll be doing:
+- Build agent skills and tool integrations for task understanding, model selection, experiment planning and execution, with validated inputs and outputs.
+- Develop data refinement workflows that analyze model errors, retrieve hard examples, support labeling and augmentation, verify data quality, and fine-tune
+models iteratively.
+- Integrate and evaluate pretrained models for tasks such as image-text retrieval, object detection, segmentation and stereo depth estimation using PyTorch and
+reusable model recipes.
+- Run reproducible experiments and ablations to measure model quality, agent reliability, runtime and compute cost. Keep training and search data separate from
+held-out benchmarks.
+- Collaborate on reliable, containerized research pipelines, experiment tracking and checkpoint handling. Contribute tests, code reviews, documentation and
+clear reports of findings.
+What we need to see:
+- Currently pursuing a degree in Computer Science, Computer Engineering, Artificial Intelligence, or a related field.
+- Hands-on experience with machine learning, deep learning or computer vision through coursework, research or projects.
+- Strong Python skills and practical experience with PyTorch or a similar framework; familiarity with Git and Linux.
+- Understanding of neural networks, transformers, model fine-tuning and evaluation; interest in large language models, vision-language models and tool-using
+agents.
+- Strong problem-solving skills, careful experiment design, clear technical communication and a collaborative mindset.
+- Experience with agent frameworks, retrieval, data curation, Docker or GPU workflows is a plus. Familiarity with model optimization, such as quantization or
+distillation, is also welcome.
+Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package.
+As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/
+NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

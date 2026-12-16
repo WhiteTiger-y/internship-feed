@@ -1,0 +1,36 @@
+Join NVIDIA to help make state-of-the-art biology and structural biology models run faster on NVIDIA GPUs. BioNeMo brings next-generation models such as Boltz,
+OpenFold, ESM3 and Evo2 from research into production inference through TensorRT-LLM and related stacks. Our mission is world-class performance for protein
+structure prediction and design, used by scientists and developers worldwide.
+Based in Hanoi/HCM City, Vietnam, you will work with senior deep learning and GPU engineers on model integration, profiling and optimization. You will own a
+focused, measurable workstream with mentorship, and your results are expected to ship or directly shape what ships.
+What you'll be doing
+- Bring up a BioNeMo model (e.g., Boltz-2, OpenFold3, ESM3, Evo2) in TensorRT-LLM or a comparable inference stack, and establish a validated baseline for
+accuracy, latency and throughput.
+- Profile deep learning workloads on GPUs with PyTorch Profiler and Nsight Systems/Compute, identify the main kernel and graph bottlenecks, and explain them
+with data.
+- Implement and evaluate optimizations such as FP8/INT8 quantization, kernel fusion, batching and parallelism. Document accuracy-vs-speed tradeoffs on real
+biology workloads.
+- Write or extend custom GPU kernels in Triton or CUDA for hot paths, memory-bound operations or non-standard model blocks, validated for both correctness and
+speedup.
+- Contribute production-quality code with tests, code reviews and documentation, and present clear reports of your findings to the team.
+What we need to see
+- Currently pursuing a BS, MS, or Ph.D. in Computer Science, Computer Engineering, Electrical Engineering, Artificial Intelligence or a related field.
+- Strong deep learning fundamentals: you can explain and implement attention, transformers and diffusion models from first principles, not only through library
+APIs.
+- Significant hands-on PyTorch experience beyond tutorials: you have built, trained or debugged non-trivial models through research, substantial projects or
+open-source work you can walk us through in depth.
+- Strong Python and working knowledge of C++; able to read and reason about performance-critical code. Familiarity with Git and Linux.
+- Understanding of GPU architecture and performance basics: memory hierarchy, compute vs. memory bandwidth, and how batching and numerical precision affect
+speed.
+- Rigorous experimentation, strong problem-solving skills, clear technical communication and a collaborative mindset.
+Ways to stand out from the crowd
+- Experience writing custom GPU kernels in Triton or CUDA, with measured speedups over a baseline.
+- Hands-on work with TensorRT/TensorRT-LLM, vLLM or SGLang, including contributions, fixes or extensions.
+- Experience with model optimization such as quantization, pruning or distillation, including how you validated accuracy.
+- Familiarity with protein structure prediction, docking or generative design models (e.g., OpenFold, Boltz, ESM, RFDiffusion, DiffDock).
+- Publications at ML or systems venues (e.g., NeurIPS, ICML, ICLR, MLSys), or strong results in ML or GPU programming competitions.
+Widely considered to be one of the technology world's most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package.
+As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/
+NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
