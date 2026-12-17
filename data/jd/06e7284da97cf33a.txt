@@ -1,0 +1,66 @@
+Ready to dive into the world of data and AI? We're offering an internship for a PhD student studying Machine Learning (or a directly related major) in our
+Irvine, CA office. This is your chance to develop foundational skills while contributing to impactful projects.
+What will you do:
+- Collaborate with your team to explore and develop a Generative AI based solution for automatically generating control programs from Cause & Effect diagrams.
+- Research and evaluate AI/ML models and techniques to interpret Cause & Effect diagrams and translate them into executable control logic.
+- Participate in brainstorming sessions and present your ideas
+- Support software development through technical research, process improvements, automation, and adoption of AI-driven development practices.
+- Attend intern-exclusive workshops, networking events, and leadership panels
+- Receive mentorship from experienced professionals and your assigned manager
+What qualifications will make you successful:
+- Currnet PhD student actively pursuing a degree in Machine Learning or relevant Major required
+- Strong background in Computer Science with strong mathematical skills and experience developing machine learning models
+- Strong programming skills, Python preferred
+- Experience with the OpenAI Gym environment and Machine learning using PyTorch, TensorFlow, or scikit-learn etc. is strongly preferred
+- Good physics skills and knowledge of or experience in the Industrial Automation industry preferred
+- Good analytical, problem-solving, communication, and collaboration skills
+- Interest in learning new technologies and improving software processes
+- Curiosity, creativity, and a willingness to learn
+- Ability to work independently, collaborate with a team, time management skills, and prioritize tasks in a fast-paced environment
+- Applicants must be authorized to work in the United States on a full-time, ongoing basis. The company does not provide immigration sponsorship now or in the
+future.
+What's in it for me:
+- Real-world experience working on data and AI projects that matter
+- Mentorship and guidance from professionals who care about your development
+- Exposure to data privacy, governance, and advanced analytics in action
+- A welcoming, supportive environment designed to help you grow and succeed
+- The chance to contribute to strategic initiatives and build a strong career foundation
+Start your data and AI journey with a team that's excited to support you — apply today!
+At Schneider Electric, we believe that every employee is a talent who deserves equal opportunities. This means you matter. Every individual needs to feel
+valued, supported, and treated fairly to do their best work.
+Our Total Rewards is our way of saying: “We see you. We value you”. It’s more than just pay and benefits- it’s a meaningful investment in you. It is designed
+for you to perform, grow, feel safe, and elevate your potential to shine as an impact maker.
+For this U.S. based position, the expected pay range is $39.50 to $47.50 per hour. Our pay ranges are determined by reviewing roles of similar responsibility
+and level. Within the pay range, individual pay is determined by several factors including performance, knowledge, job-related skills, experience, and relevant
+education or training.
+Schneider Electric is there when it matters most to you
+Our Total Rewards package outlines all the benefits and support you’ll enjoy as part of the Schneider Electric team:
+Grow Your Skills and Career. We support development through performance discussions, global opportunities, the Schneider Career Hub, and learning platforms like
+Coursera.
+Team Up in the Workplace. We encourage collaboration, recognition, sharing your voice, and an inclusive workplace.
+Support Your Community. We make a difference through volunteer leave, programs with the Schneider Electric Foundation, youth education initiatives, and military
+leave benefits.
+If you believe this job posting is not compliant with applicable state pay transparency laws in the U.S., please notify the Company as soon as possible upon
+discovery by completing this form Job Posting Compliance Form.
+Looking to make an IMPACT with your career?
+When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture
+to support business success. We believe that our IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.
+IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you
+play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.
+We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and
+digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.
+Become an IMPACT Maker with Schneider Electric – apply today!
+€40 billion global revenue
++9% organic growth
+150 000+ employees in 100+ countries
+You must submit an online application to be considered for any position with us. This position will be posted until filled.
+Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring
+all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of
+our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we
+do.
+At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our
+Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our
+willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter here
+Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting,
+hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age,
+military status, sexual orientation, marital status, or any other legally protected characteristic or conduct.

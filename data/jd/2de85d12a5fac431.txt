@@ -1,0 +1,75 @@
+Copart, Inc. a technology leader and the premier online vehicle auction platform globally, with over 200 facilities located across the world, Copart links
+vehicle sellers to more than 1,000,000 buyers in over 170 countries. We believe in providing an unmatched experience, every day and everywhere, driven by our
+people, processes, and technology.
+We are looking for a passionate AI Engineering Intern with a strong interest in Artificial Intelligence to work on the development of our next-generation, AI-
+driven applications for our global expansion. In this role, you will work closely with Product Managers, AI Architects, and Tech Leads to understand
+requirements, integrate advanced AI capabilities, and build/modify scalable full-stack applications.
+Core Duties & Responsibilities
+- AI Integration & Development: Design and implement features powered by Large Language Models (LLMs), Generative AI, and Machine Learning APIs into our core
+web applications.
+- Back-end Engineering: Develop efficient, secure, and real-time applications, peer-review code, and document solutions within an agile-blended software
+environment.
+- AI Agent & Workflow Orchestration: Build and optimize conversational agents, Retrieval-Augmented Generation (RAG) pipelines, and prompt engineering workflows.
+- Collaboration: Communicate proactively with teammates, AI research, infrastructure, security, and QA teams to continuously improve processes and engineering
+excellence.
+- Concurrency & Scalability: Write highly concurrent, multi-threaded Java backend services capable of handling real-time AI inference and data streaming.
+Required Skills
+- Education: Bachelor’s degree or higher (or currently pursuing) in Computer Science, Artificial Intelligence, Engineering, or a highly quantitative field.
+- AI & LLM Foundational Knowledge:
+- Hands-on experience or academic projects working with LLM APIs (OpenAI, Anthropic, Ollama, Hugging Face).
+- Familiarity with RAG (Retrieval-Augmented Generation) architectures and prompt engineering.
+- Understanding of vector databases (e.g., PGvector, Pinecone, Milvus, or Chroma).
+Backend & Concurrency (Python, Java/Spring)
+- Experience with Python for AI, machine learning, data processing, and backend development.
+- Familiarity with Python AI and machine learning libraries, including TensorFlow, PyTorch, scikit-learn, NumPy, and pandas.
+- Understanding of machine learning model development, training, validation, evaluation, and deployment workflows.
+- Experience working with Python frameworks and tools such as FastAPI, Flask, Jupyter, or similar technologies.
+- Familiarity with model-serving and inference technologies, such as TorchServe, TensorFlow Serving, ONNX, or similar platforms.
+- Understanding of REST APIs, asynchronous processing, background jobs, and event-driven architectures.
+- Familiarity with data preprocessing, feature engineering, dataset management, and model performance evaluation.
+- Strong experience with Spring Boot, Spring WebFlux (for reactive/streaming APIs), and MVC.
+- Solid understanding of Core Java, multithreaded programming, and asynchronous task execution (essential for managing AI model call latency).
+- Experience writing Unit tests using JUnit and mocking frameworks.
+Soft Skills & Mindset
+- Excellent problem-solving skills and a strong mathematical/logical foundation.
+- Innovative drive and a passion for quick mastery of emerging AI technologies, frameworks, and tools.
+- Self-motivated, naturally curious, and able to thrive in a fast-paced, client-focused environment.
+- Skilled in technical writing, including documenting AI system architectures and data flows.
+Additional Skills (Nice To Haves)
+- AI Frameworks: Experience with AI orchestration frameworks like LangChain, LlamaIndex, or Spring AI.
+- Recommendation Systems & Retrieval Models: Experience building recommendation systems, including two-tower (dual-encoder) models, and related fields such as
+collaborative filtering, embedding-based retrieval, ANN search, and ranking evaluation metrics.
+- Python: Familiarity with Python (the primary language for data science/AI scripting) in addition to Java.
+- Data & Databases:
+- Experience writing SQL and stored procedures.
+- Familiarity with relational databases (MySQL, PostgreSQL) and NoSQL databases.
+- Experience working with vector indexes, embeddings, and similarity search.
+- Familiarity with data pipelines, ETL processes, and distributed data processing
+DevOps & Deployment
+- Experience with Git, Maven, and CI/CD tools (Jenkins, GitHub Actions).
+- Familiarity with cloud platforms (AWS, Azure, or GCP) and Docker containers for deploying AI models/services.
+- Basic knowledge of Unix/Linux environments
+Benefits Summary
+- Medical
+At Copart, we are focused on harnessing the power of diversity, inclusion, and collaboration. By embracing diverse perspectives, we open doors to innovation and
+unleash the full potential of our team. We are dedicated to fostering a workplace where everyone feels appreciated, included, and inspired to grow and
+contribute meaningfully.
+E-Verify Program Participant: Copart participates in the Department of Homeland Security U.S. Citizenship and Immigration Services' E-Verify program (For U.S.
+applicants and employees only). Please click below to learn more about the E-Verify program:
+- E-verify Participation
+- Right to Work
+Recruitment Fraud Alert
+Copart has received reports of fraudulent recruiting activity in which unauthorized third parties are impersonating Copart employees through fake employment
+opportunities and offer letters. These communications are not affiliated with or authorized by Copart. In some cases, fraudulent communications may use the
+names of actual Copart employees or executives, Copart branding, and documents designed to resemble legitimate Copart offer letters.
+Please Be Aware
+- Legitimate Copart job opportunities can be verified through our official Careers website Copart Careers.
+- Copart will not extend an offer of employment without completing our established recruiting and interview process.
+- Copart will never ask a job applicant to pay a fee, purchase equipment, send money or cash, or deposit a check and return funds, or provide payment as a
+condition of employment.
+- Copart will never send an interview via email, Microsoft Teams or any other similar platform.
+- Be wary of communications from email addresses or websites that imitate Copart but are not official Copart channels.
+- The use of a Copart employee's name, title, signature, or Copart branding does not necessarily mean a communication is legitimate.
+If you receive an unexpected employment offer or communication claiming to be from Copart and are unsure whether it is legitimate, do not send money, provide
+sensitive personal or financial information, or take further action until the opportunity has been verified through Copart's official recruiting channels.
+We encourage candidates to verify open positions and recruiting communications throug

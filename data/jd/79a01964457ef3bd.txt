@@ -1,0 +1,54 @@
+The Position
+2027 Summer Intern – Agentic AI & Digital Pathology
+Department Summary
+The Computational Sciences Center of Excellence (CS-CoE) brings together data and AI expertise across gRED and pRED to accelerate drug discovery and
+development. Within CS-CoE, Computational Biology & Medicine (CBM) applies advanced analytics to guide scientific decisions from target discovery through
+clinical development.
+Join our Imaging Data Insights team within Computational Biology & Medicine to pioneer closed-loop AI systems that uncover tissue patterns in clinical trial
+pathology data. In this 12-week, full-time paid summer internship (starting May or June 2027), you will bridge computer vision, clinical outcomes, and
+biological knowledge to accelerate evidence-driven biomarker discovery.
+This internship position is located in South San Francisco, CA, on-site.
+The Opportunity
+Can AI go beyond generating hypotheses and learn from the results of its own scientific analyses? You will build an agentic AI system that connects pathology-
+derived features, clinical trial outcomes, and biological knowledge to propose, test, and refine biomarker hypotheses in oncology and inflammatory bowel
+disease. Your research will explore how closed-loop AI can accelerate evidence-driven biomarker discovery.
+- Lead the development of a multi-agent research workflow that proposes testable biomarker hypotheses, selects and executes predefined analyses, evaluates the
+resulting evidence, and generates or refines subsequent hypotheses.
+- Develop tool-enabled agents that connect quantitative H&E-derived tissue features, clinical outcomes, biological literature, and statistical analysis tools.
+- Demonstrate the approach on clinical trial pathology datasets in oncology and inflammatory bowel disease, investigating imaging-derived biomarkers of
+treatment response and patient heterogeneity.
+- Design and conduct rigorous evaluations against a one-step LLM hypothesis-generation baseline, considering biological plausibility, statistical evidence,
+potential confounding, and scientific usefulness in collaboration with domain experts.
+- Maintain reproducible code and auditable records of the hypotheses, analyses, and evidence; present research findings and limitations to multidisciplinary
+scientific audiences.
+Program Highlights
+- Intensive 12-week, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June 2027.
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Required Education
+Who You Are (Required)
+- Must be pursuing a PhD (enrolled student)
+Required Majors: Computational Biology, Bioinformatics, Biomedical Engineering, Computer Science, Machine Learning, Applied Mathematics, Statistics, or a
+related quantitative discipline.
+Required Skills
+- Strong Python programming skills and proficiency in machine learning and deep learning (e.g., scikit-learn, PyTorch).
+- Hands-on experience with LLM-based workflows, such as tool calling, retrieval-augmented generation (RAG), or agent orchestration (e.g., LangChain, LangGraph).
+- Familiarity with computer vision, digital pathology, or analysis of complex biomedical datasets.
+Preferred Knowledge, Skills, And Qualifications
+- Excellent communication, collaboration, and interpersonal skills.
+- Experience integrating multiple biomedical data modalities.
+- Ability to design and evaluate computational experiments using sound statistical methods.
+- Experience in translational biomarker research or clinical outcome analysis (e.g., survival analysis, assessment of confounders).
+- Familiarity with Linux/HPC environments, Git, and reproducible research practices.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of South San Francisco is $47.00 - $52.00 per hour. Actual pay will be determined
+based on experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

@@ -1,0 +1,46 @@
+The Position
+2027 Summer Intern - Translational Imaging
+Department Summary
+The Department of Translational Imaging develops and applies cutting-edge imaging technologies to study biological processes, disease progression, and
+therapeutic responses in living systems. Working closely with discovery and translational teams across oncology, neuroscience, immunology, and metabolic
+disease, we bridge preclinical imaging innovations with clinical biomarker strategies to accelerate the delivery of transformative medicines to patients.
+This internship position is located in South San Francisco, CA, on-site.
+The Opportunity
+- Develop, optimize, and validate computational image processing pipelines for 2-photon microscopy and/or micro-CT 3D image datasets to extract quantitative
+biological and anatomical biomarkers.
+- Investigate novel deep learning-based image analysis approaches with imaging data from multiple in-house studies.
+- Collaborate with imaging scientists and biologists to correlate quantitative imaging metrics with physiological and therapeutic outcomes.
+- Document code, workflows, and analytical findings, and present project results to the broader imaging department and therapeutic area collaborators at the
+conclusion of the internship.
+Program Highlights
+- Intensive 12-week, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June (Summer).
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education
+You meet one of the following criteria:
+- Must be pursuing a Master's Degree (enrolled student).
+- Must be pursuing a PhD (enrolled student).
+Required Majors: Biomedical Engineering, Biophysics, Physics, Imaging Science, Computer Science, Applied Mathematics, Statistics, or a related quantitative
+discipline.
+Required Skills
+- Hands-on experience with scientific image processing, computer vision, or quantitative image analysis (e.g., segmentation, registration, filtering, or 3D
+visualization).
+- Proficiency in programming languages commonly used for image analysis and scientific computing, such as Python or MATLAB.
+- Experience developing and evaluating machine learning or deep learning models through coursework, research, or applied projects.
+Preferred Knowledge, Skills, And Qualifications
+- Familiarity with 3D biomedical imaging technology (e.g. CT, MRI, optical imaging)
+- Background in applying machine learning or deep learning models to biomedical image analysis.
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $41.00-$52.00 per hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

@@ -1,0 +1,61 @@
+Overview
+Come build community, explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world. This
+opportunity will allow you to bring your aspirations, talent, potential—and excitement for the journey ahead.
+As a Security Research Intern, under supervision you will design and conduct security research including malware analysis, threat and vulnerability analysis,
+adversary tracking, threat intelligence, detection and remediation development and other technology application focuses related to the understanding of the
+threat landscape with intent to disrupt adversaries or provide protection via defensive products and services. You will help generate solutions including first
+party mitigation and working closely with customers and partners and support operational security and security incidents as well as security reviews and
+reporting.
+The Cloud & AI organization accelerates Microsoft’s mission and bold ambitions to ensure that our company and industry is securing digital technology platforms,
+devices, and clouds in our customers’ heterogeneous environments, as well as ensuring the security of our own internal estate. Our culture is centered on
+embracing a growth mindset, a theme of inspiring excellence, and encouraging teams and leaders to bring their best each day. In doing so, we create life-
+changing innovations that impact billions of lives around the world. Microsoft is one of the largest enterprise service companies in the world.
+Spear brings together threat hunting and intelligence into one team. The Microsoft Threat Intelligence Center (MSTIC), within Spear, detects and analyzes
+nation-state threats, uses threat intelligence analysis skills to provide unique insights to protect Microsoft and our customers, and delivers timely threat
+intelligence to our product and services teams. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where
+everyone can thrive at work and beyond. In alignment with our Microsoft values, we are committed to cultivating an inclusive work environment for all employees
+to positively impact our culture every day.
+At Microsoft, Interns work on real-world projects in collaboration with teams across the world, while having fun along the way. You’ll be empowered to build
+community, explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology.
+Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset,
+innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a
+culture of inclusion where everyone can thrive at work and beyond.
+#EiP
+Responsibilities
+- Begins to analyze threat trends and anomalies to determine operational impact. Determines vectors that introduce threat and potential mitigation strategies.
+Learns about systemic security issues and how to address them.
+- Processes threat reporting from internal and external sources. Provides discrete threat data based on intelligence requirements or customer requests.
+- Identifies security defects or vulnerabilities and deficiencies in security guidance.
+- Contributes code to technical implementation and automation of solutions to address security issues, such as signature detection, malware, threat analysis, or
+reverse engineering. Uses results from research and experimentation to support architecture or product direction.
+- Identifies areas of dependency and overlap with other teams or team members. Provides constructive input so the work is integrated and timely. Communicates
+the status of deliverables and dependencies to meet schedule.
+- Engages in measures to protect tools, techniques, information, and results of security practices. Responds to incidents for systems or products as needed.
+Uses results of pen testing to improve products and services.
+Qualifications
+Required Qualifications:
+- Currently pursuing a Bachelor's Degree in Statistics, Mathematics, Computer Science or related field
+- Must have at least one additional quarter/semester of school remaining following the completion of the internship
+Other Requirements:
+Ability to meet Microsoft, customer and/or government security screening requirements are required for this role. These requirements include, but are not
+limited to the following specialized security screenings:
+- Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud Background Check upon hire/transfer and every two years
+thereafter.
+- Citizenship & Citizenship Verification: This role will require access to information that is controlled for export under export control regulations,
+potentially under the U.S. International Traffic in Arms Regulations (ITAR) or Export Administration Regulations (EAR), the EU Dual Use Regulation, and/or other
+export control regulations. As a condition of employment, the successful candidate will be required to provide either proof of their country of citizenship or
+proof of their U.S. permanent residency or other protected status (e.g., under 8 U.S.C. § 1324b(a)(3)) for assessment of eligibility to access the export-
+controlled information. To meet this legal requirement, and as a condition of employment, the successful candidate’s citizenship will be verified with a valid
+passport. Lawful permanent residents, refugees, and asylees may verify status using other documents, where applicable.
+Preferred Qualifications:
+- Currently pursuing a Master's Degree in Statistics, Mathematics, Computer Science or related field
+The base pay range for this internship is USD $5,690.00 - $11,210.00 per month. There is a different range applicable to specific work locations, within the San
+Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $7,410.00 - $12,250.00 per month.
+Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here:
+https://careers.microsoft.com/us/en/us-intern-pay
+Microsoft accepts applications and processes offers for these roles on an ongoing basis throughout the academic calendar
+(September - April)
+This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.
+Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship,
+color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin,
+physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexu

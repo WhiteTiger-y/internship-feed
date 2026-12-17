@@ -1,0 +1,70 @@
+Job Details
+Job Description:
+Position Summary
+We are seeking a motivated AI/ML Engineering PhD Intern to drive research and development of artificial intelligence and machine learning models tailored for
+VLSI layout generation and physical design automation.
+In this role, you will bridge cutting-edge AI/ML methodologies (such as generative models, graph neural networks, reinforcement learning, and domain-adapted
+language/code models) with industry-standard Electronic Design Automation (EDA) flows. You will work closely with design methodology teams to create automated,
+DRC-clean layout synthesis solutions, optimize layout quality (power, performance, area, and parasitics), and integrate intelligent models directly with EDA
+toolchains.
+Key Responsibilities
+- Model Development & Training: Research, design, and train AI/ML models (e.g., Graph Neural Networks, Generative/Diffusion models, Reinforcement Learning, or
+sequence-to-sequence architectures) focused on automated VLSI layout generation, placement, and routing.
+- EDA Flow Integration: Integrate ML inference and training pipelines with industry-standard EDA tools and design frameworks (e.g., Cadence Virtuoso, Innovus)
+using native scripting languages such as SKILL/SKILL++ and TCL.
+- Circuit & Layout Representation: Develop data extraction and preprocessing pipelines to convert circuit schematics, netlists, and geometric layout data
+(GDSII, OASIS, LEF/DEF) into structured representations suitable for deep learning.
+- Evaluation & Benchmarking: Establish rigorous benchmarking protocols to evaluate AI-generated layouts against traditional manual or algorithmic baselines,
+measuring DRC/LVS compliance, wirelength, parasitic effects, and area efficiency.
+- In-the-Loop Verification: Interface layout generation models with physical verification engines (e.g., DRC/LVS rule-checkers) for active feedback and closed-
+loop optimization.
+- Documentation & Collaboration: Document model architectures, experimental findings, and software codebases; collaborate with circuit design engineers to
+address practical layout automation bottlenecks.
+Qualifications
+Minimum Qualifications:
+- Currently pursuing a Ph.D. in Computer Engineering, Computer Science, Data Science, Artificial Intelligence, or a related field with a research emphasis on
+VLSI design, EDA, or Applied AI/ML.
+- Minimum cumulative GPA of 3.0 or higher on a 4.0 scale.
+- Strong theoretical and practical foundation in VLSI physical design, layout methodologies, and circuit design principles.
+- Proficient in Python and standard deep learning frameworks (e.g., PyTorch, TensorFlow).
+- Hands-on experience scripting and automating within EDA design environments (e.g., Cadence Virtuoso, SKILL/SKILL++, or TCL).
+- Experience formulating electronic design automation or geometric layout problems into machine learning frameworks.
+- Strong analytical, algorithmic, and problem-solving skills.
+- Clear written and verbal technical communication skills.
+Preferred Qualifications
+- Demonstrated research track record (e.g., publications in DAC, ICCAD, DATE, ASP-DAC, ISPD, or MLCAD) in AI/ML applied to EDA or custom layout design.
+- Hands-on experience with analog/mixed-signal or custom digital layout generation, parameterized cells (pCells), or schematic-driven layout (SDL).
+- Experience applying Graph Neural Networks (GNNs) (e.g., PyTorch Geometric, DGL), Reinforcement Learning (RL), or Generative AI to placement, routing, or
+circuit synthesis.
+- Familiarity with physical verification flows and rule decks (DRC, LVS, antenna rules, density rules) using tools such as Pegasus, Calibre, or PVS.
+- Experience parsing and manipulating layout and netlist formats (e.g., GDSII, OASIS, LEF/DEF, SPICE, OpenAccess).
+- Solid software engineering practices, including Git version control, continuous integration, and working within Linux compute cluster environments.
+Desired Technical Skills
+- Languages: Python
+- ML Frameworks: PyTorch, PyTorch Geometric (PyG), DGL, Scikit-learn
+- EDA Tools & Platforms: Cadence Virtuoso, Custom Compiler, OpenAccess
+- Core Domains: VLSI Physical Design, Analog/Custom Layout, AI for EDA, Geometric Algorithms, Reinforcement Learning
+- Environment: Linux / Unix, Git, High-Performance Compute (HPC)
+Shift
+Shift 1 (United States of America)
+Primary Location:
+US, Oregon, Hillsboro
+Additional Locations:
+Posting Statement
+All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry,
+age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression,
+gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.
+Position of Trust
+N/A
+Benefits
+We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which
+include health, retirement, and vacation. Find out more about the benefits of working at Intel.
+The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Our standard internship
+rates are based on your degree, location, and the job role. Your recruiter can share more about the specific compensation range for your preferred location and
+job role during the hiring process.
+Work Model for this Role
+This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-
+site. * Job posting details (such as work model, location or time type) are subject to change.
+ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our
+hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you
+are asked to pay any fees during our hiring process, please report this immediately to your recruiter.

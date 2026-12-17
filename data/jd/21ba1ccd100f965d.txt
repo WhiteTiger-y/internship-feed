@@ -1,0 +1,64 @@
+Job Description
+Idaho National Laboratory is seeking an intern to join the Radioactive Material Disposition & Security team. In this internship you will develop and test
+algorithms and tooling that adapt autonomous systems to precise, delicate tasks in hazardous environments, such as the decontamination and disassembly of
+remotely operated equipment.
+The intern will own a defined component of the effort, such as motion planning, sensing and force-limited control, or end-effector and fixture design. They will
+validate their work in simulation and/or on a laboratory testbed. Specific applications may be adjusted based on programmatic priorities, but the project will
+keep an equivalent technical scope and learning objectives. The intern will produce a documented, tested prototype algorithm or tool, a technical abstract, and
+a capstone poster or oral presentation. They will receive dedicated workspace, computer access, regular mentoring, and opportunities for professional
+development.
+This team works a 9x80 schedule onsite at our Idaho Falls campus. Start date and duration of internship vary based on project and student's availability.
+Minimum Qualifications
+- Enrolled full time in an Undergraduate Degree Program majoring in Mechanical Engineering, Robotics Engineering, Systems Engineering, or Nuclear Engineering
+- Experience or coursework in at least one of the following: robotics, controls, kinematics/dynamics, mechatronics, or computer vision.
+- Ability to work in a lab environment and follow safety procedures
+- Applicants are subject to the requirements of DOE O 142.3B, Unclassified Foreign National Access Program.
+- A minimum overall 3.0 GPA
+- Authorization to work in the U.S. (including CPT and OPT)
+- Current Resume or CV
+- Unofficial Transcripts (include current and completed degree programs)
+- Current class schedule and number of credits
+Preferred Qualifications
+- Experience or coursework in:
+- ROS/ROS 2 or robotics simulation tools (Gazebo, MoveIt, Isaac Sim, MuJoCo, etc.).
+- CAD (SolidWorks, Fusion 360, etc.) and rapid prototyping such as 3D printing.
+- Force/torque sensing, motion planning, or machine learning.
+- Hands-on project experience, such as a capstone, robotics club, or competition team. Interest in nuclear, hazardous-environment, or remote-handling
+applications.
+Compensation
+- Undergraduate Internships ($26.94/hour - $32.41/hour)
+- Masters Internships ($35.34/hour - $37.73/hour)
+- PhD Internships Pre-Candidacy ($36.83/hour - $39.33/hour)
+- PhD Internships Post-Candidacy ($38.65/hour - $41.29/hour)
+- Multi-Level: Internships are typically multi-level posting and you will be placed at the appropriate level dependent on degree field and level of education.
+Physical Requirements
+While performing the duties of this classification, the employee is frequently required to stand, walk, sit, stoop, kneel, bend, use hands to handle materials,
+manipulate tools, type on a keyboard, reach with hands and arms, and operate job-related equipment. The employee must occasionally lift and/or move up to 35
+pounds without assistance. Sufficient visual acuity and hearing capacity to perform the essential functions and interact with people is required. Reasonable
+accommodation may be made to enable individuals with disabilities to perform the essential functions.
+About Us
+Benefits and Relocation
+- Paid holiday time off
+- Travel reimbursement may be available for eligible interns
+At this time, BEA will not sponsor any H1-B visas obtained outside of the United States of America (U.S.A.), including consular visas.
+INL is a science-based, applied engineering national laboratory dedicated to supporting the U.S. Department of Energy's mission in nuclear energy research,
+science, and national defense. With more than 6,300 scientists, researchers, and support staff, the laboratory works with national and international
+governments, universities and industry partners to change the world's energy future and secure our nation's critical infrastructure.
+INL Mission
+Our mission is to discover, demonstrate and secure innovative nuclear energy solutions, other clean energy options and critical infrastructure.
+INL Vision
+Our vision is to change the world's energy future and secure our nation's critical infrastructure.
+Selective Service Requirements
+To be eligible for employment at INL males born after December 31, 1959 must have registered with the Selective Service System (SSS). For more information see
+www.sss.gov .
+Equal Employment Opportunity
+Idaho National Laboratory (INL) is an Equal Employment Opportunity (EEO) employer. It is the policy of INL to provide equal employment opportunities to all
+qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled
+status, or genetic information.
+Reasonable Accommodation
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform
+essential job functions, and to receive other benefits and privileges of employment. Please contact us at ada@inl.gov to request accommodation.
+Other Information
+When applying to positions please provide a resume and answer all questions on the following screens. Applicants, who fail to provide a resume or answer the
+questions, may be deemed ineligible for consideration.
+INL does not accept resumes from third party vendors unsolicited.

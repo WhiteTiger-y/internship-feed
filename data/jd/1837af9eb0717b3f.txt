@@ -23,13 +23,9 @@ related field
 - Experience working in a Unix environment
 - Must obtain work authorization in the country of employment at the time of hire, and maintain ongoing work authorization during employment
 Preferred Qualifications:
-- Proven track record of achieving significant results as demonstrated by grants, fellowships, patents, as well as first-authored publications at top tier
-conferences such as CVPR, ECCV, ICCV, SIGGRAPH, ICLR and NeurIPS
 - Strong track-record of published research in the fields of LLMs, VLMs, video generation, world modeling, VLA, human motion modeling, policy learning,
 generative modeling etc
 - Strong programming experience using python and pytorch
-- Demonstrated software engineer experience via an internship, work experience, coding competitions, or widely used contributions in open source repositories
-(e.g. GitHub)
 - Experience working and communicating cross functionally in a team environment
 - Intent to return to a degree-program after the completion of the internship
 About Meta:

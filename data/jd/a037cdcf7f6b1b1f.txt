@@ -1,0 +1,58 @@
+Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along
+with in-person collaboration that helps foster trust, innovation, and a strong team culture.
+About Superhuman And GPTZero
+Superhuman brings AI to more than a million apps and websites through products including Grammarly, Mail, Docs, Go and GPTZero. Millions of students, educators
+and writers use GPTZero to understand how AI contributed to a piece of writing. Our tools also help people check citations, identify plagiarism and replay how a
+document took shape.
+The Opportunity
+At Superhuman, we’re working to build the world’s most accurate AI text detector. That means detecting writing from models we’ve never seen while keeping false
+positives low enough to protect the people whose work we evaluate.
+You’ll join a team of ML researchers and engineers with research backgrounds from Uber, Oracle, Meta, and AWS. We pioneered AI text detection when we launched
+GPTZero in 2023, leading to the first approved patent for AI-generated text detection. Since then, we’ve redefined what AI detectors are capable of, adapting to
+emerging human-AI collaboration modes, and setting industry-leading accuracy standards with our latest 5.0 model.
+As an ML Research Intern, you’ll lead an original research project with the goal of publishing at a leading ML or NLP conference. You’ll choose a research
+question and co-author a paper with your mentor. Your work will be foundational, leading to model improvments, and fundamental changes in how users interact
+with AI detectors.
+You’ll have access to large proprietary datasets of human and AI writing, substantial GPU resources, Superhuman’s commercial detectors and the ability to deploy
+models to production, providing value to millions of users every day.
+What You’ll Do
+- Train and fine-tune transformer models on GPTZero’s large datasets of human-written and AI-generated text
+- Design novel architectures and explainability methods, validating their effectiveness, and make them practical to use at production-scale
+- Run controlled experiments to measure how model size, training objectives and the mix of training data affect detection accuracy
+- Benchmark your models against existing detectors on text from newly released LLMs. Read the human writing they flag incorrectly and investigate patterns in
+those errors
+- Use AI agents to review the literature, implement baselines and debug training runs. Verify key findings by reproducing the experiments
+- Present your results to the ML team and lead the writing and revision of a conference paper with your research mentor
+Research directions
+- Agentic authorship. How should we measure an agent’s contribution across research, outlining, drafting and revision? Which contributions leave evidence in the
+final text?
+- Test-time adaptation. Can a detector adapt as human writing changes when we have few samples of writing we can verify as human-authored since 2022?
+- Causal explainability. If a detector highlights a passage, can targeted edits verify that the passage drove its prediction? How do we explain that evidence to
+a writer?
+- Knowledge distillation. Can a smaller model match a larger detector’s recall at the same very low false-positive rate, even on generators neither model has
+seen?
+- Calibration and abstention. How should the threshold for flagging a text vary with its length and genre? When should a detector decline to make a prediction?
+- Benchmark validity. If we match human and AI texts on topic, formatting and source material, which apparent gains in detection accuracy survive?
+Qualifications
+- Hands-on experience in natural language processing (NLP), including training, fine-tuning or evaluating neural networks on text data. Experience with popular
+architectures like Qwen, Gemma, or Llama is preferred
+- Strong grounding in statistics, optimization and deep learning, including transformer architectures. Knowing when a training run is not going as expected due
+to optimization setup vs data is a big plus
+- Experience independently designing experiments, selecting appropriate baselines and analyzing model errors
+- Demonstrated ability to lead a research project from the initial question and literature review through experimentation, analysis and manuscript preparation
+- Regular use of AI agents for both research and software development, with experience validating generated code and experimental results. Having a custom setup
+for agentic model iteration grounded in the latest research is a plus
+- Proficiency in Python and experience with a deep learning framework such as PyTorch
+What We Especially Value
+- We prefer candidates nearing completion of a PhD in computer science, ML, NLP or a related field. Exceptional early-stage PhD students, 1st year master’s
+students and junior undergraduates are also encouraged to apply
+- A strong publication record at leading ML or NLP venues such as NeurIPS, ICML, ICLR, ACL, COLING, NAACL, AISTATS, AAAI, or EMNLP. We also consider outstanding
+unpublished research
+- Prior research in AI text detection or a related area such as fraud detection, authorship attribution, distribution shift or adversarial machine learning
+Compensation
+The expected pay for this position is $55-$72 USD/CAD per hour and may be modified in the future.
+We Encourage You to Apply
+At Superhuman, we value our differences, and we encourage all—especially those whose identities are traditionally underrepresented in tech organizations—to
+apply. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, ancestry, national origin, citizenship,
+age, marital status, veteran status, disability status, political belief, or any other characteristic protected by law. Superhuman is an equal opportunity
+employer and a participant in the US federal E-Verify program (US). We also abide by the Employment Equity Act (Canada).

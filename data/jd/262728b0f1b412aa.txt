@@ -1,0 +1,39 @@
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers,
+robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an
+NVIDIAN, you’ll be immersed in a diverse, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can make a
+lasting impact on the world.
+NVIDIA’s Agentic Cybersecurity Research team is searching for a motivated AI Security Intern to innovate and improve the protection of AI models, systems, and
+infrastructure. Are you excited to shape the future of cybersecurity with AI? NVIDIA is at the forefront of foundation models and generative AI systems,
+enabling novel research and real-world deployment at unprecedented scale. Our team is dedicated to advancing cybersecurity and AI together, building efficient
+and highly functional systems, and developing evaluation frameworks to ensure reliability and scalability. Join us to work with extraordinary researchers
+building the next generation of AI.
+What You Will Be Doing
+- Novel and creative research on improving agentic cybersecurity. Our work focuses both on using models and agents to improve cybersecurity.
+- Driving functionality and performance improvements across AI for cybersecurity
+- Collaborating with researchers to translate cutting-edge ideas into production-ready implementations
+- Demonstrating strong engineering practices, and contributing to open-source communities.
+- Publishing your research results in serious academic venues
+What We Need To See
+- Pursuing a PhD in Computer Science or related field, or equivalent program area in LLMs, systems, or related areas.
+- Ability to collaborate across research and engineering teams in multifaceted environments, understanding qualitative domains and how to build in harmony with
+them
+- Experience in machine learning, AI, natural language processing, or large-scale model training operations.
+- Hands-on Python experience - agents that code well are wonderful, and so are humans who code well
+- Background in key concepts: cybersecurity, machine learning theory and practice, software engineering.
+Ways To Stand Out From The Crowd
+- Productive academic/scientific collaborations with others
+- Experience in post-training large language models
+- Expertise with human-centred approaches
+- Contributions to open-source LLM systems or large-scale AI infrastructure.
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. Some of the most experienced and motivated people in the world work
+here. Are you creative and autonomous? Do you love a challenge? If so, we want to hear from you.
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 72 USD – 94 USD.
+You will also be eligible for Intern benefits.
+Applications for this job will be accepted at least until December 20, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+, , JR2031797

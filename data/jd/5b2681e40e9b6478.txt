@@ -1,0 +1,48 @@
+At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-
+critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world
+for good.
+Your impact
+Join Jacobs’ Alluvial Data & AI Platform team and learn how data science supports real engineering and client projects. Working alongside experienced
+colleagues, you’ll support project delivery by analyzing data, helping build and validate solutions, and sharing findings with project teams. We’re looking for
+someone who asks good questions, takes initiative, and is excited to learn new tools.
+Responsibilities
+- Join client and stakeholder discussions to clarify needs. Help document requirements, data models, integrations, and data flows, and learn how the team
+designs secure, scalable solutions for reporting, real-time analytics, and event-driven workflows.
+- Explore and clean project data in Python notebooks. Use statistics and visualizations to explain patterns, and help evaluate a simple machine learning model
+when relevant.
+- Help build and test ETL/ELT pipelines with Python, SQL, or PySpark to move data from sources such as cloud data lakes into analytics and reporting tools. Use
+SQL Server to query and validate data, and learn how indexes and query plans affect performance.
+- Contribute to small, responsive, accessible web features using HTML, CSS, JavaScript or TypeScript, and a framework such as React, Angular, or Vue.
+- Help build or test REST API endpoints with C# and ASP.NET Core. Learn how applications retrieve and update data using Entity Framework Core and LINQ.
+- Get hands-on exposure to Microsoft Azure and Amazon Web Services (AWS). Depending on the project, try tools such as Azure Synapse Analytics, Azure Data
+Factory, Azure Machine Learning, Microsoft Fabric, and Power BI.
+- Share findings through a dashboard, notebook, or prototype. Document assumptions and verify any code or analysis suggestions from tools such as GitHub
+Copilot.
+- Help develop Jacobs’ data science practice by documenting how to access shared resources, set up projects, and use common folder structures, naming
+conventions, and tools.
+- Learn cloud security and governance by helping run security scans and automated policy checks in development and data pipelines. Under guidance, help
+investigate findings, validate fixes, and document how to prevent repeat issues.
+- Support quality control across teams by helping make test and deployment setups repeatable, validating releases, and using monitoring, logs, and alerts to
+spot issues early.
+Work arrangement Any Jacobs office in the United States. Jacobs U.S. locations.
+Here's what you'll need
+Coursework, capstones, research, and personal projects all count toward these qualifications. This internship is open to applicants without prior professional
+experience.
+- Currently pursuing a degree in data science, statistics, computer science, engineering, or a related field.
+- Basic Python and pandas for cleaning and summarizing tabular data, plus familiarity with SQL. Exposure to tools such as Git, VS Code, PostgreSQL, Azure
+DevOps, or AWS is helpful.
+- Introductory statistics and the ability to explain how you approached a problem and what you learned.
+Preferred Qualifications
+Exposure to any of these areas is welcome through coursework or projects Jupyter, data visualization, machine learning, web development, or cloud platforms.
+Our health and welfare benefits are designed to invest in you, and in the things you care about. Your health. Your well-being. Your security. Your future.
+Employees have access to medical, dental, vision and basic life insurance, 401(k) plan, paid time off (allocated plans start date 17 days per calendar year),
+seven paid holidays, and caregiver leave and the ability to purchase company stock at a discount as well as legally mandated benefits.
+The base salary range for this position is $58,000.00 to $60,000.00; though will be paid hourly based on hours worked. Within the range, individual pay is
+determined by work location and additional factors, including job-related skills, experience, and relevant education or training.
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national
+origin, disability or protected veteran status. Job posted on December 16, 2026. This position will be open for at least 3 days.
+We value collaboration and believe that in-person interactions are crucial for both our culture and client delivery. We empower employees with our hybrid
+working policy, allowing them to split their work week between Jacobs offices/projects and remote locations enabling them to deliver their best work.
+Your application experience is important to us, and we’re keen to adapt to make every interaction even better. If you require further support or reasonable
+adjustments with regards to the recruitment process (for example, you require the application form in a different format), please contact the team via Careers
+Support.

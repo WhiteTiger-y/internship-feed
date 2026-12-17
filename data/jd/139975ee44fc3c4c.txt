@@ -1,0 +1,56 @@
+Job Description
+Position: Nokia Bell Labs RFIC Research Co-op
+Number of positions: 1
+Duration: 15 weeks
+Date: May-August 20, 2027
+Location: onsite in Murray Hill, NJ
+The team you'll be part of
+Nokia Bell Labs is building the future of human experience, and our interns can learn from and collaborate with industry-leading experts who tackle some of the
+world's most formidable challenges through disruptive innovation and groundbreaking research.
+This summer internship is within the Opto-Electronic Integration Research Group at Nokia Bell Labs, where we are advancing research in AI-assisted circuit
+design and performance optimization.
+As part of this exciting opportunity, the selected intern will explore innovative AI frameworks and their applications in advanced chip design. The project will
+focus on leveraging artificial intelligence to enhance circuit performance, improve design efficiency, and evaluate emerging approaches to semiconductor
+development.
+The intern will work alongside experienced researchers to investigate AI-driven design methodologies, assess their feasibility, and contribute to the
+development of a hardware prototype that demonstrates the potential of these technologies.
+This position offers a unique opportunity to gain hands-on research experience at the intersection of artificial intelligence, circuit design, semiconductor
+technology, and hardware innovation, while contributing to next-generation technologies being developed at Nokia Bell Labs.
+Educational recommendations: currently a PhD candidate in Electrical Engineering/Computer Science or a related field with an accredited school in the US.
+How You Will Contribute And What You Will Learn
+As a part of our team, you will:
+- Explore AI-assisted techniques for optimizing optical and electronic link performance.
+- Study AI frameworks applicable to advanced circuit design.
+- Develop models and algorithms to evaluate feasibility of AI-driven design approaches.
+- Implement and prototype hardware demonstrating key research concepts.
+- Document findings and present results to the Opto-Electronic Integration Research Group.
+Key Skills And Experience
+- Knowledge of analog circuit theory, and IC Design in CMOS or SiGe BiCMOS technologies
+- Understanding of large-signal response of circuits from a device perspective
+- Experience of AI/ML Concepts and programming proficiency in Python tools
+About Us
+Advancing connectivity to secure a brighter world.
+Nokia is a global leader in connectivity for the AI era. With expertise across fixed, mobile and transport networks, powered by the innovation of Nokia Bell
+Labs, we’re advancing connectivity to secure a brighter world.
+Learn more about life at Nokia .
+Our recruitment process
+We act inclusively and respect the uniqueness of people. Our employment decisions are made regardless of race, color, national or ethnic origin, religion,
+gender, sexual orientation, gender identity or expression, age, marital status, disability, protected veteran status or other characteristics protected by law.
+We are committed to a culture of inclusion built upon our core value of respect.
+If you’re interested in this role but don’t meet every listed requirement, we still encourage you to apply. Unique backgrounds, perspectives, and experiences
+enrich our teams, and you may be just the right candidate for this or another opportunity.
+The length of the recruitment process may vary depending on the specific role's requirements. We strive to ensure a smooth and inclusive experience for all
+candidates. Discover more about the recruitment process at Nokia .
+About The Team
+Some of our benefits for students in the US :
+- Flexible and hybrid working schemes to balance study, work, and life
+- Professional development events and networking opportunities
+- Well-being programs, including Personal Support Service 24/7 - a confidential support channel open to all Nokia employees and their families in challenging
+situations
+- Opportunities to join Nokia Employee Resource Groups (NERGs) and build connections across the organization
+- Employee Growth Solutions, mentorship programs, and coaching support for your career development
+- A learning environment that fosters both personal growth and professional development – for your role and beyond
+Disclaimer for US/Canada
+Nokia maintains broad annual base salary ranges for its roles in order to account for variations in knowledge, skills, experience and market conditions, and
+with consideration to internal peer equity. Check the salary ranges in the job info section for this role.
+All North America job posts will post for a minimum of 3 calendar days and up to 180 days or until candidate/s identified.

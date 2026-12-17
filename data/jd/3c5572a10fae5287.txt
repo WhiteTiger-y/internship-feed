@@ -1,0 +1,86 @@
+About Us
+We’re not like other insurance companies. From our specialty products to our business model, our culture to our results — we’re different. Different is who we
+are, and how we work, interact, deliver and succeed together. At RLI, we're always looking to hire and develop tomorrow's leaders. Our goal is to attract,
+develop and retain the best talent from diverse backgrounds while promoting an environment where all viewpoints are valued and individuals feel respected, are
+treated fairly and have an opportunity to excel. Our unique internship program is a paid, hands-on learning experience that allows students to gain practical
+industry knowledge, network with RLI professionals in their field of interest, develop and refine skills, and build confidence in their abilities.
+RLI is a Glassdoor Best Places to Work company with a strong, successful background. For decades, our financial track record has been stellar — a testament to
+our culture and validation of our reputation as an excellent underwriting company. Our insurance subsidiaries are rated A+ “Superior” by AM Best company and A
+“Strong” by Standard & Poor’s. Check out our strong financial track record here.
+Data Science Intern
+Position Overview
+RLI is seeking a Data Science Intern to join our Data & Analytics team. This internship provides an opportunity to work with real business data and apply data
+science, machine learning, and analytical techniques to problems that matter to the organization.
+The intern will work alongside our data scientist, data engineers, analytics professionals, and business partners to explore data, develop analytical solutions,
+and evaluate how emerging technologies such as artificial intelligence and machine learning can create business value.
+This role is designed for someone who is curious, analytical, comfortable working with data, and eager to turn ideas into practical solutions.
+What You’ll Do
+As a Data Science Intern, you will:
+- Work with large, real-world datasets to identify patterns, trends, and opportunities.
+- Use Python, SQL, and other analytical tools to explore, prepare, and analyze data.
+- Develop and evaluate statistical, machine learning, or predictive models for selected business use cases.
+- Explore practical applications of generative AI and other emerging data science technologies.
+- Build prototypes or proofs of concept to test new analytical approaches.
+- Partner with data engineers, analysts, and business stakeholders to understand problems and translate them into analytical questions.
+- Evaluate model and solution performance using appropriate metrics and testing techniques.
+- Communicate findings through clear visualizations, presentations, and written summaries.
+- Document approaches, assumptions, results, and recommendations so work can be understood and extended by others.
+- Present internship results and recommendations to members of the Data & Analytics team and other stakeholders.
+Required Qualifications
+What We’re Looking For
+- Currently pursuing a bachelor’s or master’s degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, Economics, or a related
+quantitative field.
+- Experience using Python for data analysis or programming.
+- Familiarity with SQL and relational data concepts.
+- Understanding of fundamental statistics and data analysis concepts.
+- Strong problem-solving skills and intellectual curiosity.
+- Ability to communicate technical concepts clearly to both technical and non-technical audiences.
+- Willingness to learn new technologies and work with unfamiliar datasets and business problems.
+Preferred Qualifications
+Experience in one or more of the following is helpful but not required:
+- Python data science libraries such as pandas, NumPy, scikit-learn, or similar tools.
+- Machine learning techniques including regression, classification, clustering, forecasting, or anomaly detection.
+- Data visualization tools or libraries.
+- Cloud data platforms such as Snowflake.
+- Generative AI, large language models, retrieval-augmented generation, or related AI technologies.
+- Git or other source-control tools.
+- Working with APIs, structured and unstructured data, or cloud-based development environments.
+What You’ll Gain
+During the internship, you will have the opportunity to:
+- Apply classroom knowledge to real business problems and production-scale data.
+- Gain experience working within a modern enterprise data and analytics environment.
+- Learn how data science projects move from an initial business question through exploration, modeling, evaluation, and recommendation.
+- Gain exposure to modern data, machine learning, and AI technologies.
+- Work with experienced data, analytics, and technology professionals.
+- Develop experience communicating analytical findings to business and technology leaders.
+- Complete a meaningful project with measurable outcomes and present your work at the conclusion of the internship.
+What Success Looks Like
+A successful intern will leave the program having taken a meaningful data science problem from exploration through a working analysis, model, or prototype. Just
+as importantly, they will be able to explain what they learned, what the results mean, where the approach has limitations, and what the organization should
+consider doing next.
+Who We're Looking For
+Interns at RLI are some of the best and brightest in the industry. Our internships have been nationally recognized as a top 50 internship within the Insurance
+industry and was the highest rated company for providing high quality assignments. When recruiting the next generation of RLI employees, we look for candidates
+who have:
+- Critical thinking/analytic skills
+- Strong communication skills
+- Ability to work independently
+- Integrity and reliability
+- Technical accuracy
+Internship Pay Rates
+When participating in an internship at RLI, salary is determined by the group that is being supported as well as relevant educational factors.
+- General Internship: $20/hour
+- IT & Underwriting: $22/hour
+- Legal: $25/hour
+- Actuarial: $22-$28/hour*
+- Dependent on number of completed actuarial exams.
+Our Application Process
+- For those who get through the initial review, someone from our recruiting team will reach out for an initial phone call.
+- Qualified candidates will receive an invitation for first-round interviews with the team (could be in-person or virtual depending on circumstances).
+- Some internships may require a second-round interview in a similar format to the initial interview.
+- If an offer is received and accepted, the final step is completing a brief background check consisting of criminal check, education verification, and
+reference.
+- Typical intern hours are dependent on the time of year that an individual is working for RLI. 10-15 hours/week during the school year and 30+ hours/week
+during the summer.
+Diversity & Inclusion
+RLI is an equal opportunity employer and does not discriminate in hiring or employment on the basis of race, 

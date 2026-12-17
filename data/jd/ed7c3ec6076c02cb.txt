@@ -1,0 +1,46 @@
+The Position
+2027 Summer Intern - AI Biology & Translation (AIBT) - Agentic AI for mechanistic reasoning
+Department Summary
+The AI Biology & Translation (AIBT) department is a part of the Computational Sciences Center of Excellence at Genentech. Our mission is to push the boundaries
+of biological discovery by developing and applying cutting-edge AI/ML methods. The Perturbation Biology team within AIBT focuses on leveraging high-dimensional
+perturbation and functional genomics data to accelerate target discovery . Our department offers a highly dynamic and cooperative environment at the
+intersection of computational methods and scientific research. In this role, you will work closely with machine learning scientists and computational biologists
+to build and benchmark agentic AI systems that leverage experimental data and foundation models to enable grounded mechanistic reasoning.
+This internship position is located in South San Francisco, on-site.
+The Opportunity
+Understanding biological mechanisms and how perturbations drive cellular phenotypes is central to target discovery. Our team is looking for a highly motivated
+Research Intern to develop agentic AI systems for mechanistic reasoning grounded in perturbation screening data and biological foundation models. You will:
+- Design and build LLM-based agentic systems that reason over experimental data and prior biological knowledge to facilitate biological discovery.
+- Equip agents with tools to analyze and interpret perturbation screen data.
+- Evaluate and benchmark performance of proposed pipeline for biological discovery.
+- Present findings to the AIBT Department and the Computational Sciences organization.
+- Submit findings to relevant scientific conferences and/or journals.
+Program Highlights
+- Intensive 12-week, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June.
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education: Must be pursuing a PhD (enrolled student).
+Required Majors: Computational Biology, Computer Science, Statistics, Mathematics, or a similar quantitative/computational field.
+Required Skills
+- Strong foundation in machine learning and proficiency in Python.
+- Experience with large language models and building LLM-based agentic systems (e.g., tool use, multi-step reasoning, workflow orchestration).
+- Familiarity with molecular and cellular biology concepts (e.g., causal biology, gene regulation, perturbation experiments).
+Preferred Knowledge, Skills, And Qualifications
+- Experience with reasoning models (e.g., inference-time scaling, process reward/verification models, search-based generation, automated verification).
+- Familiarity with knowledge graphs, causal inference, or graph-based reasoning.
+- Experience designing evaluations and benchmarks for ML models.
+- Familiarity with single-cell biology, Perturb-seq, and biological foundation models.
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of California is $47.00-$52.00 hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

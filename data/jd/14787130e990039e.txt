@@ -1,0 +1,45 @@
+HPE Labs - Quantum Computing Research Associate Intern This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE
+office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect,
+analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive
+in today’s complex world. Our culture thrives on finding new and better ways to accelerate what’s next. We know varied backgrounds are valued and succeed here.
+We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good. If you are looking to stretch and grow
+your career our culture will embrace you. Open up opportunities with HPE. Job Description: The HPE Quantum team at HPE Labs is developing new approaches for
+quantum computing and error correction, including integration with high-performance computing. We are simultaneously solving research problems and creating
+structures for HPE’s business offerings in this area. Our team is seeking summer interns to help advance our work in quantum computing, contributing across
+areas such as quantum algorithms, quantum error correction, distributed quantum computing, AI for quantum, tensor networks, many‑body physics, and quantum
+software development. You will be at the forefront of efforts to turn quantum computing from a theoretical promise into a practical technology. Interns will
+work on developing new quantum algorithms and classical simulation techniques, improving methods for circuit decomposition and distributed quantum error
+correction, and building and extending software for quantum compilation, simulation, and hybrid high‑performance and quantum computing workflows. This work
+includes contributing to open‑source projects, shaping emerging standards and interfaces, and demonstrating our technologies through real applications. We
+expect all our researchers (including interns and post-docs) to provide thought leadership and technical influence both internally and externally to HPE, as
+well as take innovative ideas and make them real – contributing along the full range from initial novel ideas to design, development, implementation,
+evaluation, and technology transfer. The ideal candidate can thrive in an applied research environment, balancing significant technical and scientific
+contributions with the ability to bring such contributions to practice through innovative solutions that address the needs of our customers and partners. We
+expect the successful candidate to collaborate with HPE Labs research teams as well as with external partners, and to work in alignment with HPE's broader
+innovation community. You will work closely with a multidisciplinary team of engineers, researchers, and product managers. Together, our goal is to build
+usable, efficient, and innovative systems that combine quantum computing and high-performance computing. Join us to be a part of a team that shapes the future
+of quantum computing! Role and Responsibilities We have multiple intern positions with a focus on quantum algorithms, quantum error correction, quantum
+applications, distributed quantum simulation, AI for quantum, and quantum optimization. Quantum Algorithms Research Quantum algorithms based on tensor networks
+for simulating 1D and 2D quantum many-body systems. Classical simulation algorithms based on matchgates, nonstabilizerness, etc. Efficient encodings for
+fermionic systems. Quantum Error Correction Research High-rate quantum LDPC codes and their fault-tolerant logical operations. Scalable, high-performance
+decoders for large-scale simulation and real-time use. Fault-tolerant compilation and resource estimation for surface codes and quantum LDPC codes. Distributed
+quantum error correction. Hierarchical decoding on heterogeneous hardware with GPU and FPGA acceleration. Quantum Applications Research Simulating strongly
+correlated electrons with neural quantum states. Fault-tolerant quantum simulation of Fermi-Hubbard models and quantum chemistry. End-to-end resource estimation
+and benchmarking of materials and chemistry applications (e.g., with Qualtran and pyLIQTR). Distributed Quantum Simulation Research Adaptive circuit knitting
+for distributing quantum simulations across multiple quantum processors. Entanglement-assisted methods for distributing quantum workloads. Estimating the cost
+of distributing quantum chemistry and materials simulations from their entanglement structure. Parallel, GPU-accelerated classical simulators for developing and
+testing distributed quantum algorithms. AI for Quantum Research Machine-learning decoders for quantum error correction. Reinforcement learning and generative
+models for quantum circuit synthesis, optimization, and compilation. Machine-learned models that accelerate classical simulation of quantum circuits and many-
+body systems. AI agents for quantum algorithm discovery, programming, and resource estimation. Quantum Optimization Hybrid quantum algorithms for combinatorial
+optimization with both NISQ and FTQC quantum hardware. Quantum annealing, Ising machines, p-bit samplers, and other sampling accelerators for physics and
+optimization. Optimization and constraint satisfaction applications, including Boolean satisfiability, maximum likelihood decoding, generalized assignment, and
+surrogate modeling. Qualifications and Education Requirements Pursuing PhD in quantum many-body physics, quantum chemistry, quantum computing, or related
+fields. Proficiency in Python and C/C++. Familiarity with quantum computing packages (e.g., Cirq, Qiskit) and/or quantum simulation. Familiarity with quantum
+algorithms. Excellent written and verbal communication skills. Ability to collaborate effectively across diverse teams. Preferred Skills Knowledge of
+computational physics, statistical physics, many-body physics simulations, or quantum computing. Experience using tensor network methods and neural quantum
+states for strongly correlated electrons. Experience with quantum error correction codes, decoders, or tools such as Stim. Experience with circuit cutting or
+circuit knitting methods. Experience with quantum compiler or non-quantum compiler development. Programming experience in high-performance computing (HPC)
+environments. Experience with cloud computing platforms, GPU computing, or FPGA computing. Experience with performance debugging and tuning. Experience with
+quantum computing SDKs (e.g., Qiskit, CUDA-Q, TensorFlow Quantum, PennyLane). Experience with AI/ML frameworks (e.g., TensorFlow, PyTorch). Accessibility HPE is
+committed to creating an inclusive and accessible workplace and encourages applications from all qualified individuals, including those with disabilities. If
+you believe you require accommodation during any stage of the application or interview process, please sub

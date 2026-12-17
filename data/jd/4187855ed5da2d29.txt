@@ -1,0 +1,44 @@
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+The Team
+We are building general-purpose robots that can safely and reliably perform a wide range of tasks alongside people. We envision a future where robots help with
+household chores and cooking, support older adults in living independently, and give people more time for the activities they enjoy. To get there, robots need
+to handle the uncertainty of everyday environments and interact with people and other robots.
+The Opportunity
+We are seeking a research intern to develop and evaluate new algorithms for interactive robot policy learning. Potential applications include coordinating with
+people or other robots on shared tasks, responding to spoken instructions or physical guidance, and adapting to individual preferences. Possible research
+directions include combining robot learning methods with approaches to intent inference, uncertainty quantification, failure prediction, robust and safe
+behavior adaptation, and real-to-sim-to-real transfer. We will define the research project together based on your research interests and the team’s goals.
+Responsibilities
+Work with your mentor to formulate a focused research question, develop an approach, and implement it within the team’s research systems.
+Design and run experiments in simulation and on physical robots. Compare policy performance against strong baselines using metrics suited to the project.
+Analyze experimental results and failure modes, use the findings to refine the approach, and maintain reproducible code and experimental records.
+Collaborate with researchers and engineers, present findings to the team, and publish results at peer-reviewed venues.
+Qualifications
+Currently pursuing a Ph.D. in robotics, machine learning, computer science, or a related field.
+Hands-on research experience in reinforcement learning, imitation learning, world models, or related approaches to learning robot control policies.
+Strong programming skills in Python and experience with modern deep learning frameworks such as PyTorch.
+Ability to turn research ideas into prototypes and iterate quickly in simulation and on physical robots.
+Ability to design experiments, reason critically about results, work independently with mentorship, and communicate clearly.
+The pay range for this position at commencement of employment is expected to be between $40 and $63/hour for Massachusetts-based roles. Base pay offered will
+depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
+offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
+details regarding these benefit plans will be provided if an employee receives an offer of employment.
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or
+apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal
+information.
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an
+innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to
+provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation,
+national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status
+protected under federal, state or local laws.
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with
+arrest and conviction records for employment.
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses
+and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment
+team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is
+processed, please contact us.

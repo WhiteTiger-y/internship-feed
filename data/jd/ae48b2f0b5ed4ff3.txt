@@ -1,0 +1,35 @@
+About Pocket Entertainment
+Pocket Entertainment is a global, AI-native entertainment company reimagining how stories are created, distributed, and consumed. With $500M ARR, 250M+
+listeners, and 550K+ writers, we are building the next generation of storytelling through Pocket FM (audio entertainment), Pocket Saga (visual storytelling),
+and Sherpa (AI-native writing platform).
+AI is at the core of our innovation, spanning narrative world models, multi-agent story generation, long-context memory, character consistency, and multimodal
+content generation.
+Our mission is to amplify human creativity through AI and redefine entertainment at a global scale.
+Learn more about us
+About the role
+How can AI support creative exploration while preserving a creator’s voice, intent, and agency?
+Pocket FM is seeking a PhD research intern for Summer 2027 to develop and study interactive AI systems that support creative writing, with a focus on fiction
+and narrative development. You will investigate how writers generate ideas, explore alternatives, and revise their work with AI.
+This role combines rigorous HCI research with hands-on LLM prototyping, from framing research questions and building systems to evaluating them with users.
+Responsibilities
+- Define and execute a research project in human-AI interaction and creativity support
+- Investigate writers’ practices and needs through interviews, observations, and formative studies
+- Build and iterate on interactive LLM-powered prototypes for ideation, narrative development, or revision
+- Design and conduct user studies; analyze qualitative and/or quantitative data to understand creative processes, agency, and outcomes
+- Communicate findings through reports, demos, and presentations, and identify implications for research and product design
+Required qualifications
+- Currently enrolled in a PhD program in HCI, Computer Science, Information Science, or a related field
+- Demonstrated technical HCI research experience through publications or open-source projects, with experience designing user studies and analyzing qualitative
+and/or quantitative data
+- Hands-on experience building interactive LLM-powered prototypes using model APIs or open-source models and user-facing interfaces
+- Strong programming skills and the ability to independently implement, debug, and iterate on research systems
+- Understanding of LLM capabilities and limitations, including prompting, context management, and variability in model behavior
+- Ability to drive open-ended research, connect findings to design decisions, and collaborate while seeking feedback proactively
+Preferred qualifications
+- Research in human-AI interaction, creativity support, mixed-initiative interfaces, or co-creative systems
+- Publications at leading HCI, NLP, or AI venues, such as CHI, UIST, COLM, ACL, EMNLP, ICML, NeurIPS, or ICLR
+- Experience with web-based prototyping (e.g., React, Python, JavaScript/TypeScript), LLM workflows (e.g., retrieval, memory, structured generation), or
+interaction logging
+- Interest or experience in fiction, screenwriting, narrative design, or other creative practices
+Application materials
+- Your CV, including publications and a research website or Google Scholar link, if available.

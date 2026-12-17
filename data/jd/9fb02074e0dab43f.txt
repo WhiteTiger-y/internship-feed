@@ -1,0 +1,49 @@
+About the Internship
+The Aviation Department is looking for a Data Science intern to join the Data Analytics & Business Intelligence Unit!
+The Port Authority of New York and New Jersey (PANYNJ) operates one of the world’s busiest airport systems, comprising John F. Kennedy International (JFK),
+Newark Liberty International (EWR), LaGuardia (LGA), New York Stewart International (SWF), and Teterboro (TEB) airports. Connecting millions of passengers to
+destinations around the globe, the Aviation Department is committed to delivering a safe , secure, efficient, and world-class airport experience while
+supporting our surrounding communities and the environment.
+The Data Analytics and Business Intelligence (DABI) team is the dedicated data science unit for the entire aviation department. We oversee a centralized
+database – the Aviation Data Analytics Warehouse, or ADAW – and provide analytical and reporting tools to our various stakeholders to promote data-driven
+decision making and tackle complex aviation challenges . Our work turns data into actionable insights that drive smarter decision-making, optimize airport
+operations, strengthen accountability and transparency, and elevate the passenger experience.
+We are looking for a c urious, c reative and solution-oriented creative problem solver to join our team.
+Responsibilities
+- Work closely with subject matter experts in the department and perform root cause analyses of consistent problems and offer a strategy for solutions
+- Assist data scientists to build and assess statistical models, machine learning models, and/or predictive algorithms
+- Perform data analyses to identify discrepancies, anomalies, and data quality issues as well as automate quality control measures
+- Explore and research emerging technologies and industry best practices to improve existing processes
+- Develop, revise and expand data documentation and user guides for our datasets and dashboards
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship.
+- Major in Data Analytics, Data Science, Civil Engineering, Transportation Planning, Urban Planning, Computer Science, Information Systems, Business Analytics,
+Statistics, Economics or a related discipline.
+- Completion of at least one course in data analysis, statistics, machine learning, or business intelligence.
+- Excel lent oral and writ ten comm unication skill s
+- Basic understanding of SQL
+Desired Qualifications
+- Experience using Microsoft Excel for data analysis and reporting.
+- Familiarity with data visualization tools such as Power BI, Tableau, or similar platforms.
+- Working knowledge of SQL and relational databases.
+- Basic understanding of Python programming language, statistical modeling, or machine learning concepts.
+- Strong analytical, organizational, and problem-solving skills with attention to detail.
+- Effective written and verbal communication skills with the ability to present information clearly to diverse audiences.
+Internship Details
+- The start date will be Thursday, June 3 , 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 2 7 , 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

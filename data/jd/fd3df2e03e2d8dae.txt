@@ -1,0 +1,56 @@
+T-Mobile is synonymous with innovation–and you could be part of the team that disrupted an entire industry! We reinvented customer service, brought real 5G to
+the nation, and now we’re shaping the future of technology in wireless and beyond. Our work is as exciting as it is rewarding, so consider the career
+opportunity below as your invitation to grow with us, make big things happen with us, above all, #BEYOU with us. Together, we won’t stop!
+Get hands-on experience, training—and a leg up on a bright future.
+T-Mobile didn't become a leader by following the playbook. We got here by breaking it. We're a disruptor that now plays on a higher tier, and we're still
+raising the bar for millions of customers nationwide. If you want to work somewhere that sets the standard instead of matching it, this is your place.
+This is an 11-week paid learning experience where you'll do real work, not busywork. You'll build relationships with other interns and leaders across the
+company, and you'll be paired with mentors who will challenge you to grow skills that matter. We'll give you hands-on projects with real stakes, and we expect
+your creativity and sharp ideas to make an immediate impact. You'll work alongside T-Mobile employees who have your back and who still believe the best ideas
+can come from anyone.
+What It's Like
+You'll join the Commerce AI Next Best Action team in Overland Park. The team is small enough that your work gets seen and big enough that it shapes what
+millions of customers experience. The pace is fast. In a typical week you'll pair with senior teammates on model work, review results in champion/challenger
+tests, and talk with business partners about what's driving customer behavior. Your ideas get heard here, and you won't be stuck on the sidelines.
+What You'll Do
+You'll help build the next generation of our Next Best Action platform, which gives each customer the right offer at the right time. You'll evaluate our current
+champion AI models, then build challenger agents that try to beat them. Your work will help T-Mobile deliver more value to customers, build brand affinity, and
+drive stronger commercial growth.
+Key Responsibilities
+- Evaluate champion AI models and recommend iterations to improve performance
+- Fine-tune AI prompts, data sets, and offer catalogs to create differentiated challenger agents
+- Build, train, and tune ML models using XGBoost
+- Unbox ML models with SHAP to identify the causal drivers behind customer actions
+- Run and analyze champion/challenger tests alongside senior team members
+- Partner with business teams to explain how AI offer decisioning supports commercial outcomes and offer economics
+- Curate and prepare data sets that support AI decisioning and recommendations
+What It Takes
+- Currently pursuing a Master's, MBA, or PhD in Engineering, Mathematics, Statistics, Computer Science, Data Science, or a related field. An undergraduate
+degree in one of these fields while pursuing an MBA also qualifies.
+- Hands-on experience with predictive modeling and Deep Learning architectures, including Recurrent Neural Networks
+- Experience with Machine Learning, Statistical Analysis, and defining performance metrics
+- Working knowledge of Generative AI and Large Language Models (LLMs)
+- Proficiency with PySpark, Databricks, and cloud-based notebooks
+- Familiarity with AWS, Google Cloud, or Snowflake
+- Skill in data visualization and in communicating results to non-technical audiences
+- A track record of building and deploying AI agents that use large, complex data sets
+- Preferred: AI prototypes or projects showing you can work with stakeholders to define and build agents that do more than classroom model evaluation
+- Mindset: you challenge assumptions, stay curious, and move with urgency
+Minimum Qualifications
+- At least 18 years of age
+- Legally authorized to work in the United States now and in the future
+- Must have one or more course(s) remaining in a Bachelors or Graduate degree program post internship
+- Employees of T-Mobile or Metro by T-Mobile are ineligible for external Summer Internships, please see Magenta Accelerator if interested
+Relocation assistance will be provided to program participants who reside more than 50 miles from the internship location.
+Intern wages range from $27/hour to $50/hour. The successful candidate's actual pay will be based on education/STEM vs non-STEM designation.
+Never stop growing!
+As part of the T-Mobile team, you know the Un-carrier doesn’t have a corporate ladder–it’s more like a jungle gym of possibilities! We love helping our
+employees grow in their careers, because it’s that shared drive to aim high that drives our business and our culture forward. By applying for this career
+opportunity, you’re living our values while investing in your career growth–and we applaud it. You’re unstoppable!
+T-Mobile USA, Inc. is an Equal Opportunity Employer. All decisions concerning the employment relationship will be made without regard to age, race, ethnicity,
+color, religion, creed, sex, sexual orientation, gender identity or expression, genetic information, national origin, religious affiliation, marital status,
+citizenship status, veteran status, the presence of any physical or mental disability, or any other status or characteristic protected by federal, state, or
+local law. Discrimination, retaliation or harassment based upon any of these factors is wholly inconsistent with how we do business and will not be tolerated.
+Talent comes in all forms at the Un-carrier. If you are an individual with a disability and need reasonable accommodation at any point in the application or
+interview process, please let us know by emailing ApplicantAccommodation@t-mobile.com or calling 1-844-873-9500. Please note, this contact channel is not a
+means to apply for or inquire about a position and we are unable to respond to non-accommodation related requests.

@@ -1,0 +1,54 @@
+T-Mobile is synonymous with innovation–and you could be part of the team that disrupted an entire industry! We reinvented customer service, brought real 5G to
+the nation, and now we’re shaping the future of technology in wireless and beyond. Our work is as exciting as it is rewarding, so consider the career
+opportunity below as your invitation to grow with us, make big things happen with us, above all, #BEYOU with us. Together, we won’t stop!
+Get hands-on experience, training—and a leg up on a bright future.
+T-Mobile didn't become a leader by following the playbook. We got here by breaking it. We're a disruptor that now plays on a higher tier, and we're still
+raising the bar for millions of customers nationwide. If you want to work somewhere that sets the standard instead of matching it, this is your place.
+This is an 11-week paid learning experience where you'll do real work, not busywork. You'll build relationships with other interns and leaders across the
+company, and you'll be paired with mentors who will challenge you to grow skills that matter. We'll give you hands-on projects with real stakes, and we expect
+your creativity and sharp ideas to make an immediate impact. You'll work alongside T-Mobile employees who have your back and who still believe the best ideas
+can come from anyone.
+What It's Like
+You'll join the Data & AI Commercialization team, which builds T-Mobile's network-native AI assistants: Live Translation, Business Assistant and Personal
+Assistant. These products run directly on our network and reach millions of consumers and small businesses. We're small enough that your work gets seen and big
+enough that it matters. We settle debates by building a prototype, not by writing another slide. Interns own real projects from day one, work alongside product,
+engineering, marketing and partner teams, and present directly to senior leadership.
+What You'll Do
+You'll own an 11-week project to design and build an AI-powered evaluation tool for T-Mobile's agentic Assistant products, starting with Business Assistant, our
+AI receptionist for small businesses. You'll create a golden set of real-world test scenarios, automate scoring of call quality, and benchmark our assistant
+against leading competitors. Your findings will directly shape the product roadmap and launch decisions, helping T-Mobile stay ahead in AI.
+Key Responsibilities
+- Prototype AI tools and features using LLM APIs, AI coding agents and voice/text-to-speech technology
+- Build a golden set of real-world test scenarios and automate scoring of call quality (task completion, accuracy, escalation and caller experience)
+- Evaluate AI assistant quality using call transcripts and session data
+- Run hands-on competitive benchmarks of AI voice and assistant products, covering setup time, features and user experience
+- Write product requirements, user stories and executive-ready summaries of findings
+- Support alpha and beta testing programs and turn tester feedback into prioritized recommendations
+- Present the tool, measurable results and recommendations to leadership in your final impact presentation
+What It Takes
+- Pursuing a Master's or PhD in Computer Science, Electrical Engineering, Information Management, Data Science, AI or a related field
+- Hands-on experience building with LLMs or generative AI tools through coursework, research, internships or personal projects
+- Programming experience in Python or JavaScript
+- Preferred: experience with AI agents, RAG, voice AI or AI evaluation
+- Strong written communication, and the ability to explain technical work to business audiences
+- Comfort working through ambiguous problems independently, with a bias for action and the urgency to turn ideas into working prototypes
+- Curiosity to challenge assumptions and test competitors hands-on instead of relying on desk research
+- A portfolio or GitHub of AI projects you've built is a strong plus
+Minimum Qualifications
+- At least 18 years of age
+- Legally authorized to work in the United States now and in the future
+- Must have one or more course(s) remaining in a Bachelors or Graduate degree program post internship
+- Employees of T-Mobile or Metro by T-Mobile are ineligible for external Summer Internships, please see Magenta Accelerator if interested
+Relocation assistance will be provided to program participants who reside more than 50 miles from the internship location.
+Intern wages range from $27/hour to $50/hour. The successful candidate's actual pay will be based on education/STEM vs non-STEM designation.
+Never stop growing!
+As part of the T-Mobile team, you know the Un-carrier doesn’t have a corporate ladder–it’s more like a jungle gym of possibilities! We love helping our
+employees grow in their careers, because it’s that shared drive to aim high that drives our business and our culture forward. By applying for this career
+opportunity, you’re living our values while investing in your career growth–and we applaud it. You’re unstoppable!
+T-Mobile USA, Inc. is an Equal Opportunity Employer. All decisions concerning the employment relationship will be made without regard to age, race, ethnicity,
+color, religion, creed, sex, sexual orientation, gender identity or expression, genetic information, national origin, religious affiliation, marital status,
+citizenship status, veteran status, the presence of any physical or mental disability, or any other status or characteristic protected by federal, state, or
+local law. Discrimination, retaliation or harassment based upon any of these factors is wholly inconsistent with how we do business and will not be tolerated.
+Talent comes in all forms at the Un-carrier. If you are an individual with a disability and need reasonable accommodation at any point in the application or
+interview process, please let us know by emailing ApplicantAccommodation@t-mobile.com or calling 1-844-873-9500. Please note, this contact channel is not a
+means to apply for or inquire about a position and we are unable to respond to non-accommodation related requests.

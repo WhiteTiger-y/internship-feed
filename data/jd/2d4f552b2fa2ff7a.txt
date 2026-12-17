@@ -1,0 +1,73 @@
+Netradyne harnesses the power of Computer Vision and Edge Computing to revolutionize the modern-day transportation ecosystem. We are a leader in fleet safety
+solutions. With growth exceeding 4x year over year, our solution is quickly being recognized as a significant disruptive technology. Our team is growing, and we
+need forward-thinking, uncompromising, competitive team members to continue to facilitate our growth.
+About The Role
+We are seeking highly motivated AI Research & Engineering Interns to join a small, collaborative team working at the intersection of applied AI, computer
+vision, agentic systems, and frontier AI research.
+You will work directly with experienced engineers and researchers on challenging, open-ended problems, contributing to one or both of our emerging AI
+initiatives:
+- Frontier AI Research: Exploring next-generation foundation models and world models capable of understanding, representing, reasoning about, and predicting
+physical environments.
+This is a hands-on opportunity to contribute to meaningful research and engineering initiatives, experiment with emerging technologies, and help translate
+research into practical applications.
+Key Responsibilities
+- Research, design, prototype, and evaluate advanced AI and machine learning models and systems.
+- Explore world models, multimodal foundation models, vision-language models, and agentic AI architectures.
+- Develop methods for processing and interpreting images, video, spatial information, and other real-world sensor data.
+- Build and integrate AI agents, computer vision models, and supporting tools into experimental or production workflows.
+- Design evaluation frameworks, benchmarks, and experiments to measure model accuracy, reliability, and effectiveness.
+- Review relevant academic literature and identify promising research directions and emerging techniques.
+- Translate research concepts into functional prototypes and maintainable, reproducible code.
+- Collaborate closely with researchers, software engineers, and product stakeholders.
+- Document and communicate research findings, experimental results, and technical recommendations.
+Required Qualifications
+- Currently pursuing a MS or PhD in Computer Science, Artificial Intelligence, Machine Learning, Computer Vision, Robotics, Electrical and Computer Engineering,
+or a closely related technical discipline.
+- Strong foundation in deep learning, machine learning, mathematics, probability, and statistics.
+- Research experience in one or more of the following areas:
+- World models and physical AI
+- Computer vision and video understanding
+- Multimodal learning and vision-language models
+- Large language models and agentic AI
+- Spatial reasoning and 3D scene understanding
+- Embodied AI and robotics
+- Self-supervised learning and representation learning
+- Strong programming skills in Python and experience with deep learning frameworks such as PyTorch, JAX, or TensorFlow.
+- Demonstrated ability to translate research concepts into working implementations.
+- Strong analytical, problem-solving, and communication skills.
+- Ability to work independently in an evolving, research-oriented environment.
+- Ability to work from our San Diego office in accordance with the team's hybrid schedule.
+Preferred Qualifications
+- Approaching completion of a MS or PhD program, with an anticipated graduation date within the next 12–18 months.
+- Publications or submitted research at relevant conferences or journals, such as NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, or CoRL.
+- Experience training, fine-tuning, or evaluating large-scale AI models.
+- Experience with transformer architectures, diffusion models, generative AI, or predictive world models.
+- Experience developing computer vision pipelines involving object detection, segmentation, tracking, or depth estimation.
+- Experience building AI agents, tool-use architectures, or model evaluation frameworks.
+- Contributions to open-source AI projects or publicly available research implementations.
+- Interest in applying advanced AI research to real-world commercial products.
+What You'll Gain
+- Direct collaboration and mentorship from experienced AI researchers and senior engineers.
+- Exposure to challenging research and engineering problems involving real-world visual and sensor data.
+- The opportunity to contribute to emerging AI products and research initiatives from their earliest stages.
+- Experience bridging academic research and industry applications.
+- The flexibility to explore projects aligned with your technical interests and research background.
+Successful interns may be considered for full-time research or engineering opportunities at Netradyne following completion of their doctoral program, subject to
+performance, business needs, and available positions.
+- Hybrid Work Schedule:
+We believe in the value of in-person collaboration while maintaining flexibility. Team members work from the office on Monday, Wednesday, and Thursday, with
+remote work on Tuesday and Friday.
+San Diego Pay Range: $100,000 USD - $100,001 USD
+We are committed to an inclusive and diverse team. Netradyne is an equal-opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry,
+national origin, religion, sex, gender, gender identity, gender expression, sexual orientation, age, disability, veteran status, genetic information, marital
+status, or any legally protected status.
+If there is a match between your experiences/skills and the Company's needs, we will contact you directly.
+Netradyne is an equal-opportunity employer.
+Applicants only - Recruiting agencies do not contact.
+Recruitment Fraud Alert!
+There has been an increase in fraud that targets job seekers. Scammers may present themselves to job seekers as Netradyne employees or recruiters. Please be
+aware that Netradyne does not request sensitive personal data from applicants via text/instant message or any unsecured method; does not promise any advance
+payment for work equipment set-up and does not use recruitment or job-sourcing agencies that charge candidates an advance fee of any kind. Official
+communication about your application will only come from emails ending in ‘@netradyne.com’ or ‘@us-greenhouse-mail.io’.
+Please review and apply to our available job openings at Netradyne.com/company/careers. For more information on avoiding and reporting scams, please visit the
+Federal Trade Commission's job scams website.

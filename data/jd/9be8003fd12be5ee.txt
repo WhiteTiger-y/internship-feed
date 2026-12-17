@@ -1,0 +1,48 @@
+Description
+Are you a student in linguistics, computational linguistics or Natural Language Processing (NLP) who writes Python? The Language Engineering and Science team in
+Amazon Artificial General Intelligence is hiring NLP Engineer Interns to build and evaluate the language data that trains large language models. Interns work on
+dataset construction, linguistic annotation, dialog and semantic schemas and automatic processing of large datasets, alongside product managers, engineers and
+data scientists, to help AI systems meet quality standards and align with human policies and preferences.
+Key job responsibilities
+- Design data collection/creation tasks in response to science needs: author instructions, define and implement quality targets and mechanisms, provide day-to-
+day coordination of data collection efforts (including planning, scheduling, and reporting), and be responsible for the final deliverables
+- Analyze and extract language-related insights from large amounts of data
+- Build tools or tool prototypes for data analysis or data authoring, using Python; leverage NLP libraries (e.g., spaCy, NLTK, HuggingFace Transformers) for
+language data processing
+- Use NLP evaluation metrics (e.g., semantic error rate, word error rate, F1) to assess quality of language artifacts and model outputs
+- Collaborate with scientists and software engineers to evaluate performance of language solutions, including LLM-based systems, annotation workflows, and data
+pipelines
+- Handle competing requests from a range of data customers
+- Develop and maintain annotation guidelines, quality rubrics, and inter-annotator agreement metrics (e.g., Cohen's Kappa, Krippendorff's Alpha) to ensure
+dataset consistency
+- Create and maintain language data processing pipelines, including data cleaning, validation, and transformation scripts
+- Support evaluation of LLM outputs through prompt engineering, red-teaming, and quality assessment frameworks
+About The Team
+The Artificial General Intelligence (AGI) organization provides AI capabilities for Amazon products and search. Within AGI, the Language Engineering and Science
+(LENS) team delivers secure, flexible, cost-effective data development services that enable customers to build advanced machine learning models.
+Basic Qualifications
+- Currently enrolled in a Master's or PhD program in computational linguistics, NLP, linguistics with a computational emphasis, or a related field
+- Master's students graduating between fall 2027 and December 2028, or PhD students graduating between 2028 and 2031
+- Experience with Python for scripting, automation and data processing
+- Experience with language annotation or other forms of data markup
+- Experience working with speech and text language data in multiple languages
+- Familiarity with Unix/Linux environment and version control (e.g., Git)
+Preferred Qualifications
+- PhD in Computational Linguistics, Linguistics, Computer Science (NLP focus) , or a related field with computational emphasis
+- Experience designing annotation schemas and guidelines for NLP tasks (e.g., NER, intent classification, dialogue annotation, semantic labeling)
+- Familiarity withdata analysis tools, and cloud platforms (e.g., AWS SageMaker, S3)
+- Practical knowledge of machine learning frameworks (e.g., PyTorch, TensorFlow, scikit-learn) and NLP libraries (e.g., spaCy, NLTK, HuggingFace Transformers)
+- Experience with LLM evaluation methodologies, prompt engineering, and/or RAG system development
+- Experience with inter-annotator agreement metrics (e.g., Cohen's Kappa, Fleiss' Kappa, Krippendorff's Alpha)
+- Proficiency in one or more languages in addition to English
+- Able to think creatively and possess strong analytical and problem solving skills; able to derive conclusions from language data and inform modeling decisions
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or
+adjustment during the application and hiring process, including support for the interview or onboarding process, please visit
+https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your
+Recruiting Partner.
+The starting pay for this position is listed below. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k)
+matching. Learn more about our benefits at https://hiring.amazon.com/why-amazon/benefits.
+Boston, MA, USA - 68,595.00 USD Annually
+Company - Amazon.com Services LLC
+Job ID: A10631376

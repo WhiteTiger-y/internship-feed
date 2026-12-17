@@ -1,0 +1,48 @@
+Job Description Summary
+Are you ready to see your future flight? At GE Aerospace, we believe the world works better when it flies. We are a world-leading provider of jet engines,
+components, and integrated systems for commercial and military aircraft. We have a relentless dedication to the future of safe and more sustainable flight and
+believe in our talented people to make it happen.
+Job Description
+The inspection team in the Advanced Manufacturing Lab develops nondestructive evaluation (NDE) methods for aerospace engines and components, working from
+physics models and lab experiments through to data analysis tools that inspectors use.
+This internship focuses on ultrasonic phased array inspection: how to model it, how to image with it, and how to get more out of the data with signal processing
+and AI.
+As An Intern You Will
+- Build finite element models of ultrasonic wave propagation (COMSOL or Abaqus) to study inspection setups and generate simulated phased array data.
+- Plan and run phased array experiments in the lab and compare the measurements with simulation.
+- Develop and test image reconstruction methods like total focusing method (TFM) on simulated and experimental data.
+- Apply signal processing, computer vision and machine learning to ultrasonic A-scans and images to improve defect detection and characterization.
+- Explore AI agents that automate parts of the inspection workflow, such as data processing, analysis and reporting.
+- Turn an open technical question into a clear problem statement and work plan and share progress and results with the team through regular updates, a written
+report and a final presentation.
+Qualifications/Requirements
+- Current enrollment in a full-time Ph.D. degree program at an accredited university, in Mechanical Engineering, Electrical Engineering, Aerospace Engineering,
+Engineering Mechanics, Materials Science/Engineering, Physics, Applied Mathematics, Computer Science, or related STEM discipline.
+- Must be willing to work from the GE Aerospace Research office in Niskayuna, NY.
+- Must be available for a 12 - 14-week internship, May-August 2027.
+- Minimum GPA 3.0 / 4.0 scale
+- Legal authorization to work in the U.S.
+Desired Qualifications - you will stand out if you have one or more of these attributes:
+- Research experience in at least one of the following: ultrasonic or other NDE methods, signal or image processing, or numerical modeling of wave propagation.
+- Programming experience in Python.
+- Ability to work independently, communicate results clearly in writing and in presentations, and collaborate with a multidisciplinary team.
+- Finite element modeling of elastic wave propagation in COMSOL, Abaqus or similar tools.
+- Hands-on experience with phased array ultrasonic equipment and experiments.
+- Experience with ultrasonic imaging and reconstruction algorithms such as FMC/TFM, SAFT or plane wave imaging.
+- Classical signal processing (filtering, deconvolution, time-frequency analysis) applied to measured data.
+- Computer vision or AI/deep learning methods for time series or image data (for example in PyTorch).
+- Experience building or using agentic AI frameworks (LLM-based agents, tool calling, workflow automation), especially for NDT or inspection problems.
+- Publications or conference presentations from your research.
+- Prior internship or co-op experience in technical research, the aerospace industry or similar.
+- Humble: respectful, inclusive, curious/inquisitive
+- Transparent: clear communicator, collaborator, creative problem solver
+- Focused: sets strategic priorities, uses data to make decisions, critical thinker
+Eligibility Requirements: Any offer of employment is conditioned upon the successful completion of a background investigation and drug screen.
+The pay range for this position is $1,000-$2,200 USD weekly. The specific weekly rate offered to a candidate may be influenced by a variety of factors including
+the candidate’s experience, their education, and the work location. GE provides travel reimbursement and housing stipends for qualified interns.
+GE Aerospace offers a great work environment, professional development, challenging careers, and competitive compensation. GE Aerospace is an Equal Opportunity
+Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or
+expression, age, disability, protected veteran status or other characteristics protected by law.
+GE Aerospace will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the
+successful completion of a drug screen (as applicable). Employees may also be subject to random and reasonable-suspicion drug and alcohol testing.
+Relocation Assistance Provided: Yes

@@ -1,0 +1,79 @@
+Welcome to Planet. We believe in using space to help life on Earth.
+Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of
+empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a
+space company and data company all rolled into one.
+Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.
+As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from
+a variety of domains.
+We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for
+growth. Join Planet and be a part of our mission to change the way people see the world.
+Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia,
+and The Netherlands.
+Internships at Planet:
+Planet’s Summer 2027 internships are full-time, paid 10-week positions located in our San Francisco Office.
+Program Dates:
+- June 7th - Aug 13th, 2027
+- June 21st - Aug 27th, 2027
+About the Role:
+We are seeking a PhD student intern with deep end-to-end expertise in Synthetic Aperture Radar (SAR) and optical remote sensing to join our AI Research team. In
+this role, you will bridge radar hardware physics, signal processing, and cutting-edge machine learning to build multimodal SAR-optical fusion products and
+explore how SAR imagery can best complement Planet’s next-generation Owl constellation. Your work will contribute directly to our vision of creating a “
+Queryable Earth ” by connecting deep space sensor engineering with real-world analytical impact. You will collaborate closely with highly skilled Planeteers
+across multi-disciplinary fields, including satellites, space operations, image processing, and analytics teams. Ideal candidates are innovative researchers
+eager to unite active and passive multimodal AI for next-generation geospatial intelligence.
+This is a full-time, in-office position based in our San Francisco office 5 days per week.
+Impact You'll Own:
+- Design, train, and evaluate ML/AI models for SAR-optical data fusion, cross-modal translation, and all-weather feature extraction and change detection
+- Conduct feasibility analyses and prototype workflows demonstrating how pairing SAR with Planet’s high-resolution Owl optical constellation unlocks new
+analytical capabilities and tip-and-cue synergies
+- Leverage deep knowledge of SAR payload physics, viewing geometry (layover, foreshortening, shadow), and speckle statistics to inform preprocessing,
+coregistration, and model architectures
+- Design and execute end-to-end machine learning workflows for multi-sensor geospatial analysis
+- Collaborate with research scientists, satellite systems engineers, and product teams to translate low-level sensor trade-offs into high-impact remote sensing
+applications
+- Preprocess, calibrate, and align multi-modal SAR and optical satellite imagery for model training and benchmarking
+- Evaluate and benchmark multimodal fusion models against single-modality baselines across diverse global monitoring scenarios
+What You Bring:
+- Currently pursuing a PhD in Electrical Engineering, Aerospace Engineering, Remote Sensing, Computer Science, Physics, or a related quantitative field
+- Hands-on experience building, testing, or calibrating SAR payloads (e.g., airborne, UAV, CubeSat, or lab-scale radar systems) alongside a strong command of
+SAR signal processing (range-Doppler, backprojection, InSAR/PolSAR, multi-static SAR)
+- Solid working knowledge of optical satellite imagery—including radiometry, geometric calibration, and atmospheric effects—and how optical phenomenology
+complements active radar sensing
+- Proficient in Python and experienced with deep learning frameworks (e.g., PyTorch, TensorFlow) and computer vision or multimodal learning techniques
+- Knowledge of geospatial and radar data formats and analysis tools (e.g., GDAL, GeoPandas, Rasterio, SNAP)
+- Systems-level thinking with the ability to connect hardware parameters (SNR, incidence angle, swath, resolution) directly to downstream AI performance
+- Excellent problem-solving skills and ability to work in a dynamic research environment
+What You’ll Learn:
+- Advanced techniques in ML/AI for multimodal Earth observation
+- Integration of active SAR and high-resolution optical data sources (including the Owl constellation) for comprehensive, all-weather Earth system analysis
+- Large-scale geospatial data processing and model deployment within commercial satellite constellation workflows
+- How space hardware architectures and constellation tasking strategies shape downstream AI product capabilities
+Application Deadline:
+11:45p / 23:45 PT on the date stated below. Applications are reviewed on a rolling basis. This posting may be removed earlier than projected if a suitable pool
+of applications has been received. For this reason, we recommend applying as soon as you are able to.
+EAR/ITAR Requirements:
+This position requires access to export-controlled information, and as such, employment (or hiring of a contractor) is contingent upon the candidate’s ability
+to access all applicable export-controlled information without additional export licensing being required by the Bureau of Industry and Security and/or the
+Directorate of Defense Trade Controls.
+Benefits While Working at Planet:
+These offerings are dependent on employment type and geographical location, based upon applicable law or company policy.
+- Commuter Benefits
+- Paid time off for holidays and company-wide days off
+- Internet reimbursement
+- Access to LinkedIn Learning
+Compensation:
+The US hourly rates listed below are based on education level actively in progress and are non-negotiable. Your recruiter can share more about the specific
+salary range for your preferred location during the hiring process.
+The following rates apply based on education level actively in progress and are non-negotiable.
+Undergraduate Rate
+$42 — $42 USD
+Master's Rate
+$53 — $53 USD
+PhD Rate
+$63 — $63 USD
+San Francisco Fair Chance Ordinance
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+Why we care so much about Belonging.
+We’re dedicated to helping the whole Planet, and to do that we must strive to represent all of it within each of our offices and on all of our teams. That’s why
+Planet is guided by an ultimate north star of Belonging—dreaming big as we approach our ongoing work. If this job intrigues you, but you’re thinking you might
+not have all the qualifications, please... do apply! At Planet, we are l

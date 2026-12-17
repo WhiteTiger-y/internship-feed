@@ -1,0 +1,47 @@
+Job ID 27-0560
+Data Engineer Intern
+Summer 2027: June - August with potential to extend part time in the Fall
+Applications will be reviewed, and candidate outreach will start in January 2027
+Come join our passionate team! Barracuda is a leading global cybersecurity company delivering complete resilience made easy to buy, deploy and use through a
+partner-first model. Our intelligent BarracudaONE™ platform provides cyber resilience across email, data, applications, networks, and managed XDR within an open
+ecosystem. Trusted by hundreds of thousands of organizations and partners worldwide, Barracuda delivers industry-leading solutions and support, powered by
+people and enhanced by AI, for all size business.
+This internship program offers hands-on, project-based experience, providing a meaningful and impactful experience. We ensure that each student is mentored and
+supported during their journey with Barracuda. We offer social and developmental events and activities to provide an unforgettable experience.
+Barracuda's 2027 Internship is reserved for students currently enrolled in an accredited college or university and does not require work authorization, now or
+in the future. This role is hybrid based out of Campbell and required on site days Tuesday and Wednesday.
+We know a diverse workforce adds to our collective value and strength as an organization. Barracuda Networks is proud to be an Equal Opportunity Employer,
+committed to equal employment opportunity and equitable compensation regardless of race, gender, religion, sex, sexual orientation, national origin, or
+disability.
+Envision yourself at Barracuda
+We are seeking a driven, eager to learn Data Engineering Intern to join our Enterprise Data Team. As a Data Engineering Intern, you will help us source,
+organize, and draw insights from large enterprise datasets to support business analytics and AI use cases. We want someone who is a self-starter, passionate
+about technology, and excited to learn something new.
+Tech Stack
+- SQL
+- Python
+- AWS
+- Databricks
+What you'll be working on
+- Build production data pipelines on Databricks with Python, SQL, PySpark, and dbt
+- Add data quality checks, tests, and documentation to the pipelines behind key business metrics
+- Build faster with AI coding assistants, and help create AI tools that automate the team's engineering work
+- Create data apps, dashboards, and natural-language analytics that put trusted data in the hands of business users
+- Help with data governance: metadata, lineage, and certifying trusted datasets
+What you bring to the role
+- Pursuing a Bachelor's or Master's in Computer Science, Data Science, Engineering, or a related field
+- Strong SQL and Python skills
+- A solid grasp of data fundamentals: modeling, ETL/ELT, and data cleaning
+- Curiosity about AI-assisted engineering, with the judgment to verify what AI produces
+- Clear communication with both technical and non-technical audiences
+What you get from us
+When you join Barracuda, you're joining a company that invests in your success. We foster a culture where employees are empowered to make an impact, grow their
+careers, explore new opportunities, and continue learning. From career development and internal mobility to wellbeing, financial wellness, and family support,
+we're committed to helping our employees thrive both professionally and personally through our comprehensive total rewards program:
+Benefits
+- High-quality health benefits after 90 days
+- Retirement Plan with employer match
+- Paid Time Off benefits
+The anticipated on-target earnings range for this role is $30.00 - $40.00 per hour in Campbell, CA. Actual compensation offered will be dependent upon the
+individual's education level, job type, and applicable employment laws.
+#LI-Hybrid

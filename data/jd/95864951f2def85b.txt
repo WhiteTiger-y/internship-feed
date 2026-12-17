@@ -1,0 +1,47 @@
+About the Internship
+The Data Analytics Internship within the World Trade Center (WTC) Campus Experience and Strategy Division offers the opportunity to help build the foundation of
+a modern data ecosystem for one of the world’s most complex campuses. The intern will support the development of a new WTC Data Warehouse, shape future data
+strategy, and help create digital tools that improve planning, operations, and customer experience. Sitting within a team that integrates planning, technology,
+and customer insights, this internship provides hands-on exposure to analytics, product design, and user research in a real-world environment. Students will
+gain experience building dashboards, conducting user interviews, and contributing to long-term data-driven decision-making for the campus.
+Responsibilities
+- Assist in building components of the World Trade Center Data Warehouse and preparing data sources for ingestion.
+- Support development of analytics workflows using programming languages such as Python and SQL.
+- Document data processes, user requirements, and digital product specifications.
+- Research, scope, and propose future data products, dashboards, and technology needs for the WTC team.
+- Conduct user interviews and workflow research to identify pain points and requirements for new or existing dashboards.
+- Help develop Key Performance Indicators (KPIs) for divisions across the department based on user research.
+- Prototype and design digital tools using Microsoft Power Apps and Power BI.
+- Assist with cross-team analytical needs in planning, customer experience, sustainability, and resiliency.
+- Compile findings and present recommendations that inform the department’s long-term data strategy.
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in computer science, data science, information systems, urban informatics, or a related discipline.
+- Experience with analytics tools and programming languages and software such as Python, R, excel, and SQL, or the ability to rapidly learn these tools based on
+comparable coursework or programming experience.
+- Strong communication skills.
+- Ability to work with structured and unstructured data and translate insights into actionable solutions.
+Desired Qualifications
+- Pursuing a master’s degree in computer science, data science, information systems, urban informatics, or a related discipline.
+- Familiarity with Microsoft Excel, Power BI, and Power Apps.
+- Knowledge of data warehousing concepts and approaches to ETL (Extract, Transform, Load).
+- Understanding of cloud platforms for data warehousing such as Azure or Databricks.
+- An interest in urban planning, transportation, architecture, or field in the built environment.
+Internship Details
+- The start date will be Thursday, June 3, 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 27, 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

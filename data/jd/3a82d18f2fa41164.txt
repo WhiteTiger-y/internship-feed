@@ -27,6 +27,7 @@ academic or industry conferences/journals.
 - Label-efficient learning: learning from limited labels, such as through self-supervised learning or pseudo-labels.
 - Teacher–student distillation: carrying hard-case and worst-user accuracy gains over to lightweight models.
 Minimum Qualifications:
+- Currently has, or is in the process of obtaining, a PhD in computer science, electrical engineering, machine learning, applied mathematics or a related field
 - Experience conducting research in computer vision or machine learning, including designing and evaluating deep-learning models
 - Experience implementing experiments in Python and a deep-learning framework such as PyTorch
 - Strong analytical skills and the ability to communicate technical ideas and experimental findings clearly
@@ -56,4 +57,4 @@ accommodations due to a disability, please let us know at accommodations-ext@met
 $7,650/month to $12,667/month + benefits
 Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
 rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
-benefits. Learn more about benefits at Meta.
+benef
