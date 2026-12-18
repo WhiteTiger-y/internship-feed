@@ -1,0 +1,50 @@
+Company Description
+Conveying, loading, palletising, packing, sortation and distribution – BEUMER Group is a leader within the development and manufacture of high-technological
+intralogistics systems for global markets. Our employees stand out from others thanks to their ability to supply innovative solutions to our customers. They can
+do this because they know the industry and are passionate about continuously developing and expanding their knowledge. We support these high standards through
+teamwork, mutual respect and a working culture based on trust that fosters stability and security for all of our employees. Our common goal is to implement
+outstanding and innovative projects worldwide.
+Job Description
+The Intern, AI Development builds, tests and deploys practical AI solutions for business and engineering use cases in North America. Working with the Digital
+Transformation team and business stakeholders, the intern turns defined opportunities into usable tools while following enterprise architecture, cybersecurity,
+data-protection and AI-governance standards.
+This is a part-time position, with an anticipated schedule of up to 25-29 hours per week. Work hours may be adjusted based on business needs and the intern's
+academic commitments, where applicable.
+Primary Duties & Responsibilities
+- AI solution development: Build LLM-based applications, intelligent agents, automations and retrieval-augmented generation (RAG) solutions.
+- End-to-end delivery: Take solutions from prototype through user testing, deployment, adoption and improvement.
+- Technical design: Translate business requirements into technical designs and advise on feasibility, effort and trade-offs.
+- Integration and data: Connect AI services to enterprise systems through APIs, databases and approved integration methods; prepare data and document
+collections.
+- Testing and monitoring: Evaluate accuracy, reliability, latency and cost, and use feedback and usage data to improve deployed solutions.
+- Governance and collaboration: Coordinate with IT, cybersecurity and the global DAIO on identity, access, data protection and deployment requirements.
+- Other duties assigned as necessary.
+Pay Rate: $25.00 per hour
+The posted hourly rate reflects the compensation the company reasonably expects to offer for this position.
+Qualifications
+- Currently enrolled in, or recently completed a degree program in Artificial Intelligence, Machine Learning, Computer Science or a related technical field,
+including coursework in AI or machine learning.
+- Hands-on experience building working software in Python and at least one application using large language models, intelligent agents, RAG or machine-learning
+models. Experience may come from academic projects, research, prior internships, open-source work or personal projects.
+- Experience with Git, APIs, JSON and SQL.
+- Exposure to application deployment, cloud platforms, Microsoft Azure AI, Microsoft Copilot, Copilot Studio, Power Platform, Kubernetes or model evaluation is
+an asset. Applicants are encouraged to provide a GitHub profile or project portfolio.
+- Python and software development: builds reliable working applications and uses version control.
+- Applied AI: LLMs, agents, prompt design, embeddings, retrieval and RAG.
+- APIs, data and integration: APIs, JSON, SQL, data preparation and enterprise integrations.
+- Testing and deployment: evaluation, application deployment, monitoring, reliability, latency and cost.
+- AI governance and security: data access, confidentiality, identity and responsible AI requirements.
+- Works independently through technical challenges and follows solutions through completion.
+- Strong written and verbal communication skills. Explains technical choices clearly and works effectively with technical and non-technical stakeholders.
+- Willingness to learn and grow in a fast-paced environment. Quickly evaluates new tools and applies sound judgment to practical business needs.
+- Excellent time management, attention to detail, and ability to quickly absorb new concepts.
+- Professional, positive attitude and a strong team player.
+Additional Information
+BEUMER is committed to providing equal employment opportunities to all employees and applicants for employment without regard to race, color, creed, religion,
+sex (including pregnancy and breastfeeding), gender, affectional or sexual orientation, gender identity or expression, transgender status, national origin, age,
+ancestry, disability (mental or physical), veteran status, genetic information, atypical hereditary cellular or blood trait, marital status, civil union status,
+domestic partner status, or any other status protected under local, state or federal laws. prohibits discrimination, harassment, and retaliation in all aspects
+of employment. This commitment applies to recruitment, hiring, training, promotion, compensation, benefits, discipline, termination, and all other terms and
+conditions of employment.
+By accepting an offer of employment with BEUMER, the employee agrees to abide by all policies and practices that promote a workplace free from discrimination
+and harassment, and acknowledges BEUMER’S commitment to diversity and inclusion. All your information will be kept confidential according to EEO guidelines.

@@ -1,0 +1,52 @@
+Internship only · Creative & Growth · Palo Alto, CA on-site preferred, or remote in US time zones · 30–40 hrs/week preferred (15 hrs minimum) · Starting January
+2027 (flexible length)
+About Pika
+Pika is a creative AI company building video and image generation tools at the frontier of generative media, used by solo creators, marketing teams, and
+developers around the world. We ship constantly, which means there is always a fresh question in the data and a direct line from analysis to action.
+About the Role
+We grow through paid ads, search, landing pages, and product launches, and each one leaves a trail in the numbers. Your job is to read that trail, figure out
+what is actually working, and recommend what we should do next.
+You'll work directly with our Growth team alongside Creative, Product, and Engineering. Much of the team comes from creative and product backgrounds, so you'll
+bring the quantitative rigor. We expect end-to-end ownership: frame the question, pull and verify the data, run the analysis, make a clear recommendation, and
+track whether it worked.
+AI tools can accelerate parts of this work, but they can't replace judgment. We expect you to use tools like Claude and ChatGPT to move fast—and then apply your
+own scrutiny. No unverified AI output: if you share a number or recommendation, you've checked it, understand it, and stand behind it.
+Ads run every day and launches move fast, so expect a regular cadence of performance reviews alongside quick-turn launch reads. We're flexible on hours and care
+most about output, as long as you have enough time each week to finish what you pick up while it still matters.
+What You'll Do
+- Measure growth ROI: Follow each ad and launch post from click to sign-up to paying user, calculate return across efforts, and recommend where budget should go
+next.
+- Diagnose ad performance: Separate the pull of the creative from the landing page it leads to, and from whether the product delivers on what the ad promised.
+- Study the market: Use public ad libraries, search data, and traffic estimates to see what is working for other AI video products and where we have gaps.
+- Improve discovery and conversion: Benchmark our landing pages, SEO, and visibility in AI assistants against the best in the category, then design and test
+targeted improvements.
+- Audit the numbers: Check whether A/B test math holds up, catch broken tracking or data bugs, and communicate how confident we should be in a result.
+- Automate repeat work: Build lightweight scripts and AI workflows that monitor campaigns and flag what needs human attention.
+- Make decisions easy: Turn your findings into short recaps with clear charts and concrete recommendations, and present them to the team.
+What We're Looking For
+- Strong quantitative foundation: Studying data science, statistics, math, computer science, economics, or another quantitative field (or equivalent hands-on
+experience).
+- High attention to detail: You verify the source, definition, and date range before sharing a number—and you've caught metrics that looked right but weren't.
+You can trace the user journey end to end to spot funnel leakage.
+- High ownership: You finish what you take on, flag issues early, and fix your own mistakes.
+- Critical AI judgment: You use AI tools daily and can explain and defend anything they helped you produce. You pressure-test results, separate signal from
+noise, and don't confuse correlation with causation.
+- Action-oriented thinking: You turn analysis into a prioritized plan—what to change in ads or web strategy, what to tackle first, and how to measure whether it
+worked.
+- Clear communication: You write crisply and can explain your reasoning and recommendations to teammates who won't read the underlying analysis.
+Nice to Have
+- Hands-on experience with SQL and Python on real-world datasets
+- Experience with product or web analytics tools such as PostHog, Similarweb, or Google Analytics
+- Experience with Meta Ads, Google Ads, or A/B testing
+- Something you've built or grown yourself (an app, newsletter, channel, etc.)
+- A habit of making things with AI video or image tools
+What You'll Get
+- Real, high-stakes questions—your work will directly shape what we launch, how we launch it, and where we spend.
+- A seat next to the people building, launching, and marketing the product.
+- A front-row view of how one of the fastest-moving categories in AI grows.
+How We Hire
+1. A short intro call.
+2. A short take-home project: analyze a product's web traffic using outside data and recommend how to improve it.
+3. A walkthrough conversation covering your report and how you verified your numbers.
+How to Apply
+Send your resume along with a few sentences about a time you questioned a number—and what you found.

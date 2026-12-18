@@ -1,0 +1,78 @@
+Description
+INTERNSHIP TITLE: Geospatial Analytics & Mapping Intern
+INTERN WORKSITE LOCATION: Remote, US
+DATES OF INTERNSHIP: January 2027 – May 2027
+HOURS PER WEEK: 20 hours
+INTERNS SUPERVISOR & CONTACT INFORMATION: Director of Data Science
+FUNDING AVAILABLE FOR THE INTERNSHIP: $1603.50/month (part-time: 20 hours/week)
+Prosper Global responsibilities
+For the duration of this internship assignment the intern will receive:
+- Training and supervisory support
+- Access to Prosper Global online tools
+- All other tools, materials and communication requirements for this project
+Intern responsibilities:
+Intern will remain responsible for all costs associated with:
+- Laptop for working remotely
+- Accommodation, travel and living expenses
+PROJECT DESCRIPTION:
+Barely enough is not enough for anyone. Prosper Global is a humanitarian organization working alongside communities facing conflict, climate change, and
+economic hardship to meet urgent needs and create the conditions for lasting progress. Today's challenges demand new solutions, so we pair local knowledge with
+global resources to help communities build what's needed, test what's possible, and scale what's proven so that people everywhere can pursue a full life on
+their own terms. In 2026, we changed our name from Mercy Corps to Prosper Global, to reflect our belief that when every community can prosper, all of humanity
+moves forward.
+The field of GIS, Earth Observation and Artificial Intelligence is growing rapidly within the humanitarian community. In light of these developments, Prosper
+Global is working to enhance its geospatial operations, support and products, ensuring that we have the correct tools, data and structures in place to harness
+these powerful technologies to meet the immediate needs of programs and teams in carrying out their humanitarian and development work.
+LEARNING OBJECTIVES:
+- The intern will learn about and contribute to applied GIS and Remote Sensing for humanitarian contexts including the specific needs of Prosper Global teams
+and programs, the use cases for analysis and mapping and the core data and analytical needs for operational success.
+- The intern will have the opportunity to learn and employ skills productionizing workflows in a cloud environment, developing AI-supported geospatial
+workflows, using cloud and desktop geospatial tools, and supporting internal capacity building at an international humanitarian organization.
+DELIVERABLES:
+The Geospatial Intern will support the objectives of the T4D Data Science team in the following ways:
+- The intern will work with the T4D data science team to roll out a pilot of ArcGIS Enterprise with a few pilot countries at the organization. Activities under
+this workstream will include organizing and setting up the instance with the Director of Data Science and IT leads, organizing and populating data, and
+compiling / developing / publishing training and guidance materials.
+- Support the organization’s Ebola response efforts – developing maps, visualizations, and analysis to inform and support the response team.
+- Support with ad-hoc analyses and map products as needed by T4D, other HQ teams and country teams. This may be analysis using desktop software (e.g. QGIS,
+ArcGIS) or programmatic workflows (Python, Google Earth Engine, etc). Some examples of possible projects could include:
+- Sourcing, cleaning and preparing data for analysis
+- Calculating, mapping, and interpreting remote sensing indices to support country team program design and adaptation
+- Supporting on the implementation of geospatial foundational models in a program use case
+- Developing AI enabled workflows to automate periodic geospatial analysis and maps
+- Supporting teams with making maps for reports or monitoring
+- Researching and reporting or developing training tools on new geospatial tools, resources, and data sources
+- Contributing to an inventory of geospatial tools, data and analysis across the organization
+- Productionizing geospatial analyses using cloud platforms
+THE IDEAL CANDIDATE HAS THESE QUALIFICATIONS:
+- University degree in progress or recently completed (within 1 year) in relevant discipline (GIS, Geography, Remote Sensing/Earth Observation, Geoinformatics,
+Data Science, Computer Science, Engineering, and related fields). APPLICANTS FOR THIS INTERNSHIP MUST BE BASED IN THE UNITED STATES.
+- If you have one, we would love to see a link to your online portfolio or GitHub on your resume. If you do not, please include a few examples of maps (static
+or dynamic) or other geospatial applications that you have created or contributed to with your application.
+- Educational experience with geospatial analysis using GIS software such as QGIS or ArcGIS (ArcGIS Online is a plus – Experience Builders, Story Maps, etc.)
+- Some practice with geospatial programming in Python and/or Google Earth Engine
+- Familiarity with AI tools like Claude and ChatGPT especially for use with geospatial workflows
+- Familiarity and/or experience with geospatial data formats, projections, transformations, and structures
+- Ability to effectively communicate complex technical topics to a non-technical audience
+- The following experience/skills are not required but will be considered strong assets if a candidate possesses them in addition to the geospatial skills
+above:
+- Cloud development (AWS, Azure)
+- Full Stack Development
+- Training materials / curriculum development
+- Interest/experience in working in a multi-cultural and decentralized office environment
+- A strong desire to learn new skills and apply them
+- Comfort with ambiguity, and personally motivated
+- Creative, critical thinking and attention to detail
+Prosper Global interns represent the agency both during and outside of work hours and are expected to conduct themselves in a professional manner and respect
+local laws, customs and Prosper Global policies, procedures, and values at all times and in all in-country venues.
+Team Engagement and Effectiveness
+Achieving our mission starts with how we build our team and collaborate. By bringing together individuals with a variety of experiences, backgrounds, and
+perspectives, we strengthen our ability to solve complex challenges and drive innovation. We foster a culture of trust and respect, where every team member is
+valued for their contributions, empowered to reach their full potential, and motivated to do their best work.
+We recognize that building a strong and effective team is an ongoing process, and we remain committed to learning, improving, and growing together.
+Equal Employment Opportunity
+Prosper Global is an equal opportunity employer committed to providing equal employment opportunities to all employees and qualified applicants for employment
+without regard to race, color, sex, sexual orientation, religion or belief, national origin, age, disability, marital status, veteran status, or any other
+characteristics protected under applicable law.
+Safeguarding & Ethics
+Prosper Global is committe

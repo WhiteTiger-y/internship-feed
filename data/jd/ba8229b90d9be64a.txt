@@ -1,0 +1,60 @@
+Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and
+languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time.
+The Role
+Gaussian primitives are a promising building block for next-generation streaming. In 3D/4D, Gaussian Splatting (GS) enables photorealistic, free-viewpoint
+rendering at low cost. In 2D, Gaussian representations offer compact, extremely fast-to-decode image and video formats. Meanwhile, low-complexity neural codecs
+show promising gains when layered on top of traditional codecs. Reaping the benefits of any of these research directions in practice requires faster training
+and encoding, better compression, and rigorous evaluation against state-of-the-art solutions.
+As a member of the Video Algorithms & Media Systems team for this 24-week internship, you will take on a research project in one of the following areas, matched
+to your background and interests:
+* Accelerated 4D Gaussian Splatting: Cut training time for streaming-ready 4DGS from multi-camera captures, with live sports as a target scenario. Explore
+efficient temporal representations and compression-aware training.
+* Gaussian-based image and video compression: Evaluate 2D GS as a decoder-friendly codec building block. Build a benchmark against AV1/AV2 and improve
+efficiency through better coding tools and modeling.
+* Low-complexity neural residual codecs: Design lightweight neural codecs that compress enhancement residuals on top of traditional codecs such as AV1.
+In any of the above areas, you will:
+* Survey the literature and reproduce relevant baselines on open and Netflix-relevant datasets
+* Characterize trade-offs among multiple performance metrics, such as model complexity, training/encoding time, decoding complexity, bitrate, and reconstruction
+quality.
+* Design and run experiments that reduce training/encoding time or improve compression efficiency
+* Build a proof-of-concept or demo showcasing your results, such as real-time GS rendering or a codec comparison tool
+* Present findings to the team and contribute to early thinking on future dataset and tooling needs
+Who Are You?
+* Currently pursuing a PhD in Computer Science, Electrical Engineering, Math, Statistics, or a related technical field, with an expected graduation of December
+2027 or later
+* Research track record in at least one of: 3D/4D scene reconstruction, Gaussian Splatting/NeRF, differentiable rendering, neural graphics, image/video
+compression, or learned codecs
+* Solid foundation in machine learning and deep learning, with hands-on experience training and evaluating models
+* Fluent in Python, and comfortable with software engineering best practices (version control, testing, code review)
+* Thrives in complex, fast-moving environments
+Nice to Have:
+* Familiarity with real-time rendering and GPU programming (CUDA, WebGL, graphics pipelines).
+* Background in video compression, streaming systems, or codec standards such as HEVC and AV1.
+* Involvement in open-source multimedia or graphics projects.
+* Experience with large-scale distributed systems and cloud computing.
+To learn more about our team, check out some of our tech blogs:
+* https://netflixtechblog.com/av1-now-powering-30-of-netflix-streaming-02f592242d80
+* https://netflixtechblog.com/av1-scale-film-grain-synthesis-the-awakening-ee09cfdff40b
+* https://netflixtechblog.com/for-your-eyes-only-improving-netflix-video-quality-with-neural-networks-5b8d032da09c
+* https://netflixtechblog.com/toward-a-practical-perceptual-video-quality-metric-653f208b9652
+* https://netflixtechblog.com/per-title-encode-optimization-7e99442b62a2
+Internships at Netflix
+At Netflix, we offer a personalized experience for interns, and our aim is to mimic what it is like to actually work here. We match qualified interns with
+projects and groups based on interests and skill sets, and fully embed interns within those groups for the summer. Netflix is a unique place to work, and we
+live by our values, so it's worth learning more about our culture.
+Internships are paid and are a minimum of 12 weeks. Conditions permitting, our summer internships will be located in our Los Gatos, CA office, or in our Los
+Angeles, CA office, depending on the team.
+At Netflix, we carefully consider a wide range of compensation factors to determine the Intern top of market. We rely on market indicators to determine
+compensation and consider your specific job, skills, and experience to get it right. These considerations can cause your compensation to vary and will also be
+dependent on your location.
+The overall market range for Netflix Internships is typically $40/hour - $110/hour.
+This market range is based on total compensation (vs. only base salary), which is in line with our compensation philosophy. Netflix is a unique culture and
+environment. Learn more here.
+We are an equal-opportunity employer and celebrate diversity, recognizing that diversity of thought and background builds stronger teams. We approach diversity
+and inclusion seriously and thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual
+orientation, gender, gender identity or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service.
+At Netflix, we believe inclusion unlocks our ability to innovate and be creative. We strive to provide an inclusive, meaningful interview experience for all
+candidates. To request an accommodation or adjustment for a disability or any other reason during the hiring process, please contact your recruiting partner.
+We are an equal opportunity employer and celebrate diversity, recognizing that it builds stronger teams. We approach diversity and inclusion seriously and
+thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual orientation, gender, gender identity
+or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service.

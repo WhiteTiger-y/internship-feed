@@ -1,0 +1,54 @@
+Job Description
+Position: Bell Labs AI-RAN Systems Intern
+Number of Position(s): 1
+Duration: 10 weeks
+Dates: June 7 – August 13, 2027
+Location: On-site (New Jersey, USA)
+EDUCATIONAL RECOMMENDATIONS
+Currently pursuing a PhD or Master’s degree in Electrical Engineering, Computer Engineering, Computer Science, Systems Engineering, or a related field at an
+accredited U.S. school.
+How You Will Contribute And What You Will Learn
+- Research, develop, and test real-time AI-RAN software, including agentic AI or wireless sensing applications
+- Apply generative AI and deep learning to develop and improve wireless systems software
+- Design, analyze, and simulate algorithms for signal processing, detection, and optimization
+- Build digital and physical twins, then troubleshoot, test, and collect and analyze data
+Key Skills And Experience
+- Solid background in wireless systems software (gNB, Core, UE) and signal processing (e.g., 5G NR, MIMO, array processing)
+- Proficient in Python and C++; familiar with MATLAB
+- Expertise in at least one of: LLMs, AI agents, MCP, deep learning, and related frameworks (e.g., PyTorch, TensorRT, LangChain, LangGraph)
+- Experience with AI-assisted software development using agentic coding tools (e.g., Cursor, Claude Code)
+- Experience working with wireless testbeds, digital twins, and/or simulators (e.g., Sionna, AODT)
+- Experience with Linux and shell scripting
+It would be nice if you also had:
+- Relevant industry experience and/or peer-reviewed publications
+- Experience with and working knowledge of OCUDU, NVIDIA Aerial, or OpenAirInterface
+- Familiarity with O-RAN architecture and interfaces (e.g., dApps, E3)
+- Expertise with algorithms for passive radar or bistatic sensing
+- Experience with GPU (CUDA) programming and shared-memory architectures
+- Experience with virtualization, Docker, and/or Kubernetes
+About Us
+Advancing connectivity to secure a brighter world.
+Nokia is a global leader in connectivity for the AI era. With expertise across fixed, mobile and transport networks, powered by the innovation of Nokia Bell
+Labs, we’re advancing connectivity to secure a brighter world.
+Learn more about life at Nokia .
+Our recruitment process
+We act inclusively and respect the uniqueness of people. Our employment decisions are made regardless of race, color, national or ethnic origin, religion,
+gender, sexual orientation, gender identity or expression, age, marital status, disability, protected veteran status or other characteristics protected by law.
+We are committed to a culture of inclusion built upon our core value of respect.
+If you’re interested in this role but don’t meet every listed requirement, we still encourage you to apply. Unique backgrounds, perspectives, and experiences
+enrich our teams, and you may be just the right candidate for this or another opportunity.
+The length of the recruitment process may vary depending on the specific role's requirements. We strive to ensure a smooth and inclusive experience for all
+candidates. Discover more about the recruitment process at Nokia .
+About The Team
+Some of our benefits for students in the US :
+- Flexible and hybrid working schemes to balance study, work, and life
+- Professional development events and networking opportunities
+- Well-being programs, including Personal Support Service 24/7 - a confidential support channel open to all Nokia employees and their families in challenging
+situations
+- Opportunities to join Nokia Employee Resource Groups (NERGs) and build connections across the organization
+- Employee Growth Solutions, mentorship programs, and coaching support for your career development
+- A learning environment that fosters both personal growth and professional development – for your role and beyond
+Disclaimer for US/Canada
+Nokia maintains broad annual base salary ranges for its roles in order to account for variations in knowledge, skills, experience and market conditions, and
+with consideration to internal peer equity. Check the salary ranges in the job info section for this role.
+All North America job posts will post for a minimum of 3 calendar days and up to 180 days or until candidate/s identified.

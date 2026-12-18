@@ -1,0 +1,56 @@
+About Niantic Spatial
+AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still
+lacks an accurate understanding of physical space.
+That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial. We’ve built Vega, a real-world foundation model, so
+machines can reason, learn and act safely alongside people in the physical world. We turn imagery, maps, environmental data and documents into accurate 4D
+models that people and machines can query, train in and use to know exactly where they are.
+In physical AI, mistakes have real consequences. That’s why we build AI grounded in measured reality, not guesswork, so the people and machines relying on it
+can trust it to get things right. Our services support safer, more efficient operations across oil and gas, defense, and robotics and embodied AI.
+Our team built some of the world’s most widely used maps. Now we’re building something bigger: a 4D model of the real world that machines can query, learn from
+and use to understand how places change over time. If you want to help AI understand the world we actually live in, come build with us.
+About the Role
+Join Niantic Spatial's R&D team for a 12-week PhD research internship in summer 2027, where you'll help push the frontiers of spatial AI. You'll work alongside
+researchers to invent and develop novel algorithms and systems at the intersection of computer vision, machine learning, AI, graphics, and robotics. We're
+passionate about discovery and looking for scientists who want to learn, publish, teach, and deploy new inventions.
+The application window is open until the end of February 2027, with the interview process expected in late January. Response times may vary, and we reserve the
+right to close the vacancy early if we receive a high volume of suitable applications.
+What You'll Do
+Develop and Deploy Algorithms - Develop and deploy high-performance computer vision and AI algorithms.
+Bring Research into Production - Collaborate closely with researchers to bring novel models into production.
+Solve Emerging Spatial Problems - Solve emerging problems in location-based AR, spatial intelligence, training data, 3D geometry, model efficiency, and
+interactive systems.
+Apply Software Engineering Best Practices - Produce testable code, apply appropriate design patterns, and contribute to code reviews.
+Build Proof-of-Concept Prototypes - Build prototypes initially for internal use, some of which will need to scale to millions of users.
+Collaborate Across Teams - Work with cross-functional team members and stakeholders, attending and participating in meetings regularly and reliably.
+What You'll Bring
+Current enrollment in a PhD program in Computer Science, Computer Vision, Machine Learning, or a related field.
+Proficiency in Python and deep learning libraries such as PyTorch.
+Knowledge of and interest in core computer vision topics, including simultaneous localization and mapping (SLAM), feature-based object tracking, multi-view
+geometry, depth estimation, 3D scene understanding, and rendering.
+Experience implementing, hardening, or optimizing algorithms such as 3D Gaussian Splatting, dense depth computation, multi-view reconstruction, open-vocabulary
+scene understanding, multimodal large language models, or learning-based mapping and localization models.
+Ability to follow guidance, independently explore possible solutions, and collaborate effectively through written and verbal communication.
+Published papers or active involvement in the research community, including venues such as CVPR, ICCV, ECCV, NeurIPS, ICLR, and ICRA.
+Nice to Have
+Proficiency in C++.
+Previous internship or full-time experience in the field.
+Compensation & Benefits
+You'll receive a gross monthly salary of £7,500.00, prorated based on the number of days worked. Payment will be made on a monthly basis.
+Niantic Spatial will pay a one-time stipend of £4,000.00 to offset the costs of living in the London, United Kingdom area (the "Intern Stipend") during your
+internship. In addition, Niantic Spatial will provide an additional benefit to cover the income taxes for this stipend so that you receive the full amount. The
+stipend is taxable and subject to tax withholding.
+Location & Work Model
+This is a hybrid role, with four days per week in office, including Tuesdays and Thursdays.
+We are not able to provide visa sponsorship for this role.
+Inclusive Application
+We know the strongest candidates don't always tick every box. If you're excited about this role and believe you could do it well, we encourage you to apply even
+if your experience doesn't match every qualification listed - you may be exactly who we're looking for.
+Equal Opportunity
+Niantic Spatial is an equal opportunity employer. Individuals seeking employment at Niantic Spatial are considered without regard to race, color, ancestry,
+national origin, religion, creed, age, gender (including pregnancy, childbirth, breastfeeding or related medical conditions), marital status, physical or mental
+disability, medical condition, genetic information, military or veteran status, gender identity, gender expression, sexual orientation, or any other protected
+category under applicable laws. Niantic Spatial will also consider qualified applicants with criminal histories in accordance with applicable laws. Please
+contact your recruiter if you want to request an accommodation for the job application or interview process.
+Candidate Privacy
+I understand that by submitting my job application, the information I provide as part of that application will be used in accordance with Niantic Spatial's
+Privacy Notice for Job Applicants and Candidates https://www.nianticspatial.com/applicant-privacy-notice .

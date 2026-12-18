@@ -1,0 +1,64 @@
+Job Summary
+This role is a 12-week summer internship based onsite at our Columbia, Maryland headquarters. This opportunity is designed for undergraduate students entering
+their final year of study who are interested in applying statistics, data science, machine learning, and responsible artificial intelligence to real-world
+healthcare challenges.
+Interns will work under close supervision with Health Informatics and Analytics, an assigned technical mentor, the Lead Solutions Engineer, Data Engineering,
+Medical Economics, clinical leaders, and operational teams. Assignments may support risk stratification, member engagement, medication adherence, missed
+appointments, program evaluation, healthcare data quality, analytical feature development, or AI-enabled decision-support workflows. Each intern will complete a
+defined analytical project and final presentation.
+Duties And Responsibilities
+- Use Python and SQL to explore, prepare, analyze, and validate healthcare data under the guidance of experienced mentors.
+- Assist with cohort construction, exploratory analysis, feature engineering, data profiling, missingness review, and data-quality testing.
+- Support development or evaluation of predictive models related to hospitalization risk, preventable utilization, readmissions, member engagement, medication
+adherence, missed fills, missed appointments, care gap closure, or other healthcare outcomes.
+- Apply foundational statistical and machine learning methods, such as linear or logistic regression, decision trees, random forests, or gradient boosting, when
+appropriate to the assigned project.
+- Assist with model validation, including holdout or temporal testing, calibration review, threshold analysis, feature importance, subgroup comparisons, and
+documentation of limitations.
+- Support supervised program-evaluation or causal-inference analyses and learn to distinguish prediction, association, and causal conclusions.
+- Contribute to documentation of analytical data sets, feature definitions, model assumptions, validation results, and reproducible workflows.
+- Use enterprise-approved AI tools responsibly to support coding, testing, research, documentation, and analytical problem-solving while validating outputs for
+accuracy.
+- Collaborate with the Lead Solutions Engineer and other team members on selected AI-enabled or agentic solutions when analytical capabilities are part of the
+workflow.
+- Participate in onboarding, technical learning sessions, code reviews, project check-ins, and feedback discussions.
+- Communicate analytical findings, assumptions, limitations, and recommended next steps to technical and nontechnical audiences.
+- Complete a defined summer capstone project and present methods, findings, limitations, and recommendations to AbsoluteCare stakeholders.
+- Comply with HIPAA, privacy, security, data-governance, access-control, and responsible-AI requirements at all times.
+- Perform other duties or analytical assignments as directed.
+Minimum Qualifications
+- Currently enrolled in an accredited bachelor's degree program in statistics, biostatistics, data science, mathematics, economics, computer science,
+epidemiology, operations research, health informatics, or a related quantitative field.
+- Expected to enter the final year of undergraduate study following completion of the summer internship.
+- Completion of at least one college-level course in statistics, probability, econometrics, or a related quantitative subject.
+- Completion of at least one college-level programming, data analysis, or computer science course.
+- Foundational experience using Python for data analysis, coursework, research, or an independent project.
+- Foundational familiarity with SQL or demonstrated ability and interest in learning SQL quickly.
+- Ability to reason quantitatively, investigate data-quality issues, document work, and ask appropriate questions.
+- Strong written and verbal communication skills and willingness to present analytical work.
+- Ability to work collaboratively, receive feedback, manage assigned tasks, and meet project deadlines.
+- Availability to work onsite in Columbia, Maryland for 40 hours per week throughout the 12-week internship.
+- Must be authorized to work in the United States without current or future employer sponsorship.
+Preferred Qualifications
+- Coursework in regression, machine learning, causal inference, program evaluation, health economics, epidemiology, public health, or health services research.
+- Experience with pandas, NumPy, scikit-learn, statsmodels, Jupyter, Git/GitHub, or Python visualization libraries through coursework, research, a capstone, or
+an independent project.
+- Experience using SQL to query relational data or complete academic or personal projects.
+- Interest in healthcare delivery, health plans, population health, value-based care, health equity, medication adherence, member engagement, or clinical
+operations.
+- Experience with a prior internship, research assistantship, analytics competition, quantitative capstone, or portfolio project.
+- Exposure to train-test splits, cross-validation, overfitting, classification metrics, calibration, or feature importance.
+- Experience using AI-assisted coding tools responsibly and validating AI-generated work.
+- Interest in AI-enabled or agentic applications, Microsoft Copilot Studio, Azure AI services, or related technologies.
+Working conditions
+- This job operates in a professional office environment. This role routinely uses general office equipment. Reliable transportation to the Columbia office.
+- Housing or relocation assistance is not proactively offered but may be considered in limited circumstances based on candidate need and business approval.
+- Successful interns may be considered for future internship or employment opportunities; participation does not guarantee a future position.
+Physical Requirements
+- Ability to communicate clearly and exchange accurate information constantly.
+- Ability to remain stationary for long periods of time.
+- Constantly operates computer, keyboard, copy and fax machine, phone, and other general office equipment.
+- Repetitious Movements.
+- Ability to occasionally move objects up to 20 lbs.
+Direct reports
+None

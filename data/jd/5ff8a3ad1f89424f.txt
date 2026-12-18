@@ -1,0 +1,50 @@
+About us
+At PhysicsX, we build AI-powered software that helps engineers design, simulate, and optimise physical systems. Our work sits at the intersection of physics,
+machine learning, and engineering, supporting teams across industries such as aerospace, automotive, semiconductors, and energy. Joining PhysicsX means learning
+how advanced AI tools are built and applied to real engineering problems.
+Our internship opportunities are designed for students who want to apply what they’ve learned in their degrees to real engineering problems. You’ll work
+alongside simulation engineers, data scientists, machine learning engineers and research scientists on our projects, gaining hands-on experience and insight
+into how physical AI is developed and used in industry.
+This project is partnered with PhysicsX, a deep-tech company of scientists and engineers, developing machine learning applications to accelerate physics
+simulations and enable a new frontier of optimisation opportunities in design and engineering.
+What you will do
+- Work alongside our research scientists, machine learning engineers, and simulation engineers to understand the physics and engineering challenges we are
+solving, and help translate them into mathematical problem formulations.
+- Take ownership of a defined research project over the internship, with a mentor to guide you, from reviewing the literature through to experiments and
+results. Depending on the project, this may involve:
+- Building and training models that predict the behaviour of physical systems, using deep learning and/or probabilistic methods.
+- Exploring and working with 3D geometry and simulation data, such as point clouds, meshes and spatiotemporal fields.
+- Design and run experiments that benchmark models against each other and produce clear, comparable results.
+- Build research code that others can trust and extend: well-documented and reproducible.
+- Present your findings to the research team and wider company, and explain what they mean for real-world problems to technical and non-technical audiences
+alike.
+- Where the work supports it, contribute to internal research output, and potentially to a paper or workshop submission with the team.
+Who you are
+- Currently studying for a PhD or Master’s in computer science, machine learning, applied statistics, mathematics, physics, chemistry, materials science,
+engineering, or an equivalent field.
+- A solid foundation in machine learning, especially deep learning, shown through coursework, a thesis, publications, a research project or other previous
+experience.
+- Genuine interest in using machine learning for science and engineering, ideally in one or more of the following:
+- operator learning (neural operators), or probabilistic methods for PDEs;
+- geometric deep learning or other 3D methods for point-cloud or mesh-structured data;
+- generative models for geometry and spatiotemporal data (VAEs, diffusion models, flow matching, etc.).
+- Strong Python programming skills, with hands-on experience in PyTorch (or JAX / TensorFlow) and libraries such as NumPy, SciPy, and Pandas.
+- A solid grounding in the relevant areas of mathematics, such as linear algebra, probability, and calculus.
+- Excellent problem-solving skills and the ability to analyse issues, identify causes, and recommend solutions quickly.
+- Excellent collaboration and communication skills - with colleagues and customers alike.
+Nice to have
+- Prior research experience in a relevant area, demonstrated via a thesis, a lab placement or a previous internship, a preprint, or a publication.
+- Exposure to numerical simulation or PDEs, for example CFD or FEA, or to physical, chemical, or engineering datasets.
+- Experience with experiment tracking and good software engineering practices (version control, testing, MLflow or similar).
+- Experience running training jobs on GPUs, in the cloud or on a cluster.
+Join us!
+Be part of something larger: You’ll have real-world impact by contributing directly to projects with tangible outcomes, such as validated models for energy
+storage, aerospace, or industrial flow systems.
+Work with a fun group of colleagues that support you, challenge you and help you grow. We come from many different backgrounds, but what we have in common is
+the desire to operate at the very top of our fields and solve truly challenging problems in science and engineering. If you are similarly capable, ambitious and
+driven, you'll find yourself at home here.
+Support for active engagement with academic and industrial partners in various forms (conferences, site visits, collaborations).
+Our roles are hybrid, and we work from the office at least 4 days per week in either London City or Manhattan, New York. This structure is designed to provide
+meaningful exposure to our teams and projects while maintaining flexibility.
+As a result, applicants must be based in the city associated with the role and have the full right to work in the relevant country for the duration of the
+internship. We’re unable to consider applications from candidates who cannot meet these requirements.

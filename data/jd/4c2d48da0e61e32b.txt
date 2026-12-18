@@ -1,0 +1,66 @@
+Project Description
+JOB DESCRIPTION
+The Scientific Computing and Artificial Intelligence (SCAI) division within Nuclear Science & Technology (NS&T) is seeking qualified candidates to intern in the
+Multiphysics Computational Frameworks department. As an intern, you will work alongside a mentor to design, implement, and support features that go into MOOSE
+(the Multiphysics Object Oriented Simulation Environment), the open-source framework that enables high-fidelity modeling of real physical systems. MOOSE is
+applied in nuclear science, geophysics, additive manufacturing, and beyond, and is supported by an active community of international collaborators spanning from
+Idaho to Australia. MOOSE is also the computational backbone behind the high-fidelity modeling tools (BISON, Griffin, SAM, Pronghorn) that inform how the nation
+designs and licenses next-generation nuclear technology.
+Depending on your interests and background, your work may include designing, implementing, or deploying at scale new capabilities within the MOOSE framework
+that enable robust multiphysics solves and automated simulation workflows for digital engineering; building AI agentic workflows that pair MOOSE with modern
+AI/ML methods to accelerate nuclear energy design and licensing, turning manual, expert-intensive tasks into faster, repeatable ones while keeping the modeled
+safety basis in the loop of design iterations; optimizing parallel performance and exploiting hardware accelerator technologies such as GPUs to push the
+framework’s speed and scale for large, demanding simulations; and generating synthetic data at scale to train surrogate models and integrating those models into
+AI-driven analysis and design workflows. You will also have the opportunity to author peer-reviewed publications with your mentor and present a poster at an
+INL-wide exposition to showcase your work.
+This opportunity lets you make a tangible impact on the nation’s rapid expansion of nuclear energy while gaining practical modeling and software development
+experience to launch your scientific or engineering career. By making MOOSE faster, smarter, and AI-ready, your work turns computational capability into real
+decisions about how reliable, resilient power generators get built and deployed.
+Reporting to the Multiphysics Computational Frameworks team. This team works a 9x80s schedule onsite at our Idaho Falls, ID Campus. Start date and duration of
+internship vary based on project and student availability. You may be eligible for course credit for this internship if approved by your university.
+Minimum Qualifications
+- Enrolled full time in a Undergraduate degree program, Master degree program, or Doctorate degree program, at an accredited college/university studying Nuclear
+Engineering, Computer Science, Applied Mathematics or other related fields
+- A minimum overall 3.0 GPA
+- Authorization to work in the U.S. (including CPT and OPT)
+- Current Resume or CV
+- Unofficial Transcripts (include current and completed degree programs)
+- Current class schedule and number of credits
+- Background in one or more of the following: modeling and simulation; numerical methods; parallel computing; AI agent development; CFD; Nuclear Engineering
+Compensation And Benefits
+- Undergraduate Internships ($26.94/hour - $32.41/hour)
+- Masters Internships ($35.34/hour - $37.73/hour)
+- PhD Internships Pre-Candidacy ($36.83/hour - $39.33/hour)
+- PhD Internships Post-Candidacy ($38.65/hour - $41.29/hour)
+- Multi-Level: Internships are typically multi-level posting and you will be placed at the appropriate level dependent on degree field and level of education.
+Physical requirement
+While performing the duties of this classification, the employee is frequently required to stand, walk, sit, stoop, kneel, bend, use hands to handle materials,
+manipulate tools, type on a keyboard, reach with hands and arms, and operate job-related equipment. The employee must occasionally lift and/or move up to 35
+pounds without assistance. Sufficient visual acuity and hearing capacity to perform the essential functions and interact with people is required. Reasonable
+accommodation may be made to enable individuals with disabilities to perform the essential functions.
+About Us
+Benefits and Relocation
+- Paid holiday time off
+- Travel reimbursement may be available for eligible interns
+At this time, BEA will not sponsor any H1-B visas obtained outside of the United States of America (U.S.A.), including consular visas.
+INL is a science-based, applied engineering national laboratory dedicated to supporting the U.S. Department of Energy's mission in nuclear energy research,
+science, and national defense. With more than 6,300 scientists, researchers, and support staff, the laboratory works with national and international
+governments, universities and industry partners to change the world's energy future and secure our nation's critical infrastructure.
+INL Mission
+Our mission is to discover, demonstrate and secure innovative nuclear energy solutions, other clean energy options and critical infrastructure.
+INL Vision
+Our vision is to change the world's energy future and secure our nation's critical infrastructure.
+Selective Service Requirements
+To be eligible for employment at INL males born after December 31, 1959 must have registered with the Selective Service System (SSS). For more information see
+www.sss.gov .
+Equal Employment Opportunity
+Idaho National Laboratory (INL) is an Equal Employment Opportunity (EEO) employer. It is the policy of INL to provide equal employment opportunities to all
+qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled
+status, or genetic information.
+Reasonable Accommodation
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform
+essential job functions, and to receive other benefits and privileges of employment. Please contact us at ada@inl.gov to request accommodation.
+Other Information
+When applying to positions please provide a resume and answer all questions on the following screens. Applicants, who fail to provide a resume or answer the
+questions, may be deemed ineligible for consideration.
+INL does not accept resumes from third party vendors unsolicited.

@@ -1,0 +1,64 @@
+Job Description
+Number of Position(s): 2
+Duration: 10 weeks
+Date: June to August, 2027
+Location: Onsite in Murray Hill, NJ
+Nokia Bell Labs is the world-renowned research arm of Nokia, having invented many of the foundational technologies that underpin information and communications
+networks and all digital devices and systems.
+The AI-Accelerator Group at Nokia Bell Labs is building intelligent systems: AI that fuses data from many sensing modalities, and then reasons and acts on it
+through world models and agentic AI. Our work spans perception, multi-sensor fusion and tracking, world models, physical AI and agentic AI, with a focus on
+practicality and real time performance.
+We are seeking highly motivated, talented and enthusiastic students to take part in this year’s Bell Labs Summer Internship Program, designed for PhD and
+Master’s students. Students will have the opportunity to learn and work with a multi-disciplinary team in a classical Bell Labs-style setting.
+EDUCATIONAL RECOMMENDATIONS:
+The candidate must be enrolled in the second year of a master’s program or in a doctoral program in Computer Science, Electrical Engineering, Artificial
+Intelligence, Machine Learning, or a related field at an accredited college or university within the United States.
+How You Will Contribute And What You Will Learn
+You will get exposure to the challenges of taking research ideas to real world systems, experience the thrill of running experiments under the guidance of
+experienced mentors, and develop solutions at a fast pace to meet your goals.
+You will contribute towards one or more of the tasks below:
+- Develop multi-modal perception, sensor fusion and tracking algorithms that combine wireless, optical, visual and acoustic data into a unified world view.
+- Design and evaluate AI models for sensing, such as detection and classification of objects of interest, with an emphasis on generalization to new environments
+and continual learning after deployment, using simulation to capture real-world conditions and generate synthetic data.
+- Explore world models, physical AI and agentic AI that build on fused perception to support understanding, prediction and decision making.
+- Build the data, software and testing infrastructure needed for reliable end-to-end results, and communicate your impact through presentations, reports, papers
+or patents.
+The specific topic assigned will depend on project needs, your interests, and your academic or research experience. Projects may have opportunities for
+integration into larger, existing systems and will consider practical factors such as cost, ease of deployment, and real-time performance during the internship.
+Key Skills And Experience
+- AI/ML fundamentals and algorithms: deep learning, generalization, learning strategies, and feature engineering
+- Programming: Python, a major ML framework (e.g. PyTorch), version control and scripting
+- Signal processing fundamentals, such as communication theory, radar or RF sensing
+- The ability to understand and communicate key ideas, concepts and open problems in complex research papers and system reports.
+- Willingness to contribute creative, out-of-the-box solutions to problems arising in a dynamic environment
+It would be nice if you also had knowledge or experience in one or more of the below:
+- Multi-sensor fusion, target tracking, state estimation, or Bayesian filtering
+- Continual or lifelong learning, domain adaptation, model drift detection, or ML model optimization
+- Simulation and synthetic data generation to model real-world environments, such as NVIDIA Sionna for wireless, ray tracing, or digital twins
+- World models, physical AI, agentic AI frameworks, knowledge graphs, or experience with single or multi-modal data (e.g. RF, vision, audio, fiber sensing)
+About Us
+Advancing connectivity to secure a brighter world.
+Nokia is a global leader in connectivity for the AI era. With expertise across fixed, mobile and transport networks, powered by the innovation of Nokia Bell
+Labs, we’re advancing connectivity to secure a brighter world.
+Learn more about life at Nokia .
+Our recruitment process
+We act inclusively and respect the uniqueness of people. Our employment decisions are made regardless of race, color, national or ethnic origin, religion,
+gender, sexual orientation, gender identity or expression, age, marital status, disability, protected veteran status or other characteristics protected by law.
+We are committed to a culture of inclusion built upon our core value of respect.
+If you’re interested in this role but don’t meet every listed requirement, we still encourage you to apply. Unique backgrounds, perspectives, and experiences
+enrich our teams, and you may be just the right candidate for this or another opportunity.
+The length of the recruitment process may vary depending on the specific role's requirements. We strive to ensure a smooth and inclusive experience for all
+candidates. Discover more about the recruitment process at Nokia .
+About The Team
+Some of our benefits for students in the US :
+- Flexible and hybrid working schemes to balance study, work, and life
+- Professional development events and networking opportunities
+- Well-being programs, including Personal Support Service 24/7 - a confidential support channel open to all Nokia employees and their families in challenging
+situations
+- Opportunities to join Nokia Employee Resource Groups (NERGs) and build connections across the organization
+- Employee Growth Solutions, mentorship programs, and coaching support for your career development
+- A learning environment that fosters both personal growth and professional development – for your role and beyond
+Disclaimer for US/Canada
+Nokia maintains broad annual base salary ranges for its roles in order to account for variations in knowledge, skills, experience and market conditions, and
+with consideration to internal peer equity. Check the salary ranges in the job info section for this role.
+All North America job posts will post for a minimum of 3 calendar days and up to 180 days or until candidate/s identified.

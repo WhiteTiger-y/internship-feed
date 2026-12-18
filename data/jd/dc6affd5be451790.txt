@@ -1,0 +1,68 @@
+What Your Job Will Be Like
+The Computer Science Research Institute (CSRI) seeks several students to participate in collaborative research across a wide range of areas in computer science,
+applied mathematics, discrete mathematics, mathematical modeling, artificial intelligence, computational science and engineering, and high-performance
+computing. Possible research areas include quantum computing, advanced computer architectures, systems software, parallel algorithms, programming languages and
+paradigms, machine learning, data sciences, inverse methods, topology and shape optimization, computational geometry, materials, combinatorial mathematics,
+discrete event simulation, scalable solvers, continuous and discrete optimization, uncertainty quantification, statistics, multiscale methods and mathematics,
+Multiphysics modeling, visualization, advanced modeling and simulation, human decision modeling, and brain inspired computing. Students are also sought with
+interests in applying computational methods to scientific and engineering applications molecular dynamics, magnetohydrodynamics, computational fluid dynamics,
+electrical systems, rapid advanced manufacturing, and climate security.
+These student internships are for motivated and enthusiastic individuals with excellent communication skills and who have the desire to gain research experience
+in a highly collaborative research environment. Successful applicants will be exposed to a wide range of computational research at Sandia and will have strong
+project-based research experience working directly with Sandia staff scientists. This opportunity is for Sandia's Albuquerque, NM laboratory.
+Due to the nature of the work, the selected applicant must be able to work onsite.
+Salary Range
+At Sandia, we value the important work done by our interns and its contribution to National Security. Because of this, our interns earn competitive pay rates.
+Our pay structure is based on earned credit hours, classification, and degree level. Your pay rate will be determined during the hire process and included in
+your offer package. You can view the Intern Pay Rate chart here (https://www.sandia.gov/app/uploads/sites/51/2024/12/Student-Rate-Sheet-2025.docx) .
+Qualifications We Require
+You bring the confidence and skills to be eligible for the job by meeting these minimum requirements:
+- Currently attending and enrolled full time in the spring term immediately preceding the internship (or scheduled to graduate in the spring) in an accredited
+undergraduate program
+- Pursuing a science, engineering, or math major
+- Minimum cumulative GPA of 3.0/4.0
+- Ability to work up to 40 hours per week during the summer
+- U.S. citizens, legal permanent residents, asylees or refugees in the U.S.
+Note: If you have not earned a HS diploma or equivalent, please apply to a high school intern position.
+Qualifications We Desire
+- Majoring in the following: Artificial Intelligence, Chemistry, Computer Science, Engineering, Mathematics, Neuroscience, Physics, Statistics, or a related
+field
+- Communication skills appropriate for participating in multi-disciplinary research teams
+- Software development and programming experience (C++, C, Fortran, Matlab, Java, Python)
+- Knowledge or interest in learning parallel programming such as MPI, OpenMP, and/or threads
+- Experience with mathematical modeling techniques (e.g., linear and integer programming, statistical modeling, system dynamics modeling)
+Posting Duration
+This posting will be open for application submissions for a minimum of three (3) calendar days, including the 'posting date'. Sandia reserves the right to
+extend the posting date at any time.
+About Our Team
+The Applied Mathematics Department at Sandia National Laboratories conducts research in the areas of mathematics, theoretical computer science and computational
+science in support of applications at Sandia, especially those involving modeling and simulation.
+About Sandia
+Sandia National Laboratories is the nation’s premier science and engineering lab for national security and technology innovation, with teams of specialists
+focused on cutting-edge work in a broad array of areas. Some of the main reasons we love our jobs:
+- Challenging work with amazing impact that contributes to security, peace, and freedom worldwide
+- Extraordinary co-workers
+- Some of the best tools, equipment, and research facilities in the world
+- Career advancement and enrichment opportunities
+- Flexible work arrangements for many positions include 9/80 (work 80 hours every two weeks, with every other Friday off) and 4/10 (work 4 ten-hour days each
+week) compressed workweeks, part-time work, and telecommuting (a mix of onsite work and working from home)
+- Generous vacation, strong medical and other benefits, competitive 401k, learning opportunities, relocation assistance and amenities aimed at creating a solid
+work/life balance*
+World-changing technologies. Life-changing careers. Learn more about Sandia at: http://www.sandia.gov
+- These benefits vary by job classification.
+Security Clearance
+This position does not currently require a Department of Energy (DOE) security clearance.
+Sandia will conduct a pre-employment drug test and background review that includes checks of personal references, credit, law enforcement records, and
+employment/education verifications. Furthermore, employees in New Mexico need to pass a U.S. Air Force background screen for access to Kirtland Air Force Base.
+Substance abuse or illegal drug use, falsification of information, criminal activity, serious misconduct or other indicators of untrustworthiness can cause
+access to be denied or terminated, resulting in the inability to perform the duties assigned and subsequent termination of employment. Under federal law,
+citizens and agents of the People's Republic of China, the Islamic Republic of Iran, the Democratic People's Republic of North Korea, and the Russian Federation
+are generally prohibited from accessing Sandia National Laboratories. Accordingly, such individuals will not be considered for employment unless they are also a
+citizen of the United States.
+If hired without a clearance and it subsequently becomes necessary to obtain and maintain one for the position, or you bid on positions that require a
+clearance, a pre-processing background review may be conducted prior to a required federal background investigation. Applicants for a DOE security clearance
+need to be U.S. citizens. If you hold more than one citizenship (i.e., of the U.S. and another country), your ability to obtain a security clearance may be
+impacted.
+Members of the workforce (MOWs) hired at Sandia who require uncleared access for greater than 179 days during their employment, are required to go through the
+Uncleared Personal Identity Verification (UPIV) process. Access includes physical and/or cyber (logical) access, as well as remote access to any NNSA
+information technology (IT) systems. UPIV requirements are not applicable to individu

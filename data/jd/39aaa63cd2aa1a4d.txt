@@ -1,0 +1,44 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts
+as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the
+world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the
+team and see how you can make a lasting impact on the world.
+AI is reshaping what computers can do, and the data centers behind it are pushing the limits of power and heat. At NVIDIA, we work together to develop
+technology, including sophisticated liquid cooling, that keeps these systems running optimally at scale. Join our Data Center Liquid Cooling team to develop
+your skills and learn alongside colleagues. We share knowledge, support one another, and work together to tackle cooling challenges and achieve common goals.
+Modern AI data centers are cooled by liquid flowing through cold plates that sit directly on the GPUs. Long-term reliability depends on how heat, fluid flow and
+materials interact over time, from coolant moving through components down to the molecular-scale processes behind corrosion, contamination and aging. Our Data
+Center Liquid Cooling team is looking for an intern to build AI-based surrogate models and digital twins that predict these reliability risks. The work also
+explores molecular-level digital twin simulation, built into reliability modeling. The models will directly shape how we design the next generation of NVIDIA
+cooling hardware!
+What You'll Be Doing
+- Working with teammates to develop AI-based surrogate models and digital twins from simulation and lab data that quickly predict thermal, fluid and materials
+behavior, delivered as a validated, reusable library of liquid cooling models.
+- Exploring molecular-level digital twin simulation with colleagues and an external software company, sharing findings and building the simulation into
+reliability models, with a proof of concept as the target.
+- Applying the models to reliability questions such as corrosion, contamination and material aging in liquid cooling loops.
+- Working with lab colleagues to validate model predictions against lab data and discussing findings and design recommendations with hardware, thermal and
+materials engineers, incorporating their feedback through technical documentation and a final presentation.
+What We Need To See
+- Currently pursuing a PhD in Chemical Engineering, Materials Science, or a closely related field, and available to intern for at least 6 months beginning as
+early as April 5th, 2027.
+- Strong fundamentals in fluid mechanics, heat transfer, and numerical modeling.
+- Hands-on experience with computational simulation software (for example CFD, finite element or molecular dynamics tools).
+- Experience scripting or automating analysis in Python or MATLAB.
+Ways To Stand Out From The Crowd
+- Experience with multiphase flow or multiphysics simulation, and validating simulations against experimental data.
+- Interest in thermal management, data center cooling or electronics cooling.
+- Experience with machine learning, surrogate modeling or reduced-order modeling of physical systems.
+- Background in materials science, corrosion or molecular simulation (for example molecular dynamics).
+At NVIDIA, we learn and grow as a team. You will have opportunities to develop your skills, explore innovative approaches, and apply feedback while helping
+teammates solve engineering challenges. We value curiosity, dedication, and learning through experimentation.
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 94 USD.
+You will also be eligible for Intern benefits.
+Applications for this job will be accepted at least until December 20, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+, , JR2031670

@@ -1,0 +1,92 @@
+Who We Are
+Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and
+advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation
+semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work
+we do together advances the world’s technology.
+What We Offer
+Location:
+Santa Clara,CA
+You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative
+solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company.
+Visit our Careers website to learn more.
+At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and
+professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits.
+Position Summary
+We are seeking a motivated and technically curious AI/ML & Algorithm Development Intern to join our Digital Tools R&D team at Applied Materials.
+The intern will contribute to the research, design, development, and validation of advanced algorithms and AI/ML solutions for semiconductor equipment
+monitoring, diagnostics, and performance optimization.
+This position provides hands-on experience working with real-world semiconductor equipment data, developing innovative solutions, and collaborating with
+experienced engineers and scientists to address complex technical challenges.
+Key Responsibilities
+- Algorithm Development: Assist in researching, designing, implementing, and validating algorithms for semiconductor equipment monitoring, fault detection,
+diagnostics, and performance optimization.
+- AI/ML Development: Explore and apply machine learning, deep learning, and generative AI techniques to solve practical engineering problems.
+- Data Analysis: Analyze equipment sensor data, event logs, alarms, and operational data to identify patterns, anomalies, and opportunities for algorithmic
+improvements.
+- Software Development: Develop, test, and optimize algorithmic solutions using Python, MATLAB, or other relevant programming languages and frameworks.
+- Research & Prototyping: Conduct technical research, evaluate alternative approaches, and develop proof-of-concept solutions to assess feasibility and
+effectiveness.
+- Integration & Validation: Support integration, testing, and performance evaluation of algorithms within existing software platforms and engineering workflows.
+- Documentation: Document algorithm designs, experimental results, implementation details, and technical findings.
+- Cross-Functional Collaboration: Work with algorithm developers, software engineers, domain experts, and other stakeholders to understand requirements, analyze
+technical challenges, and evaluate solutions.
+Functional Knowledge
+- Foundational understanding of algorithms, data structures, statistics, and mathematical modeling.
+- Familiarity with machine learning, artificial intelligence, or data analytics concepts.
+- Working knowledge of Python, MATLAB, or similar programming languages.
+- Interest in applying AI/ML and algorithmic techniques to real-world engineering challenges.
+- Willingness to learn semiconductor equipment technologies and industrial applications.
+Business Expertise
+- Develops an understanding of how algorithms and digital solutions improve semiconductor equipment reliability, productivity, and operational efficiency.
+- Recognizes the importance of solution accuracy, computational efficiency, maintainability, and practical deployment constraints.
+- Works toward defined technical objectives and project milestones.
+Leadership
+- Demonstrates initiative, curiosity, and ownership of assigned technical tasks.
+- Collaborates effectively with engineers, researchers, and cross-functional teams.
+- Seeks feedback and incorporates technical guidance to improve solutions.
+- No supervisory responsibilities.
+Problem Solving
+- Applies analytical thinking, mathematical reasoning, and programming skills to investigate engineering problems.
+- Evaluates potential solutions through experimentation, data analysis, and quantitative performance measurements.
+- Identifies technical challenges, investigates root causes, and proposes improvements with guidance from experienced engineers.
+- Demonstrates creativity and willingness to explore new approaches.
+Impact
+- Contributes to the development and improvement of AI/ML algorithms and digital engineering solutions.
+- Supports research prototypes, algorithm validation, and software development activities.
+- Delivers well-documented technical work that can support future product development.
+- Gains practical experience contributing to semiconductor manufacturing technology.
+Interpersonal Skills
+- Communicates technical concepts, experimental results, and findings clearly.
+- Collaborates effectively with team members from different technical backgrounds.
+- Demonstrates openness to feedback and continuous learning.
+- Presents technical progress and results through written documentation and team discussions.
+Recommended Qualifications
+Education
+- Currently pursuing a Master's or Ph.D. degree in Computer Science, Electrical Engineering, Data Science, Applied Mathematics, Physics, or a related technical
+field.
+Required Skills
+- Proficiency in Python or MATLAB.
+- Strong foundation in algorithms, mathematics, statistics, and problem-solving.
+- Familiarity with data processing, analysis, and visualization.
+- Basic understanding of software development and debugging.
+- Strong analytical and communication skills.
+Preferred Skills
+- Experience with machine learning frameworks such as PyTorch, TensorFlow, or scikit-learn.
+- Familiarity with large language models (LLMs), retrieval-augmented generation (RAG), or AI agents.
+- Experience with time-series analysis, anomaly detection, or predictive modeling.
+- Familiarity with signal processing, optimization, or statistical modeling.
+- Experience with Git and collaborative software development.
+- Interest in semiconductor manufacturing, equipment diagnostics, or industrial AI applications.
+Applications will be reviewed on a rolling basis. Please apply by January 31, 2027. Note: This position may close early based on application volume or candidate
+selection.
+Additional Information
+Time Type:
+Full time
+Employee Type:
+Intern / Student
+Travel:
+No
+Relocation Eligible:
+Yes
+The salary offered to a selected candidate will be based on multiple factors including location, hire grade, job-related knowledge, skills, experience, and with
+consideration of internal equity of our current team members. In addition to a comprehensive benefits package,

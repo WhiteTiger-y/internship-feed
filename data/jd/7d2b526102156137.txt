@@ -1,0 +1,50 @@
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate
+with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify
+human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+The Mission
+Our team works to understand how people interact with intelligent systems and develops human-machine interfaces that enable individuals to work seamlessly with
+AI, particularly in physically interactive settings. We aim to create technologies that enhance human capability and allow humans and AI to operate in harmony
+across a wide range of real-world contexts.
+The Team
+In the Human-Machine Interaction Research group (HMIR), we design, develop, and evaluate novel approaches to human-machine interaction. Our research explores
+how intelligent systems can support human performance, collaboration, and well-being across a range of real-world contexts.
+The Internship
+As a summer research intern, you will explore how embodied AI agents can understand and support people collaborating on real-world physical tasks. You will
+develop and evaluate prototypes that leverage multimodal AI to interpret human activities and provide context-aware assistance. Through user studies, you will
+investigate when and how AI assistance can support teamwork without disrupting natural collaboration.
+Responsibilities
+- Design and develop prototypes that enable embodied AI agents to support people collaborating on physical tasks
+- Leverage multimodal AI to understand human activities, task progress, and collaborative interactions
+- Develop and evaluate interaction strategies that enable embodied AI agents to adapt their assistance to different contexts and collaborative situations
+- Integrate AI models and interaction logic with robotic hardware to enable real-time human-robot interaction
+- Design and conduct user studies to investigate how AI assistance influences human collaboration, task performance, and user experience
+- Collect and analyze quantitative and qualitative data to evaluate system effectiveness and identify opportunities for improvement
+- Collaborate with a multidisciplinary team of research scientists and engineers across Toyota Research Institute
+- Communicate research findings through presentations and written reports, including potential submissions to leading international research venues
+Qualifications
+- Currently pursuing a Ph.D. in Computer Science, Human-Computer Interaction, Robotics, Machine Learning, Cognitive Science, or a related field
+- Experience developing and prototyping interactive or embodied AI systems, such as interactive robots, multimodal assistants, or conversational agents
+- Familiarity with human-robot interaction (HRI), human-AI interaction, or human behavior modeling
+- Experience with experimental design, user studies, and quantitative or qualitative data analysis
+- Ability to work independently, iterate quickly, and communicate research findings clearly
+The pay range for this position at commencement of employment is expected to be between $45 and $70/hour for California-based roles. Base pay offered will
+depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI
+offers a generous benefits package including medical, dental, and vision insurance, and paid time off benefits (including holiday pay and sick time). Additional
+details regarding these benefit plans will be provided if an employee receives an offer of employment.
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or
+apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal
+information.
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an
+innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to
+provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation,
+national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status
+protected under federal, state or local laws.
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with
+arrest and conviction records for employment.
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses
+and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment
+team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is
+processed, please contact us.

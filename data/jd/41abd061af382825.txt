@@ -1,0 +1,30 @@
+If you are looking for a challenging and exciting career in the world of technology, then look no further. Skyworks is an innovator of high-performance analog
+semiconductors whose solutions are powering the wireless networking revolution. Through our broad technology expertise and one of the most extensive product
+portfolios in the industry, we are Connecting Everyone and Everything, All the Time.
+At Skyworks, you will find a fast-paced environment with a strong focus on global collaboration, minimal layers of management, and the freedom to make
+meaningful contributions in a setting that encourages creative thinking. We are excited about the opportunity to work with you and glad you want to be part of a
+team of talented individuals who together are changing the way the world communicates.
+Requisition ID: 79204
+Description
+The AI Engineering Co-Op will work with the Data Engineering & Analytics Team, which is focused on leveraging cutting-edge artificial intelligence to solve
+real-world challenges and delivering value to the Diversified Analog Solutions Operations Team. In this role, you will be responsible for designing, developing
+and deploying state-of-the-art AI solutions that power our services.
+Responsibilities
+- Collaborate with cross-functional teams, including Materials, RPL, Supply Chain, and AI Engineering, to develop, test, and validate AI agents.
+- Document development processes, test results, and technical findings to establish continuous feedback loops for improving AI agent performance.
+Qualifications
+- Currently pursuing an M.S. in Statistics, Data Science, Information System, Computer Science or related field.
+- Able to commit to the full duration onsite of the co-op opportunity (up to 6 months: June 2027 to December 2027)
+- Demonstrate strong programming skills in C/C++ and Python, with an understanding of AI frameworks and technologies such as LangChain, LangGraph, AI Agents,
+and Model Context Protocol (MCP)
+- Possess strong problem-solving skills and the ability to work effectively in a collaborative, cross-functional environment.
+Preferred Skills
+- AI Experience and Interest: Experience with generative AI, Agents, NLP systems, and a strong willingness to learn AI innovation
+- Full-Stack Development: Exposure to front-end development or full-stack experience is a plus, especially involving integration of AI models into products
+- Database Management Knowledge: Basic Knowledge of database interactions for storing and retrieving data is preferred.
+The typical pay range for an Engineering intern across the U.S. is currently USD $29.00 - $49.00 per hour and for a Non-Engineering intern across the U.S. is
+currently USD $23.00 - $42.00 per hour. Starting pay will depend on level of education, the ultimate job duties and requirements, and work location. Skyworks
+has different pay ranges for different work locations in the U.S.
+Skyworks is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex,
+sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Skyworks strives to
+create an accessible workplace; if you need an accommodation due to a disability, please contact us at accommodations@skyworks.com.

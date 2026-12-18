@@ -1,0 +1,48 @@
+Job ID 27-0567
+M arketing Data Intern
+Summer 202 7 : June - August with potential to extend part time in the Fall
+Applications will be reviewed, and candidate outreach will start in January 2027
+Come join our passionate team! Barracuda is a leading global cybersecurity company delivering complete resilience made easy to buy, deploy and use through a
+partner-first model. Our intelligent Barracuda one ™ platform provides cyber resilience across email, data, applications, networks, and managed XDR within an
+open ecosystem. Trusted by hundreds of thousands of organizations and partners worldwide, Barracuda delivers industry-leading solutions and support, powered by
+people and enhanced by AI, for all size  business .
+This internship program offers hands-on, project-based experience, providing a meaningful and impactful experience. We ensure that each student is mentored and
+supported during their journey with Barracuda. We offer social and developmental events and activities to provide an unforgettable experience.
+Barracuda's 20 27 I nternship is reserved for students currently enrolled in an accredited college or university and does not require work authorization, now or
+in the future. This role is hybrid based out of Campbell, CA and required on site days Mondays and Wednesdays.
+We know a diverse workforce adds to our collective value and strength as an organization . Barracuda Networks is proud to be an Equal Opportunity Employer,
+committed to equal employment opportunity and equitable compensation regardless of race, gender, religion, sex, sexual orientation, national origin, or
+disability.
+Envision yourself at Barracuda
+We are seeking a driven, eager to lear n M arketing Data Intern to join our Marketing team . As a Marketing Data Intern , you will help our marketing team make
+data-driven decisions by connecting the dots between standard reporting, ML model outcomes, and business objectives . We want someone who is a self-starter,
+passionate about technology, and excited to learn something new.
+Tech Stack
+- Proficient in Python and SQL.
+- Knowledgeable about object-oriented paradigms.
+- Familiar with basic ML (Machine Learning) paradigms, bonus points if you have experience building ML models.
+- (Good to have but not required) Experience using the Databricks platform for either data engineering or data analysis.
+What you'll be working on
+- Creat e a lead scoring system ( engagement score and pipeline predict score ) within our Demandbase platform. This will be used by our digital marketing team
+to evaluate the quality (in terms of $) of leads we get, and how they interact with Barracuda based on their web activity.
+- You will work within the Demandbase platform to develop the scoring mechanism, and work within Databricks to determine the logic for the scoring (using an
+iterative, ML based approach.
+- Additionally, you will help monitor and evaluate other marketing tools. This includes our Sales Forecasting tool, and our AI powered live chat tool. You will
+suggest improvements based on KPIs, implement changes, and evaluate those changes.
+What you bring to the role
+- You come from a Computer Scienc e /Data Science/Statistics degree program, or you come from a Marketing/Business degree program with proficient knowledge in
+Python/SQL.
+- You’re able to view tasks from a wide lens and keep business objectives in mind when making decisions.
+- You’re comfortable with constructive criticism, receiving feedback, and iterating through versions of your project.
+- You use AI to supplement your own thinking but not use it as a replacement for thinking or making decisions (remember, you’re here to learn!)
+What you get from us
+When you join Barracuda, you're joining a company that invests in your success. We foster a culture where employees are empowered to make an impact, grow their
+careers, explore new opportunities, and continue learning. From career development and internal mobility to wellbeing, financial wellness, and family support,
+we're committed to helping our employees thrive both professionally and personally through our comprehensive total rewards program:
+Benefits
+- High-quality health benefits after 90 days
+- Retirement Plan with employer match
+- Paid Time Off benefits
+The anticipated on-target earnings range for this role is $ 25 .00 - $ 36 .00 per hour in Campbell, CA . Actual compensation offered will be dependent upon the
+individual's education level , job typ e , and applicable employment laws .
+#LI-Hybrid
