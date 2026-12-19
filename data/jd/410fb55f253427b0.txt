@@ -1,0 +1,39 @@
+MillerKnoll Summer Internship Program is a paid opportunity that allows you to gain real-world experience and cultivate your professional skills. Besides the
+work you’ll do within your field of study, you'll participate in one-on-one meetings with mentors, a summer-long project, learning sessions with senior leaders,
+and much more. Product Data Intern About the role • We're seeking a summer intern to help us find where our product data disagrees across systems, measure it,
+and build a check that catches it. • You'll join MillerKnoll's Product Data & Engineering Services organization, on the team that manages product data and PLM
+for all of our brands, including Herman Miller and Knoll. • Every product we sell is described in several places: a commercial record for pricing and
+specification, configuration rules that let customers order thousands of variations, and manufacturing data that tells our plants how to build them. • When
+those records disagree, orders stall. Your work will identify where that happens and how often. • You'll take one product family and trace its data across our
+commercial product information system, our configure-price-quote (CPQ) rules, and our ERP manufacturing records. • Where the systems disagree, you'll classify
+the mismatch, find its root cause, and estimate its business impact. What you'll do • Interview product data specialists to learn how a product's data is
+created and handed off between systems • Write SQL and Python to extract and compare product attributes across commercial, configuration, and manufacturing
+sources • Classify mismatches by type (missing, conflicting, out of date, timing) and trace a sample to root cause • Estimate impact, such as affected orders,
+rework time, or launch delays • Build a repeatable data-quality check and a simple dashboard the team can keep running after you leave • Present findings and
+recommendations to the Product Data and PLM leadership team What you'll deliver By the end of the summer you'll hand over four things: 1. A mismatch inventory
+for one product family, classified by type, root cause, and estimated impact 2. A repeatable data-quality query and dashboard, documented so the team can run it
+without you 3. A short recommendations memo: which fixes matter most and how to stop new mismatches 4. A final presentation to leadership Qualifications
+Required • Currently pursuing a bachelor's in information systems, data analytics, computer science, or a related field • Working knowledge of SQL including
+joins and aggregations • Comfort with Excel or a BI tool such as Power BI or Tableau • Clear written and spoken communication, including explaining findings to
+non-technical colleagues • Curiosity about how things work end to end, and patience with messy real-world data Preferred • Experience with Python or another
+scripting language for data work • Exposure to Snowflake or another cloud data warehouse • Coursework or experience in ERP, PLM, product information management,
+or supply chain • Interest in manufacturing or how physical products are designed and built What you'll gain • Hands-on experience with enterprise PLM, CPQ,
+ERP, and data warehouse systems • A finished portfolio piece: a working data-quality tool and a leadership presentation • Ownership of a project that leadership
+will act on • A dedicated mentor plus regular time with the department's leadership Who We Hire? Simply put, we hire qualified applicants representing a wide
+range of backgrounds and abilities. MillerKnoll is comprised of people of all abilities, gender identities and expressions, ages, ethnicities, sexual
+orientations, veterans from every branch of military service, and more. Here, you can bring your whole self to work. We’re committed to equal opportunity
+employment, including veterans and people with disabilities. This organization participates in E-Verify Employment Eligibility Verification. In general,
+MillerKnoll positions are closed within 45 days and are open for applications for a minimum of 5 days. We encourage our prospective candidates to submit their
+application(s) expediently so as not to miss out on our opportunities. We frequently post new opportunities and encourage prospective candidates to check back
+often for new postings. MillerKnoll complies with applicable disability laws and makes reasonable accommodations for applicants and employees with disabilities.
+If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other
+benefits and privileges of employment, please contact MillerKnoll Talent Acquisition at careers_help@millerknoll.com. MillerKnoll is a collective of design
+brands coming together to remake modern for the 21st century. To make your job search even better, we've updated our internal job mapping system. As part of
+this change, any Job Alerts you've previously set up will no longer work. But don’t worry—it’s quick and easy to create new alerts! Just log in and set up your
+preferences again to stay updated on the latest job openings. We are aware that there are a number of scams targeting current job seekers. MillerKnoll will not
+ask you to provide money or any financial account information, such as bank account or routing numbers, as part of our application or job offer process. If you
+suspect a job application related scam involving MillerKnoll, or our collective of brands (Herman Miller, Knoll, KnollTextiles, Muuto, HAY, Geiger, Spinneybeck,
+Filzfelt, NaughtOne, Maharam, Design Within Reach, Maars Living Walls, Edelman Leather, Colebrook Bosson Saunders, Holly Hunt), please contact
+careers_help@millerknoll.com. Want to be part of a team that’s making a positive impact? From creating spaces that help people live and work better to lifting
+our local and global communities, MillerKnoll is working hard to make a difference. Join us as we design a more equitable, sustainable, and beautiful future
+together. Enter your email address to tell us about yourself. We will keep you informed about job opportunities and events that match your interests.

@@ -1,0 +1,46 @@
+The Position
+2027 Summer Intern - AI for Biology and Translation (AIBT)
+Department Summary
+Advances in AI, data, and computational sciences are transforming drug discovery and development. The new Computational Sciences Center of Excellence (CoE) is a
+strategic, unified group whose goal is to harness the transformative power of data and Artificial Intelligence (AI) to assist our scientists in delivering more
+innovative and transformative medicines for patients worldwide.
+AI for Biology and Translation (AIBT) at Genentech develops AI foundation models and agentic systems to advance our understanding of disease biology, accelerate
+target discovery, and support translational research. Our research integrates multimodal omics data across patient populations to understand immune responses in
+health and disease, identify therapeutic opportunities, and inform clinical development and preclinical safety assessment.
+This internship position is located in San Francisco, on-site
+The Opportunity
+- Role: 12-week PhD Internship at Genentech focused on uncertainty quantification for agentic AI in drug discovery.
+- Core Challenge: Investigating what the stated "confidence" scores of multi-agent AI systems actually mean when those systems gather literature, weigh
+scientific evidence, and score therapeutic hypotheses.
+- Research Approach: Treating multi-agent systems as belief-updating reasoners and running controlled experiments on: Priors: Measuring what the system believes
+before seeing evidence and separating built-in knowledge from the provided evidence. Coherence: Testing whether the system updates rationally—checking
+sensitivity to claim order and duplicated evidence, distinguishing missing evidence from negative evidence, and comparing reactions on synthetic evidence
+against a Bayesian reference model. Sources of Variation: Identifying whether varying conclusions stem from sampling, the evidence set, the prior, or retrieval,
+and checking which source (if any) the system's stated confidence tracks.
+- Key Deliverables: Variance decomposition, coherence scorecards, and evidence-reaction curves. A recommendation defining what an agentic system's confidence
+score should express .A reusable evaluation protocol and a research manuscript applicable to any multi-agent system reasoning over fixed evidence.
+Program Highlights
+- Intensive 12-weeks , full-time (40 hours per week) paid internship.
+- Program start dates are in May/June (Summer)
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education
+- Must be pursuing a PhD (enrolled student).
+- Must have attained a PhD within the last year.
+Required Majors: computer science, statistics, applied mathematics or related field.
+Required Skills
+Deep learning, machine learning, statistics, agentic science.
+Preferred Knowledge, Skills, And Qualifications
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting
+The expected salary range for this position based on the primary location of California is $47.00 / $52.00 per hour. Actual pay will be determined based on
+experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

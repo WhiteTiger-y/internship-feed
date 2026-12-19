@@ -1,0 +1,38 @@
+The Applied Space Systems Group develops environmental monitoring electro-optical and infrared sensor systems for detecting and tracking natural and man-made
+phenomena. The group's activities include the extraction of target and feature information from airborne hyperspectral imagery; system support of National
+Oceanic and Atmospheric Administration (NOAA) environmental satellites in performance analysis and improvement of existing sensors and products; architecture
+definition and sensor development support for the next-generation NOAA satellite systems; and chemical detection sensor and system development.
+Position Description
+We are seeking Summer 2027 intern students to contribute to ongoing research and projects related to space systems. Ideal candidates should have a passion for
+learning and solving complex problems. Work may include electro-optical and infrared sensor design, system and architecture analysis, signal processing, data
+analysis, and algorithm development. The group seeks physicists, astronomers, applied mathematicians, electrical engineers, computer engineers and those with
+related experience who have interest in developing cutting edge space remote sensing technologies for future missions.
+Candidates should be pursuing a BS, MS, or PhD in a STEM discipline and have a strong academic record. Ideal candidates will have a strong background in
+programming, RF signal processing, and data analysis. Demonstrated communication skills and the ability to work independently is also ideal.
+Summer Research Program Overview
+The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside
+leading scientists and engineers. As an SRP intern, you’ll engage in hands-on research, receive dedicated mentorship, and take part in professional development
+opportunities including workshops, tech talks, and networking events—all while building connections within a vibrant community of peers.
+- Internships are typically 10–12 weeks, with flexible start and end dates, typically May through early August.
+- Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation
+payment.
+- Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab.
+Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program
+Compensation
+Hourly pay rates are based on the highest academic year or degree completed before the internship start date.
+Freshman year completed: $25.50/hour
+Sophomore year completed: $27.50/hour
+Junior year completed: $29.50/hour
+4th year of 5-year program completed, no degree conferred: $32.50/hour
+Bachelors completed: $34.50/hour
+Bachelors + 1, one year of graduate study completed: $36.50/hour
+Bachelors + 2, two years of graduate study completed: $38.00/hour
+MS completed: $39.00/hour
+MS + 1, one year of graduate study completed after the MS: $41.00/hour
+MS + 2, two years of graduate study completed after the MS: $42.50/hour
+MS + 3, three years of graduate study completed after the MS: $43.50/hour
+Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance.
+MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be
+discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status,
+or genetic information; U.S. citizenship is required.
+Requisition ID: 43859

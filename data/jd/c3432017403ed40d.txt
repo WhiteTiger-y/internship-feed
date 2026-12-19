@@ -1,0 +1,39 @@
+Company Description
+Apex Clean Energy was founded with a singular focus: to accelerate the shift to clean energy. Through origination, construction, and operation of utility-scale
+wind, solar, and storage facilities, distributed energy resources, and green fuel technologies, Apex is expanding the renewable frontier across North America.
+Our mission-driven team of nearly 400 professionals uses a data-focused approach and an unrivaled portfolio of projects to create solutions for the world’s most
+innovative and forward-thinking customers. For more information about how Apex is building the energy company of the future, visit apexcleanenergy.com .
+Apex strives to excel in every phase of project realization, from origination and financing to construction and asset management. Our mission-driven team seeks
+determined, resolute individuals who strive to innovate and go above the call of duty, and who will relentlessly do their part to help accelerate the shift to
+America’s clean energy future.
+Job Description
+Apex is seeking a summer associate to support performance engineering for our operating fleet of wind, solar, and battery projects. This associate will be
+directly involved in evaluating how our assets perform against expectations for our Asset Management division, including quantifying and categorizing lost
+energy, identifying underperforming equipment, and investigating root causes alongside site operations teams. The associate will work with data from site SCADA
+systems, meteorological stations, equipment manufacturers, and pre-construction energy estimates. This internship offers hands-on exposure to real-world
+operating data, renewable generation technology, and the engineering analysis that drives fleet performance.
+Responsibilities:
+- Analyze SCADA and meteorological data to evaluate wind turbine, solar inverter and tracker, and battery performance against expected output
+- Build and maintain power curve, performance ratio, and availability analyses that identify underperforming equipment
+- Quantify and categorize lost energy and support root cause investigations with site operations teams
+- Develop repeatable analyses and dashboards in Python and SQL that track fleet performance KPIs
+Qualifications
+- Currently pursuing a Bachelor’s or Master’s degree in Mechanical, Electrical, Aerospace, or Systems Engineering, Atmospheric Science, Physics, or a related
+field
+- Proficiency with Python or a similar data analysis language
+- Working knowledge of SQL
+- Strong foundation in statistics and time series data analysis
+- Coursework or experience with wind turbine, solar PV, or battery storage systems is a plus
+- Previous energy experience or interest in renewable energy
+Additional Information
+- The summer associate program will run from June 7 through August 13 but we can be flexible with the start and end dates
+- Hours: Full Time
+- Type: Non-Exempt
+- Paid Internship: Undergraduate, $19/Hour; Graduate, $29/Hour
+- Office Location: Our Charlottesville, VA headquarters
+Apex Clean Energy, Inc. is an Equal Opportunity Employer that recruits and hires qualified candidates without regard to race, color, religion, sex, sexual
+orientation, gender identity, age, national origin, ancestry, citizenship, disability, or veteran status.
+By clicking the link above or any third-party link within this posting, you are leaving this site and going to a third-party website where the third-party
+website's terms and privacy policy apply
+I'm interested I'm interested
+I'm interested Refer a friend

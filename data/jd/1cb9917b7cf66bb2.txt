@@ -1,0 +1,54 @@
+Kira is building the AI-native platform for education. We’re rethinking how teaching works by pairing educators with AI systems that can generate content,
+evaluate student work, and provide personalized feedback at scale. Our products are used by schools, districts, and universities. We’re an early-stage company
+with real customers, real usage, and a small, high-ownership team.
+As an AI Research Engineering Intern, you will own a 12-week research engineering project on that team. We’ll scope it with you based on your interests, your
+technical strengths, and the team’s priorities. Every project puts rigorous evaluation first: building methods the team can reuse, and understanding where and
+why an approach improves or regresses.
+What You’ll Work On
+Track 1: LLM Evaluation
+Kira uses LLMs to tag questions and instructional content with the skills they assess or teach. LLM outputs vary from run to run, so two approaches can look
+different when they aren’t, or equivalent when they aren’t. You’ll evaluate how well LLMs perform this task and build the methods to tell those cases apart:
+Build the label set. Start with Kira’s existing labels. Where more are needed, solicit them from Kira’s internal experts and draw on externally available
+datasets.
+Review the current criteria. Look at how Kira currently measures a good tag. Analyze the strengths and weaknesses of those criteria and propose improvements.
+Define parity and better. After selecting appropriate evaluation criteria, determine how to establish that two approaches are at parity and when one is better
+than the other, given that the same approach can give different outputs from run to run.
+Track 2: Knowledge Graph
+Kira recommends actions teachers can take to improve student performance, based on its estimates of student mastery. We’ve started investigating how to
+incorporate a knowledge graph of skills into those recommendations. This project will involve:
+Integrate the knowledge graph: take the candidate approach and integrate it into Kira's codebase.
+Decide how to visualize it: work with product managers and others on the team to determine how the graph should be shown in the product.
+Track 3: Recommender Systems
+Kira’s recommendations point to a next step for a student, such as more practice on the current skill, revisiting a prerequisite, or moving ahead. You’ll
+measure how good those recommendations are and how to improve them:
+Analyze logged outcomes. Use Kira’s data to measure how often teachers act on a recommendation and how students perform afterward. Account for differences
+between the cases where teachers act and the cases where they don’t.
+Gather judgments on the best next step. Solicit labels from experts and from LLMs on what a student should do next, and compare them with each other and with
+what Kira recommends.
+Propose and test an improvement. Use what you find to change how Kira recommends, and test the change against the current approach on the same cases.
+What We’re Looking For
+Currently pursuing an undergraduate degree in computer science, statistics, engineering, or a related field.
+Strong Python skills and experience analyzing data with SQL or similar tools.
+A foundation in statistics or machine learning and the ability to design an evaluation and explain what its results support.
+Experience independently completing a substantial software or research project.
+Clear written communication and an interest in how students learn. Experience with LLM evaluation, recommender systems, or educational measurement is a plus.
+What You’ll Get
+Ownership of a research engineering project that informs how Kira personalizes learning.
+Mentorship from AI research engineers and opportunities to collaborate with educators, learning scientists, and product engineers.
+Return offer consideration for top-performing interns.
+Logistics
+Start date: Summer 2027
+Duration: 12 weeks, part-time
+Location: NYC (preferred) or SF, in person 4 days a week
+Compensation: Competitive, discussed during the hiring process
+Work authorization: Must be authorized to work in the U.S. for the duration of the internship
+Equal Employment Opportunity Employer
+At Kira, we are committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants without regard to
+race, color, religion, sex, pregnancy (including childbirth, lactation and related medical conditions), national origin, age, physical and mental disability,
+marital status, sexual orientation, gender identity, gender expression, genetic information (including characteristics and testing), military and veteran
+status, and any other characteristic protected by applicable law. Kira believes that diversity and inclusion among our employees are critical to our success as
+a company, and we seek to recruit, develop and retain the most talented people from a diverse candidate pool. Selection for employment is decided on the basis
+of qualifications, merit, and business need.
+Background Check
+Kira will make a conditional job offer in line with local, state and federal laws, and a subsequent criminal, education, and employment history background check
+will then be issued.

@@ -1,0 +1,70 @@
+Eaton’s Electrical sector is seeking a 12-month Engineering intern to join our Central Engineering team! This position is based out of our Burlington, Ontario
+facility.
+The hourly rate for this position is $25.00 - $30.00 per hour. Please note the salary information shown above is a general guideline only. Salaries are based
+upon candidate skills, experience, and qualifications, as well as market and business considerations.
+This role is scheduled to start in May 2027.
+## What you’ll do:
+Position Overview:
+This position is part of Eaton's Canada Engineering Department in Burlington. You'll work closely with product development engineers and the project manager to
+support the new product development process. You'll gather requirements from the engineers who will use your tools, build working software, and keep supporting
+it after release.
+The main emphasis is engineering automation: internal software tools that make engineering tasks faster and more accurate and cut manual work. Several of these
+tools are already in use, so maintaining, supporting, and improving them is a large part of the role, alongside building new ones.
+The role also offers exposure to the engineering behind Eaton's power distribution assemblies. You'll also collaborate with Eaton's IT and security teams on
+application hosting, access management, cybersecurity, and data governance, while gaining exposure to AI-assisted development tools such as GitHub Copilot.
+You'll work in a team environment where you can build relationships and gain experience working with people who have different work styles.
+Essential Functions:
+* Maintain, troubleshoot, and improve the department's production software tools, and support the people who use them. These include a Python/Flask web
+application hosted on an Eaton Linux server, Power Automate flows, and Power BI dashboards with scheduled data refreshes.
+* Build automated tools to digitize and streamline drawing generation and model data for power distribution assembly products. This includes C#/.NET tools and
+add-ins that automate Autodesk Inventor.
+* Develop custom software utilities and applications that integrate with engineering systems (e.g., Autodesk Inventor, AutoCAD, Jira, Microsoft 365).
+* Build and maintain Power BI dashboards and the data pipelines behind them to visualize engineering and project data.
+* Automate workflows with Microsoft Power Platform and Microsoft 365 (Power Automate, Excel Online, SharePoint, Outlook shared mailboxes, Teams).
+* Collaborate with IT teams to support application deployment, system integration, and technical issue resolution.
+* Support embedded and firmware projects as required and maintain firmware development environments and source control (e.g., GitHub).
+* Participate in HMI screen design and prototyping when requested.
+* Support continuous improvement projects that make the department more efficient and repeatable.
+## Qualifications:
+Basic (Required) Qualifications:
+* Must be currently enrolled in an Electrical Engineering, Computer Engineering, Software Engineering or Computer Science university program, or a related
+stream with exposure to electronics.
+* Must have experience in automation scripting and software development.
+* Must be familiar with software development environments such as Visual Studio or Visual Studio Code and version control tools such as Git/GitHub.
+* This position does not offer relocation. Candidates must reside within 120 kms of Burlington, ON, Canada.
+* No sponsorship provided. Candidates must be legally authorized to work in Canada without company sponsorship now or in the future.
+Preferred Qualifications:
+* Candidates who are in their third or fourth year of study.
+* Prior internship or co-op experience will be an asset.
+* Programming experience in Python, C#, HTML/CSS/JavaScript is preferred.
+* Familiarity with Power Automate and Power BI is an asset; experience with Jira is a plus.
+* Familiarity with Microsoft Azure cloud services is preferred; AZ-900 certification is an asset.
+* Exposure to CAD automation (e.g., the Autodesk Inventor API) or engineering design concepts is an asset.
+* Hands-on experience with ARM Cortex-M microcontrollers is an asset.
+* Experience with data analysis or basic machine learning is an asset.
+* Strong analytical skills and proficiency in Microsoft Excel, Visio, and the rest of the Microsoft Office suite.
+* Strong problem-solving, communication, and organization skills.
+* Interest in learning new software tools, automation techniques, and engineering systems.
+## Skills:
+Position Criteria:
+* Excellent communication, interpersonal and organizational skills, including explaining technical work to non-technical users and writing clear documentation.
+* Strong analytical aptitude and complex problem-solving skills.
+* Effective time management, prioritization, and project management skills.
+* Interested in learning new hardware and software applications and tools.
+* Interested in learning ARM-based embedded development, including bootloaders, firmware updates, and secure firmware practices
+* Interested in learning automation script development in Jira, PLM tools (e.g., ENOVIA, Oracle) and engineering data systems.
+* Interested in learning cloud hosting, identity and access management, cybersecurity tools, and development environment setup.
+* Interest in learning and responsibly using AI-assisted development tools, including reviewing, testing generated code, and following Eaton's AI and data-
+governance guidelines.
+* Passion for innovation and continuous improvement, and willingness to challenge the status quo.
+Eaton has in place accessibility policies for accommodating employees with disabilities. If you are selected for an interview and require accommodations, please
+let the recruiter or hiring manager know so that we can work to make reasonable adjustments that best suit your needs. Accessibility information may be found
+at: http://www.eatoncanada.ca/EatonCA/OurCompany/Accessibility/index.html
+All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related
+competencies, and all candidates’ privacy rights and data security will be protected in accordance with applicable laws.
+At Eaton we leverage artificial intelligence to recommend jobs to you that match the skills and experience required for the open role. Our Talent Acquisition
+teams also uses AI to identify applicants whose skills are a match for the job. Hiring decisions are made by Eaton leaders through a structured interview
+process and not AI.
+We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons
+regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic
+information, protected veteran status, or any other status protected by

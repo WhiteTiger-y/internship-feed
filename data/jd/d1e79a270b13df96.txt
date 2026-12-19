@@ -1,0 +1,61 @@
+Job Description
+Number of Position(s): 1
+Duration: 10 Weeks
+Date: June 10th, 2027, to Aug 13th, 2027
+Location: On-site in Murray Hill, New Jersey.
+The team you'll be part of
+Nokia Bell Labs is building the future of human experience, and our interns will have the opportunity to learn from and work with industry leading experts, who
+solve the most formidable challenges confronting our world through disruptive innovation and research.
+Join Nokia Bell Labs' Quantum Program and work at the forefront of quantum technologies for computing, communication, and sensing. In this role, you'll design,
+simulate, and implement advanced systems and architectures for novel quantum optical and RF systems. You will work hands-on with neutral-atom physics, optical
+setups, radio-frequency testbeds, and cryogenic devices. You will apply processing algorithms and AI/ML techniques for testing, data collection, and results
+interpretation. You will collaborate with multidisciplinary teams to advance Nokia’s leadership in emerging technologies, helping to shape the future of quantum
+technologies.
+Education Recommendations:
+Currently a candidate for Doctorate degree (Ph.D.) in Physics, Applied Physics, Electrical Engineering, Optical Engineering, Photonics, Quantum Engineering, or
+related field with an accredited school in the United States.
+How You Will Contribute And What You Will Learn
+- Develop models for neutral-atom quantum systems, including Rydberg-ladder and readout schemes for quantum receivers and sensors, and evaluate tradeoffs
+between wavelength, optical power, RF sensitivity, and RF bandwidth.
+- Build optical and RF setups for atomic physics experiments on optical tables, automate and run the experiments, and close the loop between measured results
+and simulation models.
+- Develop signal processing and AI/ML techniques for quantum receivers and demonstrate telecom and sensing capabilities in the lab, such as multiband RF
+reception, interference rejection, and direction finding, benchmarked against conventional software-defined radios.
+- Design and test compact quantum, optical, and RF platforms using custom and off-the-shelf components such as lasers, optomechanics, microwave parts, mixed-
+signal electronics, and microcontrollers, and compare their performance with lab-grade tabletop systems under power, size, and cost constraints.
+- Set up a 4K cryogenic test station for high-speed quantum photonic devices, integrate electronic and photonic measurements, calibrate the system, collect and
+interpret experiment results.
+Key Skills And Experience
+- Graduate-level coursework or research experience in atomic physics, optics or photonics, or RF and microwave engineering.
+- Ability to interpret experimental results, compare them with simulation models, and clearly communicate findings.
+- Hands-on laboratory experience, such as aligning optics, assembling and debugging electronics, or taking and analyzing measurements.
+- Programming skills in MATLAB, Python (or similar) for modeling, data analysis, and instrument control.
+It would be nice if you also had
+- Experience with lasers, RF instruments, cryogenics, or vacuum systems.
+- Experience with RF and optical simulation tools or instrument and lab automation software.
+About Us
+Advancing connectivity to secure a brighter world.
+Nokia is a global leader in connectivity for the AI era. With expertise across fixed, mobile and transport networks, powered by the innovation of Nokia Bell
+Labs, we’re advancing connectivity to secure a brighter world.
+Learn more about life at Nokia .
+Our recruitment process
+We act inclusively and respect the uniqueness of people. Our employment decisions are made regardless of race, color, national or ethnic origin, religion,
+gender, sexual orientation, gender identity or expression, age, marital status, disability, protected veteran status or other characteristics protected by law.
+We are committed to a culture of inclusion built upon our core value of respect.
+If you’re interested in this role but don’t meet every listed requirement, we still encourage you to apply. Unique backgrounds, perspectives, and experiences
+enrich our teams, and you may be just the right candidate for this or another opportunity.
+The length of the recruitment process may vary depending on the specific role's requirements. We strive to ensure a smooth and inclusive experience for all
+candidates. Discover more about the recruitment process at Nokia .
+About The Team
+Some of our benefits for students in the US :
+- Flexible and hybrid working schemes to balance study, work, and life
+- Professional development events and networking opportunities
+- Well-being programs, including Personal Support Service 24/7 - a confidential support channel open to all Nokia employees and their families in challenging
+situations
+- Opportunities to join Nokia Employee Resource Groups (NERGs) and build connections across the organization
+- Employee Growth Solutions, mentorship programs, and coaching support for your career development
+- A learning environment that fosters both personal growth and professional development – for your role and beyond
+Disclaimer for US/Canada
+Nokia maintains broad annual base salary ranges for its roles in order to account for variations in knowledge, skills, experience and market conditions, and
+with consideration to internal peer equity. Check the salary ranges in the job info section for this role.
+All North America job posts will post for a minimum of 3 calendar days and up to 180 days or until candidate/s identified.

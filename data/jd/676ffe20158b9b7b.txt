@@ -1,0 +1,46 @@
+Division Information
+Spectrum Brands' Enabling Functions are the teams that help power the business behind the scenes. These global functions – including Finance, Human Resources,
+Information Technology, Legal, Supply Chain and Commercial Operations – provide the strategy, expertise, processes and infrastructure that allow our business
+units to operate efficiently, innovate and grow. Rather than focusing on a single product category, our Enabling Functions work across the enterprise,
+partnering with teams throughout the organization to solve challenges, improve capabilities and drive results.
+Job Summary
+We are seeking a motivated AI & Automation Development Intern to help explore how artificial intelligence, automation, and emerging technologies can improve
+efficiency and solve business problems across the organization. This is a part-time role of approximately 15-20 hours per week for the remainder of the
+2026-2027 school year with a possible transition to a full-time summer internship. We can be flexible to work with candidates based on their school schedule.
+This internship is designed for a college junior or senior pursuing a technical degree who is interested in gaining hands-on experience applying AI in a real-
+world business environment. The intern will work with IT and business teams to identify opportunities, research potential solutions, develop prototypes, and
+evaluate how AI and automation could simplify processes, reduce manual effort, improve access to information, and support better decision-making.
+This opportunity is ideal for a student who enjoys experimenting with new technologies, solving problems, and turning ideas into working solutions.
+Primary Duties & Responsibilities
+- Work with business and IT teams to understand business problems, processes, and opportunities for improvement.
+- Identify opportunities where AI, automation, or emerging technologies may improve efficiency or reduce manual effort.
+- Research AI capabilities, tools, and technologies and recommend potential solution approaches.
+- Develop proofs of concept and prototypes to demonstrate potential AI and automation solutions.
+- Experiment with generative AI, large language models (LLMs), AI agents, prompt engineering, and workflow automation.
+- Utilize technologies such as Python, APIs, SQL, cloud platforms, and low-code/no-code development tools.
+- Help translate business needs into defined requirements and potential technical solutions.
+- Assist with testing AI solutions for accuracy, reliability, usability, and business value.
+- Integrate AI capabilities with enterprise data and applications where appropriate.
+- Document requirements, prototypes, solution approaches, findings, and lessons learned.
+- Collaborate with Architecture, Security, Data & Analytics, application teams, and other IT functions to ensure solutions consider enterprise technology
+requirements.
+- Present prototypes, findings, and recommendations to technical and business stakeholders.
+- Stay current on emerging AI technologies and identify opportunities where they may provide value to the organization.
+Education and Experience Profile
+- Currently pursuing a bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, Computer Engineering, Information
+Systems, or a related technical field.
+- Currently at the junior or senior level, or approaching graduation.
+- Academic, project, internship, or personal experience with software development or programming, preferably Python.
+- This position is not eligible for employer-sponsored employment-based immigration sponsorship, such as H-1B sponsorship. Applicants must be currently
+authorized to work in the United States and must not require the Company to file an employment-based immigration petition now or in the future in order to
+continue employment.
+Required Skills
+- Basic understanding of artificial intelligence, machine learning, data, or software development concepts.
+- Strong analytical, problem-solving, and critical-thinking skills.
+- Interest in generative AI and emerging technologies.
+- Strong curiosity and willingness to experiment, troubleshoot, and learn new technologies.
+- Ability to communicate technical concepts clearly to both technical and non-technical audiences.
+- Ability to work collaboratively in a team environment while also working independently when needed.
+Work Environment
+Working conditions are normal for an office environment.
+This hybrid position offers flexibility to work remotely on Mondays and Fridays, with in-office collaboration required Tuesday, Wednesday, and Thursday

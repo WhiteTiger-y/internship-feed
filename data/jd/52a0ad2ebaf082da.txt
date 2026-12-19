@@ -1,0 +1,64 @@
+About Us
+Proofpoint is a global leader in human- and agent-centric cybersecurity. We protect how people, data, and AI agents connect across email, cloud, and
+collaboration tools. Over 80 of the Fortune 100, 10,000 large enterprises, and millions of smaller organizations trust Proofpoint to stop threats, prevent data
+loss, and build resilience across their people and AI workflows. Our mission is simple safeguard the digital world and empower people to work securely and
+confidently. Join us in our pursuit to defend data and protect people.
+How We Work
+At Proofpoint you’ll be part of a global team that breaks barriers to redefine cybersecurity guided by our BRAVE core values
+Bold in how we dream and innovate
+Responsive to feedback, challenges and opportunities
+Accountable for results and best in class outcomes
+Visionary in future focused problem-solving
+Exceptional in execution and impact
+About The Role
+We’re looking for an AI Engineer Intern to help design and build internal AI-powered tools from concept through production. You’ll contribute to applications,
+workflow automations, and integrations, while exploring how new AI capabilities can support business needs. This is a hands-on role where you’ll write and
+improve code for real users, partner with business stakeholders, and grow your AI engineering skills with support from the team.
+This is a remote 6-month co-op opportunity where you will work part-time during the academic school year.
+Responsibilities
+- Design and build internal AI-powered tools and web applications end-to-end, including front-end, back-end, data, API, and LLM/AI integrations.
+- Own AI applications, workflow automations, and systems integrations from requirements gathering and technical design through production deployment and
+iteration.
+- Partner with Sales Operations, Revenue Analytics, and cross-functional stakeholders to translate business problems into scalable technical solutions that
+deliver measurable value.
+- Evaluate and integrate new AI models, APIs, frameworks, and development approaches based on business needs, technical feasibility, and performance.
+- Develop production-quality applications with appropriate testing, documentation, monitoring, and maintainability; troubleshoot and improve solutions post-
+launch based on user feedback and performance.
+- Build reusable AI capabilities, integrations, documentation, and development patterns that can be leveraged across teams and use cases.
+- Communicate technical concepts, solution designs, tradeoffs, and outcomes to technical and non-technical stakeholders, including presenting work to cross-
+functional audiences.
+Qualifications
+Required
+- Pursuing a Master’s degree in computer science, data science, or related major.
+- Experience building software, data products, or AI tools through coursework, an internship, a research project, or substantial independent projects.
+- Experience with machine learning and statistical modeling, including regression, classification, feature engineering, and model evaluation, through coursework
+or projects.
+- Proficiency in Python and SQL, with experience applying them to data analysis, application development, or machine learning.
+- Familiarity with machine learning and statistical modeling concepts such as regression, classification, feature engineering, and model evaluation.
+- Experience working with structured datasets and relational databases, Snowflake, or similar data platforms.
+- Familiarity with building or using REST APIs and backend services, such as with FastAPI or a similar framework, and with modern web applications.
+- Experience completing a functional tool or application and using feedback or technical measures to assess how well it works.
+- Strong problem-solving, communication, and collaboration skills, including a willingness to learn unfamiliar technologies and explain technical ideas clearly.
+Preferred
+- Experience or coursework involving LLMs, RAG, embeddings or vector search, prompt engineering, or LLM APIs such as OpenAI or Anthropic.
+- Familiarity with AI agents, tool or function calling, retrieval systems, intent routing, or workflow orchestration.
+- Experience with React and TypeScript or another modern front-end framework.
+- Familiarity with Docker, AWS, or similar cloud and deployment technologies.
+- Familiarity with ETL/ELT pipelines, data modeling, JSON or metadata mappings, or integrations across systems.
+- Experience with Snowflake, Salesforce, or other GTM or revenue data systems.
+Why Proofpoint?
+At Proofpoint, we believe that an exceptional career experience includes a comprehensive compensation and benefits package. Here are just a few reasons you’ll
+love working with us
+- Competitive compensation
+- Comprehensive benefits
+- Career success on your terms
+- Flexible work environment
+- Annual wellness and community outreach days
+- Always on recognition for your contributions
+- Global collaboration and networking opportunities
+Our Culture
+Our culture is rooted in values that inspire belonging, empower purpose and drive success-every day, for everyone.
+We encourage applications from individuals of all backgrounds, experiences, and perspectives. If you need accommodation during the application or interview
+process, please reach out to accessibility@proofpoint.com.
+How To Apply
+Interested? Submit your application along with any supporting information- we can’t wait to hear from you!

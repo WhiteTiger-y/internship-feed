@@ -1,0 +1,38 @@
+Invenergy is North America’s largest privately held developer, owner, and operator of power infrastructure. With 25 years of trusted execution, we deliver
+reliable, affordable energy through a diverse portfolio that includes natural gas, solar, land-based wind, energy storage, transmission, and domestic
+manufacturing. Headquartered in Chicago, we develop, own, and operate large scale projects that power communities and support the energy future. This position
+will be open for application for at least 3 calendar days from the posting date. This position will remain open for application based on business need, which
+may be before or after the 3-day posting window. Job Description About the Program– Summer 2027 Internship Invenergy is North America’s largest privately held
+developer, owner, and operator of power infrastructure. With 25 years of trusted execution, we deliver reliable, affordable energy through a diverse portfolio
+that includes natural gas, solar, land-based wind, energy storage, transmission, and domestic manufacturing. Headquartered in Chicago, we develop, own, and
+operate large scale projects that power communities and support the energy future. As an intern at Invenergy, you will have the opportunity to: Expand your
+knowledge and skills with industry leading tools and software while gaining hands-on professional experience. Engage with leaders throughout the organization
+and learn about the clean energy industry through weekly lunch-and-learns. Visit our nearby power plants: Grand Ridge Energy Center and Nelson Energy Center.
+Spend a day giving back to the community with our ‘Volunteer Time Off’ program. Have lunch with our Founder and Executive Chairman of the Board, Michael Polsky.
+Attend various networking events put on by Invenergy. Explore Chicago with your fellow interns. Our program takes place from the end of May/early June through
+August, lasting for 10–12 weeks. Position Overview The Data Engineering Intern, Operations Engineering will support the development and improvement of data
+infrastructure, automated workflows, and analytics solutions used to monitor and optimize Invenergy's renewable energy portfolio. Working alongside the
+Performance Analytics team, the intern will gain hands-on experience with large-scale operational datasets from utility-scale solar and battery energy storage
+facilities. The position will focus on building reliable data pipelines, improving data quality, automating repetitive processes, and developing structured
+datasets that support operational reporting and advanced analytics. The intern will collaborate with data engineers, data scientists, and performance analysts
+to deliver practical solutions that improve the accuracy, accessibility, and efficiency of operational data. Responsibilities Support the development, testing,
+and maintenance of data pipelines that ingest and transform operational data from renewable energy facilities. Assist with developing automated workflows using
+Python, SQL, Databricks, and related technologies. Clean, validate, and transform large datasets to improve data accuracy, consistency, and usability. Support
+the development and maintenance of structured datasets and database tables used for operational reporting and analytics. Assist with identifying missing data,
+inconsistencies, and other data-quality issues affecting performance metrics. Develop scripts and tools to automate repetitive data-processing and reporting
+activities. Collaborate with engineers and analysts to understand data requirements and support analytical solutions. Document data pipelines, processing logic,
+and technical workflows to support standardization and maintainability. Participate in projects focused on improving data accessibility, process efficiency, and
+scalable analytics capabilities. Minimum Qualifications Currently enrolled in a four-year Bachelor’s degree program in Computer Science, Data Science, Data
+Engineering, Information Systems, Computer Engineering, Software Engineering, or a related technical discipline. Expected graduation date between Fall 2027 and
+Summer 2028. Eligible to work in the United States without the need for employer visa sponsorship now or in the future. Preferred Qualifications Experience
+using Python for data manipulation, automation, or analysis. Familiarity with SQL databases and relational data structures. Exposure to cloud-based data
+platforms such as Azure Databricks, Microsoft Azure, or similar technologies. Understanding of ETL/ELT processes and data pipeline development. Familiarity with
+Git or other version-control systems. Experience working with large datasets, time-series data, or automated data-processing workflows. Familiarity with data
+visualization tools such as Power BI. Interest in renewable energy, industrial systems, or operational analytics. Experience developing technical projects
+through coursework, internships, or independent learning. Base Pay $22.00 - $27.00 USD Hourly The base pay range reflects the minimum and maximum target salary
+for the position. Your recruiter can share more about the base pay for this internship opportunity during the hiring process. Interns may be eligible to
+contribute to a 401k. Invenergy LLC is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to,
+among other things, race, color, religion, sex, sexual orientation, gender identity, national origin, age, status as a protected veteran, or disability.
+Invenergy is North America’s largest privately held developer, owner, and operator of power infrastructure. With 25 years of trusted execution, we deliver
+reliable, affordable energy through a diverse portfolio that includes natural gas, solar, land-based wind, energy storage, transmission, and domestic
+manufacturing. Headquartered in Chicago, we develop, own, and operate large scale projects that power communities and support the energy future.

@@ -1,0 +1,74 @@
+The Basics
+Tanium is seeking an AI Data Scientist Intern for Summer 2027. This role reports to our Senior Director, AI & Applied Research, leading AI design, prototyping,
+and experimentation across Tanium products and solutions. As an AI Scientist Intern, you will have the opportunity to work on challenging real-world problems,
+gain hands-on experience, and contribute to building intelligent systems that will shape the future of autonomous IT across endpoint management, exposure
+management, and security operations.
+This position follows the Company’s hybrid schedule which currently requires employees to work in the office at one of the following locations a minimum of
+three days per week: Emeryville, CA OR Durham, NC
+The hourly rate for this internship is $55.00. This hourly rate is an estimate for what Tanium will pay an intern. The actual rate offered may be adjusted based
+on a variety of factors, including but not limited to, education, skills, training, and experience. In addition to an hourly rate, interns will be eligible for
+401k matching, a housing stipend, and a monthly allowance for communications reimbursement.
+What You’ll Do
+- Collaborate with data science and engineering teams to design and implement AI and machine learning (ML) algorithms that improve Tanium’s autonomous IT
+capabilities.
+- Develop and evaluate ML models across a wide variety of use cases, including anomaly detection, threat identification, and performance optimization.
+- Analyze large-scale endpoint data to extract meaningful insights and develop predictive models.
+- Assist in building data pipelines to efficiently process and analyze endpoint data at scale.
+- Conduct exploratory data analyses and visualizations to communicate findings and inform product development decisions.
+- Document research, methodologies, and results to contribute to Tanium’s knowledge base.
+- Stay up to date with the latest advancements in AI, ML, and endpoint management technologies.
+We’re Looking For Someone With
+- Strong foundation in machine learning, data analysis, and statistics.
+- Proficiency in Python.
+- Familiarity with machine learning frameworks and libraries (e.g., PyTorch, scikit-learn, TensorFlow, numpy, scipy, pandas).
+- Experience working with large datasets.
+- Knowledge in one or more of the following areas:
+- Statistics .
+- Anomaly detection .
+- Machine learning (classification/regression) .
+- Internals of large language models (LLMs) .
+- Agentic AI .
+- Strong problem-solving skills and the ability to work independently and collaboratively. .
+- Excellent communication skills and the ability to present complex ideas clearly. .
+- Passion for technology, cybersecurity, and autonomous systems. .
+Other Qualifications
+- Authorized to work in the U.S. now and in the future
+- Available to work full-time from June 8, 2024 to August 14, 2025
+- A currently enrolled Master’s/ PhD degree candidate ideally studying Statistics, Machine Learning, or a related field with a 3.5+ GPA
+- Graduating Spring 2027 or Fall 2026
+- In accordance with Department of Defense requirements, applicants for this role must be a U.S. citizen, national, or resident pursuant to 8 U.S.C. 1101(a)(20)
+and 8 U.S.C. 1324b(a)(3).
+About Tanium
+Tanium — Agentic Defense at Machine Speed. IT and security operators can’t protect what they can’t see, and they can’t fix what they haven’t found. Tanium
+closes that gap with real-time visibility and machine-speed control of endpoints, bringing security operations, exposure management, endpoint management, and
+Tanium Integrations together on a single unified agentic platform.
+The full power of the platform is unleashed with Tanium Atlas, the agentic intelligence layer. Atlas connects to external data sources and AI models, turning
+real-time truth into governed action, with a single operator able to control millions of devices in seconds using natural language prompts and a generative user
+interface.
+The company is recognized as a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Endpoint Management Tools, as a Leader in the IDC MarketScape:
+Worldwide Client Endpoint Management Software for Windows Device Management 2025–2026 Vendor Assessment, and as a Leader in The Forrester Wave™: Endpoint
+Management Platforms, Q2 2026.
+Large organizations and growing companies alike trust Tanium to protect their critical data from today’s threats and be ready for what comes next. To learn how
+Tanium delivers Real-time Visibility. Agentic Defense, visit www.tanium.com and follow us on LinkedIn and X.
+On a mission. Together.
+At Tanium, we are stewards of a culture that emphasizes the importance of collaboration, respect, and diversity. In our pursuit of revolutionizing the way some
+of the largest enterprises and governments in the world solve their most difficult IT challenges, we are strengthened by our unique perspectives and by our
+collective actions.
+As a global organization with stakeholders around the world, it’s imperative that the diversity of our customers and communities is reflected internally in our
+team members. We strive to create a diverse and inclusive environment where everyone feels they have opportunities to succeed and grow because we know that only
+together can we do great things.
+Our commitment to excellence and innovation has earned us a place on the Forbes Cloud 100 list for ten consecutive years, and we continue to be recognized
+worldwide as a great place to work.
+Each of our team members has 5 days set aside as volunteer time off (VTO) to contribute to the communities they live in and give back to the causes they care
+about most. Interns and other Tanium contractors are eligible for VTO after 90 days of employment.
+Tanium is an Equal Opportunity and Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race,
+color, religion, sex, national origin, age, gender identity, sexual orientation, disability, protected Veteran status, or other legally protected categories. If
+you require a reasonable accommodation in searching for a job opening, completing an application, interviewing, or completing any pre-employment testing or
+requirements, please contact accommodations@tanium.com. For more information refer to the “Know Your Rights” poster which is available here -
+https://www.eeoc.gov/poster.
+Please be aware of job offers coming from people claiming to be Tanium employees. Tanium employees will only use @tanium.com email addresses to communicate with
+you, will have video interviews with you, and will never ask you for money.
+This link leads to the machine readable files that are made available in response to the federal Transparency in Coverage Rule and includes negotiated service
+rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers,
+regulators, and application developers to more easily access and analyze data.
+For more information on

@@ -1,0 +1,52 @@
+The Transportation Safety and Resilience Group develops integrated sensing and decision support systems that enable a safe and resilient global transportation
+system. We specialize in systems analysis, prototyping, system architectures, and algorithm development to support supply chain resilience and the introduction
+of new and more autonomous vehicles into the existing transportation system. A current focus area of our work is on building robust supply chains for military
+logistics and in disrupted and contested environments. With technical expertise in real-time software architecture, systems analysis, advanced supercomputing-
+enabled modeling and simulation, machine learning, and system integration, our research teams take new ideas for solving problems and develop them into working
+prototypes.
+Position Overview
+This summer internship position will involve building and assessing tool support (AI and non-AI) for logistics experts analyzing simulation data to understand
+complex transportation networks. The candidate will participate in a product development team and support multiple aspects of the project, potentially including
+the following:
+- Building AI assistants and UI tools to help users create and modify simulation input files for modeling complex logistics scenarios
+- Using a logistics simulator to analyze potential applications of novel air platforms
+- Tuning and evaluating AI assistants to help logistics experts understand simulation logs, including potentially working with users to collect training data
+and perform assessments
+- Evaluating and stress-testing a modular architecture for contested logistics simulation by applying it to new scenarios.
+The selected intern will be asked to carry out these tasks under the mentorship of a member of the Lincoln Laboratory technical staff. At the end of this time
+period, the student will be expected to present the results of their work.
+Candidates who are in the process of earning a B.S., M.S., or Ph.D. in electrical engineering, computer science, mechanical engineering, physics, mathematics,
+or other engineering discipline will be considered.
+Minimum Qualifications
+- Experience in software development (e.g., Python, C/C++, Java)
+- Experience tuning AI tools and methods to specialized tasks (e.g., system prompts, context management, workflow analysis)
+- Demonstrated ability to collaborate well as part of a team with good interpersonal skills
+- Demonstrated ability to communicate clearly to a wide spectrum of audiences
+Summer Research Program Overview
+The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside
+leading scientists and engineers. As an SRP intern, you’ll engage in hands-on research, receive dedicated mentorship, and take part in professional development
+opportunities including workshops, tech talks, and networking events—all while building connections within a vibrant community of peers.
+- Internships are typically 10–12 weeks, with flexible start and end dates, typically May through early August.
+- Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation
+payment.
+- Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab.
+Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program
+Compensation
+Hourly pay rates are based on the highest academic year or degree completed before the internship start date.
+Freshman year completed: $25.50/hour
+Sophomore year completed: $27.50/hour
+Junior year completed: $29.50/hour
+4th year of 5-year program completed, no degree conferred: $32.50/hour
+Bachelors completed: $34.50/hour
+Bachelors + 1, one year of graduate study completed: $36.50/hour
+Bachelors + 2, two years of graduate study completed: $38.00/hour
+MS completed: $39.00/hour
+MS + 1, one year of graduate study completed after the MS: $41.00/hour
+MS + 2, two years of graduate study completed after the MS: $42.50/hour
+MS + 3, three years of graduate study completed after the MS: $43.50/hour
+Additional Minimum Qualifications
+Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance.
+MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be
+discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status,
+or genetic information; U.S. citizenship is required.
+Requisition ID: 43875
