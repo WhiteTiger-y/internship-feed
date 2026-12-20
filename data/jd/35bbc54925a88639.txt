@@ -1,0 +1,29 @@
+Dallas, TX (Onsite)
+Summer Internship (3–6 Months)
+About The Role
+Artemis ABA is seeking AI Engineering Interns to help build AI-powered healthcare automation products. You will work directly with our engineering and
+leadership team to develop Python adapters, AI agents, integrations, and workflow automation solutions.
+Responsibilities
+- Build Python-based adapters and API integrations
+- Develop AI workflows using OpenAI, Claude, and other LLMs
+- Assist in creating AI-powered session notes and documentation tools
+- Support development of AI calling and communication agents
+- Work with databases, APIs, and cloud services
+- Test, debug, and optimize AI solutions
+- Collaborate with senior engineers on real-world healthcare AI projects
+Preferred Skills
+- Pursuing BS/MS in Computer Science, AI, Data Science, or related field
+- Strong Python programming skills
+- Experience with OpenAI APIs, LangChain, LlamaIndex, or AI projects
+- Knowledge of REST APIs and JSON
+- Familiarity with Git/GitHub
+- Understanding of prompt engineering and RAG concepts
+- AWS knowledge is a plus
+Nice to Have
+- Built personal AI projects
+- Hackathon participation
+- Experience with automation tools and agent frameworks
+What You'll Gain
+- Hands-on experience building production AI systems
+- Mentorship from AI and product leaders
+- Work on healthcare AI products used by real clinicians and businesses

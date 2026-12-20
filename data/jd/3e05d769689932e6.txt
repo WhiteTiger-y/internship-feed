@@ -1,0 +1,86 @@
+recognized energy access was crucial to the health and economic well-being of communities and decided that the private sector needed to take action and create
+energy sources that would advance global energy deployment. TerraPower’s mission is to be a world leader in new nuclear technologies, while developing
+innovators and future leaders in the nuclear field. As a result, the company’s activities in the fields of nuclear energy and related sciences are yielding
+significant innovations in the safety and economics of nuclear power, hybrid energy and medical applications – all for significant human health benefits.
+TerraPower is seeking to hire highly motivated and forward-thinking professionals who are interested in focusing on advanced nuclear reactor research and
+development and influencing change within the nuclear power landscape and bringing forward the critical production of medical isotopes. TerraPower is an Equal
+Opportunity Employer. We do not discriminate in hiring on the basis of sex, gender identity, sexual orientation, race, color, religious creed, national origin,
+physical or mental disability, protected Veteran status, or any other characteristic protected by federal, state, or local law.
+About the role
+We’re looking for a technology builder who wants hands-on experience creating AI solutions for one of the most ambitious energy projects in the country. You’ll
+work with teams supporting Natrium construction to build AI agents and tools that help them find information faster, manage documentation, and reduce manual
+work. You’ll use both no-code tools like Microsoft Copilot Studio and code-based development on our internal AI platform. You’ll be paired with an experienced
+developer and given real problems to solve.
+What you’ll do
+- Build and test AI agents in Microsoft Copilot Studio that help construction and project teams answer questions, search documents, and complete routine tasks.
+- Develop code-based solutions on internal AI tools, such as retrieval tools, document processing scripts, or integrations, under the guidance of senior
+engineers.
+- Work directly with Natrium project staff to understand their needs, then prototype, gather feedback, and iterate.
+- Write and refine prompts, test agent outputs for accuracy, and document known limitations.
+- Follow good engineering practices, including version control, code review, and clear documentation, so your work can be maintained after your internship.
+- Present a working demo of your project to the AI team and stakeholders at the end of the summer.
+Required
+- Currently pursuing a Bachelors or Masters degree in Computer Science, Software Engineering, Computer Engineering, or a related field, graduating in 2027 or
+2028.
+- Working knowledge of Python, React, demonstrated through coursework, personal projects, or a prior internship.
+- Basic familiarity with GitHub and APIs.
+- Interest in large language models and generative AI, with some hands-on experimentation.
+- Ability to ask good questions and work through ambiguous problems.
+Preferred
+- Experience calling an LLM API (OpenAI, Anthropic, Azure OpenAI) or building a simple chatbot or RAG project.
+- Exposure to Microsoft Power Platform, Copilot Studio, or other low-code tools.
+- Interest in energy, nuclear, construction, or engineering industries.
+- Familiarity with cloud platforms, especially Azure.
+What you’ll learn
+How to take an AI solution from idea to working prototype in a regulated engineering environment, how to build for real users, and how enterprise AI platforms
+are designed and governed.
+Job Functions
+Job Functions are physical actions and/or working conditions associated with the position. These functions may also constitute essential functions for the job
+which the employee must be able to fulfill, with or without accommodation. Information provided below is to help describe the job so that the applicant has a
+reasonable understanding of the job duties/expectations. An applicant's ability to perform and/or tolerate these actions and conditions will be discussed and
+workplace accommodations may be made on a case-by-case basis following an individualized assessment of the applicant and other considerations, including but not
+limited to any governing safety standards.
+- Motor Abilities: Sitting and/or standing for extended periods, bending/stooping, grasping/gripping, fine motor control (hands)
+- Physical exertion and/or requirements: Minimal, with ability to safely lift up to 25 pounds
+- Repetitive work: Prolonged
+- Special Senses: Visual and audio focused work
+- Work Conditions: Stairs, typing/keyboard, standard and/or sitting working environment of >8 hrs./day
+- Travel required: 0-5%
+TerraPower’s technology is controlled for export by various agencies of the U.S. Government. TerraPower must evaluate applicants who are foreign nationals
+(other than asylees, refugees, or lawful permanent residents) in accordance with U.S. Government export control requirements. To facilitate TerraPower’s export
+control reviews, you will be asked as part of the application process to identify whether you are a U.S. Citizen or national, asylee, refugee, or lawful
+permanent resident of the United States. Government export authorization approval times vary. Based on the business needs for a particular position, TerraPower
+may not consider a foreign national from a country if it is impracticable to obtain timely Government export approval.
+Job details
+Hourly rate range*
+Undergraduate: $23.15-$29.18
+Graduate: $39.07 - $40.22
+Job Type: Intern
+Internship Details:
+Our internships typically run between 12 and 15 weeks, depending on your availability. Please see the details below for start dates and duration.
+Start Date
+End Date 12 Weeks
+End Date 13 Weeks
+End Date 14 Weeks
+End Date 15 Weeks
+10-May
+30-Jul
+6-Aug
+13-Aug
+20-Aug
+24-May
+13-Aug
+20-Aug
+27-Aug
+3-Sep
+7-Jun
+27-Aug
+3-Sep
+10-Sep
+17-Sep
+21-Jun
+10-Sep
+17-Sep
+24-Sep
+1-Oct
+Please visit www.terrapower.com to apply

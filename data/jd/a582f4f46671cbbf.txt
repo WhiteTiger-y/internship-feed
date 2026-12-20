@@ -1,0 +1,16 @@
+Intern-AI associate
+We are looking for talented graduates with a Master’s degree in Artificial Intelligence, Machine Learning, Data sceince or related fields. If you know recent
+graduates who are eager to learn, grow, and contribute, now is the great opportunity to refer them. Your referral could open the door to an incredible career
+opportunity, and help us strengthen our future workforce.
+Educational Qualification
+Master’s Degree in AI/ML, Data Science, or Computer Science (specialization in AI/ML/Data Science is required).
+Key Responsibilities
+- Ability to analyze natural language and quantitative problems to produce Machine Learning based models/solutions.
+- Optimization of existing machine learning models and solutions.
+- Comprehensive analysis and understanding of a business problem statement, passion and willingness to explore and learn domains including finance, insurance
+etc.
+- Research and implement solutions that will include Deep Learning, Generative AI, Agentic architecture based implementations, fine tuning of small language
+models.
+- Keeping abreast of AI and ML models and their applicability in real world context
+- Implement solutions with explainability and optimized performance
+- Programming skills in python.

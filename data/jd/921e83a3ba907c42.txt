@@ -1,0 +1,48 @@
+Hiring: Data Scientist | Remote – United States
+We are hiring a skilled and motivated Data Scientist on behalf of one of our clients for a fully remote opportunity.
+The ideal candidate will have strong analytical and problem-solving skills, hands-on experience with data science tools, and the ability to transform complex
+datasets into actionable business insights.
+Job Title: Data Scientist
+Location: USA
+Work Mode: 100% Remote
+Key Responsibilities
+- Collect, clean, transform and analyse large datasets from multiple sources to produce useful business insights.
+- Run exploratory data analysis to spot trends, patterns, correlations, anomalies and opportunities.
+- Build, train and evaluate machine learning models for prediction, classification and forecasting.
+- Use statistical methods, data modelling and hypothesis testing to support data-driven decisions.
+- Develop predictive algorithms and analytical solutions for real business problems.
+- Create interactive dashboards, reports and visualisations using Power BI, Tableau, Matplotlib or Seaborn.
+- Retrieve and manage data with efficient, optimised SQL queries.
+- Use Python libraries such as Pandas, NumPy, Scikit-learn and SciPy for analysis, modelling and machine learning.
+- Identify and fix data inconsistencies to keep data accurate and reliable.
+- Collaborate with data engineers, business analysts, software developers and other cross-functional teams.
+- Translate business requirements into practical analytical solutions and present findings to stakeholders.
+- Assess model performance, tune algorithms and keep improving prediction accuracy.
+- Automate data preparation, processing and reporting workflows.
+- Carry out feature engineering and selection to improve model performance and efficiency.
+- Document analytical approaches, models, workflows and project deliverables clearly.
+- Follow data privacy, security, governance and compliance standards when handling sensitive information.
+Required Skills & Qualifications
+- Strong programming skills in Python and SQL.
+- Good understanding of statistics, probability, and machine learning algorithms.
+- Hands-on experience with Pandas, NumPy, Scikit-learn, and data visualisation libraries.
+- Familiarity with Power BI or Tableau.
+- Excellent analytical, problem-solving, and communication skills.
+- A degree in Data Science, Computer Science, Statistics, Mathematics, or a related field is preferred.
+Preferred Qualifications
+- Hands-on experience with real-world datasets, predictive modelling, and advanced statistical techniques.
+- Familiarity with cloud computing platforms such as AWS, Microsoft Azure, and Google Cloud Platform (GCP).
+- Knowledge of deep learning frameworks, including TensorFlow, PyTorch, and Keras.
+- Exposure to Natural Language Processing (NLP), Computer Vision, and Generative AI applications.
+- Understanding of big data technologies such as Apache Spark, Hadoop, and Databricks.
+- Experience working with ETL processes, data integration, and automated data preprocessing pipelines.
+- Familiarity with relational and NoSQL databases such as PostgreSQL, MySQL, MongoDB, and Snowflake.
+- Knowledge of deploying machine learning models using Flask, FastAPI, Docker, or cloud-based platforms.
+- Understanding of MLOps concepts, including model deployment, version control, performance monitoring, and lifecycle management.
+- Experience with Git or other version control tools for collaborative development and project management.
+- Familiarity with A/B testing, experimental methodologies, and business performance measurement.
+- Ability to analyse time-series datasets and apply forecasting, trend analysis, and anomaly detection techniques.
+- Experience building scalable, efficient, and production-ready machine learning solutions.
+- Awareness of responsible AI principles, model interpretability, fairness, and bias detection.
+- Experience working in Agile environments and collaborating with multidisciplinary teams.
+- A portfolio showcasing data science projects, research initiatives, or open-source contributions will be an added advantage.
