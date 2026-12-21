@@ -1,0 +1,37 @@
+Role Summary
+We are looking for a highly motivated intern to join our Behaviors team and conduct research on Machine Learning for prediction and planning. Here, you will
+work with the team behind nuScenes, nuPlan, PBP Trajectory Prediction and DriveIRL to deliver ML technologies aligned with the core values of Motional, ensuring
+the highest standards of quality, scientific rigor and innovation. The role focuses on ML Planner modeling, policy training and evaluating its performance in
+close-loop.
+Responsibilities
+- Conduct research on ML Planning related topics
+- Work with large-scale internal realworld driving datasets to demonstrate the effectiveness of your research
+- Collaborate with different teams to deploy your research results into the autonomous vehicles and test it onroad.
+- Publish the research results in papers and patents
+Required Skills
+- Currently pursuing PhD degree in Computer Science, Machine Learning, Robotics, or a related field
+- Strong Machine Learning research background with publications in the top-tier conferences (RSS, ICRA, CoRL, CVPR, ICRL, ICML, NeurIPS, etc.)
+- Proficiency in Python coding and PyTorch or other commonly-used deep learning frameworks
+- Strong communication and interpersonal skills
+Preferred Skills
+- Research experience with Reinforcement Learning
+- Previous experience in autonomous driving
+Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled.
+Motional is a driverless technology company making autonomous vehicles a safe, reliable, and accessible reality. We’re driven by something more.
+Our journey is always people first.
+We aren't just developing driverless cars; we're creating safer roadways, more equitable transportation options, and making our communities better places to
+live, work, and connect. Our team is made up of engineers, researchers, innovators, dreamers and doers, who are creating a technology with the potential to
+transform the way we move.
+Higher purpose, greater impact.
+We’re creating first-of-its-kind technology that will transform transportation. To do so successfully, we must design for everyone in our cities and on our
+roads. We believe in building a great place to work through a progressive, global culture that is diverse, inclusive, and ensures people feel valued at every
+level of the organization. Diversity helps us to see the world differently; it’s not only good for our business, it’s the right thing to do.
+Scale up, not starting up.
+Our team is behind some of the industry's largest leaps forward, including the first fully-autonomous cross-country drive in the U.S, the launch of the world's
+first robotaxi pilot, and operation of the world's longest-standing public robotaxi fleet. We’re driven to scale; we’re moving towards commercialization of our
+technology, and we need team members who are ready to embrace change and challenges.
+Formed as a joint venture between Hyundai Motor Group and Aptiv, Motional is fundamentally changing how people move through their lives. Headquartered in
+Boston, Motional has operations in the U.S and Asia. For more information, visit www.Motional.com and follow us on Twitter, LinkedIn, Instagram and YouTube.
+Motional AD Inc. is an EOE. We celebrate diversity and are committed to creating an inclusive environment for all employees. To comply with Federal Law, we
+participate in E-Verify. All newly-hired employees are queried through this electronic system established by the DHS and the SSA to verify their identity and
+employment eligibility.

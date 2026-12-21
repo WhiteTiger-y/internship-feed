@@ -1,0 +1,45 @@
+The Missions, Concepts and Capabilities (MCC) division of Applied Research Associates, Inc (ARA) has an outstanding Data Science Intern opportunity for a full-
+time student who is currently enrolled in an Undergraduate or Graduate Degree program and is looking to gain meaningful work experience in the field of data
+science. The qualified intern will be part of an interdisciplinary team of scientists and engineers developing an end-to-end pipeline consisting of textual data
+ingestion, LLM and NLP analysis/reasoning, and software development and integration.
+The candidate will develop and enhance Ollama LLM frameworks that interact with both physics-based modeling/simulation tools and automated PowerPoint-generation
+software. Development includes, but is not limited to, text extraction/encoding, LLM finetuning, prompt engineering, GUI integration, JSON integration, version
+control, and data visualization. The candidate will work primarily out of Python IDEs (e.g., Jupyter Notebooks, VSCode, etc.) and must be familiar with software
+integration techniques.
+Some tools and visualizations libraries the candidate may use include:
+- Jupyter Notebook, Jupyter Lab, VSCode, Spyder
+- Ollama, LangChain, Scikit-learn, Torch, Unsloth, Pydantic, Pandas, Numpy, Tkinter, PyQt6
+- C++, Linux, batch script, JSON, PowerPoint
+As an ARA intern, you will have opportunities for career advancement and continued learning outside of your primary job functions. ARA interns participate in
+teambuilding activities, attend technical brownbag presentations, and gain experience working in a professional office environment. Each ARA intern will prepare
+and present a technical briefing overviewing their work to the ARA technical staff at the conclusion of their internship.
+This position is in-person and will last for approximately 12 weeks. Please note that ARA does not provide housing assistance or relocation stipends.
+Required Qualifications
+- Ability to program in Python
+- Eagerness to learn new tools and techniques
+- Strong verbal and written communication skills
+- Must be a U.S. Citizen
+- Must be able to obtain and maintain a security clearance
+- Must be a currently enrolled, full-time student in a Bachelor’s Degree program or above in Data Science, Computational Science, Statistics, Physics,
+Mathematics, or related field at an accredited university
+Desired Experience
+- Working knowledge of LLM development and/or prompt engineering
+- Understanding of connecting third-party APIs
+- Exposure to designing and implementing end-to-end system integrations
+- Entering final year of study
+Compensation & Benefits: Pay Ranges: From $26.00-30.00 per hour based on years of experience, degree and any special skills and knowledge that you may bring to
+the position. We mostly reserve the upper half of our compensation bands for internal growth. During all call with one of our recruiters or hiring managers,
+they can further clarify the salary range and total compensation. ARA offers competitive benefits that address our employees’ needs now and in the future. Learn
+more about each of our benefits at https://www.ara.com/benefits/
+Company Information
+Applied Research Associates, Inc. is an employee-owned international research and engineering company recognized for providing technically superior solutions to
+complex and challenging problems in the physical sciences. The company, founded in Albuquerque, NM, in 1979, currently employs over 1200 professionals. ARA
+offices throughout the United States and Canada provide a broad range of technical expertise in defense technologies, civil technologies, computer software and
+simulation, systems analysis, environmental technologies, and testing and measurement. The corporation also provides sophisticated technical products for
+environmental site characterization, pavement analysis, and robotics.
+At ARA, employees are our greatest assets. The corporation realizes that employee ownership fosters greater creativity and initiative along with higher
+performance and customer satisfaction levels. ARA gives its employees the tools, training, and opportunities to take more active roles as owners. The culture is
+challenging; innovation and experimentation are the norm. Employees are eligible for contributions which not only add to the company’s success, but also their
+own through the Employee Stock Ownership Plan (ESOP). The motto, “Engineering and Science for Fun and Profit” sums up the ARA experience. For additional
+information and an opportunity to join this unique workplace, please visit our website at www.ara.com.
+Please apply at www.careers.ara.com for the Data Science Intern position.

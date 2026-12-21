@@ -1,0 +1,59 @@
+About IManage
+iManage is a technology platform that helps organizations securely manage, protect, and get more value out of their most important information. We’re talking
+documents, emails, and the institutional knowledge that businesses rely on every day.
+With over 30 years of industry experience, 4,000+ customers and more than one million users across 70+ countries, iManage is a recognized leader in knowledge
+work technology. Our customers include some of the world’s largest law firms, financial institutions, and global corporations.
+Headquartered in Chicago, with teams across the UK, US, Canada, India and Australia, we’re a growing global business with an ambitious vision for the future of
+AI and knowledge work.
+Our culture is built around ownership, continuous learning, collaboration, respect, and putting customers first. We’re passionate about creating an environment
+where talented people can make an impact, develop their careers, and help shape what’s next.
+Whoever you are, whatever you do, however you work, make it mean something at iManage.
+What is iManage U?
+iManage U provides students the chance to experience a dynamic, rapid growth technology company firsthand. iManage will provide a structured program which
+delivers project-based activities, improved knowledge of business fundamentals, tackling complex problem solving, collaboration, team building, and some fun
+experiences along the way!
+This internship will be based out of our downtown Chicago office, with activities requiring in-person presence.
+Goals Of The Program
+- iM Making An Impact: Leave your mark on your team by owning and completing assigned projects
+- iM A Mentee: Learn from teammates across departments & gain perspectives from a diversity of people
+- iM A Connector: Meet & connect with as many interns and iManage employees as possible
+- iM Inspired: Learn from our leadership team and ask questions during our lunch and learns
+- iM Social: Enjoy intern events, and everything iManage has to offer this summer
+Being an Applied AI Intern at iManage means…
+You are excited about joining forces with a multi-disciplinary team of AI engineers and data and machine learning scientists. As an AI intern on our team,
+you’ll be working on researching and applying cutting edge Gen AI algorithms and using Natural Language Processing (NLP) methods to work on some of our most
+interesting problems using expertly curated datasets.
+You operate with a data-focused mindset, and so you will have the opportunity to experiment with our datasets and contribute to a special project. You will rely
+on Python and its data science ecosystem, using various NLP methods, to rigorously measure our product quality, improve enterprise products, and understand the
+behavior of end-users.
+Hear more about the opportunity from our Senior Manager: "On this team, you are eliminating some of the manual tasks of our knowledge workers. You'll be doing
+work outside of the textbook and really activate the creative thinking to achieve great things."
+iM Responsible For…
+- Performing exploratory analyses on text corpora, developing preprocessing pipelines for training data, and generating hypotheses to optimize model performance
+and fine-tuning strategies
+- Designing and implementing prompt engineering frameworks to enhance LLM outputs, including few-shot learning approaches and chain-of-thought reasoning
+techniques
+- Maintaining highest quality standards through process to identify and correct mistakes and inconsistencies in processes
+- Fine-tuning language models for NLP tasks using transformer architectures, advanced algorithms and software tools
+- Conducting cutting-edge research experiments on novel AI methodologies that inform product strategy and model development roadmaps
+iM Qualified Because I have…
+- Proficiency in data structures, algorithms, and statistics
+- A current enrollment in a PhD or Master's program specializing in machine learning, data science, artificial intelligence, computer science, statistics, or a
+related field
+- Used Python packages to extract, structure, classify, and analyze text data
+- Solid knowledge of foundational machine and deep learning concepts
+- Foundational understanding of Generative AI concepts
+- Knowledge of the theory and practice of standard NLP tasks and models
+- A passion to learn and improve within the company and share knowledge with colleagues
+Bonus points if you have..
+- Used/Built programs that use PyTorch
+This is a paid internship with an hourly rate of $45.
+Equal Opportunity & Privacy
+iManage is an equal opportunity employer. We provide equal employment opportunities to all employees and applicants without regard to race, color, religion,
+age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other protected
+characteristic.
+We are committed to building a diverse and inclusive team. Studies show that members of underrepresented groups often apply only when they meet all
+qualifications. If you are excited about this role but your experience does not align perfectly with every requirement, we encourage you to apply.
+To ensure a quality experience for all candidates, we limit applications to two positions within any 30-day period.
+See our recruitment privacy statement for information on how we handle your personal data and how we use AI in our recruiting process. For any additional
+questions, please send them to careers@imanage.com.

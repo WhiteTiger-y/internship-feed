@@ -1,0 +1,48 @@
+Role Summary
+We are looking for an intern to join the Data Mining team to tackle one of the highest-leverage bottlenecks in autonomous vehicle development: training and
+evaluation compute efficiency. As we scale our autonomous fleet, demand for GPU capacity is accelerating. Teams continuously train, tune, and evaluate models,
+but the connection between compute spend and model outcomes remains scattered across logs and individual workflows.
+In this role, you will build a Knowledge Graph that unifies our training and evaluation telemetry. It links datasets, model architectures, hyperparameters, GPU
+allocations, cost, and eval metrics. You will mine the graph for places we can recover GPU capacity without sacrificing model quality. You will pilot the system
+on a core on-vehicle perception model and partner closely with ML Infrastructure and Autonomy, with the goal of scaling the schema and tooling across the
+broader autonomy stack.
+Responsibilities
+- Build a queryable Training & Eval Knowledge Graph that links each training and evaluation run to its dataset, model architecture, hyperparameters, GPU type
+and count, duration, cost, and eval metrics.
+- Partner with the ML Infra Platform team to ingest historical training logs and connect the graph to existing data lineage pipelines.
+- Query the graph for wasted compute: redundant or overlapping runs, over-provisioned jobs that can run on fewer or lower-tier GPUs, and cheaper configurations
+that reach nearly the same eval performance.
+- Collaborate with Autonomy teams to validate those findings on model experiments and write a ranked report of compute-saving opportunities, in GPU-hours and
+dollars.
+Required Skills
+- Python for data processing and analysis.
+- Coursework or projects in machine learning, including training setup, hyperparameters, and eval metrics.
+- Familiarity with training and evaluation workflows, including how datasets and hardware choices affect performance, runtime, and cost.
+- Coursework or projects that represent records as embeddings and use a vector database, clustering, and semantic similarity search.
+- Clear communication, and comfort working with infrastructure and modeling teams to turn run data into concrete recommendations.
+Preferred Skills
+- Currently pursuing a PhD degree in Computer Science, Computer Engineering, Machine Learning, Robotics, or a related field
+- Familiarity with ontologies, and with using an ontology to build a knowledge graph that links datasets, models, runs, and metrics.
+- Familiarity with GPU compute fundamentals, distributed training in PyTorch, or ML profiling and telemetry tools.
+- Experience with cluster schedulers such as Spark or Ray.
+- Prior internship or research experience in ML infrastructure, MLOps, or large-scale data engineering.
+- Project or research experience with foundation model training and evaluation.
+Note : This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled.
+Motional is a driverless technology company making autonomous vehicles a safe, reliable, and accessible reality. We’re driven by something more.
+Our journey is always people first.
+We aren't just developing driverless cars; we're creating safer roadways, more equitable transportation options, and making our communities better places to
+live, work, and connect. Our team is made up of engineers, researchers, innovators, dreamers and doers, who are creating a technology with the potential to
+transform the way we move.
+Higher purpose, greater impact.
+We’re creating first-of-its-kind technology that will transform transportation. To do so successfully, we must design for everyone in our cities and on our
+roads. We believe in building a great place to work through a progressive, global culture that is diverse, inclusive, and ensures people feel valued at every
+level of the organization. Diversity helps us to see the world differently; it’s not only good for our business, it’s the right thing to do.
+Scale up, not starting up.
+Our team is behind some of the industry's largest leaps forward, including the first fully-autonomous cross-country drive in the U.S, the launch of the world's
+first robotaxi pilot, and operation of the world's longest-standing public robotaxi fleet. We’re driven to scale; we’re moving towards commercialization of our
+technology, and we need team members who are ready to embrace change and challenges.
+Formed as a joint venture between Hyundai Motor Group and Aptiv, Motional is fundamentally changing how people move through their lives. Headquartered in
+Boston, Motional has operations in the U.S and Asia. For more information, visit www.Motional.com and follow us on Twitter , LinkedIn , Instagram and YouTube .
+Motional AD Inc. is an EOE. We celebrate diversity and are committed to creating an inclusive environment for all employees. To comply with Federal Law, we
+participate in E-Verify. All newly-hired employees are queried through this electronic system established by the DHS and the SSA to verify their identity and
+employment eligibility.

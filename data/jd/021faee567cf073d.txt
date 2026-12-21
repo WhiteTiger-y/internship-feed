@@ -1,0 +1,52 @@
+Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2
+billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect
+with communities in a more authentic way.
+The community you will join:
+Airbnb is seeking a Data Science Intern to join the Guest & Host Data Science team for a summer internship opportunity from May 24, 2027 - August 13, 2027.
+You will join a collaborative team of data scientists, analysts, engineers, product managers and designers who build innovative products for Airbnb guests and
+hosts. Your core team will consist of data scientists within the Guest & Host Data Science organization, who develop models, measurement frameworks,
+foundational data products, and intelligence to improve and shape Airbnb marketplace and product.
+The difference you will make:
+As a data science intern on the team, you will directly impact the Airbnb user community and marketplace with the data products and insights you deliver. Your
+work may range from building models to understand the impact of supply and demand on marketplace outcomes, to applying causal inference methods to measure the
+impact of a new pricing guidance tool, to generating destination recommendations based on our understanding of guest travel preferences.
+The internship experience:
+As an intern, you’ll be integrated into a team where you’ll contribute to challenging projects. Your manager, team, and our incredible employee community will
+strive to be superhosts to you during the summer. We provide the support, mentorship, fun, and real world experience needed to accelerate your learning and make
+a real impact on our product, as Airbnb revolutionizes connection, belonging, and travel. You can expect to:
+- Build relationships with cross-functional partners across Product, Design, Engineering, and Analytics to drive collaboration and innovation.
+- Contribute directly to the development and launch of data-driven products and models, leveraging AI tools to enhance efficiency and impact.
+- Write software in Python, SQL, or R to model, simulate, and measure the impact of new features, applying advanced causal inference techniques where necessary.
+- Analyze structured or unstructured data to uncover meaningful insights and craft actionable proposals that help shape strategy.
+- Communicate learnings to leaders and stakeholders in a clear, compelling manner that drives informed data-driven decision making.
+- Seek and provide feedback throughout the internship
+- Actively participate in and contribute to the Data Science org and broader Airbnb community
+Your expertise:
+This opportunity is for full-time Doctorate students enrolled at a nationally-accredited university in the United States graduating between December 2027 - June
+2028 with the following background:
+- Studying economics, statistics, or a related field.
+- Experience with experimentation, causal observational analysis, and machine learning techniques.
+- Strong coding skills in SQL and either Python or R.
+- Strong oral and written communication skills - an ability to communicate complex technical concepts to a non-technical audience.
+- Strategic thinker with a passion for innovation and problem-solving.
+- Demonstrated interest in high growth, technology, and/or hospitality companies.
+- Authorization to work in the United States is required.
+Your Location:
+Due to the nature of this position, the successful applicant will need to be based in San Francisco to be able to conduct their work and will be expected to
+work from the office at least three times per week. Additional in-person attendance for team meetings or offsites may be required as needed. Domestic relocation
+support will be provided for eligible candidates open to relocating.
+How we’ll take care of you:
+Our job titles may span more than one career or degree level. This role may also be eligible for benefits and Employee Travel Credits.
+Currency: USD Pay Rate: $4500 biweekly
+Equal Employment Opportunity:
+Airbnb values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered
+without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender
+identity, gender expression, sexual orientation, or any other legally protected characteristic.
+Reasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you
+need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
+A Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be
+true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @
+airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app
+information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as
+a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you
+do not believe an individual is actually affiliated with Airbnb.

@@ -1,0 +1,24 @@
+Introduction
+At IBM Research, we are the innovation engine of IBM. Exploring what’s next in computing and shaping the technologies the world will rely on tomorrow. From
+advancing AI and hybrid cloud to pioneering practical quantum computing, we anticipate challenges and unlock new opportunities for clients, partners, and
+society. Working in Research means joining a team that accelerates discovery at the intersection of high-performance computing, AI, quantum, and cloud. You’ll
+collaborate with leading scientists, engineers, and visionaries to push boundaries and turn ideas into reality. With a culture built on curiosity, creativity,
+and collaboration, IBM Research offers the opportunity to grow your career while contributing to breakthroughs that transform industries and change the world.
+Your Role And Responsibilities
+As a theoretical research scientist with IBM Quantum, your job will be to advance the field of quantum computing by investigating topics of theoretical
+importance to fault tolerant quantum computations. Areas of research include quantum error correction, decoding theory, fault tolerant algorithms, information
+theory, and compilation.
+Preferred Education
+Doctorate Degree
+Required Technical And Professional Expertise
+- Experience in academic graduate program related to applicable area of quantum computing, such as error correction, fault tolerant algorithms, information
+theory, decoding theory, or compilation.
+- Coursework or projects in applicable area.
+- Demonstrated experience performing theoretical research.
+- Experience with one or more general purpose programming languages such as Python.
+- Passion for solving problems of strategic interest to IBM's roadmap for fault-tolerant quantum computing.
+Preferred Technical And Professional Experience
+- Strong publication record in high-impact journals.
+- Programming experience in core & scientific language (e.g. python, numpy, scipy, matplotlib) and Qiskit.
+- Familiarity with Git and/or Github.
+- Familiarity with AI tooling for research.

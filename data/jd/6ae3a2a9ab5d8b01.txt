@@ -1,0 +1,68 @@
+At Genmab, we are dedicated to building extra[not]ordinary® futures, together, by developing antibody products and groundbreaking, knock-your-socks-off KYSO
+antibody medicines® that change lives and the future of cancer treatment and serious diseases. We strive to create, champion and maintain a global workplace
+where individuals’ unique contributions are valued and drive innovative solutions to meet the needs of our patients, care partners, families and employees.
+Our people are compassionate, candid, and purposeful, and our business is innovative and rooted in science. We believe that being proudly authentic and
+determined to be our best is essential to fulfilling our purpose. Yes, our work is incredibly serious and impactful, but we have big ambitions, bring a ton of
+care to pursuing them, and have a lot of fun while doing so.
+Does this inspire you and feel like a fit? Then we would love to have you join us!
+Job Title
+Clinical Pharmacology and Quantitative Science Intern (Programming/Computer Science)
+Why Genmab
+At Genmab, interns don’t just learn about the work - they help move it forward. Our internship program provides meaningful, hands-on experience through real
+projects that directly support our teams, business priorities, and mission to transform the lives of people with cancer and other serious diseases.
+From day one, interns are welcomed as part of the team and given opportunities to contribute, collaborate, and make an impact. Along the way, you’ll learn from
+talented colleagues and senior leaders, build new skills, expand your professional network, and gain exposure to the innovative work happening across Genmab.
+We’re always looking for smart, curious, purpose-led people who are ready to bring fresh perspectives and bold ideas. Explore our website to learn more about
+Genmab and how you could play a role in our bold, extra[not]ordinary® future.
+Job Overview
+The Clinical Pharmacology and Quantitative Science Intern supports Genmab’s model-informed drug development by designing and prototyping a unified analytics
+platform during a 10-week summer internship.
+The intern will work closely with colleagues to develop a platform which integrates data ingestion, noncompartmental analysis (NCA), population PK model
+exploration and fitting, simulation, and exposure–response visualization.
+Working closely with partners both within Clinical Pharmacology and across other functions the intern will benchmark the prototype on an internal dataset to
+assess speed and usability, delivering a functional tool that accelerates exploratory analyses and supports decision making.
+What You’ll Do
+- Design and prototype a modular PMX dashboard in R Shiny or Python Dash integrating data ingestion, NCA, popPK model exploration/fitting, simulation, and
+exposure–response visualization.
+- Implement a stable, deterministic development environment making use of deterministic package implementation (i.e. RENV) and task runners (i.e. Make/targets)
+to improve reliability, reproducibility, scalability and efficiency of the overall workflow.
+- Build data integration and I/O processes: standardized data ingestion, metadata/provenance capture, and reusable adapters for common clinical/PK file formats
+- Design validation and testing strategy: unit, integration, and end-to-end tests (testthat).
+- Design framework to enable rapid QC turn around of figures and tables produced
+- Implement observability and performance practices: structured logging, robust error handling, profiling/benchmarking on an internal dataset, and UX
+responsiveness checks to meet practical performance needs.
+Required Qualifications, Capabilities And Skills
+- Enrollment in a Master’s or PhD program in Statistics, Pharmacology/Pharmacometrics, Computer Science, Bioinformatics, Biomedical Engineering, or a related
+field.
+- Experience with open-source programming languages, such as R.
+- Familiarity with GUI or dashboard development, such as Shiny
+- Understanding of AWS
+- Strong analytical and problem-solving abilities.
+- Excellent written and verbal communication skills.
+- Ability to work independently and as part of a collaborative team.
+- High attention to detail and commitment to quality work.
+- Genuine interest in clinical research and drug development.
+Preferred Qualifications, Capabilities And Skills
+- Effective communication and collaboration skills
+- Ability to work independently as well as within a collaborative and cross functional team
+- Familiarity with clinical data and pharmacological modelingAttention to detail and strong documentation and writing skills
+General Intern Information – Date/Location/Schedule
+Internships will take place over 10 weeks from June – August 2027. This role will be based in Princeton, NJ and operate on a required hybrid schedule – 3 days
+in the office and 2 days remote per week. This role is not eligible for work visa sponsorship at the time of the application or in the future.
+What’s next?
+Help us learn about you by submitting a complete and thoughtful application, which includes your resume. Your application and resume are a way for us to
+initially get to know you, so it’s important to complete all relevant questions to ensure we have as much information about you as possible.
+Every application matters to us, and we’ll carefully review each submission as quickly as possible to see if your qualifications align with the role. While
+we’re unable to provide individual updates, rest assured that we’re working diligently to move through the process efficiently.If you move forward in the
+process, you’ll receive an email invitation to connect with us and dive deeper into this exciting opportunity.
+The final stage will bring selected candidates meeting directly with our hiring teams, where you’ll have the chance to showcase your potential. We are committed
+to keeping you informed and will share decisions with all candidates as soon as we are able. We can't wait to see where this journey takes you!
+About Genmab
+Genmab is an international biotechnology company with a core purpose to improve the lives of patients through innovative and differentiated antibody
+therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented next-generation antibody technology platforms and harnessed
+translational, quantitative and data sciences, resulting in a proprietary pipeline including bispecific T-cell engagers, antibody-drug conjugates, next-
+generation immune checkpoint modulators and effector function-enhanced antibodies. By 2030, Genmab’s vision is to transform the lives of people with cancer and
+other serious diseases with Knock-Your-Socks-Off (KYSO®) antibody medicines.
+Established in 1999, Genmab is headquartered in Copenhagen, Denmark with international presence across North America, Europe and Asia Pacific. For more
+information, please visit Genmab.com and follow us on LinkedIn and X.
+Genmab is committed to protecting your personal data and privacy. Please see our privacy policy 

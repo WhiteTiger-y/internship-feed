@@ -1,0 +1,39 @@
+2027 Summer Intern - Structure & Simulation (AIDD) Department Summary Join Genentech’s AI for Drug Discovery (AIDD) Structure & Simulation team for a 6-month
+research internship developing new machine learning methods for the design of therapeutic proteins. The project will build on a novel representation learning
+paradigm for representing protein structures, which draws on methods from computer vision. A primary objective of the internship will be to extend this
+framework to handle small molecules, as well as continue working on downstream applications of the representation learning model such as property prediction and
+protein-protein interaction prediction. You will work closely with other ML researchers and collaborate with computational scientists and protein engineers
+across AIDD. Your goal will be to develop original research suitable for publication at leading machine learning or computational biology venues, with the
+potential for internal application. This internship position is located in South San Francisco, on-site.. The Opportunity You will work on structure-based
+models for large and small molecules. Your responsibilities will include: Extending a framework for structure-based representation learning of proteins to
+include small molecules, and studying applications unlocked by this capability. Designing, implementing, training, and scaling structure-based ML models on
+GPU/HPC resources. Communicating results through regular presentations as well as a larger-format final presentation, and contributing to a research manuscript
+or other publication(s). Program Highlights Intensive 6 months full-time (40 hours per week) paid internship. Program start dates are in May/June (Summer). A
+stipend, based on location, will be provided to help alleviate costs associated with the internship. Ownership of challenging and impactful business-critical
+projects. Work with some of the most talented people in the biotechnology industry. Who You Are Required Education You must be currently enrolled in a degree
+program or have graduated within one year of your last degree, meeting one of the following criteria: Must be pursuing a Bachelor's Degree (enrolled student).
+Must have attained a Bachelor's Degree within the last year (not currently enrolled in a graduate program). Must be pursuing a Master's Degree (enrolled
+student). Must have attained a Master's Degree within the last year. Must be pursuing a PhD (enrolled student). Required Majors: Computer Science, Machine
+Learning / Artificial Intelligence, Computational Biology, Bioinformatics, Biophysics, Bioengineering, Applied Mathematics, Statistics, Physics, Chemistry,
+Biochemistry, or a related quantitative field. Required Skills Experience implementing and training deep learning models in Python using a framework such as
+PyTorch or JAX, through coursework, research, or projects. Ability to design experiments and interpret results. Curiosity about protein structure and drug
+discovery. No prior biology background is needed. Preferred Knowledge, Skills, and Qualifications Background in ML protein design & relevant domain knowledge
+for drug discovery. Experience with protein design tools and concepts (e.g., cofolding models, protein language models, de novo design) General familiarity with
+concepts in computer vision such as neural fields or gaussian splatting is a plus. Experience with GPU/HPC environments and good software practices (git,
+testing, reproducibility). Evidence of research contributions through publications, preprints, open-source contributions, or research projects. Excellent
+communication, collaboration, and interpersonal skills. Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage,
+and Passion. Relocation benefits are not available for this job posting. The expected salary range for this position based on the primary location of South San
+Franciscois $28.00 - $52.00 per hour. Actual pay will be determined based on experience, qualifications, geographic location, and other job-related factors
+permitted by law. This position also qualifies for paid holiday time off benefits. Genentech is an equal opportunity employer. It is our policy and practice to
+employ, promote, and otherwise treat any and all employees and applicants on the basis of merit, qualifications, and competence. The company's policy prohibits
+unlawful discrimination, including but not limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities status, and
+consistent with all federal, state, or local laws. If you have a disability and need an accommodation in relation to the online application process, please
+contact us by completing this form Accommodations for Applicants. Who We Are Genentech, a member of the Roche group and founder of the biotechnology industry,
+is dedicated to pursuing groundbreaking science to discover and develop medicines for people with serious and life-threatening diseases. To solve the world's
+most complex health challenges, we ask bigger questions that challenge our industry and the boundaries of science to transform society. Our transformational
+discoveries include the first targeted antibody for cancer and the first medicine for primary progressive multiple sclerosis. The next step is yours. To apply
+today, click on the "Apply for this job" button. Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise
+treat any and all employees and applicants on the basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination,
+including but not limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal,
+state, or local laws. If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this
+form Accommodations for Applicants.

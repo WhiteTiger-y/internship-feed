@@ -1,0 +1,49 @@
+Role Summary
+On Motional’s Motion Planning team, you will work at the intersection of machine learning and classical robotics to advance safe, reliable, and comfortable
+autonomous driving. In this role, you will research, develop, and evaluate learning-based and hybrid planning approaches—focusing on understanding model
+reliability, diagnosing failure modes, and improving planning performance through data-centric methods and closed-loop evaluation.
+This role sits at the intersection of applied research and production engineering, working closely with engineers and researchers across motion planning,
+prediction, simulation, safety, and vehicle control.
+Technical Scope
+- Develop data curation, sampling, distribution analysis, and simulation-based evaluation workflows to identify model weaknesses and drive measurable
+improvements in closed-loop driving performance.
+- Develop and evaluate methods for diagnosing learned motion planner reliability, including input/observation space analysis, uncertainty estimation, failure
+detection, and data-centric model improvement.
+- Run controlled experiments, retraining studies, and benchmarks on large-scale internal driving datasets and closed-loop simulation environments.
+- Explore and evaluate hybrid approaches that combine learned models with classical motion planning and trajectory generation techniques.
+- Write clean, modular, and well-tested code integrated into Motional’s shared ML planning and evaluation stack.
+Role Responsibilities
+- Formulate research hypotheses, design rigorous ablation studies, and clearly communicate experimental trade-offs and findings to peers and team leads.
+- Collaborate cross-functionally with teams working on motion planning, trajectory optimization, behavior prediction, safety, simulation, and vehicle control.
+- Document designs, datasets, evaluation metrics, and results in clear, reproducible formats.
+- Contribute to code and design reviews aligned with production engineering standards.
+What We’re Looking For
+- Currently pursuing PhD degree in Robotics, Computer Science, Machine Learning, Electrical Engineering, Mechanical Engineering, or a related technical field.
+- Strong proficiency in Python and PyTorch (or a comparable deep learning framework), with experience writing clean, tested software.
+- Solid background in machine learning and at least one of the following areas: learning-based planning (imitation learning / reinforcement learning),
+uncertainty estimation / out-of-distribution (OOD) detection, data-centric ML / active learning, or classical motion planning and control.
+- Demonstrated experience designing controlled experiments, analyzing failure modes, and iterating on ML models or datasets quantitatively.
+- Strong communication skills and ability to work effectively in a collaborative engineering team.
+- Nice to have: Experience with autonomous driving datasets or closed-loop simulators (e.g., nuPlan, CARLA, Waymax).
+- Nice to have: Familiarity with C++, classical trajectory optimization / MPC, or interfacing Python ML pipelines with C++ robotics stacks.
+- Nice to have: Experience with large-scale ML and data workflows (e.g., multi-GPU training, Ray, Parquet, Hydra).
+- Nice to have: Research track record or publications in top-tier robotics or ML venues (e.g., RSS, ICRA, CoRL, ICLR, ICML, NeurIPS, CVPR).
+Note : This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled.
+Motional is a driverless technology company making autonomous vehicles a safe, reliable, and accessible reality. We’re driven by something more.
+Our journey is always people first.
+We aren't just developing driverless cars; we're creating safer roadways, more equitable transportation options, and making our communities better places to
+live, work, and connect. Our team is made up of engineers, researchers, innovators, dreamers and doers, who are creating a technology with the potential to
+transform the way we move.
+Higher purpose, greater impact.
+We’re creating first-of-its-kind technology that will transform transportation. To do so successfully, we must design for everyone in our cities and on our
+roads. We believe in building a great place to work through a progressive, global culture that is diverse, inclusive, and ensures people feel valued at every
+level of the organization. Diversity helps us to see the world differently; it’s not only good for our business, it’s the right thing to do.
+Scale up, not starting up.
+Our team is behind some of the industry's largest leaps forward, including the first fully-autonomous cross-country drive in the U.S, the launch of the world's
+first robotaxi pilot, and operation of the world's longest-standing public robotaxi fleet. We’re driven to scale; we’re moving towards commercialization of our
+technology, and we need team members who are ready to embrace change and challenges.
+Formed as a joint venture between Hyundai Motor Group and Aptiv, Motional is fundamentally changing how people move through their lives. Headquartered in
+Boston, Motional has operations in the U.S and Asia. For more information, visit www.Motional.com and follow us on Twitter , LinkedIn , Instagram and YouTube .
+Motional AD Inc. is an EOE. We celebrate diversity and are committed to creating an inclusive environment for all employees. To comply with Federal Law, we
+participate in E-Verify. All newly-hired employees are queried through this electronic system established by the DHS and the SSA to verify their identity and
+employment eligibility.
