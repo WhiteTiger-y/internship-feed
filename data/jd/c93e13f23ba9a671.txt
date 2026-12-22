@@ -1,0 +1,31 @@
+Most robots repeat what they've been programmed to do. We want to see how much more they can handle.
+Lincode builds AI visual inspection systems for manufacturers in 14+ countries. We're looking for a hands-on Robotics Engineering Intern to join us at Newlab in
+Detroit and explore what happens when robots, tooling, and AI vision work together.
+You'll have CNC machines, drilling machines, and paint booths available in the lab, and you'll use them to build and test your own ideas.
+WHAT YOU'LL DO
+Set up, program, and test industrial robots
+Integrate and experiment with different end-of-arm tools (EOAT)
+Develop and refine how robots handle tools across a range of manufacturing applications
+Make fixtures, tooling, and test parts using CNC and drilling machines
+Prepare and paint parts in the paint booth
+Connect robots, PLCs, sensors, and vision systems into working cells
+Run trials, record results, and improve quickly
+WHAT YOU'LL BRING
+Working experience with PLCs: Allen-Bradley, Siemens, or Mitsubishi (internship, co-op, or project work counts)
+Knowledge of end-of-arm tooling, end effectors, or tool changers
+Ability to operate CNC and drilling machines, and to work in a paint booth
+Enrolled in or recently completed a degree in Robotics, Mechatronics, or Electrical, Mechanical, or Automation Engineering
+Good shop safety habits
+Clear communication and careful documentation
+Comfort in a lab, and the patience to try, fail, and try again
+NICE TO HAVE
+Experience with FANUC, ABB, KUKA, Yaskawa, or Universal Robots
+Python, ROS, or machine vision
+CAD/CAM and 3D printing
+📍 On-site at Newlab, Detroit, Michigan
+🗓️ Starts Monday, January 18, 2027
+⏳ Apply by Wednesday, January 6
+TO APPLY: Message me here on LinkedIn with your resume and a short video or description of something you've built, machined, or automated. We'd like to see your
+work, even if it's not polished.
+Know someone who'd love this? Tag them below. 👇
+#Robotics #Internship #Detroit #Automation #PLC #CNC #EOAT #Manufacturing #Newlab #physicalAI #smartfactory

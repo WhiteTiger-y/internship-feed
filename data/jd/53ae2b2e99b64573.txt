@@ -1,0 +1,43 @@
+The PyTorch on-device team develops ExecuTorch, enabling efficient and reliable execution of PyTorch models on resource-constrained devices such as mobile
+phones, wearables, robots, and embedded hardware. The team’s work spans model optimization, quantization, operator coverage, runtime design, and hardware-
+backend integration.We are seeking a Software Engineer with deep expertise in large language models, inference, and optimization. This role will focus on
+designing and adapting models for specific hardware targets, working across model architectures, runtimes, compilers, and accelerators to make advanced AI
+workloads practical beyond the data center. Experience in robotics or embodied AI is preferred but not required.Our internships are twelve (12) to twenty four
+(24) weeks long, and we have various start dates throughout the year.
+Research Scientist Intern, PyTorch On-Device (PhD) Responsibilities:
+- Optimize models for latency, memory, power, accuracy, and throughput.
+- Develop techniques spanning quantization, model compression, efficient attention, and KV-cache optimization.
+- Develop and evaluate techniques for running models efficiently on edge hardware.
+- Integrate and benchmark hardware backends and accelerators.
+- Contribute to ExecuTorch and the open-source on-device stack.
+Minimum Qualifications:
+- Currently has, or is in the process of obtaining, a PhD in computer science, computer engineering, electrical engineering, or a related field
+- Must obtain work authorization in the country of employment at the time of hire and maintain ongoing work authorization during employment
+- Proficient in Python and C++
+- Experience with model optimization for constrained hardware
+Preferred Qualifications:
+- Experience with TinyML or quantization-aware training
+- Familiarity with on-device inference runtimes
+- Experience with ExecuTorch or another on-device inference runtime
+- Expertise in quantization, model compression, compilers, kernels, or hardware accelerators
+- Familiarity with Arm, Qualcomm, NXP, STMicroelectronics, NPUs, or Apple Neural Engine targets
+- Experience with robotics, autonomous systems, or embodied AI
+- Contributions to open-source machine-learning or systems projects
+About Meta:
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
+Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like
+augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help
+shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the
+rules of physics.
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin,
+sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual
+stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also
+consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in
+certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with
+applications for employment.
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or
+accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+$7,650/month to $12,667/month + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
+rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
+benefits. Learn more about benefits at Meta.

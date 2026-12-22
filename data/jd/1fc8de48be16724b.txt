@@ -1,0 +1,54 @@
+Work for Indiana
+Begin a fulfilling career with the State of Indiana by joining one of the largest employers in the state, offering a range of opportunities across 60+ agencies.
+At the state, you'll find competitive compensation, a robust benefits package and a commitment to work-life balance. Most importantly, you'll have the chance to
+make a real and measurable impact on the lives of Hoosiers across Indiana.
+About The Governor's Summer Internship Program
+The Governor’s Summer Internship Program (GSI) is designed to give college students real-world, hands-on experience in their desired field of study to enhance
+marketability upon graduation. Participation in the program will offer students a multitude of experiences including networking with state employees, resume
+building and soft skills workshops, agency head panels, and much more.
+About The Indiana Department Of Transportation
+The Indiana Department of Transportation (INDOT) provides a dynamic workplace that serves Indiana citizens, improves our state’s quality of life, and enhances
+its economic opportunity. INDOT has a number of innovative programs and projects, including Public-Private Partnerships, Green Initiatives, and cutting-edge
+uses of materials and assets. As part of the State of Indiana, INDOT offers a competitive total compensation package, as well as outstanding work/life balance.
+Whether you are an established professional in the transportation field or just starting your career, INDOT has exciting and challenging opportunities for you.
+Role Overview
+This position will serve as a Data Science Intern for the Business Analytics & Visualization Division of the Indiana Department of Transportation . The Intern
+will be responsible for a variety of d ivision projects and support. The objective of the position is to provide a valuable learning experience for the in tern,
+as well as to assist the a gency in completing their assignments and responsibilities. The Intern will report to Bryan Chisholm .
+Compensation
+The hourly pay rate for this position is $16.24 for current undergraduate students and $17.24 for individuals who have earned a bachelor's degree.
+A Day In The Life
+The essential functions of this role are as follows:
+- Support artificial intelligence and machine-learning initiatives focused on transportation asset identification and condition assessment, including traffic
+signs, guardrails, potholes, and pavement cracks.
+- Prepare and label roadway imagery used to train and evaluate asset-classification models, applying MUTCD sign classifications and coordinating with subject-
+matter experts when classifications require clarification.
+- Use cloud-based data science tools, including Google Cloud Platform and Google Colab, to develop, run, and assess AI/ML experiments and classification
+workflows.
+- Collaborate with INDOT staff, consultants, and fellow interns through project check-ins, technical reviews, and team meetings to communicate progress and
+support project deliverables.
+- Other duties as assigned.
+The job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee.
+Other duties, responsibilities and activities may change or be assigned at any time.
+What You'll Need For Success
+- Must be currently enrolled as an undergraduate or graduate with an accredited post-secondary institution and have completed at least one (1) year of
+undergraduate education.
+- Working towards a Bachelor Degree in Computer Science or a related field.
+- Relevant work experience preferred.
+- Basic knowledge of the mission and role of INDOT.
+- Basic understanding of state policies, procedures, rules, and regulations.
+- Knowledge of state government structure, administrative procedures, and the legislative process.
+- Ability to research, draft, and edit data and reports.
+- Analytical skills.
+- Ability to handle multiple projects.
+- Ability to operate computer tools.
+- Good research and writing skills.
+- Good interpersonal and communication skills suitable for a wide variety of contacts.
+- Confidence and ability to learn on the job and adapt quickly to changing circumstances.
+Benefits Of Employment With The State Of Indiana
+This seasonal position does not offer benefits and is limited to 180 working days in an eleven (11) month continuous period.
+Equal Employment Opportunity
+The State of Indiana is an Equal Opportunity Employer and is committed to recruiting, selecting, developing, and promoting employees based on individual ability
+and job performance. Reasonable accommodations may be available to enable individuals with disabilities to complete the application and interview process as
+well as perform the essential functions of a role. If you require reasonable accommodations to complete this application, you can request assistance by
+contacting the Indiana State Personnel Department at jobs@spd.IN.gov .

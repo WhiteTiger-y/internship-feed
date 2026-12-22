@@ -1,0 +1,43 @@
+About the Internship
+We are seeking a detail-oriented, analytical college student to join our team as a Business & Data Analytics Intern for the Summer . In this role, you will have
+the opportunity to gain hands-on experience supporting business operations, human resources, strategic initiatives, and data-driven decision-making within the
+Port Department. Working alongside experienced professionals, you will help collect, analyze, and interpret data to identify workforce trends, measure
+performance, and develop insights that support operational efficiency and business improvements.
+The Port of New York and New Jersey is the gateway to one of the most concentrated consumer markets in North America and the largest port on the East Coast. Our
+ability to efficiently move goods into the hands of consumers gives us a competitive edge, attracting approximately 72% of first port-of-call vessels serving
+the East Coast .
+Responsibilities
+- Design, build, and maintain interactive visual dashboards in Power BI and Tableau to track key HR and business metrics .
+- Extract, audit, and clean datasets from our HRIS platform and other internal databases to ensure high data integrity and accuracy
+- Use Python and Advanced Excel to perform trend analysis, automate recurring reporting tasks, and manipulate large datasets
+- Partner with department leads to fulfill custom data requests and present clear, digestible summaries to non-technical stakeholders
+- Assist with organizing, maintaining, and updating the department’s SharePoint site, ensuring documents, reports, data resources, and other departmental
+materials are accurately categorized, easily accessible, and kept current
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in Data Analytics, Human Resources, Information Systems, Statistics, Economics, Business, or related discipline
+- Currently enrolled as an undergraduate with at least two years of completed coursework .
+Desired Qualifications
+- Excel Proficiency: Strong working knowledge of Microsoft Excel, including Pivot Tables, VLOOKUP/XLOOKUP, conditional formatting, and data visualization .
+- BI & Visualization Tools: Academic, project, or prior internship experience building dashboards in Power BI and/or Tableau
+- Foundational experience using Python for data cleaning, manipulation, or basic analysis .
+- Strong attention to detail, problem-solving mindset, and the ability to handle sensitive employee information with strict confidentiality
+- Familiarity with SQL or relational database structures.
+Internship Details
+- The start date will be Thursday, June 3 , 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 2 7 , 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

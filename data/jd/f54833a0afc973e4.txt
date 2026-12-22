@@ -1,0 +1,45 @@
+The Enterprise Collaboration, AI, and Web Services (ECAWS) team delivers web applications and collaboration technologies that support the Laboratory’s technical
+mission and daily operations. The team develops and maintains enterprise solutions, including intranet platforms, document management systems such as
+SharePoint, the Laboratory’s external website, Atlassian tools (Confluence and Jira), electronic forms, and enterprise search capabilities.
+ECAWS also supports Drupal website development, user experience design, internal and external websites, and business application integration through web
+services. Additionally, the team incorporates emerging technologies, including generative artificial intelligence (AI), to improve productivity and efficiency
+across the Laboratory.
+Position Description
+The Applied AI Engineer co-op will assist the Integration/Applied AI Development team in the design and development of data pipelines, integrations, and API
+development for web and standalone platforms or applications.
+Additional Job Duties & Responsibilities
+- Creates the design of integrations across systems (including AI agents) with assistance from team.
+- Builds pipelines for extract, transform, and load through APIs of various corporate data sources.
+- Codes API endpoints to specification for both agentic tools and application use cases.
+- Participates in all phases of software development, including requirements analysis, code reviews, testing, and documentation.
+- Helps maintain and modify existing deployed API solutions, meeting business needs.
+- Meets expected standards such as accuracy, thoroughness and correctness in all assigned work.
+Preferred Qualifications
+- Understanding of web software development technologies including basic HTML, CSS, JavaScript; libraries and frameworks and RESTful APIs
+- Foundational Java and/or Python language development experience
+- Foundational AI/ML Ops experience
+- Understanding of MCP or A2A protocols
+- Experience with databases (Oracle, MySQL, MongoDB, etc.)
+- Experience with agile software development methodology and tools such as JIRA, Confluence, Git
+- Experience with UNIX/Linux, shell scripting, Perl, or PowerShell
+- Working knowledge of software code development tools (Microsoft Visual Studio Code, OpenCode, Cursor or similar)
+- Nice to have: familiarity with MCP concepts, API gateways such as Boomi or Mulesoft
+Education
+Working on Bachelor's or Master’s Degree in Computer Science, Information Systems, or other related field.
+Compensation
+Freshman year completed: $25.50/hour
+Sophomore year completed: $27.50/hour
+Junior year completed: $29.50/hour
+4th year of 5-year program completed, no degree conferred: $32.50/hour
+Bachelors completed: $34.50/hour
+Bachelors + 1, one year of graduate study completed: $36.50/hour
+Bachelors + 2, two years of graduate study completed: $38.00/hour
+MS completed: $39.00/hour
+MS + 1, one year of graduate study completed after the MS: $41.00/hour
+MS + 2, two years of graduate study completed after the MS: $42.50/hour
+MS + 3, three years of graduate study completed after the MS: $43.50/hour
+Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance.
+MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be
+discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status,
+or genetic information; U.S. citizenship is required.
+Requisition ID: 43880

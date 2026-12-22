@@ -1,0 +1,45 @@
+At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for people around the world, knowing that
+every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex
+challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve. This is hard,
+urgent, selfless work—but it’s work worth doing. If you’re driven by purpose and ready to bring your best to work that truly matters for patients, we invite you
+to join us. Organization Overview At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for
+people around the world, knowing that every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees
+around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the
+communities we serve. This is hard, urgent, selfless work—but it’s work worth doing. If you’re driven by purpose and ready to bring your best to work that truly
+matters for patients, we invite you to join us. Functional Overview You will join the Clinical and Development area within Lilly’s Advanced Intelligence &
+Research organization, where we build and deliver advanced AI and data science solutions that accelerate clinical development and improve decision-making across
+the drug development lifecycle. This internship sits within our work on foundation models for clinical imaging. The intern will help develop and evaluate
+imaging-based AI models that learn rich, generalizable representations from diverse clinical imaging and related data. The project may involve multiple imaging
+modalities, including MRI, PET, CT, ultrasound, digital pathology, retinal imaging, and other clinical imaging data. Applications may span multiple therapeutic
+areas, including neuroscience, cardiometabolic health (CMH), immunology, oncology, and other areas aligned with Lilly research priorities. As an intern, you
+will be assigned a scoped project with real business impact and will work alongside experienced research scientists. Key areas of work may include developing,
+adapting, or fine-tuning foundation models for clinical imaging; integrating imaging-derived representations with clinical, biomarker, longitudinal, or other
+relevant data; applying models to prediction, characterization, stratification, or risk-assessment tasks across therapeutic areas; evaluating model performance,
+robustness, generalizability, and scientific interpretability; partnering with clinical, imaging, and scientific collaborators; and staying current with
+advances in foundation models and clinical imaging AI. Lilly internships run for 12 continuous weeks over the summer. Each intern actively contributes to the
+organization, builds a comprehensive understanding of the pharmaceutical industry, and takes part in professional development and social events throughout the
+summer. At the conclusion of the internship, each intern presents their project highlights, findings, recommendations, and accomplishments to senior leaders and
+stakeholders. As part of Lilly's commitment to innovation, interns will have the opportunity to build fluency with AI tools used across the business. We expect
+interns to approach these tools with curiosity, apply critical thinking to AI-assisted work, and always prioritize accuracy, confidentiality, and ethical
+standards in how they use them. Basic Qualifications Currently enrolled in and pursuing a PhD in Computer Science, Computational Biology, Operations Research,
+Statistics, Biostatistics, Mathematics/Applied Math, or similar quantitative field. At least three years of completed graduate work, with foundational knowledge
+of machine learning, deep learning, medical imaging, or statistical modeling and hands-on experience programming in Python. Additional Functional Job Skills &
+Preference Deep knowledge of machine learning and deep learning methods relevant to medical imaging, including representation learning, self-supervised
+learning, multimodal learning, transfer learning, model evaluation, and uncertainty or risk prediction. Experience developing, fine-tuning, or applying
+foundation models to clinical imaging data, including modalities such as MRI, PET, CT, ultrasound, digital pathology, retinal imaging, or related imaging
+domains across therapeutic areas. Familiarity with clinical, imaging, biomarker, or longitudinal healthcare data and the challenges of missingness, data
+quality, harmonization across studies, and generalization across patient populations. Strong programming skills in Python and/or R, and comfort with modern ML
+and statistical modeling. Ability to translate methodological choices and insights for clinical and business stakeholders, with strong written and verbal
+communication. Prior research or internship experience applying foundation models, clinical imaging AI, multimodal learning, or advanced deep learning methods
+to biomedical, healthcare, or life sciences problems. Prior experience using AI tools (e.g., generative AI platforms, automation tools, or AI-assisted
+research/analytics tools) in an academic, project, or work setting. Additional Information This is a hands-on research and applied machine learning internship
+focused on foundation models for clinical imaging. Projects may support research across neuroscience, CMH, immunology, oncology, and other therapeutic areas.
+Lilly arranges various intern activities including sporting events, dinners, lunch and learns, volunteer activities etc. to provide opportunities for
+socializing, professional development, and learning more about Lilly. Interns will receive 1 week of paid time off during the Lilly summer shut-down (July 5th –
+July 9th) 1:1 mentoring from an experienced professional in the function Interns will receive a competitive salary and free parking at their work site, as well
+as access to Lilly’s LIFE fitness center, bike garage, and many other discounts If the intern's job position requires a move from another location, Lilly will
+provide subsidized housing Lilly is dedicated to helping individuals with disabilities to actively engage in the workforce, ensuring equal opportunities when
+vying for positions. If you require accommodation to submit a resume for a position at Lilly, please complete the accommodation request form
+(https://careers.lilly.com/us/en/workplace-accommodation) for further assistance. Please note this is for individuals to request an accommodation as part of the
+application process and any other correspondence will not receive a response. Lilly is proud to be an EEO Employer and does not discriminate on the basis of
+age, race, color, religion, gender identity, sex, gender expression, sexual orientation

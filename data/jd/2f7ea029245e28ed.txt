@@ -1,0 +1,41 @@
+The Position
+2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology
+Department Summary
+We are seeking a motivated summer intern to investigate the mechanisms that control T cell state in response to T cell engagers. The intern will perform single-
+cell experiments to characterize T cell state changes after T cell engager treatment and to understand how co-stimulation can reverse T cell exhaustion. The
+intern will also use computational tools, including single-cell analysis, to infer gene regulatory networks and identify regulators of T cell states.
+This internship position is located in South San Francisco-Onsite
+The Opportunity
+- Investigate the mechanisms that control T cell state in response to T cell engagers.
+- Perform single-cell experiments to characterize T cell state changes after T cell engager treatment and to understand how co-stimulation can reverse T cell
+exhaustion.
+- Use computational tools, including single-cell analysis, to infer gene regulatory networks and identify regulators of T cell states.
+Program Highlights
+- Intensive 6 months, full-time (40 hours per week) paid internship.
+- Program start dates are in May/June.
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education:
+You must be currently enrolled in a degree program or have graduated within one year of your last degree, meeting one of the following criteria:
+- Must be pursuing a PhD (enrolled student).
+- Must have attained a PhD within the last year.
+Required Majors: Cancer Biology, Immunology, Computational Biology, Statistics or related field.
+Required Skills
+- Experience with single-cell library preparation
+- Experience with single-cell analysis (data integration) and bulk RNA-seq analysis.
+- A good knowledge of cancer biology, or cancer immunology
+- Proficiency in R and Python
+Preferred Knowledge, Skills, And Qualifications
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of South San Francisco is. $47.00 -$52.00 per hour. Actual pay will be determined
+based on experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off
+benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

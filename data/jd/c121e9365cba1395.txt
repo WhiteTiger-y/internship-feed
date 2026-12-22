@@ -1,0 +1,49 @@
+Role Summary
+The ML Evaluation Intern will support the evaluation of large-scale perception and prediction models critical to our autonomous driving capabilities. This role
+involves working with machine learning evaluation metrics, statistical analysis, and large-scale data processing workflows to assess autonomous vehicle
+performance.
+At Motional, large-scale evaluation plays a critical role in delivering our ML-centered autonomous driving vehicle. Our robo-taxi ML models and software are
+developed by hundreds of developers and deployed multiple times a day – The Ground Truth Regression team provides the large-scale perception evaluation
+framework used to evaluate all changes to perception which can impact the autonomous vehicle’s behavior. The team develops the full stack – AWS Kubernetes
+orchestration framework, ReSimulation, model metrics, evaluation and regression gating reports, and deep dive analysis UIs. The team works together with all
+other perception and ML teams to develop the metrics and analyze results.
+Responsibilities
+- Work with ML Engineers and Autonomy Software Developers in developing new metrics and KPIs to evaluate autonomous vehicle performance.
+- Support large-scale model evaluation workflows to identify unintended effects of changes to ML models and software.
+- Work with annotation specialists to build high-quality evaluation datasets.
+- Provide statistical depth on model performance & generalization through rigorous error and change analysis.
+- Read, understand, and modify complex codebases written in Python and SQL.
+Required Skills
+- Currently pursuing a PhD degree in Computer Science, Data Science, Machine Learning, or a related field.
+- Coursework or project experience in machine learning, data mining, or statistical analysis.
+- Proficient in Python and scientific computing frameworks (e.g., NumPy, Pandas).
+- Familiarity with SQL.
+- Exposure to software development fundamentals such as data structures, Linux environments, version control, testing, and code review.
+- Strong problem-solving skills and willingness to learn new technologies.
+- Ability to work collaboratively in a team environment and communicate technical ideas clearly.
+Preferred Skills
+- Experience with cloud platforms (e.g., AWS) or containerized environments (e.g., Docker, Kubernetes).
+- Experience applying machine learning in the autonomous driving domain.
+- Experience with ML frameworks such as PyTorch, TensorFlow, or JAX.
+- Comfort reading and navigating existing C++ code.
+- Basic familiarity with modern web frameworks.
+- Publications or contributions to the AI/ML community
+Note : This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled.
+Motional is a driverless technology company making autonomous vehicles a safe, reliable, and accessible reality. We’re driven by something more.
+Our journey is always people first.
+We aren't just developing driverless cars; we're creating safer roadways, more equitable transportation options, and making our communities better places to
+live, work, and connect. Our team is made up of engineers, researchers, innovators, dreamers and doers, who are creating a technology with the potential to
+transform the way we move.
+Higher purpose, greater impact.
+We’re creating first-of-its-kind technology that will transform transportation. To do so successfully, we must design for everyone in our cities and on our
+roads. We believe in building a great place to work through a progressive, global culture that is diverse, inclusive, and ensures people feel valued at every
+level of the organization. Diversity helps us to see the world differently; it’s not only good for our business, it’s the right thing to do.
+Scale up, not starting up.
+Our team is behind some of the industry's largest leaps forward, including the first fully-autonomous cross-country drive in the U.S, the launch of the world's
+first robotaxi pilot, and operation of the world's longest-standing public robotaxi fleet. We’re driven to scale; we’re moving towards commercialization of our
+technology, and we need team members who are ready to embrace change and challenges.
+Formed as a joint venture between Hyundai Motor Group and Aptiv, Motional is fundamentally changing how people move through their lives. Headquartered in
+Boston, Motional has operations in the U.S and Asia. For more information, visit www.Motional.com and follow us on Twitter , LinkedIn , Instagram and YouTube .
+Motional AD Inc. is an EOE. We celebrate diversity and are committed to creating an inclusive environment for all employees. To comply with Federal Law, we
+participate in E-Verify. All newly-hired employees are queried through this electronic system established by the DHS and the SSA to verify their identity and
+employment eligibility.

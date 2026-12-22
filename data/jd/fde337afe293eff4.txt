@@ -1,0 +1,87 @@
+- Where we work
+- How we work
+- Culture
+- Students
+- Hiring Process
+- Life at Seagate
+VIEW PROFILE
+Search Jobs
+Job Description
+Apply Now
+Job Title:
+Physical Intelligence Engineering Intern - Summer 2027
+Posting Start Date:
+11/24/26
+Requisition Id:
+15693
+Job Description:
+About our group:
+The Photonics & Physical Intelligence (PPI) group at Seagate Research explores next-generation technologies at the intersection of robotics, sensing, artificial
+intelligence, photonics, and advanced manufacturing. Our team develops intelligent systems that perceive, understand, and interact with the physical world
+through the integration of sensors, machine learning, automation, and autonomous platforms.
+We are seeking a highly motivated Physical Intelligence Engineering Intern to support the evaluation and testing of state-of-the-art robotics platforms within
+real-world Seagate environments. This internship provides an opportunity to work directly with cutting-edge autonomous systems while helping determine their
+suitability for future manufacturing and industrial applications.
+About the role - you will:
+- Assist in deploying and operating advanced robotic platforms within laboratory and manufacturing environments.
+- Develop test plans and evaluation methodologies for autonomous robots and intelligent machines.
+- Conduct experiments to assess robot performance, reliability, safety, navigation, manipulation, and environmental awareness capabilities.
+- Evaluate robot interactions with people, equipment, materials, and manufacturing processes.
+- Collect and analyze operational data to quantify system effectiveness and identify improvement opportunities.
+- Support integration of sensors, AI software, and robotic subsystems.
+- Document testing procedures, observations, and performance metrics.
+- Collaborate with manufacturing engineers, robotics researchers, AI engineers, and operational stakeholders.
+- Benchmark commercial robotics platforms against project requirements and use cases.
+- Present findings and recommendations to research and engineering leadership.
+INTERN PROJECT
+- Complete a unique internship project focused on evaluating next-generation robotics technologies for manufacturing applications.
+- Develop performance metrics and testing protocols for a selected robotics platform.
+- Execute structured robot evaluations in realistic operational environments.
+- Analyze performance data including navigation accuracy, obstacle avoidance, task execution, system reliability, and operational efficiency.
+- Identify gaps, limitations, and opportunities for improvement.
+- Recommend deployment scenarios and future development directions.
+- Present project findings and recommendations to the PPI team at the conclusion of the internship.
+About you:
+- Strong interest in robotics, automation, AI, intelligent systems, or industrial technologies.
+- Curious about how emerging technologies can transform manufacturing environments.
+- Strong analytical and technical problem-solving skills.
+- Effective verbal and written communication abilities.
+- Comfortable working with both hardware and software systems.
+- Ability to collaborate across multidisciplinary teams.
+- Self-motivated with strong organizational skills.
+- Willingness to work in laboratory and manufacturing environments.
+Your experience includes:
+- Coursework or project experience involving robotics, autonomous systems, AI, automation, controls, or sensing technologies.
+- Familiarity with robotic platforms such as mobile robots, robotic arms, autonomous vehicles, or collaborative robots (cobots).
+- Experience with Python, C++, ROS/ROS2, Linux, or related development environments.
+- Exposure to machine vision, machine learning, sensor integration, or industrial automation is desirable.
+- Experience with data analysis, experimentation, and performance evaluation.
+- Strong interest in emerging robotics technologies and their real-world deployment.
+- Pursuing a BS, MS, or PhD degree in Robotics, Mechanical Engineering, Electrical Engineering, Computer Engineering, Industrial Engineering, Computer Science,
+or a related discipline and must be returning to school for the Fall 2027 semester.
+Location:
+Our Shakopee campus is located 25 minutes southwest of Minneapolis in a setting with a rural vibe – it overlooks a horse racing track and stables, yet it has
+great entertainment venues close by as well. With wide-open spaces, the campus has plenty of space for running, biking, shooting some hoops or playing
+volleyball over lunch. If working out is your thing, the on-site fully equipped fitness center hosts wellness programs, tournaments and group workouts. Hungry?
+Seagate offers an on-site café with freshly sourced foods and specialty coffees, or if you prefer, drive to one of many restaurants just minutes away.
+The estimated base wage range for this position is $27-$45/hr. The individual base wage is based on work location and additional factors, including job-related
+skills, experience, and relevant education or training.
+Seagate offers comprehensive benefits to its eligible Interns, including, but not limited to, medical, dental, vision, and participation in the employee stock
+purchase plan. Seagate also offers Interns 12 paid holidays and a minimum of 48 hours of paid sick leave. The benefits for this position are based on a 24 to
+40-hour-per-week schedule for a full calendar year and may differ depending on work location and tenure with the Company.
+Location : Shakopee, United States
+Travel : None
+Apply Now
+Information at a Glance
+About Us
+With more than four decades of storage innovation, Seagate empowers humanity to thrive in the data age and helps people and businesses navigate the ever-
+expanding data landscape.
+We craft precision-engineered, cutting-edge solutions that help the world store and manage exponential data growth.
+Seagate is powered by our talented and passionate workforce of 29,000 employees across the globe who embody our core values: integrity, innovation, and
+inclusion. Striving towards excellence every single day, we show up with these values for our customers, business partners, shareholders, and communities alike.
+Join us and get inspired to make a difference in the datasphere!
+Seagate is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, race, color, ancestry,
+national origin, citizenship status, physical or mental disability, genetic information, marital status, sex (including pregnancy, childbirth, breastfeeding, or
+related medical conditions), gender (including gender identity and expression), sexual orientation, religion, military and veteran status, or any other
+classification protected by applicable law. We will consider for employment qualified applicants with arrest and conviction records EEO Know Your Rights Poster
+Seagate will provide reasonable accommodation with the application process upon request as required to comply with applicable laws. I

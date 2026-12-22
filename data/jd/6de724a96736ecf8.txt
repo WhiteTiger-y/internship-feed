@@ -26,11 +26,12 @@ What You'll Bring
 - Labeling platforms: experience with image or point cloud annotation tools (e.g., Supervisely, CVAT, Labelbox, or similar).
 - A strong interest in applying AI and computer vision to structural and forensic engineering problems is preferred.
 Compensation
-$0 $0 . This range is a good faith estimate provided pursuant to the New York Pay Transparency Law. It is based on what a successful New York applicant might be
-paid and assumes that the successful candidate will be in New York or perform the position from New York. Similar positions located outside of New York will not
-necessarily receive the same compensation. Actual pay rates may vary from the range, as permitted by New York Equal Pay Transparency Law. Compensation offers
-will be based on various factors, including operational needs, individual education, qualifications and experience, work location and comparison to employee
-already in the role, as well as other considerations permitted by law. A potential new employee’s pay history will not be used in compensation decisions.
+The rate for this position generally is $30 - $35 hourly. This range is a good faith estimate provided pursuant to the New York Pay Transparency Law. It is
+based on what a successful New York applicant might be paid and assumes that the successful candidate will be in New York or perform the position from New York.
+Similar positions located outside of New York will not necessarily receive the same compensation. Actual pay rates may vary from the range, as permitted by New
+York Equal Pay Transparency Law. Compensation offers will be based on various factors, including operational needs, individual education, qualifications and
+experience, work location and comparison to employee already in the role, as well as other considerations permitted by law. A potential new employee’s pay
+history will not be used in compensation decisions.
 Benefits
 Depending on your employment status, benefits may include:
 - Medical, Dental, Vision, Life, AD&D, Disability and other voluntary benefits

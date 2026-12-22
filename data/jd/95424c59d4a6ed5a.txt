@@ -1,0 +1,46 @@
+The Position
+2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team
+Department Summary
+Join the small molecule team within Roche/Genentech’s AI for Drug Discovery (AI4DD) organization, formerly Prescient Design, and work alongside world-class
+chemists and ML researchers. With access to extensive experimental and synthetic data and computational resources, you will join a multidisciplinary effort to
+tackle fundamental challenges to improve the accuracy, reliability and applicability of protein-ligand scoring and take your ideas from fundamental research to
+tools that drive compound design.
+This internship position is located in South San Francisco, onsite.
+The Opportunity
+- Investigate machine learned interatomic potentials (MLIPs) and hybrid physics/ML force fields that capture conformational energetics and noncovalent
+interactions in drug-like molecules.
+- Enhance protein-ligand scoring by integrating MLIPs into rigorous alchemical free energy calculations.
+- Validate MLIPs assessing transferability, uncertainty and accuracy/speed–cost trade-offs against strong classical baselines.
+- Explore complementary sampling techniques using both MLIPs and classic force fields, assessing tradeoffs in computational efficiency/accuracy.
+Program Highlights
+- Intensive 6 months full-time (40 hours per week) paid internship.
+- Program start dates are in May/June (Summer).
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are
+Required Education:
+- Must have attained a Master's Degree.
+- Must be pursuing a PhD (enrolled student).
+- Must have attained a PhD.
+Required Majors: Chemistry, Computer Science, Physics, Biophysics, or related disciplines.
+Required Skills
+- Strong Python programming and scientific software skills, including debugging, testing, documentation, performance optimisation, and reproducible
+computational experiments.
+- Demonstrated scientific motivation, curiosity, and research experience, with a willingness to learn from and communicate with a diverse group of team members.
+- Basic understanding of high performance computing (HPC) and job scheduling workflows for scientific computing.
+Preferred Knowledge, Skills, And Qualifications
+- Hands-on experience designing, training, and evaluating molecular ML models—such as neural network potentials or equivariant graph neural networks—using
+PyTorch, JAX, or comparable frameworks.
+- Strong foundations in molecular mechanics, quantum chemistry, statistical mechanics, and thermodynamics, with an understanding of the assumptions and
+limitations of molecular energy models.
+- Experience in relative binding free energy and/or free energy perturbation calculations.
+- Experience in enhanced sampling techniques, generative molecular ensemble modeling, and molecular simulation workflows/analysis.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of STATE is $41.00-$52.00 hour. Actual pay will be determined based on experience,
+qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid holiday time off benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.

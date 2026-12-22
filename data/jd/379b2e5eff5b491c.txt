@@ -1,0 +1,63 @@
+“Invented for Life” drives us at Bosch and shapes our vision of the future. From autonomous mobility to AI-powered engineering and business operations, we are
+transforming how complex technologies are developed, deployed, and operated.
+Agentic AI represents a fundamental shift in how organizations work, enabling intelligent systems to autonomously execute tasks, collaborate with humans, and
+continuously improve business processes.
+We are building the technological foundation to bring this transformation to life at enterprise scale. To help shape this journey, we are looking for motivated
+students who are passionate about artificial intelligence, software engineering, and building next-generation technology platforms.
+We Are Bosch.
+At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are
+every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility, or industry.
+Let’s grow together, enjoy more, and inspire each other. Work #LikeABosch
+• Reinvent yourself: At Bosch, you will evolve.
+• Discover new directions: At Bosch, you will find your place.
+• Balance your life: At Bosch, your job matches your lifestyle.
+• Celebrate success : At Bosch, we celebrate you.
+• Be yourself : At Bosch, we value values.
+• Shape tomorrow: At Bosch, you change lives.
+As a Software Engineering Intern – Enterprise Agentic AI Platform , you will join a team of experienced engineers developing the foundational technology stack
+that enables autonomous AI agents to operate across Bosch's business functions.
+You will contribute to the development and evaluation of platform capabilities supporting the creation, deployment, and execution of AI agents. These agents
+will interact with enterprise systems, access relevant knowledge, execute complex workflows, and collaborate with humans and other agents.
+Working closely with senior and staff engineers, you will gain hands-on experience with modern AI technologies, cloud-native software development, and
+distributed systems. You will own your own project focusing on prototyping emerging agentic AI concepts, implement software components, develop integrations,
+and evaluate new frameworks and tools.
+Your work will contribute directly to building a scalable, secure, and reliable enterprise AI platform while giving you the opportunity to explore cutting-edge
+technologies and solve real-world engineering challenges.
+Tasks
+- Support the implementation and testing of AI agent capabilities, including tool calling, workflow execution, context management, and agent orchestration.
+- Contribute to the development of backend services, APIs, and reusable software components supporting the execution and management of AI agents.
+- Research and prototype emerging agentic AI frameworks, tools, and technologies, evaluating their capabilities and potential integration into the platform.
+- Assist in developing connectors and interfaces enabling AI agents to interact with enterprise applications, data sources, and knowledge systems.
+- Develop automated tests, benchmarks, and evaluation methods to assess agent functionality, reliability, performance, and effectiveness.
+- Support the implementation of logging, tracing, and monitoring capabilities to improve transparency and troubleshooting of agent execution.
+- Work closely with experienced engineers, participate in technical discussions and code reviews, and contribute to documentation and continuous platform
+improvement.
+Basic Qualifications
+- Currently pursuing a Bachelor's or Master's degree in Computer Science, Software Engineering, Artificial Intelligence, Data Science, or a related technical
+discipline.
+- Solid programming skills in Python, with experience developing software through academic projects, personal projects, or previous internships.
+- Basic understanding of software engineering principles, data structures, algorithms, and API-based application development.
+- Familiarity with AI/LLM technologies, including concepts such as prompting, tool calling, retrieval-augmented generation, or AI agents.
+- Familiariy with SGLang, Ollama, vLLM, and TensorRT-LLM, including batching, KV-cache management, and production deployment
+- Basic knowledge of cloud computing, distributed systems, or backend software development.
+- Familiarity with modern software development tools and practices, including Git, debugging, and automated testing.
+- Strong analytical and problem-solving skills, with a willingness to learn new technologies and tackle complex technical challenges.
+- Ability to work collaboratively in an engineering team and communicate technical ideas effectively.
+Preferred Qualifications
+- Hands-on experience developing LLM-powered applications or AI agents through academic, personal, or internship projects.
+- Familiarity with agentic AI frameworks and protocols, such as LangGraph, Semantic Kernel, MCP, or similar technologies.
+- Practical experience with cloud platforms, Docker, Kubernetes, or backend service development.
+- Experience integrating LLMs with external APIs, databases, or enterprise knowledge sources.
+- Familiarity with AI evaluation, automated testing, or observability tools.
+- Demonstrated interest in emerging AI technologies, supported by personal projects, open-source contributions, or research activities.
+Equal Opportunity Employer, including disability / veterans
+*Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background
+check. Candidates who have been offered the position must pass both screenings before their start date.
+BOSCH is a proud supporter of STEM (Science, Technology, Engineering & Mathematics)
+- FIRST Robotics (For Inspiration and Recognition of Science and Technology)
+- AWIM (A World In Motion)
+The U.S. base salary range for this intern position is $36.00-70.00 hourly. Within the range, individual pay is determined based on several factors, including,
+but not limited to, type of degree, work experience and job knowledge, complexity of the role, type of position, job location, etc. Your Hiring Manager can
+share more details about the specific salary range for this position during the interview process.
+For more information on our culture and benefits, please visit:
+Culture and Benefits | Bosch in the USA

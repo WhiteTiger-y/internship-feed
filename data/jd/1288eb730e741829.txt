@@ -5,14 +5,14 @@ Being Epic means being a part of a team that continually strives to do right by 
 and game development.
 ENGINEERING - UNREAL ENGINE
 What We Do
-Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of engineering experts are always innovating to
-improve the tools and technology that empower content developers worldwide.
+Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of engineering experts are always
+innovating to improve the tools and technology that empower content developers worldwide.
 AI PROGRAMMER INTERN
 What You'll Do
-The Epic Games UE Al team is looking for a Research Engineering Intern who is excited about machine learning and artificial intelligence. Epic Games creates and
-deploys advanced computer vision, computer graphics and machine learning technologies to transform the production and consumption of digital media. This
-includes physics-based simulation, ML-based character animation, neural and inverse rendering, and automated generative animation techniques, among others. At
-Epic we research, develop and deploy these technologies for Unreal Engine and other Epic products.
+The Epic Games Unreal Engine Al team is looking for a Research Engineering Intern who is excited about machine learning and artificial intelligence. Epic Games
+creates and deploys advanced computer vision, computer graphics and machine learning technologies to transform the production and consumption of digital media.
+This includes physics-based simulation, ML-based character animation, neural and inverse rendering, and automated generative animation techniques, among others.
+At Epic we research, develop and deploy these technologies for Unreal Engine and other Epic products.
 In this role, you will
 - Assist with prototyping machine learning and generative approaches for game content creation as part of a defined project with guidance from a mentor
 - Support experiments by preparing data, running tests, collecting results, and helping document observations
@@ -35,6 +35,7 @@ or related technical areas
 - Familiarity with Unreal Engine or another game engine is a plus
 - Interest in games, digital humans, or real-time content creation
 - Ability to communicate progress, ask questions, collaborate with others, and incorporate feedback
+- Regular, hands-on use of AI tools at work or on your own to explore and iterate faster. You know their limits and hold your work to a high bar for quality
 This internship has a flexible start date in 2027. Recruitment will be ongoing until teams find an ideal match. Applicants must be legally authorized to work in
 the posting location for the duration of the internship. For more information about Epic’s Early Career Program, visit epicgames.com/earlycareers. This is going
 to be Epic!

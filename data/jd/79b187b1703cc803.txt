@@ -1,0 +1,43 @@
+About Kaon
+At Kaon, you'll work alongside people who are advancing our understanding of the brain, building neural interfaces, developing AI models, and turning
+discoveries into technologies that will help patients. Our founders, UCSF neurosurgeon Eddie Chang and neural device engineer Peng Cong, bring firsthand
+experience in both scientific discovery and getting new technologies into clinical studies. Our teammates come from leading medical institutions and companies
+including Google, NVIDIA, Medtronic, Saluda Medical, and Abbott.
+We're here to decipher the neural code, starting with work that could help people who have lost the ability to speak, communicate again. We're backed by a16z,
+UC Investments, Radical Ventures and other leading investors.
+Team Culture
+Our mission is to decipher the neural code and turn what we learn into new ways to help patients. shapes the culture we're building.
+You don't need a medical degree to work here, but we take our cues from the operating room. In every role, we put patients first and work with urgency. We pay
+attention to the details, follow the evidence and stay clearheaded under pressure. We take on hard problems together, and each of us is responsible for seeing
+our part through.
+Summary
+We are seeking an early-career ML engineer to join our team for an internship. The internship start and end dates are flexible, and there will be an opportunity
+to transition into full-time employment for exceptional interns. The person who fills this role will help the company build ML models for use within brain-
+computer interface (BCI) applications to have real-world impact on patients with severe disabilities. They will need to be capable of completing self-directed
+research and should have technical expertise in fundamental ML concepts and principles.
+Primary Role And Responsibilities
+- Perform self-directed, exploratory research aimed at improving neural decoders
+- Curating, interpreting, and modeling neural and non-neural datasets
+- Contributing to large-scale modeling efforts requiring modern ML methods
+- Work collaboratively within a small team to develop models and design R&D workflows
+- Maintain versioned, clear, and highly documented code, analysis pipelines, and results for maximum interpretability and reproducibility
+Qualifications
+- High school diploma
+- Active enrollment in (or degree from) an undergraduate or graduate program
+- Proficiency in Python and PyTorch
+- Has contributed to at least one research project separate from primary coursework
+Other Qualifications
+- BS in engineering, math, computer science, or related field
+- Experience working with high-dimensional time-series datasets
+- Experience accelerating workflows with AI tools
+Salary
+$35—$50 USD
+What We Offer
+- An opportunity to work on exciting, cutting-edge projects to transform patients' lives in a highly collaborative work environment.
+- Competitive compensation, including stock options.
+- Comprehensive benefits package.
+- 401(k) program with matching contributions.
+Equal Opportunity Employer
+Kaon is an Equal Opportunity Employer (EOE). We celebrate diversity and are committed to creating an inclusive environment for all employees.
+Confidentiality
+All applications will be treated confidentially. Applicants may be asked to sign an NDA after the initial stages of the interview process.
