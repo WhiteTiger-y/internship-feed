@@ -1,0 +1,45 @@
+Make IT Personal at TD SYNNEX through our Early Careers AI Pioneer Internship Program. This specialized technical internship is designed for emerging talent
+ready to advance their engineering capabilities, explore emerging artificial intelligence technologies, and develop enterprise solutions that address meaningful
+business challenges across a global IT distributor. This application is for students interested in Artificial Intelligence, Generative AI, Machine Learning,
+Data Science, and DevOps who are passionate about building, testing, and implementing technology that transforms the way businesses operate. The program runs 14
+weeks, full time, beginning May 17, 2027 and ending on August 27th, 2027, with internships hosted in Greenville, SC, Clearwater, FL, and Gilbert, AZ. Each AI
+Pioneer will be aligned with a business function and technical project, providing an opportunity to apply classroom learning to enterprise AI initiatives.
+Working alongside experienced engineers, business leaders, AI specialists, and leading technology vendors, interns will contribute across the software
+development lifecycle, from identifying business requirements and designing solutions to developing, testing, and preparing applications for deployment. Build
+real AI solutions. Solve meaningful business challenges. Help shape the future of enterprise AI. What We're Looking For: Pursuing a technology-related
+bachelor's or graduate degree, including Computer Science, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Computer Engineering,
+Information Technology, or a related field Current undergraduate student with junior or senior standing, or a graduate student, with an anticipated graduation
+date in Fall/Winter 2027 or 2028 Strong interest and foundational knowledge in artificial intelligence and machine learning Academic coursework or demonstrated
+experience in data science Excellent analytical and problem-solving skills, with the ability to work collaboratively in a team environment Familiarity with
+software development environments, development workflows, and source control tools such as Git Familiarity with Large Language Models (LLMs) and Retrieval-
+Augmented Generation (RAG) Understanding of databases and database management Preferred: Experience with and demonstrated proficiency in Python Interest in
+contributing to a values-driven culture guided by Together, We Own It, We Dare to Go, We Grow and Win, and We Do the Right Thing Example Duties and Projects
+Generative AI & Intelligent Assistants Design and develop AI-powered agents and virtual assistants that support enterprise business functions Explore large
+language models, prompt engineering, and retrieval-augmented generation to improve the accuracy and relevance of AI-generated responses Integrate intelligent
+assistants into existing business applications and workflows Example project – Develop an AI-powered assistant that interprets customer requirements, recommends
+technical configurations, and helps engineering teams validate solutions more efficiently. Intelligent Workflow & Process Automation Identify opportunities to
+automate repetitive, manual, and time-intensive business processes Develop intelligent workflows using AI, scripting, and Robotic Process Automation (RPA)
+Partner with business teams to streamline operations, reduce manual intervention, and improve process consistency Example project – Build an AI-powered workflow
+that automatically classifies, summarizes, and routes incoming customer requests to the appropriate business teams, improving response times and operational
+efficiency. Intelligent Document & Data Processing Develop AI solutions that extract, interpret, classify, and structure information from multiple business data
+sources Apply natural language processing and intelligent document processing technologies to automate data entry and validation Test and refine data extraction
+capabilities to improve accuracy, consistency, and reliability Example project – Create an intelligent document processing solution that converts purchase
+orders and PDF attachments into structured data, enabling automated order creation and reducing manual review. Predictive Analytics & Recommendation Systems
+Analyze business data to identify trends, patterns, and opportunities for operational improvement Develop predictive models and recommendation tools that
+support data-driven business decisions Collaborate with stakeholders across sales, vendor management, business development, supply chain, and operations Example
+project – Develop an AI-powered recommendation engine that identifies available inventory and suggests alternative fulfillment options to sales teams, improving
+inventory utilization and order efficiency. AI Solution Development, Testing & Optimization Contribute to the full software development lifecycle, from
+requirements gathering and solution design through testing and deployment preparation Build, test, and refine AI applications to improve accuracy, reliability,
+scalability, and usability Support software integration, version control, technical documentation, and deployment activities Evaluate solution performance and
+quantify business impact through measurable outcomes Example project – Develop and pilot an AI solution with a business team, compare its performance against
+existing processes, quantify time savings and accuracy improvements, and present recommendations for broader enterprise adoption. Specific project assignments
+will vary based on business priorities, emerging technologies, individual skill sets, and organizational needs. Benefits: Gain hands-on experience in AI
+solutions for our business. Work with a dynamic and innovative team solving specific business use cases. Route to networking with top technology organization
+for potential workforce placement. Industry recognition for project and use case solutions developed as part of this intern program. Qualifications, Required
+Knowledge Skills & Abilities and Working Conditions: To apply for an internship, you must: Be a current college student (or other experience as listed above)
+Must be a U.S. citizen for the full duration of the internship. This role does not include employer immigration sponsorship or VISA support. Able to manage
+multiple tasks at one time Have availability to work full-time (40hrs/week) over the course of the internship Prior to being eligible to start your internship,
+you will be subject to a background check and drug screen Participation in TD SYNNEX early careers programs, including the internship program does not guarantee
+an offer of, or placement into, a permanent position with TD SYNNEX. At the conclusion of the program—or at any point during the program—participants may be
+released from the role based on performance outcomes, business needs, or failure to meet TD SYNNEX policies or procedures. Housing may be available in
+Greenville, SC, for eligible students. Actual annual compensation off

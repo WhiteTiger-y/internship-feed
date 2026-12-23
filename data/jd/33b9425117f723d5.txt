@@ -1,0 +1,71 @@
+Project Description
+JOB DESCRIPTION
+This internship supports the Fuel Interrogation and Examination using Submersible Tomography Analysis (FIESTA) system and digital neutron imaging capabilities
+at the Neutron Radiography Reactor (NRAD). Obtaining quantitative results from these systems requires better system controls and data-analysis tools, and the
+intern will help make both the gamma and neutron tomography systems easier to operate and more capable of producing quantitative results.
+The intern’s work will center on three connected areas. The first is system controls. The intern will help improve the software that positions specimens and
+coordinates data acquisition so that spectroscopy, tomography, and profilometry measurements can be run reliably and repeatably.
+The second area is graphical user interface (GUI) development. The intern will help design and build a GUI that lets operators set up scans, monitor
+acquisition, and review results without working directly in the underlying control code. The GUI will support both FIESTA and the digital neutron imaging
+instrumentation, and the intern will help integrate the neutron imaging data stream and its controls into the same interface. A common interface across imaging
+modalities makes it easier to compare gamma and neutron results on the same specimen and reduces operator training burden. Tasks may include defining user
+requirements with operators and staff, prototyping the interface, connecting it to instrument hardware and data files, and testing it for usability and
+reliability.
+The third area is data analysis. The intern will help develop and test tools for spectral analysis, emission and transmission tomographic reconstruction, and
+laser profilometry processing. These tools will be documented and validated so the team can use them on future irradiated specimens, and they will be designed
+to work with the GUI.
+Reporting to the Materials and Fuels Complex Reactors Chief Technologist team. This team works a 4x10s schedule onsite at our Materials and Fuels Complex. Start
+date and duration of internship vary based on project and student availability. You may be eligible for course credit for this internship if approved by your
+university.
+Minimum Qualifications
+- Enrolled full time in a Undergraduate Junior/Senior level degree program, Master degree program, or Doctorate degree program, at an accredited
+college/university studying Nuclear Engineering or Electrical Engineering with a Nuclear Focus or closely related.
+- A minimum overall 3.0 GPA
+- Authorization to work in the U.S. (including CPT and OPT)
+- Current Resume or CV
+- Unofficial Transcripts (include current and completed degree programs)
+- Current class schedule and number of credits
+- Standard Gamma Spectroscopy Knowledge
+- Radiation Interactions with Matter
+- Graphical User Interface Development
+- Coding in Python
+The ideal candidate will posses
+- Image Reconstruction/Segmentation and Analysis experience
+- Experience with Micro-controllers
+Compensation And Benefits
+- Undergraduate Internships ($26.94/hour - $32.41/hour)
+- Masters Internships ($35.34/hour - $37.73/hour)
+- PhD Internships Pre-Candidacy ($36.83/hour - $39.33/hour)
+- PhD Internships Post-Candidacy ($38.65/hour - $41.29/hour)
+- Multi-Level: Internships are typically multi-level posting and you will be placed at the appropriate level dependent on degree field and level of education.
+Physical requirement
+While performing the duties of this classification, the employee is frequently required to stand, walk, sit, stoop, kneel, bend, use hands to handle materials,
+manipulate tools, type on a keyboard, reach with hands and arms, and operate job-related equipment. The employee must occasionally lift and/or move up to 35
+pounds without assistance. Sufficient visual acuity and hearing capacity to perform the essential functions and interact with people is required. Reasonable
+accommodation may be made to enable individuals with disabilities to perform the essential functions.
+About Us
+Benefits and Relocation
+- Paid holiday time off
+- Travel reimbursement may be available for eligible interns
+At this time, BEA will not sponsor any H1-B visas obtained outside of the United States of America (U.S.A.), including consular visas.
+INL is a science-based, applied engineering national laboratory dedicated to supporting the U.S. Department of Energy's mission in nuclear energy research,
+science, and national defense. With more than 6,300 scientists, researchers, and support staff, the laboratory works with national and international
+governments, universities and industry partners to change the world's energy future and secure our nation's critical infrastructure.
+INL Mission
+Our mission is to discover, demonstrate and secure innovative nuclear energy solutions, other clean energy options and critical infrastructure.
+INL Vision
+Our vision is to change the world's energy future and secure our nation's critical infrastructure.
+Selective Service Requirements
+To be eligible for employment at INL males born after December 31, 1959 must have registered with the Selective Service System (SSS). For more information see
+www.sss.gov .
+Equal Employment Opportunity
+Idaho National Laboratory (INL) is an Equal Employment Opportunity (EEO) employer. It is the policy of INL to provide equal employment opportunities to all
+qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled
+status, or genetic information.
+Reasonable Accommodation
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform
+essential job functions, and to receive other benefits and privileges of employment. Please contact us at ada@inl.gov to request accommodation.
+Other Information
+When applying to positions please provide a resume and answer all questions on the following screens. Applicants, who fail to provide a resume or answer the
+questions, may be deemed ineligible for consideration.
+INL does not accept resumes from third party vendors unsolicited.

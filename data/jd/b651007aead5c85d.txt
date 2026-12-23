@@ -1,0 +1,51 @@
+You’ve discovered something special. A company that cares. Cares about leading the way in construction, engineering, manufacturing and renewable energy. Cares
+about redefining how energy is designed, applied and consumed. Cares about thoughtfully growing to meet market demands. And ─ as “one of the Healthiest 100
+Workplaces in America” ─ is focused on the mind/body/soul of team members through our Culture of Care.
+The Information Technology team plays an integral role in the organization’s success, adding value through technology while providing secure, reliable
+technology platforms. Our customers expect sophisticated technology capabilities. We innovate with purpose, using modern technology to provide scalable
+solutions to drive our business forward.
+FTI’s internship program is designed to fulfill your internship requirements for both school and resume purposes. It will also provide relevant business
+experience to develop skills and capabilities needed to perform as an entry-level, full-time employee within your field.
+Through this opportunity, interns should expect more than just gaining work experience, you will participate in social activities, volunteer activities, and a
+wide variety of fun events helping in personal and professional growth.
+Minimum Requirements
+Education: Currently enrolled in a Technical College or Undergraduate (Bachelor’s Degree) program. Program of study should be focused in Computer Science, Data
+Science, Artificial Intelligence, Software Engineering, or equivalent.
+Experience: Preference will be given to candidates in their 2nd year of schooling or above.
+- Exposure to C#, Java, Go, Python, JavaScript, and/or TensorFlow.
+- Exposure to creating and/or leveraging AI/ML models in Gemini, Claude, OpenAI, CoPilot, and/or Llama.
+- Basic experience with GIT and source control.
+- Verbal and written communication skills.
+- Team player.
+- Passion for technology.
+- Willingness to learn and grow in a fast-paced environment.
+- Ability to learn about various roles within Information Technology that include Application Development, System Management, Network Management, and Project
+Management.
+- Ability to learn fundamental business concepts to grow overall business acumen.
+Travel: 0-5%
+Work Schedule: This position works between the hours of 7 AM and 5 PM, Monday- Friday. Team members should expect to be in the office 3 days or more each week.
+Key Responsibilities
+- Leverages AI/ML models to solve business use cases.
+- Creates robust RESTful API's to support integration and application strategies.
+- Creates front-end applications to give users an intuitive user interface for their AI needs.
+- Creates basic CI/CD pipelines in GitHub Actions.
+- Learns about Azure Cloud Architecture by setting up and deploying the Azure resources necessary for a web application.
+- Assists in user testing of various applications or projects in flight, including automated unit testing.
+- Performs bug fixes and enhancements to mobile applications.
+- Creates a proof of concept to utilize a framework or technology not currently being utilized by BT.
+- Supports FTI’s Culture of Care which promotes an environment that is safe, welcoming for all team members, and creates a sense of belonging.
+- Performs other related duties as required and assigned.
+The job description and responsibilities described are intended to provide guidelines for job expectations and the employee's ability to perform the position
+described. It is not intended to be construed as a comprehensive list of all functions, responsibilities, skills or abilities. Additional functions and
+requirements may be assigned by supervisors as deemed appropriate.
+How Does FTI Give YOU the Chance to Thrive?
+If you’re energized by new challenges, FTI provides you with many opportunities. Joining FTI opens doors to redefine what’s possible for your future.
+Once you’re a team member, you’re supported and provided with the knowledge and resources to achieve your career goals with FTI. You’re officially in the
+driver’s seat of your career, and FTI’s career development and continued education programs give you opportunities to position yourself for success.
+FTI is a “merit to the core” organization. We recognize and reward top performers, offering competitive, merit-based compensation, career path development and a
+flexible and robust benefits package.
+Benefits Are The Game-Changer
+We provide industry-leading benefits as an investment in the lives of team members and their families. You’re invited to review the full list of FTI benefits
+available to regular/full-time team members. Start here. Grow here. Succeed here. If you’re ready to learn more about your career with FTI, apply today!
+Faith Technologies, Inc. is an Equal Opportunity Employer – veterans/disabled.
+Employment is contingent upon successfully passing a background and drug test

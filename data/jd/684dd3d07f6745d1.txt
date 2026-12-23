@@ -1,0 +1,67 @@
+Company Overview
+Astera Neuro seeks to understand and engineer consciousness. We believe consciousness is the process by which the brain builds a coherent internal model of the
+world and the self. We aim to understand this model and to develop the technologies to write experience directly into the brain. By combining large-scale neural
+recording, causal perturbation, and brain-based AI, we seek to move neuroscience from observing correlates of experience to engineering it. The same tools carry
+direct therapeutic promise for neurological and psychiatric diseases that alter perception, thought, and sense of self. Because the science and tools required
+do not yet exist, we are assembling a founding team of neuroscientists, theorists, and engineers to create them. We do high-risk, high-reward science in a well-
+resourced, collaborative environment with competitive pay, and share everything openly under Astera’s Open Science Policy.
+Position Summary
+Research Interns at Astera Neuro spend 3 to 6 months embedded in ongoing research projects across Astera Neuro’s cores. Interns work alongside our experimental
+scientists, theorists, and engineers on the central questions of the program: how the brain builds a model of the physical world, how it forms new thoughts, and
+how it creates a stable model of the self.
+The internship is open to both experimental and computational researchers, and we don’t expect anyone to fit neatly into one category. Interns are placed on
+projects after applications are reviewed, based on each person’s background and interests and the needs of current projects. A project might involve designing
+behavioral paradigms and helping run large-scale neural recording experiments. It might involve analyzing high-dimensional population data, building models of
+neural dynamics, or developing machine learning tools that link artificial and biological networks. It might also involve designing new probes or taking on
+other engineering work that advances the team’s scientific goals. Many projects combine several of these. Each intern has a well-scoped project with a clear
+deliverable and works closely with a scientist mentor.
+The internship is full time and on-site in Alameda. Most interns start between late May and late June 2027 and stay for 12 weeks. Placements can run as long as
+six months by agreement with the mentor. Applications received by February 1, 2027 receive full consideration, and later applications are reviewed as places
+remain.
+This internship is for researchers in graduate training. It is intended for current PhD students and recent PhD graduates. Exceptional Master’s students and
+recent Master’s graduates with substantial research experience may also be considered. Recent college graduates who have not started graduate study should apply
+instead to SHIFT, our one to two year post-baccalaureate research program.
+What You’ll Do
+Depending on your background and project placement, you may:
+- Help design and run behavioral paradigms (perceptual and cognitive tasks) aligned with the team’s scientific goals.
+- Take part in large-scale neural recording and causal perturbation (write-in) experiments in awake, behaving animals, working alongside experimental scientists
+and technicians.
+- Analyze large-scale neural and behavioral datasets, including spike sorting and quality control, population-level analysis, and stitching data across
+sessions, subjects, and paradigms.
+- Build and fit computational models of neural representation and dynamics, such as dynamical-systems, latent-variable, or recurrent network models, and use
+them to make testable predictions.
+- Develop machine learning methods, such as foundation models, representation analysis, or interpretability tools, that connect computation in artificial and
+biological networks.
+- Help build shared hardware and software tools, pipelines, and experimental infrastructure used across teams.
+- Present your work to the team at the end of the internship and, where appropriate, contribute to publications, talks, and open data or code releases.
+Required
+Who You Are
+- Current enrollment in, or recent graduation from, a PhD program in neuroscience, cognitive science, biology, biomedical engineering, machine learning,
+computer science, physics, applied mathematics, statistics, electrical engineering, or a related field. Exceptional Master’s students and recent Master’s
+graduates with substantial research experience are also encouraged to apply.
+- Demonstrated research experience in experimental neuroscience, computational or theoretical neuroscience, machine learning, or a related area, with evidence
+of carrying a project from question through analysis.
+- Strong quantitative skills and fluency in Python or MATLAB.
+- Ability to work closely with scientists and engineers from different disciplines in a fast-moving, collaborative environment.
+- Availability for a full-time, on-site placement of 12 weeks or longer in Alameda, starting between late May and late June 2027.
+- Authorization to work in the United States for the full term of the internship. Applicants who need authorization through their university, such as CPT or
+OPT, are responsible for securing it before their start date.
+Preferred/Nice To Have
+- Hands-on experience with in vivo electrophysiology (e.g., Neuropixels or other high-density probes), two-photon imaging, optogenetics, or electrical
+stimulation in awake, behaving animals.
+- Experience designing behavioral tasks or training animals on cognitive and perceptual paradigms.
+- Experience analyzing high-dimensional neural population data or working with modern spike-sorting pipelines such as Kilosort.
+- Background in dynamical systems, latent-variable or state-space models, control theory, or statistics.
+- Experience with PyTorch or JAX, representation learning, mechanistic interpretability, or foundation models.
+- Interest in working across the boundary between experiment and computation, or in any other aspect of the projects that advances our goals.
+What We Value
+- Curiosity about how the brain builds its internal model of the world, and enthusiasm for a kind of science no single academic lab can do.
+- Willingness to be held to an engineering standard: our decisive tests are write-in experiments, not merely decoding. What we cannot build, we do not
+understand.
+- Comfort building on shared infrastructure rather than private projects.
+- Care for the animals: the wellbeing of the animals we study, supported by dedicated veterinary and behavioral care staff, is the foundation of both the
+science and its credibility.
+- Commitment to open science, including sharing methods, code, and data.
+Why Join Us
+As a Research Intern at Astera Neuro, you’ll work on some of the hardest and least understood questions in neuroscience: how the brain generates thoughts,
+intelligence, and consciousness. You’ll get hands-on experience with neural data and experimental systems at a scale and breadth that’s rare in academic

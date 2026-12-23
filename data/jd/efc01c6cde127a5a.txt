@@ -1,0 +1,31 @@
+Business Unit
+Technology Engineering Group (TEG) is responsible for supporting the company and its business groups on technology and operational platforms, as well as the
+construction and operation of R&D management and data centers, TEG provides users with a full range of customer services. As the operator of the largest
+networking, devices, and data center in Asia,TEG also leads the Tencent Technology Committee in strengthening infrastructure R&D through internal and
+distributed open source collaboration, constructing new platforms and supporting business innovation.
+What The Role Entails
+1、Build Harness core systems — including Agent Runtime, task & context management, tool calling, and isolated execution. Own technical design and the
+development, testing, and iteration of specific modules.
+2、Develop evaluation and debugging tooling — contribute to the quality evaluation framework, build execution tracing, observability, and debugging tools, and
+reproduce real-task issues to analyze failure modes and validate fixes.
+3、Partner with model research and training teams — turn Harness research ideas into working prototypes, support capability adaptation and controlled
+experiments, and supply task environments and execution feedback for training and evaluation.
+4、Harden Harness in real-world use — dogfood the team's agents in actual development and research, and convert usage friction into concrete improvements to
+quality, efficiency, and developer experience.
+Who We Look For
+1、Master's degree or above in NLP, Machine Learning, Pattern Recognition, Artificial Intelligence, Computer Science, or a related field.
+2、Deep hands-on experience in NLP/LLM, with substantial experience in data construction and model tuning for generative AI, complex reasoning, or specific
+vertical domains (e.g., code generation, mathematical theorem proving)
+3、Strong engineering skills, with proficiency in at least one of Python, C/C++; familiarity with instruction evolution (e.g., Self-Instruct) and synthetic data
+pipeline architectures
+4、Publications at top-tier conferences (e.g., ACL, EMNLP, NeurIPS, ICML, ICLR) are a strong plus, particularly in data synthesis, model fine-tuning, or
+breakthroughs in specific domain capabilities.
+Location State(s)
+US-California-Palo Alto
+The expected base pay range for this position in the location(s) listed above is $80,168.40 to $124,800.00 per year. Actual pay may vary depending on job-
+related knowledge, skills, and experience. This position will be eligible for 1 hour of paid sick leave for every 30 hours worked and up to 13 paid holidays
+throughout the calendar year. Subject to the terms and conditions of the applicable plans then in effect, full-time interns are also eligible to enroll in the
+Company-sponsored medical plan.
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster
+an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.

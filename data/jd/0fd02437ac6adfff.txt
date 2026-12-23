@@ -1,0 +1,28 @@
+Role Name - Generative AI & Machine Learning Intern (Internship)
+Location: Seattle, WA
+Stipend:
+- Bachelor's degree: $18–$21 per hour
+- Master's degree: $21–$22 per hour
+Eligibility: 3rd or 4th Year of bachelor's degree / 2nd year Masters
+JD - Job Description
+Role Overview
+Gain hands-on experience developing practical AI solutions, from data preparation and model development through deployment and optimization.
+What You’ll Do
+- Support Generative AI and machine learning solution development.
+- Explore large language models (LLMs) and retrieval-augmented generation (RAG).
+- Assist with data preparation, model development, testing, and optimization.
+- Use Python and explore AI development frameworks.
+- Collaborate on practical AI use cases and prototypes.
+Required Qualifications
+- Pursuing a bachelor’s degree in Computer Science, AI, Data Science, or a related field.
+- Foundational Python programming and machine learning knowledge.
+Preferred Qualifications
+- Exposure to Generative AI, LLMs, or RAG.
+- Familiarity with PyTorch, TensorFlow, Hugging Face, or LangChain.
+- Knowledge of vector databases or cloud AI platforms.
+Internship Eligibility
+- Currently enrolled in the third or fourth year of a relevant bachelor's degree.
+- Minimum cumulative GPA of 3.0.
+- 0–3 years of relevant experience; professional experience is not required. Relevant coursework, academic projects, and prior internships may count.
+- Candidates must not require sponsorship now or in the future for employment.
+- Willingness to work at the stated internship location and relocate if required.

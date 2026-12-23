@@ -1,0 +1,56 @@
+About the Internship
+The Tunnels, Bridges, and Terminals E-ZPass's Revenue Recovery team is responsible for recovering unpaid tolls and fees. In 2025, the Port Authority recorded
+about $208 million in unpaid tolls and fees, of which about $50 million were recouped through Revenue Recovery programs. In order to recover revenue
+strategically, efficiently, and effectively, the Revenue Recovery division relies on several key database and technology solutions. This role would be a great
+fit for someone interested in improving legacy systems and processes and creatively leveraging data and technology to meet operational needs. The selected
+candidate will develop hands-on experience using large transactional databases, migrating legacy databases to the cloud, conducting analytics and visualization,
+documenting datasets and workflows, automating manual processes, and applying all of the above to real-world tolling challenges using tools like Oracle SQL,
+Python, Azure Databricks, Azure Data Factory, the Microsoft Power Platform, and more.
+Responsibilities
+- Develop SQL and/or Python scripts and procedures to reconcile information between distinct and/or partially integrated data sources, identify discrepancies,
+and notify relevant parties of any anomalies that should be addressed.
+- Support migration of multiple legacy Microsoft Access databases to cloud-based Azure SQL databases.
+- Rebuild cumbersome Microsoft Access forms and user interfaces in Microsoft PowerApps (or a similar tool) to improve ease of use and speed of data entry.
+- Leverage data analytics and visualization in support of multiple ongoing investigations related to E-ZPass fraud and transponder theft.
+- Automate manual processes and workflows in support of the Managed Accounts Program, the DMV Suspensions Program, the Merani Law Firm Program, and the
+forthcoming NYS Registration Holds Program.
+- Develop statistical and machine learning models to improve plate selections, prioritize higher-value accounts, and increase revenue recovery for the Merani,
+DMV Suspensions, and future NYS Holds Programs.
+- Develop PowerBI reports and dashboards to improve revenue visibility, performance monitoring, and management decision-making across team.
+- Support ongoing establishment of Azure DevOps pipelines, repositories, and libraries.
+- Develop automated reports and dashboards to monitor various tolling KPIs.
+- Engage with internal stakeholders on data and technology pain points and develop solutions for addressing these needs.
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in Computer Science, Data Science, Information Systems, Urban Planning, Public Policy/Administration l or related discipline
+- Familiarity with Python and SQL, or the ability to rapidly learn these tools based on comparable coursework and/or programming experience.
+Desired Qualifications
+- Familiarity with Azure services, including Azure Databricks, Azure Data Factory, Azure Data Lake, Azure SQL, and more.
+- Knowledge of basic data engineering concepts and tools/approaches for data integration, transformation and warehousing.
+- Familiarity with basic software engineering principles and practices, including software design, data architecture, and continuous integration and delivery
+(CI/CD).
+- Familiarity with Git and collaborative development workflows, including branching, pull requests, and code reviews, using both command-line tools and web-
+based interfaces such as Azure DevOps.
+- Familiarity with PowerBI or other similar tools for data visualization.
+- Excellent attention to detail.
+- Excellent problem-solving and troubleshooting skills.
+- Experience working in the public sector.
+- Demonstrated interest in tolling, transportation and/or urban planning.
+Internship Details
+- The start date will be Thursday, June 3, 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 27, 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

@@ -12,6 +12,9 @@ postdoctoral fellows, visiting scholars, and graduate students—pursuing ambiti
 ABOUT THE SUMMER INTERNSHIP PROGRAM: Working side-by-side with leading scientists in applied mathematics, statistical inference, artificial intelligence
 (AI/ML), biophysics, and computer science, summer research interns will directly contribute to active research projects. Beyond research, interns will build
 technical and professional skills through scientific seminars, coding workshops, career-development panels, and social networking events.
+Join us for a Simons Foundation Summer Internship Webinar on Monday December 14, 2026 at 1 pm ET and register here. We’ll share background information on the
+Simons Foundation and on the opportunities we offer across the organization, including at the Flatiron Institute, our in-house research center. A former intern
+and internship mentor will join to discuss their experiences with the program, and we’ll close with a live Q&A.
 For its summer 2027 internship cohort, CCB invites applications to 4 research groups/projects:
 - Biological Transport & Networks | Image Analysis of Biological Transport Networks Over Time
 - Biomolecular Design | Engineering Protein Surfaces to Control Air–Water Interface Adsorption
@@ -25,9 +28,10 @@ are seeking an undergraduate intern for an 11-week project studying the topology
 interns will analyze vascular network images and quantify features such as branching patterns, loops, and connectivity, and how they change in time.
 BIOMOLECULAR DESIGN | Engineering Protein Surfaces to Control Air–Water Interface Adsorption
 During cryo-electron microscopy (cryo-EM) sample preparation, proteins can accumulate at the air–water interface, causing preferred orientations, structural
-damage, or aggregation. This project will add a physics-based model of interfacial adsorption to the Rosetta/Masala Macromolecular Modeling Suite and use it to
-identify surface mutations that change how a protein adsorbs and orients while preserving its structure. The results could reveal principles for controlling
-interfacial behavior and help improve cryo-EM structure determination and the design of protein therapeutics.
+damage, or aggregation. This project, undertaken in collaboration with the Structural & Molecular Biophysics Group, will add a physics-based model of
+interfacial adsorption to the Rosetta/Masala Macromolecular Modeling Suite and use it to identify surface mutations that change how a protein adsorbs and
+orients while preserving its structure. The results could reveal principles for controlling interfacial behavior and help improve cryo-EM structure
+determination and the design of protein therapeutics.
 BIOPHYSICAL MODELING | Deriving Theoretical Models for Colloidal Migration
 Colloidal particles immersed in a nonuniform solute solution migrate in response to local chemical gradients, yet predicting this behavior for realistic, high-
 aspect-ratio shapes remains an open theoretical problem. In collaboration with the Biophysical Modeling group, the summer intern will derive an analytical
@@ -62,12 +66,4 @@ To apply, please submit the following via Interfolio:
 - Cover letter (1 page max, essay and/or bullet points), which addresses your interest in computational biology as well as your qualifications and interest in
 the specific research group to which you are applying
 Please make sure to indicate project choice both in the cover letter and in the application question in the Interfolio portal.
-We review applications on a rolling basis, so we strongly encourage you to apply early.
-Inquiries regarding the application process or CCB research programs may be directed to ccbjobs@flatironinstitute.org.
-KEY DATES & DEADLINES
-- Application portal opens: December 1, 2026
-- Application deadline: January 15, 2027
-- Offers extended: By February 26, 2027
-- Decision deadline: March 5, 2027
-Use of Artificial Intelligence (AI) in Application Materials
-The Flatiron Institute values authenticity, originality, and transparency th
+We review applicat

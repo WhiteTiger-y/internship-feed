@@ -11,6 +11,8 @@ Research Scientist Intern, AI Core Machine Learning (PhD) Responsibilities:
 - Collaborate with researchers and cross-functional partners including communicating research plans, progress, and results.
 - Contribute to research that can be applied to Meta product development.
 Minimum Qualifications:
+- Currently has or is in the process of obtaining a PhD degree in Machine Learning, Artificial Intelligence, Computer Science, Information or Multimedia
+Retrieval, Reinforcement Learning, Mathematics, Signal Processing, or relevant technical field
 - Must obtain work authorization in country of employment at the time of hire and maintain ongoing work authorization during employment
 - Experience with Python, C++, C, Java or other related language
 - Experience with deep learning frameworks such as Pytorch or Tensorflow

@@ -9,6 +9,9 @@ professional-development workshops, networking opportunities and social activiti
 Interns work from our Manhattan offices and receive housing at no cost, covered travel to and from New York City, and opportunities to explore the city with
 fellow interns and colleagues. For students joining the Flatiron Institute, the program offers an introduction to careers in scientific research, software
 engineering and scientific computing while helping them consider their future academic and professional paths.
+Join us for a Simons Foundation Summer Internship Webinar on Monday December 14, 2026 at 1 pm ET and register here. We’ll share background information on the
+Simons Foundation and on the opportunities we offer across the organization, including at the Flatiron Institute, our in-house research center. A former intern
+and internship mentor will join to discuss their experiences with the program, and we’ll close with a live Q&A.
 Summer interns may contribute to research projects in the following CCM research areas:
 - Computational physics, including statistical mechanics, stellarator optimization, biophysics, fluid mechanics, quantum physics, and molecular dynamics
 - Numerical methods for partial differential equations and integral equations

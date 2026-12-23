@@ -1,0 +1,33 @@
+Role Overview
+QuEra is standing up a new AI Engineering team to help every group in the company put AI to work. In this role, you will work within a team tasked with turning
+the highest-value ideas from our company-wide AI workshop into real, deployable tools, and build LLM- and agent-powered software that makes our slow, expensive,
+and expertise-gated steps faster, cheaper, and more accessible — from machine build and bring up to everyday engineering.
+A background in quantum computing is not required.
+Key Responsibilities
+- Work within a team that builds and ships internal AI tools and features end to end — from a rough idea to a deployed and maintained product.
+- Assist in the design and deployment of LLM and agentic systems — retrieval, tool use, orchestration, and evaluation — with sensible guardrails and humans in
+charge where it matters.
+- Partner with engineering, hardware, operations, and other teams to turn their ideas into working tools they can own.
+- Create shared components, templates, and infrastructure that let other teams build faster.
+- Assist with the rightsizing of models and optimize for cost, latency, and reliability; instrument usage and quality.
+Required Qualifications
+- Prior software-engineering experience (primarily Python), with prior testing, code review through coursework and/or intern/Co-Op experience.
+- Hands-on experience building LLM-powered applications: prompt and agent design, tool/function calling and MCP-based integrations, retrieval-augmented
+generation, and rigorous evaluation.
+- Prior work with agentic systems and agentic coding workflows — designing or integrating agents that take actions against real systems safely a plus.
+Preferred Qualifications
+- LLMOps / MLOps: model serving, monitoring, evals, and cost/latency optimization (right-sizing models).
+- Data and ML engineering: pipelines, embeddings, and vector databases; fine-tuning or adapting models.
+- Deep-learning frameworks (e.g., PyTorch) and experience building or adapting generative models such as diffusion or image generation — useful if the team
+takes on more model-building work over time.
+- Front-end / UX for internal tools (e.g., React / TypeScript).
+- Experience with modern coding agents and the broader agent-tooling ecosystem.
+- Kubernetes, Docker, and CI/CD tooling.
+- Exposure to scientific, hardware, lab-automation, or other complex operational environments.
+The approximate hourly rate for this role is $40-$45/HR.
+We consistently monitor external market data and update base salary ranges accordingly. We determine base compensation decisions on several factors, including
+as geographic placement, role-specific knowledge, skills, and/or experience. In addition to our base salary offerings, we also provide equity grants for all new
+hires.
+QuEra is committed to cultivating a diverse work environment and is proud to be an equal opportunity employer. We highly value diversity in our current and
+future employees and do not discriminate (including in our hiring and promotion practices) based on race, religion, color, national origin, gender, gender
+expression, sexual orientation, age, marital status, veteran status, disability status, or any other characteristic protected by law.

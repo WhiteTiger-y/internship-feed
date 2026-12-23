@@ -1,0 +1,43 @@
+Are you a curious, hands-on problem solver who’s passionate about understanding how complex systems work and leaving your mark? We are looking for a Robotics
+Integration Intern to join our Robotics Systems and Integration Team.
+In this role, you will work on systems integration and bring-up projects, learning and combining understanding of SW and HW (mechanical and/or electrical)
+systems. You will build skills alongside senior engineers: Learn directly through structured onboarding, technical reviews, and hands-on, cross-functional
+troubleshooting and implementing creative solutions to problems.
+Join us to reimagine the future of human-robot interaction.
+Collaborative Robotics is a team of innovators and builders redefining the future of human-robot interaction. We are working to realize a world where robots are
+a trusted extension of your surroundings. They work, adapt, and react around you — not the other way around.
+This role is located onsite at our Santa Clara, CA headquarters.
+This is a full-time, 3-month (12-week) internship for Summer 2027, with a start date in May or June.
+KEY RESPONSIBILITIES:
+- Learn our systems through doing robot bring-up processes
+- Develop automation for some bring-up processes, or design experiments that improve characterization of some system.
+- Do integration development (SW) to add support for a non-critical path piece/configuration of hardware that we want to potentially have on future robots.
+- Learn integration of new features/processes into existing systems: Practice end-to-end systems engineering—work on requirements, scoping, test development,
+execution, and quality gates—across R&D and/or manufacturing
+- Explore the full robot stack in order to implement optimal integration: Plan, build, and run tests spanning any involved sensors, actuators, power, comms, and
+Linux, product development and manufacturing
+- Test and automate in the lab and on the line: Run development and production tests, and document clear findings.
+MINIMUM QUALIFICATIONS:
+- Currently pursuing an engineering degree (e.g., Robotics, Electrical, Computer, Mechanical or similar)
+- Exposure to programming through coursework, projects, clubs, or internships
+- Familiarity with Python and/or C++ (academic or personal projects are fine)
+- Hands-on hardware experience plus interest in robotics, hardware, and software.
+- Willingness to learn, ask questions, and work in a hands-on environment
+- Strong oral and written communication skills.
+- Ability to thrive in a fast-paced, collaborative, and dynamic start-up environment.
+- Must have and maintain US work authorization.
+- Must be willing and able to start work in Summer 2027.
+PREFERRED QUALIFICATIONS:
+- Experience with Python
+- Experience writing software that interacts with hardware (labs, Arduino, Raspberry Pi, robots, etc.)
+- Some experience using Linux.
+- Some experience using ROS/ROS2
+- Experience with teams building robots
+The non-exempt hourly range for this intern position is $35-$40/hr. Our ranges are determined by role and experience level. The range reflects the minimum and
+maximum target for intern rates for the position in Santa Clara, CA. Within the range, individual pay is determined by additional factors, including job-related
+skills, experience, and relevant education or training. Candidates may also be eligible for a relocation stipend.
+Cobot is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics.
+We are committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations
+due to a disability, please let your recruiter know.
+To all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is
+not responsible for any fees related to unsolicited resumes.

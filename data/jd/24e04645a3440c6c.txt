@@ -1,0 +1,51 @@
+Introduction
+We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver
+industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of
+industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow.
+Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide,
+and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to
+bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and
+start shaping your future today!
+Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what's possible,
+strive for excellence in the value we deliver, and build trust through how we work with one another. We're creating a culture where people can thrive, bold
+ideas can grow, and together we can shape what's next.
+Are you curious about how AI works and eager to turn that curiosity into practical engineering solutions? You don't need to have all the answers. You'll test
+ideas, examine results critically, and build your skills alongside experienced engineers who will support your growth. Your work may span data analysis, AI
+prototyping, evaluation, and integration, depending on the team and project.
+What You'll Be Doing
+- Explore, prototype, and evaluate AI algorithms and AI-driven solutions for real engineering use cases, with guidance from experienced engineers.
+- Prepare and analyze project data, checking quality and documenting assumptions while following applicable data protection and security requirements.
+- Develop and test AI prototypes using appropriate programming tools and frameworks, and compare approaches against project requirements and baseline results to
+document strengths, limitations, and opportunities for improvement.
+- Collaborate with product and engineering partners to integrate promising AI capabilities into software, products, or workflows, sharing your ideas and fresh
+perspectives along the way.
+- Use approved AI-assisted tools responsibly, validate generated outputs, and document your experiments and code so others can reproduce and build on your work.
+What You'll Need
+- Currently in the junior or senior year of a bachelor's degree in Artificial Intelligence/Machine Learning, Computer Science, Software Engineering, or a
+related technical field.
+- Foundational programming skills, including the ability to write, test, and debug code for data analysis or AI projects.
+- Basic understanding of AI or machine learning concepts, supported by relevant coursework or academic projects.
+- An analytical, curious approach to working with data, evaluating results, and investigating unexpected outcomes.
+- Interest in developing AI algorithms and integrating AI-enabled capabilities into engineering products and solutions.
+- Clear communication and collaboration skills, with enthusiasm for working across disciplines and locations.
+- A growth mindset, a willingness to experiment and learn from unsuccessful approaches, and a responsible approach to using data and AI tools.
+Preferred:
+- Hands-on experience building and evaluating AI/ML solutions, preferably using Python and modern AI frameworks.
+- Exposure to LLMs/generative AI, data analysis, and software development practices.
+Key Program Facts
+- Program Length: 12 weeks
+- Location: Sunnyvale, CA, United States
+- Working Model: Hybrid
+- Full-Time/Part-Time: Full-time
+- Start Date: May 2027
+- Compensation: $34- $41/hr.
+Equal Opportunity Statement
+Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age,
+color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other
+characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us.
+At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment
+without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability.
+In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health,
+wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related
+factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The
+base salary range for this role is across the U.S.

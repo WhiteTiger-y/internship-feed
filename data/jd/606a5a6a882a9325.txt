@@ -1,0 +1,42 @@
+About Us
+Engelhart was founded in 2013 by BTG Pactual Group as a commodities trading company. Our business model is “asset light” and highly diversified – giving us the
+ability to adapt effectively and nimbly to changing market conditions. We have assembled successful multidisciplinary teams, leveraging advanced fundamental
+analysis with deep quantitative and weather research capabilities. Our activities are underpinned by strong risk management practices and by powerful technology
+and operational excellence. We have exceptional teams with diverse global backgrounds and decades of experience, and are driven by a highly collaborative
+culture, across products and competencies.
+In 2024, Engelhart acquired Trailstone, a global energy trading and technology company. The acquisition provides us with new expertise, analytics and
+proprietary technology which is being used to provide risk management and optimisation services to help maximise the value of our clients’ renewable power. The
+acquisition also expanded Engelhart’s capabilities into physical natural gas across North America, a critical fuel to support the energy transition.
+Our talented and experienced individuals work together according to its four company values: Performance, Agility, Collaboration, Entrepreneurship.
+Six-Month Internship: June 15 – December 16, 2027
+About the Role
+We are seeking a motivated and analytically minded graduate to join our research team, working at the intersection of quantitative research, machine learning
+and commodities trading. This will be an initial 6-month internship, with the opportunity for more longer-term commitment once the internship is concluded.
+Joining our Quantitative Research desk in Houston, this internship will provide exposure to complex commercial challenges within the US power and gas markets,
+where you will work closely with experienced researchers, quantitative developers and traders to develop and enhance advanced forecasting and valuation models.
+You will have the opportunity to apply statistical and machine learning techniques to real-world market data, contribute to the development of analytical tools
+and applications, and gain practical experience in a fast-paced trading environment.
+Throughout this internship, you can expect to own the following responsibilities:
+- Closely partner with various analytical and trading teams across organization
+- Solve challenging commercial problems by applying advanced statistical and machine learning algorithms in application areas such as supply & demand
+forecasting in US power & gas markets
+- Build robust, scalable and highly performant analytical applications that support trading activities
+- Drive projects for the continued build out of the overall state-of-the-art forecast and valuation platform
+About You
+As a result, we believe the following education, experiences and skills are essential for application:
+- Completed Master’s or PhD in a STEM subject, following a Bachelor’s degree in a technical field such as Physics, Mathematics, Electrical Engineering or
+Computer Science
+- Practical knowledge of the latest advances within machine learning prediction and classification algorithms and their application to real-world time series
+forecasting problems preferably in commodities/energy
+- Experience with AI time-series forecasting with transformers, LSTM, deep learning
+- Experience with time series analysis, ARIMA, GARCH, VAR, cointegration and simulation
+- Strong numerical programming skills, preferably within Python environment
+- Proficient with object-oriented design and software design principles
+- Ability to successfully operate in a fast-paced trading environment
+- Strong communication skills, sense of ownership and team spirit
+Please Note
+To be eligible for consideration, applicants must have the right to work in the United States for the full duration of the internship and be available to
+commence their six-month internship on-site in Houston from June 15, 2027.
+We believe in inclusivity and are therefore dedicated to ensuring all employees – across gender identity, race, ethnicity, sexual orientation, religion, life
+experience, background and more – feel welcome and included in the company. We promote diversity because we believe it is essential to our ability to think
+holistically.
