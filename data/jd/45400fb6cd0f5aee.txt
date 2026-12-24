@@ -1,0 +1,45 @@
+Company Description Guardant Health is a leading precision oncology company focused on guarding wellness and giving every person more time free from cancer.
+Founded in 2012, Guardant® is transforming patient care and accelerating new cancer therapies by providing critical insights into what drives disease through
+its advanced blood and tissue tests, real-world data and AI analytics. Guardant tests help improve outcomes across all stages of care, including screening to
+find cancer early, monitoring for recurrence in early-stage cancer, and treatment selection for patients with advanced cancer. For more information,
+visit guardanthealth.com and follow the company on LinkedIn, X (Twitter) and Facebook. About Guardant’s Early Careers Program Join a collaborative, curious, and
+patient-focused company where teams work closely across functions. As an intern, you’ll build practical skills through meaningful projects, participate in team
+meetings, and present your work and insights to help inform thoughtful decisions. You’ll also explore opportunities to responsibly leverage AI to spark new
+ideas, improve workflows, and develop innovative solutions. With regular guidance from a dedicated mentor and opportunities to learn from cross-functional
+partners, you’ll receive support from experienced professionals invested in your learning and development. Description Overview As a Summer 2027 Performance
+Analytics Intern, you will help turn data into decisions that support our screening business and expand the reach of Shield™, our blood test for colorectal
+cancer screening. You will work with the Performance Analytics team to identify trends, improve forecasts, and build AI agents that automate routine analysis
+and surface information teams need to act. Your work will help field teams focus their engagement with primary care providers (PCPs), equipping them with
+insights to support screening conversations and reach more eligible patients. This internship offers hands-on analytical experience, opportunities to contribute
+to meaningful business decisions, and exposure to senior leadership through presentation development and strategic discussions. This is a 40-hour-per-week
+internship during Summer 2027, based on-site in Palo Alto California, with flexibility to work remotely a few days per week in coordination with your manager
+and project needs. Essential Duties and Responsibilities Analyze product, provider, and field performance data to identify trends, explain changes, and
+recommend opportunities to improve screening outreach and operational efficiency. Support product performance forecasting, including updating assumptions,
+comparing actual results with projections, and explaining forecast revisions. Help develop more timely forecasting and reporting capabilities, working toward
+near-real-time insights where data availability allows. Build and test AI agents using tools such as Claude or ChatGPT to automate recurring analytical tasks,
+summarize findings, and reduce manual work. Prototype anomaly detection agents that flag unexpected performance changes for review and help distinguish business
+signals from data quality issues. Help move analytics beyond answering individual questions by proactively surfacing emerging trends, risks, and opportunities
+stakeholders should know about. Use SQL and database tools to retrieve, validate, and organize data; document methods and check analytical outputs for accuracy.
+Translate findings into clear dashboards, reports, and presentations, including materials for senior leadership reviews. Collaborate with teammates and business
+partners to understand priorities, gather feedback, and deliver a scoped project with practical recommendations. Follow company requirements for data privacy,
+security, and responsible use of AI. Qualifications Foundational experience in performance analytics and forecasting through coursework, projects, research,
+internships, or employment. Hands-on experience creating basic AI agents or automated workflows using Claude, ChatGPT, or similar tools. Familiarity with Visual
+Studio or Visual Studio Code is preferred but not required. Basic SQL skills and an introductory understanding of databases, including tables, joins, and data
+validation. Introductory exposure to healthcare through coursework, projects, research, or work experience, with an interest in cancer screening. Ability to
+evaluate data critically, question assumptions, and communicate findings clearly to technical and business audiences. A collaborative approach, curiosity,
+attention to detail, and willingness to learn through feedback. Education Currently pursuing an MBA, a master’s degree in Business Analytics or a related
+quantitative discipline, with a bachelor’s degree in Engineering, Computer Science, Statistics, Mathematics, or another STEM field. We welcome applications over
+the holiday season. Application review and the interview process will begin on January 4, 2027. The Talent Acquisition team will begin contacting candidates for
+interviews beginning that week. AI & Digital Fluency Demonstrate curiosity, sound judgment, and the ability to critically evaluate and responsibly leverage AI-
+enabled tools in accordance with company policies, ethical standards, and regulatory requirements to improve the efficiency, effectiveness, and quality of work.
+Hybrid Work Model: This section is applicable to onsite employees who are eligible for hybrid work location as specified by management and related policies.
+Guardant has defined days for in-person/onsite collaboration and work-from-home days for individual-focused time. All U.S. employees who live within 50 miles of
+a Guardant facility will be required to be onsite on Mondays, Tuesdays, and Thursdays. We have found aligning our scheduled in-office days allows our teams to
+do the best work and creates the focused thinking time our innovative work requires. At Guardant, our work model has created flexibility for better work-life
+balance while keeping teams connected to advance our science for our patients. Employee may be required to lift routine office supplies and use office
+equipment. Majority of the work is performed in a desk/office environment; however, there may be exposure to high noise levels, fumes, and biohazard material in
+the laboratory environment. Ability to sit for extended periods of time. Guardant Health is committed to providing reasonable accommodations in our hiring
+processes for candidates with disabilities, long-term conditions, mental health conditions, or sincerely held religious beliefs. If you need support, please
+reach out to Peopleteam@guardanthealth.com A background screening including criminal history is required for this role. GH will consider qualified applicants
+with criminal arrest or conviction histories in a manner consistent with applicable law including but not limited to the LA County Fair Chance Policies and the
+Fair Chance Act (Gov. Code Section 12952). Guardant Health 

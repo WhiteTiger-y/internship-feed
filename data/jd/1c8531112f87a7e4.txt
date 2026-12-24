@@ -1,0 +1,28 @@
+About the Role
+Join Silna’s AI Operations team this summer and help build and deploy AI that makes it easier for patients to access care. You’ll work with operations and
+engineering to test systems that use optical character recognition (OCR) and AI to extract information from treatment plans and prior authorization approval
+letters. You’ll also help roll out browser and phone agents that handle tasks like submitting prior authorizations and verifying insurance coverage.
+You’ll own a scoped deployment project with guidance from the team. You’ll learn how to map a healthcare workflow, define what a successful output looks like,
+test how the system handles real-world cases, and measure its performance.
+What You’ll Do
+Develop, test, and refine AI deployments that extract structured information from healthcare documents or automate authorization and verification workflows.
+Review AI outputs for accuracy and completeness, investigate where the system makes mistakes, and test changes to improve it.
+Work with healthcare operations experts and engineers to translate insurance workflows into clear requirements and test cases.
+Define success metrics and track how deployments perform as they roll out.
+Document prompts, evaluation methods, and deployment steps so the team can reproduce and build on your work.
+What We’re Looking For
+Current undergraduate or graduate students and recent graduates from any field are encouraged to apply.
+Strong analytical and problem-solving skills, with close attention to detail.
+Ability to break down ambiguous problems and explain how you’d approach them.
+Interest in applied AI, natural language processing, or document parsing. Coursework, internships, and personal projects all count.
+Clear written and verbal communication and comfort working across teams.
+Experience with Python, SQL, or healthcare and insurance workflows is a plus.
+About Silna
+Silna Health addresses a root cause of denied claims by simplifying the fragmented systems behind prior authorizations, eligibility verification, and benefits
+checks. We turn workflows that used to take days into decisions made in minutes, before care is delivered.
+We work across behavioral health, physical health, ambulatory care, and post-acute care, where administrative delays can keep patients from getting the care
+they need. We’re backed by Accel and Bain Capital Ventures.
+What We Offer
+Competitive internship compensation.
+Hands-on experience deploying AI in healthcare and measuring its performance.
+The chance to work alongside engineers and healthcare operations experts on workflows providers use every day.

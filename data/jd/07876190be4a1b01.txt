@@ -1,0 +1,69 @@
+The Elevator Pitch
+How would you take a powerful AI model and make it run efficiently on a device with limited computing power?
+Evolv is looking for a Machine Learning Engineer Intern to join our Advanced Technology Development (ATD) team to help solve this challenge. You will work at
+the intersection of machine learning, embedded hardware, and performance engineering, building the infrastructure that enables us to evaluate how neural
+networks perform on real-world AI accelerators.
+Throughout your internship, you will quantize and compile neural networks, deploy models onto embedded hardware, and measure the trade-offs between accuracy,
+latency, memory, and power consumption.
+Your work will help our team answer a critical question: Can this model run on this chip while meeting the performance requirements of our products?
+You will own a meaningful component of an automated benchmarking platform, taking your project from design and experimentation through implementation, testing,
+and deployment. This is an opportunity to gain hands-on experience in Edge AI while contributing to technology decisions that could shape the future of Evolv's
+products.Success in the Role: What will you accomplish throughout this internship?
+In the first 2 weeks, you will:
+- Build relationships with members of the Advanced Technology Development team and gain an understanding of Evolv's products, AI technologies, and embedded
+computing environment.
+- Become familiar with the team's machine learning models, development tools, target AI accelerators, and existing benchmarking workflows.
+- Develop an understanding of the technical challenges associated with deploying neural networks on resource-constrained embedded hardware.
+- Begin experimenting with model quantization, compilation, and deployment using an existing neural network and target development board.
+- Collaborate with your manager and technical mentors to define your internship project's scope, objectives, deliverables, and success criteria.
+By the midpoint of your internship, you will:
+- Have designed and implemented an initial version of your assigned component of the automated benchmarking platform.
+- Have successfully quantized, compiled, and deployed a neural network on an embedded AI accelerator.
+- Establish baseline performance measurements and begin evaluating the impact of different quantization and optimization techniques on model accuracy and
+hardware performance.
+- Identify and troubleshoot technical challenges related to model conversion, calibration, operator compatibility, and deployment.
+- Share preliminary findings with the ATD team, including observed performance trade-offs, technical challenges, and recommendations for further
+experimentation.
+- Begin incorporating automation, testing, and documentation into your solution to ensure your work is reproducible.
+By the end of your internship, you will:
+- Deliver a functional, tested, and documented component of Evolv's automated model quantization and embedded benchmarking platform.
+- Have successfully quantized and deployed at least one neural network on a target development board, measuring accuracy, latency, memory footprint, and power
+consumption against a full-precision baseline.
+- Produce clear, reproducible benchmarking results that help the team understand where models meet or fall short of performance requirements.
+- Demonstrate an understanding of the end-to-end process of moving a trained machine learning model onto resource-constrained embedded hardware.
+- Present your project, technical findings, and recommendations to the Advanced Technology Development team and Evolv's executive leadership, including the
+CEO.The Work: What type of work will you work with a team to accomplish?
+Edge AI & Model Optimization
+- Experiment with post-training quantization (PTQ) and quantization-aware training (QAT) using INT8, INT4, and mixed-precision approaches, comparing results
+against FP16 and FP32 baselines.
+- Explore additional model compression and optimization techniques, including pruning, knowledge distillation, and operator fusion, where appropriate.
+- Evaluate the impact of optimization techniques on model accuracy, computational efficiency, and resource utilization.
+- Investigate calibration and layer sensitivity to understand where reduced numerical precision has the greatest impact on model performance.
+Embedded AI & Hardware Deployment
+- Convert, compile, and deploy neural networks using frameworks and toolchains such as ONNX, TensorFlow Lite, TensorRT, TVM, and vendor-specific SDKs.
+- Work hands-on with embedded AI accelerator development boards to evaluate model performance on physical hardware.
+- Identify and troubleshoot unsupported operators, model compatibility, calibration, and deployment challenges.
+- Automate hardware flashing, model execution, and performance data collection.
+Performance Benchmarking & Infrastructure Automation
+Primary Internship Project
+- Help design and build an automated benchmarking platform that evaluates neural network performance across different embedded AI accelerators.
+- Develop repeatable workflows for model optimization, compilation, deployment, and evaluation.
+- Measure accuracy, inference latency, throughput, memory footprint, power consumption, and thermal performance under real hardware conditions.
+- Contribute to hardware-in-the-loop testing, continuous integration (CI) workflows, and remote development board scheduling.
+- Develop repeatable regression tests that help identify changes in model performance across model releases and hardware platforms.
+- Create reports and dashboards that communicate performance trade-offs and identify when models fall outside established performance requirements.
+Potential Internship Projects
+Depending on your interests, technical background, and the team's priorities, your project may include:
+- Automated Model-on-Chip Benchmarking: Build a pipeline that quantizes a neural network, deploys it to an embedded development board, and reports accuracy,
+latency, memory, and power consumption in a single dashboard.
+- Quantization Sensitivity Analysis: Develop a tool that identifies which neural network layers are most sensitive to quantization and recommends mixed-
+precision configurations.
+- Remote Hardware Benchmarking: Develop a scheduler that distributes benchmarking workloads across multiple AI accelerator development boards and automatically
+collects results.
+- Model Performance Regression Testing: Build an automated regression suite that tracks changes in accuracy and inference performance across model releases and
+target devices.
+Learning & Professional Development
+- Gain hands-on experience with the complete lifecycle of embedded machine learning, from trained models through optimization, deployment, and performance
+evaluation.
+- Develop practical skills in hardware-aware machine learning, numerical precision, model compression, and inference optimization.
+- Learn best practices for 

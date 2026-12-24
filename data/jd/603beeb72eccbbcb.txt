@@ -1,0 +1,33 @@
+About The Role
+We are seeking a driven intern to join the Platform Engineering Group for a summer internship supporting our end-to-end automation and autonomous lab efforts.
+You will characterize the stability of 10x Flex Apex reagent intermediates and use the data to define the best reagent formats for automated workflows. You will
+work alongside colleagues in Molecular/Cell Biology, Assay Productization, Fluidics, and Automation.
+What You Will Be Doing
+- Design and run stability studies on Flex Apex reagent intermediates across storage temperatures, hold times, freeze-thaw cycles, and on-deck conditions
+- Run the Flex Apex workflow end to end and compare stored reagents against freshly prepared controls using single cell QC metrics
+- Propose reagent formats for end-to-end automation and autonomous labs (e.g., pre-mixed master mixes, "mix once, run many"), with shelf-life and on-deck
+handling specs
+- Present findings and recommendations to Platform Engineering and cross-functional stakeholders
+Minimum Qualifications
+- Junior, senior, or recent graduate pursuing a M.S./Ph.D. in molecular biology, biochemistry, bioengineering, or a related field
+- 2+ years of hands-on molecular biology lab experience (e.g., PCR/qPCR, nucleic acid QC)
+- Organized and detail-oriented, with careful record keeping across multi-condition experiments
+- Basic data analysis skills (Excel, R, or Python) and clear communication of results
+- Interest in lab automation and autonomous labs
+Preferred Skills & Experience
+- Hands-on experience with 10x Genomics single cell assays (e.g., Flex), from sample prep through library prep
+- Familiarity with NGS library prep and single cell QC metrics
+- Experience with reagent stability or shelf-life studies
+#internship
+The actual base pay will depend on several factors unique to each candidate, including one’s skills, qualifications, and experience.
+Our teams are empowered and encouraged to follow their passions, pursue new ideas, and perform at their best in an inclusive and dynamic environment. We know
+that behind every scientific breakthrough, there is a deep infrastructure of talented people driving the life sciences industry and making it possible for
+scientists and clinicians to make new strides. We are dedicated to finding the very best person for every aspect of our work because the innovations and
+discoveries that we enable together will lead to better technologies, better treatments, and a better future. Find out how you can make a 10x difference.
+Individuals seeking employment at 10x Genomics are considered without regards to race, color, religion, national origin, age, sex, marital status, ancestry,
+physical or mental disability, veteran status, gender identity, or sexual orientation, or any other characteristic protected by applicable law.
+10x does not accept unsolicited applicants submitted by third-party recruiters or agencies. Any resume or application submitted to 10x without a vendor
+agreement in place will be considered unsolicited and property of 10x, and 10x will not pay a placement fee.
+Please be aware of recruitment scams impersonating 10x Genomics. All recruiting communication will come from email addresses @10xgenomics.com. We also want to
+encourage you to apply to 10x Genomics positions directly on our careers site, https://www.10xgenomics.com/careers or from reputable third party sites, such as
+LinkedIn or Indeed. We will never request payment or sensitive personal information during the recruiting process.

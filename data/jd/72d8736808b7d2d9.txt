@@ -1,0 +1,66 @@
+Applied Scientist Intern, Computer Vision & Sensor Fusion
+The Elevator Pitch
+What if AI could understand the world around it by combining what it sees with what it senses?
+Evolv is looking for an Applied Scientist Intern to join our Advanced Technology Development (ATD) team and explore this challenge. You will work at the
+intersection of computer vision, sensor fusion, and multimodal AI, developing research-driven approaches that improve how intelligent systems perceive,
+interpret, and understand real-world environments.
+Throughout your internship, you will experiment with advanced deep learning architectures, vision-language models (VLMs), and multimodal learning techniques to
+uncover new ways of combining information from cameras, magnetic sensors, radar, and other data sources.
+Your work will help our team answer an important research question: How can we combine information from multiple sensing technologies to make AI-powered
+detection systems more accurate, robust, and intelligent?
+You will take ownership of a well-defined applied research project, from hypothesis development and experimentation through model evaluation and technical
+recommendations. This is an opportunity to explore emerging AI technologies, work alongside experienced scientists and engineers, and contribute research that
+could shape the future of Evolv's products.Success in the Role: What will you accomplish throughout this internship?
+In the first 2 weeks, you will:
+- Build relationships with members of the Advanced Technology Development team and gain an understanding of Evolv's products, sensing technologies, and AI
+research initiatives.
+- Become familiar with the team's existing machine learning architectures, multimodal datasets, research tools, and experimental workflows.
+- Develop an understanding of the technical challenges associated with combining information from different sensing modalities.
+- Review relevant research, emerging architectures, and state-of-the-art approaches related to your assigned project.
+- Collaborate with your manager and technical mentors to define your research project's scope, hypotheses, objectives, deliverables, and success criteria.
+By the midpoint of your internship, you will:
+- Have established a reproducible experimental workflow and baseline performance measurements for your assigned research project.
+- Have developed and begun evaluating an initial model, architecture, or multimodal learning approach.
+- Experiment with relevant deep learning techniques, sensor representations, or fusion strategies to assess their effectiveness.
+- Identify technical challenges, evaluate model limitations, and refine your research approach based on experimental findings.
+- Begin conducting comparative experiments, ablation studies, and error analyses to understand the factors influencing model performance.
+- Share preliminary findings, observations, and recommendations with the ATD team through technical reviews and demonstrations.
+By the end of your internship, you will:
+- Deliver a functional, tested, and documented research prototype or experimental framework that addresses your assigned research objectives.
+- Have evaluated your proposed approach against relevant baseline models or methodologies using clearly defined performance metrics.
+- Produce reproducible experimental results that demonstrate the strengths, limitations, and potential real-world applications of your research.
+- Develop recommendations for future experimentation, model improvements, or potential integration into Evolv's technologies.
+- Demonstrate an understanding of the end-to-end multimodal AI development lifecycle, from data preparation and model development through evaluation and
+deployment considerations.
+- Present your research, technical findings, and recommendations to the Advanced Technology Development team.The Work: What type of work will you work with a
+team to accomplish?
+Computer Vision & Multimodal AI
+- Design, develop, and evaluate deep learning architectures, including CNNs, Transformers, and encoder-decoder models, for computer vision and multimodal
+learning applications.
+- Explore and fine-tune vision-language models (VLMs) for tasks such as detection, classification, visual question answering, and sensor data interpretation.
+- Investigate emerging multimodal architectures and techniques that enable AI models to learn relationships across visual, language, and sensor data.
+- Experiment with representation learning approaches that improve how models encode and interpret information from different data sources.
+Sensor Fusion & Intelligent Perception
+- Develop and evaluate multi-sensor fusion approaches that combine information from cameras, magnetic sensors, radar, audio, and other sensing modalities, as
+applicable to your research project.
+- Explore early, late, intermediate, and attention-based fusion strategies to understand their impact on model performance.
+- Investigate approaches to sensor synchronization, calibration, alignment, and representation.
+- Evaluate how combining complementary sensing technologies can improve detection accuracy, classification performance, and robustness across varying
+environmental conditions.
+Applied Research, Experimentation & Model Evaluation
+- Develop reproducible data processing, augmentation, model training, and evaluation pipelines for multimodal research.
+- Work with multimodal datasets and annotations to support model development and experimentation.
+- Establish relevant evaluation metrics, including accuracy, mean average precision (mAP), AUROC, inference latency, and robustness under distribution shifts.
+- Conduct comparative experiments, ablation studies, and error analyses to understand model behavior and identify opportunities for improvement.
+- Collaborate with scientists and engineers to evaluate model footprint, computational requirements, calibration, and reliability for potential real-world
+integration.
+- Document research methodologies, experimental results, and technical recommendations to inform future research and product decisions.
+Potential Internship Projects
+Depending on your interests, technical background, and the team's priorities, your research project may include:
+- Sensor-Language Models (SLMs): Explore how architectures inspired by vision-language models can be adapted to learn relationships between sensor data and
+natural language, enabling new approaches to sensor interpretation and understanding.
+- Sensor Representation Learning: Investigate deep learning and time-series modeling techniques to identify effective methods for encoding and representing
+sensor data.
+- Cross-Sensor Fusion: Design and evaluate a Transformer-based fusion model that combines complementary sensing modalities, such as camera and magnetic sensor
+data, to improve detection and classification performance.
+- Multimodal Retrieval: Develop a retrieval system that connects natural language queries with synchronized imagery, video, and sens

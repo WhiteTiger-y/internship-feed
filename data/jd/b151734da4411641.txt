@@ -1,0 +1,45 @@
+Company Description Guardant Health is a leading precision oncology company focused on guarding wellness and giving every person more time free from cancer.
+Founded in 2012, Guardant® is transforming patient care and accelerating new cancer therapies by providing critical insights into what drives disease through
+its advanced blood and tissue tests, real-world data and AI analytics. Guardant tests help improve outcomes across all stages of care, including screening to
+find cancer early, monitoring for recurrence in early-stage cancer, and treatment selection for patients with advanced cancer. For more information,
+visit guardanthealth.com and follow the company on LinkedIn, X (Twitter) and Facebook. About Guardant’s Early Careers Program Join a collaborative, curious, and
+patient-focused company where teams work closely across functions. As an intern, you’ll build practical skills through meaningful projects, participate in team
+meetings, and present your work and insights to help inform thoughtful decisions. You’ll also explore opportunities to responsibly leverage AI to spark new
+ideas, improve workflows, and develop innovative solutions. With regular guidance from a dedicated mentor and opportunities to learn from cross-functional
+partners, you’ll receive support from experienced professionals invested in your learning and development. Description Overview Join Guardant Health as a Summer
+2027 Machine Learning Intern, working 40 hours per week in a hybrid role based in Palo Alto, California. You’ll explore how machine learning can turn clinical
+and patient history data into useful features, identify meaningful trends, and inform potential recommendations. Working alongside engineers and domain experts,
+you’ll help define an open-ended problem, investigate where machine learning could add value, and develop prototypes that could shape future capabilities. This
+internship offers the opportunity to strengthen your research judgment, learn from colleagues with technical and clinical domain expertise, and explore the
+possibilities and limitations of applying machine learning to real-world healthcare data. Essential Duties and Responsibilities Explore clinical and patient
+history datasets to identify trends and opportunities where machine learning could add value. Collaborate with engineers and domain experts to frame a problem,
+develop research questions, and define a practical approach. Develop features and build machine learning prototypes to investigate the selected opportunity.
+Evaluate prototype results, question assumptions, and assess whether findings support potential recommendations or further exploration. Discuss findings,
+limitations, and possible next steps with your collaborators to help inform future capabilities. Approach data analysis and experimentation with respect for
+patient privacy and responsible AI use in healthcare. Qualifications We prefer candidates pursuing a master’s degree or in the early stages of a PhD in Computer
+Science or Machine Learning, Statistics or Biostatistics, Bioinformatics or Computational Biology, Data Science, Biomedical Engineering, or a closely related
+field. Research experience is particularly valuable because the project’s problem is not yet defined. We’re looking for someone who can help frame the problem
+and guide an investigation, drawing on experience beyond coursework. We welcome candidates from different academic backgrounds, including those who bring strong
+judgment about healthcare data through biostatistics or bioinformatics. Relevant experience may include: NLP or large language models, including Hugging Face
+Transformers, embeddings, prompt engineering, retrieval-augmented generation, or LLM evaluation. Work with real-world healthcare data, such as electronic health
+records, claims, or registries. Exposure to genomics or oncology concepts, such as somatic variants or biomarkers. Experience with cloud platforms, preferably
+AWS. Publications, Kaggle work, open-source contributions, or research projects that demonstrate independent problem-solving. You do not need experience in
+every area above. We’re interested in how you approach unfamiliar problems, evaluate evidence, and apply what you’ve learned. What We’re Looking For Beyond
+Skills Curiosity and healthy skepticism toward your own results. Comfort with ambiguity and the initiative to help define a problem rather than wait for one.
+Respect for patient privacy and a thoughtful approach to responsible AI use in healthcare. We welcome applications over the holiday season. Application review
+and the interview process will begin on January 4, 2027. The Talent Acquisition team will begin contacting candidates for interviews beginning that week. AI &
+Digital Fluency Demonstrate curiosity, sound judgment, and the ability to critically evaluate and responsibly leverage AI-enabled tools in accordance with
+company policies, ethical standards, and regulatory requirements to improve the efficiency, effectiveness, and quality of work. Hybrid Work Model: This section
+is applicable to onsite employees who are eligible for hybrid work location as specified by management and related policies. Guardant has defined days for in-
+person/onsite collaboration and work-from-home days for individual-focused time. All U.S. employees who live within 50 miles of a Guardant facility will be
+required to be onsite on Mondays, Tuesdays, and Thursdays. We have found aligning our scheduled in-office days allows our teams to do the best work and creates
+the focused thinking time our innovative work requires. At Guardant, our work model has created flexibility for better work-life balance while keeping teams
+connected to advance our science for our patients. Employee may be required to lift routine office supplies and use office equipment. Majority of the work is
+performed in a desk/office environment; however, there may be exposure to high noise levels, fumes, and biohazard material in the laboratory environment.
+Ability to sit for extended periods of time. Guardant Health is committed to providing reasonable accommodations in our hiring processes for candidates with
+disabilities, long-term conditions, mental health conditions, or sincerely held religious beliefs. If you need support, please reach out to
+Peopleteam@guardanthealth.com A background screening including criminal history is required for this role. GH will consider qualified applicants with criminal
+arrest or conviction histories in a manner consistent with applicable law including but not limited to the LA County Fair Chance Policies and the Fair Chance
+Act (Gov. Code Section 12952). Guardant Health is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without
+regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or protected veteran status and will not be discriminated against on
+the basis of disability. All your information will be kept confidenti

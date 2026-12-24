@@ -1,0 +1,56 @@
+About the Internship
+The Tunnels, Bridges & Terminals Department (TB&T) serves one of the nation's most populous and economically dynamic regions, connecting the New York
+metropolitan area to the rest of the country. To support the region's mobility and economic vitality, TB&T operates and maintains four bridges (George
+Washington Bridge, Bayonne Bridge, Goethals Bridge, and Outerbridge Crossing), two Hudson River crossings (Lincoln Tunnel and Holland Tunnel), and two major bus
+facilities (Midtown Bus Terminal and George Washington Bridge Bus Station).
+Within TB&T, the Roadside Tolling unit is responsible for providing oversight, operational support, and maintenance of the Port Authority's E-ZPass toll
+collection system, ensuring the reliable and efficient collection of toll revenue across its facilities.
+The successful candidate will gain hands-on experience supporting critical projects through system performance monitoring, technical analysis, and operational
+oversight of the Port Authority's all-electronic tolling system. Working with state-of-the-art technologies, the candidate will gain practical exposure to the
+various system components and their integration across roadside infrastructure and back-office operations.
+This experience will provide valuable insight into how these interconnected technologies and operational processes work together to maintain system
+availability, ensure accurate toll transactions, and prevent disruptions to revenue collection. Additionally, the candidate will gain firsthand exposure to the
+collaboration and coordination among the various departments, technical teams, and management groups responsible for overseeing the system's overall performance
+and operation.
+What makes this internship particularly valuable is the opportunity to develop practical, real-world experience while strengthening essential analytical,
+technical, communication, and problem-solving skills. These skills will provide a strong foundation that the candidate can apply to future academic,
+professional, and career opportunities.
+Responsibilities
+- Support the ongoing operation, maintenance, and reliability of the toll collection system, which generates approximately $2 billion in annual revenue.
+- Review toll collection data, operational procedures, and business processes to ensure accuracy, efficiency, and compliance.
+- Identify and evaluate processes for resolving toll violation processing errors and system performance issues. Develop and recommend corrective actions to
+prevent recurrence and improve overall system reliability.
+- Monitor, analyze, and report on system performance, identifying potential issues and determining when escalation is necessary for further investigation and
+resolution.
+- Evaluate image capture quality, toll transaction accuracy, and overall system performance to ensure operational effectiveness.
+- Monitor the performance and condition of system components, identify equipment requiring replacement, and verify spare parts inventory and utilization.
+- Collaborate on initiatives to maximize toll revenue through toll technology by conducting system audits, identifying revenue discrepancies and operational
+deficiencies, and generating reports with recommendations for corrective action.
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in Data Science, Data Analytics, Computer Science, Operations, Transportation or related discipline
+Desired Qualifications
+- Excellent written and verbal communication skills, with the ability to effectively summarize and present analytical findings.
+- Proficiency in Microsoft Office applications, particularly Excel, Power BI and Python.
+- Strong research, analytical, and organizational skills. Ability to collect and analyze data, evaluate business processes, and develop actionable
+recommendations. Excellent time-management, critical-thinking, and problem-solving skills.
+- Ability to work effectively and contribute productively in a team-oriented environment.
+- Familiarity with toll collection systems and/or back-office operations is preferred.
+Internship Details
+- The start date will be Thursday, June 3, 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 27, 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

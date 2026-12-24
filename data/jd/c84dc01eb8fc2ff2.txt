@@ -1,0 +1,44 @@
+Company Description Guardant Health is a leading precision oncology company focused on guarding wellness and giving every person more time free from cancer.
+Founded in 2012, Guardant® is transforming patient care and accelerating new cancer therapies by providing critical insights into what drives disease through
+its advanced blood and tissue tests, real-world data and AI analytics. Guardant tests help improve outcomes across all stages of care, including screening to
+find cancer early, monitoring for recurrence in early-stage cancer, and treatment selection for patients with advanced cancer. For more information,
+visit guardanthealth.com and follow the company on LinkedIn, X (Twitter) and Facebook. About Guardant’s Early Careers Program Join a collaborative, curious, and
+patient-focused company where teams work closely across functions. As an intern, you’ll build practical skills through meaningful projects, participate in team
+meetings, and present your work and insights to help inform thoughtful decisions. You’ll also explore opportunities to responsibly leverage AI to spark new
+ideas, improve workflows, and develop innovative solutions. With regular guidance from a dedicated mentor and opportunities to learn from cross-functional
+partners, you’ll receive support from experienced professionals invested in your learning and development. Description Overview Join Guardant Health as a Summer
+2027 Software AI Intern, working 40 hours per week in a hybrid role based in Palo Alto, California. Help build the foundation that enables our existing AI
+agents to understand information and work together more effectively. You will contribute to a shared context and semantic layer for agents that analyze office
+workflows and commercial data. You will also help develop AI capabilities that advance our goal of fully automated software development. This internship offers
+hands-on experience applying agentic AI, large language models (LLMs), databases, and Python to practical engineering challenges. Your work will help connect AI
+agents with the context they need to support meaningful business tasks. Essential Duties and Responsibilities Help build a shared context layer that gives
+existing AI agents access to relevant information for analyzing office workflows and commercial data. Contribute to a semantic layer that establishes consistent
+definitions and relationships across the information agents use. Develop and connect components that enable AI agents to analyze office workflows and commercial
+data using this shared foundation. Help develop an AI-driven software development workflow, contributing working components that move toward greater automation.
+Qualifications Pursuing a bachelor’s degree in Computer Science or a related AI-focused field. Enrollment in a master’s program in Computer Science with an AI-
+related focus is preferred. Understanding of AI technologies, with a strong foundation in agentic AI and LLMs. Strong understanding of software engineering
+concepts and databases. Ability to write Python code and apply it to software development tasks. Interest in building AI agents and exploring how they can
+support workflow analysis, commercial data analysis, and software development. Familiarity with AWS is preferred. We welcome applications over the holiday
+season. Application review and the interview process will begin on January 4, 2027. The Talent Acquisition team will begin contacting candidates for interviews
+beginning that week. AI & Digital Fluency Demonstrate curiosity, sound judgment, and the ability to critically evaluate and responsibly leverage AI-enabled
+tools in accordance with company policies, ethical standards, and regulatory requirements to improve the efficiency, effectiveness, and quality of work. Hybrid
+Work Model: This section is applicable to onsite employees who are eligible for hybrid work location as specified by management and related policies. Guardant
+has defined days for in-person/onsite collaboration and work-from-home days for individual-focused time. All U.S. employees who live within 50 miles of a
+Guardant facility will be required to be onsite on Mondays, Tuesdays, and Thursdays. We have found aligning our scheduled in-office days allows our teams to do
+the best work and creates the focused thinking time our innovative work requires. At Guardant, our work model has created flexibility for better work-life
+balance while keeping teams connected to advance our science for our patients. Employee may be required to lift routine office supplies and use office
+equipment. Majority of the work is performed in a desk/office environment; however, there may be exposure to high noise levels, fumes, and biohazard material in
+the laboratory environment. Ability to sit for extended periods of time. Guardant Health is committed to providing reasonable accommodations in our hiring
+processes for candidates with disabilities, long-term conditions, mental health conditions, or sincerely held religious beliefs. If you need support, please
+reach out to Peopleteam@guardanthealth.com A background screening including criminal history is required for this role. GH will consider qualified applicants
+with criminal arrest or conviction histories in a manner consistent with applicable law including but not limited to the LA County Fair Chance Policies and the
+Fair Chance Act (Gov. Code Section 12952). Guardant Health is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment
+without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or protected veteran status and will not be discriminated
+against on the basis of disability. All your information will be kept confidential according to EEO guidelines. To learn more about the information collected
+when you apply for a position at Guardant Health, Inc. and how it is used, please review our Privacy Notice for Job Applicants. Please visit our career page at:
+http://www.guardanthealth.com/jobs/ If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us! Our Work
+Experience is the combination of everything that's unique about us: our culture, our core values, our company meetings, our commitment to sustainability, our
+recognition programs, but most importantly, it's our people. Our employees are self-disciplined, hard working, curious, trustworthy, humble, and truthful. They
+make choices according to what is best for the team, they live for opportunities to collaborate and make a difference, and they make us the #1 Top Workplace in
+the area. Join our Talent Community Don't miss an opportunity with Guardant Health. Be the first to hear about new roles, company news, and breakthroughs in the
+industry.

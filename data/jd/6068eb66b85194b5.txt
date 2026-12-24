@@ -1,0 +1,40 @@
+Reality Labs (RL) teams are looking for exceptional interns to help us create the next generation of human-centric input and interaction technologies for
+wearables, virtual and augmented reality. Join a full-stack team working on sensing, machine learning, multimodal-models from a high diversity of sensor types.
+We are accepting applications from those interested in (but not limited to) the following areas:
+Research Intern, Machine Perception for Input and Interaction (PhD) Responsibilities:
+- Develop models and simulation methods for human motion and interaction, conditioned on signals such as audio, video, RF, and IMU.
+- Work with research prototypes for collecting, streaming, and synchronizing wearable sensor data.
+- Design and run controlled experiments and pilot user studies to evaluate prototypes, validate synthetic data against real recordings, and refine data
+collection protocols.
+- Develop and evaluate methods for tracking hands, faces, bodies, and their interactions using machine learning and sensor fusion.
+- Benchmark compact architectures and quantized models for on-device inference, measuring trade-offs in accuracy, latency, and compute.
+- Prototype and evaluate interactions involving hands, faces, bodies, and objects.
+- Collaborate with researchers and engineers across disciplines, document and communicate findings, and contribute to research publications where appropriate.
+Minimum Qualifications:
+- Research experience in modeling, simulation, or data generation for sensor signals, human motion, or human interaction
+- Hands-on experience collecting, processing, or modeling sensor streams
+- Proficiency in Python or C++ and experience implementing and training machine learning models with a framework such as PyTorch or TensorFlow
+- Experience designing controlled experiments and evaluating models or prototypes against baselines or real recordings
+Preferred Qualifications:
+- Strong record of research impact, such as first-author publications, patents, or research fellowships. Relevant publication venues include CVPR, NeurIPS, and
+CHI, ACM MobiSys, SenSys, and journals such as Nature journals, and IEEE Transactions
+- Experience working with camera sensor streams, wireless perception (radar or other RF), sensor fusion, and sensor fusion
+- Experience optimizing, quantizing, or deploying deep learning architectures onto low-power mobile SoCs for real-time edge execution
+About Meta:
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
+Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like
+augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help
+shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the
+rules of physics.
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin,
+sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual
+stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also
+consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in
+certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with
+applications for employment.
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or
+accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+$7,650/month to $12,667/month + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
+rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
+benefits. Learn more about benefits at Meta.

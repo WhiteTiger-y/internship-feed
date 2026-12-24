@@ -1,0 +1,46 @@
+Interested in joining one of Canada’s top performing asset managers? Connor, Clark & Lunn Financial Group are looking for an Intern, Investment Data
+Architecture (IDArch) to join our Vancouver-based team for a 4-8-month term starting May 2027.
+The IDArch Team resides within the middle office and works on projects to enhance data management capabilities across the organization. Within IDArch, the
+Metadata Management team helps make enterprise data easier to discover, understand, govern and reuse. The team supports our centralized metadata platform,
+including the data catalog, business glossary, data dictionaries and data lineage, and is exploring how automation and AI can shape our future metadata
+capabilities. This is a fantastic opportunity to be part of a dynamic strategic team whose scope and influence are growing enterprise wide.
+What You Will Do
+This internship offers hands-on experience in metadata management, business analysis and emerging data technologies. The intern will work closely with the
+senior manager, the Metadata Management team and business stakeholders to help business teams set up and maintain their metadata in our centralized metadata
+platform. Key responsibilities include:
+Metadata Onboarding: Work with business teams to onboard their datasets and data products into our centralized metadata platform, including collecting metadata
+inputs and populating catalog entries, glossary terms and data dictionaries using standard templates.
+Business Analysis: Meet with data owners, stewards and business users to capture business definitions, data flows and requirements; document current-state
+processes and help identify gaps or improvement opportunities.
+Data Catalog, Glossary & Lineage Upkeep: Help maintain data catalog, business glossary, data dictionary and data lineage content so it stays complete,
+consistent and up to date.
+Metadata Quality & Tracking: Run basic metadata completeness and quality checks, track onboarding progress and open items, and help prepare simple status
+updates for the team.
+Research & Development: Research emerging metadata management tools and practices, including AI-assisted metadata harvesting and automated lineage; support
+small proof-of-concept activities and summarize findings and recommendations for our future metadata platform.
+Documentation & Enablement: Help create user guides, onboarding checklists, templates and training materials that make it easier for business teams to adopt and
+maintain their metadata.
+What You Bring
+Education: Currently pursuing a degree in Business Analytics, Data Science, Computer Science, Information Systems, Finance or a related field.
+Analytical & Organizational Skills: Strong attention to detail, with the ability to organize information, document it clearly and follow items through to
+completion.
+Communication & Collaboration: Comfortable working with business and technical stakeholders, asking good questions and explaining concepts clearly.
+Curiosity: Interest in data management, data governance and emerging technologies such as AI, with a willingness to learn new tools quickly.
+Technical Skills: Proficiency in Excel and Microsoft 365. Familiarity with SQL or Python, data catalog tools (e.g., Microsoft Purview) or data lineage tools is
+an asset, not required.
+Industry Interest: Exposure to or interest in investment management or financial data is an asset.
+To apply for this position please submit your resume, cover letter and transcript.
+The expected annualized base salary range for this internship is $50,000 - $60,000 CDN, prorated for the duration of the internship. Actual compensation will be
+determined based on relevant qualifications and internal equity considerations. LI-ND1 #LI-Hybrid
+The expected annualized base salary range for this internship is $50,000 - $60,000 CDN, prorated for the duration of the internship. Actual compensation will be
+determined based on relevant qualifications and internal equity considerations.LI-ND1 #LI-Hybrid-Hybrid
+What We Offer At Connor, Clark & Lunn Financial Group, we’re "invested in our greatest asset, you". Our shared goals reflect what matters most to our people:
+Your community: we foster belonging through collaboration, inclusion and flexibility. Enjoy social events, volunteering and a strong commitment to corporate
+social responsibility. Our flexible work practices are designed to support work-life balance and provide employees with flexibility in where and how they work
+Your growth: we prioritize your development with meaningful work, continuous learning budgets, paid study days and support for professional designations.
+Recognizing you: your contributions are rewarded with competitive total compensation, retirement savings support, wellness credits, enhanced parental leave, and
+comprehensive health benefits.
+For a closer look at how you can build your career with us, we invite you to explore cclgroup.com. We are committed to providing an inclusive, accessible
+recruitment and selection process. We welcome and encourage applications from people with disabilities. Accommodations are available on request for candidates
+taking part in all aspects of the recruitment and selection process. Please contact talentacquisition@cclgroup.com if you require accommodation.AI may be used
+to support certain stages of our screening & recruitment process. These tools support, but do not replace, human judgment and decision-making.

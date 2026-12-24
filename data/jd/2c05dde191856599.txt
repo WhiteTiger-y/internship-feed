@@ -1,6 +1,6 @@
 Want to help us help others? We’re hiring!
 GoFundMe is the world’s most powerful community for good, dedicated to helping people help each other. By uniting individuals and nonprofits in one place,
-GoFundMe makes it easy and safe for people to ask for help and support causes, for themselves and each other. Together, our community has raised more than $40
+GoFundMe makes it easy and safe for people to ask for help and support causes, for themselves and each other. Together, our community has raised more than $50
 billion since 2010.
 Join us! GoFundMe is looking for a Machine Learning Engineer Intern to join our Applied AI team. Applied AI builds the machine learning and AI systems behind
 GoFundMe’s products, such as next best actions that help organizers grow their fundraisers, Smart Goals, fundraiser classification and tagging, and
@@ -62,4 +62,4 @@ GoFundMe is proud to be an equal opportunity employer that actively pursues cand
 diversity, equity, and inclusion training to all employees, and we do not discriminate on the basis of race, color, religion, ethnicity, nationality or national
 origin, sex, sexual orientation, gender, gender identity or expression, pregnancy status, marital status, age, medical condition, mental or physical disability,
 or military or veteran status.
-The hourly rate for this position is $75.00. The pay rate was determined b
+The hourly rate for this position is $50.00. The pay rate was determined b

@@ -1,0 +1,53 @@
+Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you
+intellectually and professionally?
+About Analog Devices
+Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent
+Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help
+drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's
+innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X.
+At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on
+meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that
+will become a part of your professional network.
+ADI’s culture values aligned goals, work-life balance, continuous and life-long learning opportunities, and shared rewards. The internship program features
+various lunch-and-learn topics and social events with other interns and full-time employees.
+At ADI, our goal is to develop our interns so they are the first to be considered for full-time roles.
+Apply now for the opportunity to grow your career and help innovate ahead of what’s possible.
+Role Overview:
+The Edge AI team works across software, hardware, sensors, and machine learning to lead the way in Physical AI on Analog Devices platforms. We are looking for a
+PhD student or postdoc to join us as an intern and take on a hard, open problem in edge AI. That could mean getting capable models to run on small, low-power
+devices, or using AI agents to speed up how we design, tune, and deploy them. You will own a scoped project with a mentor on the team, work on ADI silicon with
+real sensor data, and present your results to the team at the end of the internship.
+Key Responsibilities:
+- Take a problem in one of our focus areas (audio, DSP, RF, agentic optimization, or edge AI) from first experiments to a working result.
+- Build and train models, then fit them onto embedded targets through quantization, pruning, and architecture changes. Measure accuracy, latency, and power on
+hardware.
+- Build agent-based workflows that automate parts of our development process, such as model search, deployment tuning, or test and evaluation.
+- Work closely with AI, DSP, and embedded engineers, and leave behind code and short write-ups the team can build on.
+- Contribute to a paper, patent filing, or customer demo if the results warrant it.
+Qualifications:
+- Currently enrolled in a PhD program, or in a postdoctoral position, in Electrical Engineering, Computer Science, or an equivalent field.
+- Deep knowledge of AI systems (how models are trained, evaluated, and deployed) and of digital signal processing.
+- Research depth in at least one of: audio and speech, RF, agentic optimization, or edge AI.
+- Hands-on experience building with LLMs and AI agents, such as tool use, coding agents, multi-agent workflows, or agent evaluation.
+- Strong Python and PyTorch skills, and comfort working in C.
+- A record of getting hard, loosely defined problems to a result, shown through publications or open-source work.
+Preferred Skills:
+These are helpful but not required. We don't expect expertise in every area.
+- Experience compressing and deploying models (quantization, distillation) on microcontrollers, DSPs, or NPUs, using tools such as LiteRT for Microcontrollers,
+ExecuTorch, or Arm Vela for Ethos-U.
+- Experience running small language models or multimodal models on device.
+- Background in audio ML (speech enhancement, keyword spotting, speaker ID) or in RF sensing and wireless signal processing.
+- Familiarity with embedded C/C++ and RTOS environments such as Zephyr.
+- Publications at venues such as NeurIPS, ICML, ICLR, MLSys, ICASSP, or Interspeech.
+For positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce -
+Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US
+Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.
+Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion,
+age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy,
+parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other
+legally protected group.
+EEO is the Law: Notice of Applicant Rights Under the Law.
+Job Req Type: Internship/Cooperative
+Required Travel: No
+The expected wage range for a new hire into this position is $25 to $46.
+Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors.

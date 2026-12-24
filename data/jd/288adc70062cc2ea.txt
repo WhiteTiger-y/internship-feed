@@ -1,0 +1,58 @@
+Lab Summary
+The Web Platform Team consists of engineers dedicated to researching innovative methods for creating and consuming content on the Web. Join our team and
+contribute to developing agentic browser capabilities that perform complex, multi-step autonomous tasks on behalf of users in a safe, secure, and trustworthy
+environment. We see the browser as the most universal interface an agent can use. Our goal is agents that complete real, multi-step tasks across websites,
+running on-device or in the cloud, while keeping the user informed and in control.
+Position Summary
+We're looking for a curious, hands-on graduate student passionate about AI agents and browser automation to join our team as a Research Intern. You will work on
+rapid prototyping, benchmarking DOM- and vision-based architectures, and building safety mechanisms to directly shape our team's research, patents, and product
+direction.
+Position Responsibilities
+- Evaluate and compare web agent architectures (DOM-based, vision-based, and hybrid) and recommend directions for the product
+- Build realistic test environments, such as simulated websites and multi-page web flows, along with benchmark tasks for evaluating long-horizon web agent
+performance
+- Prototype safety and trust mechanisms for web agents, such as permission prompts, user takeover, login and credential handling, and defenses against prompt
+injection from web content
+- Explore tradeoffs between on-device and cloud-hosted browser execution for latency, privacy, and reliability
+- Summarize your progress and solutions by the end of your internship
+Required Skills
+- Currently pursuing a M.S. or Ph.D. degree in Computer Science or a relevant field
+- Practical experience with web agents - either a DOM based, or vision model based agentic loop interaction with web content
+- Demonstrated understanding of several Web or Computer-use agentic architectures alternatives currently commercially available
+- Good understanding of HTML, CSS, JavaScript and DOM concepts
+- Hands-on experience with browser automation (Puppeteer, Playwright, or Chrome DevTools Protocol) and at least one front-end framework
+- Proficiency in Python and JavaScript/TypeScript
+- Experience evaluating AI model, system performance and designing AI benchmarks
+Special Attributes
+- Experience with MCP, tool calling and agentic skills integrations
+- On-device (edge) sLLM inference, on-device classifiers, model quantization for embedded devices
+- Familiarity with browser security, sandboxing, or permission models for agents acting on a user's behalf on the web
+- Experience with multi-agent or planner/executor architectures for web tasks
+- Experience building simulated websites or synthetic data pipelines for web agent training or evaluation
+- Interest in emerging web standards for how agents interact with websites
+- First- or co-authored publications on AI-Agent at leading workshops or conferences
+This position is open to candidates who are legally authorized to work in the United States.
+Our total rewards programs are designed to motivate and engage exceptional talent. The hourly pay rate range for roles at this level is listed below, but may be
+higher or lower in other states due to geographic differentials in the labor market. Within the hourly pay rate range, individual rates depend on a number of
+factors—including the role’s function and location as well as the individual’s knowledge, skills, experience, education and training. This is part of our
+comprehensive compensation package with annual bonus eligibility and generous benefits to help you live life well.
+Hourly Pay Rate Range
+$44—$63 USD
+Additional Information
+Disclosure of Trade Secrets
+Samsung has a strict policy on trade secrets. In applying to Samsung and progressing through the recruitment process, you must not disclose any trade secrets of
+a current or previous employer.
+Essential Job Functions
+This position will be performed in an office setting. The position will require the incumbent to sit and stand at a desk, communicate in person and by
+telephone, and frequently operate standard office equipment, such as telephones and computers.
+Samsung Research America is committed to complying with all Federal, State and local laws related to the employment of qualified individuals with disabilities.
+If you are an individual with a disability and would like to request a reasonable accommodation as part of the employment selection process, please contact the
+recruiter or email sratalent@samsung.com.
+Equal Employment Opportunity
+At Samsung, we believe that innovation and growth are driven by an inclusive culture and a diverse workforce. We aim to create a global team where everyone
+belongs and has equal opportunities, inspiring our talent to be their true selves. Together, we are building a better tomorrow for our customers, partners, and
+communities.
+Samsung Research America is committed to employing a diverse workforce, and provide Equal Employment Opportunity for all individuals regardless of race, color,
+religion, gender, age, national origin, marital status, sexual orientation, gender identity, status as a protected veteran, genetic information, status as a
+qualified individual with a disability, or any other characteristic protected by law.
+For more information regarding protection from discrimination under Federal law for applicants and employees, please refer to this link: Pay Transparency

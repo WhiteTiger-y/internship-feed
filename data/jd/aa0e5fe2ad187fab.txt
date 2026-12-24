@@ -1,0 +1,50 @@
+About 10x Genomics
+At 10x Genomics, accelerating our understanding of biology is more than a mission for us. It is a commitment. This is the century of biology, and the
+breakthroughs we make now have the potential to change the world.
+We enable scientists to advance their research, allowing them to address scientific questions they did not even know they could ask. Our tools have enabled
+fundamental discoveries across biology including cancer, immunology, and neuroscience.
+Role Overview
+10x Genomics is building a diagnostics effort that translates our single-cell and spatial assay technologies into clinical applications. As an intern on the
+Clinical Bioinformatics team, you will develop a computational algorithm for spatial transcriptomics data from tumors and evaluate it on real patient datasets.
+Spatial transcriptomics measures gene expression while preserving each cell’s location in the tissue, revealing which cells are present, what they are doing,
+and how they are arranged. You will work with data from Xenium v1, our in situ platform, which profiles a targeted panel of hundreds of genes at single-cell and
+subcellular resolution on intact tissue sections. In tumors, this lets us study how cancer cells, immune cells, and the surrounding tissue interact. No prior
+spatial experience is needed, and training on the platform and data will be provided. You will work with a senior scientist mentor and the wider team, and by
+the end of the summer you will present your results and their clinical implications.
+Key Responsibilities
+- Design and implement a computational algorithm or biomarker score for spatial transcriptomics data from tumor samples.
+- Characterize the algorithm’s performance on patient datasets, including robustness, sensitivity and specificity, and sources of variability.
+- Analyze the biological patterns and clinical correlations of the resulting biomarker.
+- Write clean, version-controlled, reproducible code, and document it so the team can reuse it.
+- Present findings to the Clinical Bioinformatics team and cross-functional partners at the end of the internship.
+- Collaborate with clinical, assay development, and translational science colleagues as the project requires.
+Required Qualifications
+Education: Currently enrolled in or recently graduated from a Ph.D. program in bioinformatics, computational biology, statistics, genomics, or a related field.
+Skills
+- Strong Python programming, and comfort working in a Linux environment.
+- Solid foundation in probability and statistics, including an understanding of the assumptions and limitations of the methods you use.
+- Ability to work independently, with strong attention to detail and clear written and verbal communication.
+Experience
+- Experience analyzing transcriptomic datasets (bulk, single-cell, or spatial).
+- Preferred:
+- R programming.
+- Familiarity with spatial or related algorithms and data structures, such as spatial statistics, graph and neighborhood-based methods, and spatial indexing
+(e.g., k-d trees).
+- Familiarity with spatial and single-cell analysis packages (e.g., Scanpy, Squidpy, SpatialData).
+- Experience with single-cell or spatial transcriptomics.
+- Cancer or clinical genomics.
+- Machine learning applied to genomics.
+- Workflow tools (Snakemake, Nextflow).
+Above is the base pay range for this position. The actual base pay will depend on several factors unique to each candidate, including one’s skills,
+qualifications, and experience.
+Our teams are empowered and encouraged to follow their passions, pursue new ideas, and perform at their best in an inclusive and dynamic environment. We know
+that behind every scientific breakthrough, there is a deep infrastructure of talented people driving the life sciences industry and making it possible for
+scientists and clinicians to make new strides. We are dedicated to finding the very best person for every aspect of our work because the innovations and
+discoveries that we enable together will lead to better technologies, better treatments, and a better future. Find out how you can make a 10x difference.
+Individuals seeking employment at 10x Genomics are considered without regards to race, color, religion, national origin, age, sex, marital status, ancestry,
+physical or mental disability, veteran status, gender identity, or sexual orientation, or any other characteristic protected by applicable law.
+10x does not accept unsolicited applicants submitted by third-party recruiters or agencies. Any resume or application submitted to 10x without a vendor
+agreement in place will be considered unsolicited and property of 10x, and 10x will not pay a placement fee.
+Please be aware of recruitment scams impersonating 10x Genomics. All recruiting communication will come from email addresses @10xgenomics.com. We also want to
+encourage you to apply to 10x Genomics positions directly on our careers site, https://careers.kula.ai/10xgenomics?pid=171812447059&domain=10xgenomics.com or
+from reputable third party sites, such as LinkedIn or Indeed. We will never request payment or sensitive personal information during the recruiting process.
