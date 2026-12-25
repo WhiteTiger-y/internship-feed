@@ -1,0 +1,8 @@
+Data Engineering Industrial Placement
+12 months · Full time · IT & Digital · McLaren Technology Centre, Woking
+Every car we design, build, sell and look after creates data, from simulator runs and test-car telemetry to build records and warranty claims. Our Data
+Engineering team turns that data into information people can trust, so the business can act early: a quality risk flagged before it spreads, or a delayed order
+spotted while there is still time to respond.
+To achieve this, you’ll become an expert in our data platform, working across the entire business, from Product Development and Manufacturing to Commercial and
+Aftersales. You’ll write production SQL and Python on Microsoft Fabric, with Git, code review and CI/CD as standard, and experienced engineers supporting you
+throughout.

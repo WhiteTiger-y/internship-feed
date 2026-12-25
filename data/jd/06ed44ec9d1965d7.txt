@@ -1,0 +1,73 @@
+Posting Title
+Graduate Intern - Integration and Impact of Large Data Centers on Power Systems
+Location
+CO - Golden
+Position Type
+Intern (Fixed Term)
+Hours Per Week
+40
+Working at NLR
+NLR is located at the foothills of the Rocky Mountains in Golden, Colorado is the nation's primary laboratory for energy systems research and development.
+Join the National Laboratory of the Rockies (NLR), where world-class scientists, engineers, and experts are accelerating energy innovation through breakthrough
+research and systems integration. From our mission to our collaborative culture, NLR stands out in the research community for its commitment to an affordable
+and secure energy future. Spanning foundational science to applied systems engineering and analysis, we focus on solving complex challenges to deliver advanced,
+secure, reliable, and cost-effective energy solutions. Our work helps strengthen U.S. industries, support job creation, and promote national economic growth.
+At NLR, you'll find a mission-driven environment supported by state-of-the-art facilities, multidisciplinary research teams, and strong collaborations with
+industry, academia, and other national laboratories. We offer robust professional development opportunities, and a competitive benefits package designed to
+support your career and well-being.
+Job Description
+This position is within the Power Systems Engineering Center (PSEC) at The National Laboratory of the Rockies (NLR). We are seeking a Ph.D. student for a
+6-12-month research internship on how large data centers connect to the bulk power system and what they do to it. Data center campuses of hundreds of megawatts
+to more than a gigawatt are being connected faster than interconnection practice and reliability standards have adapted. Their power-electronic loads, fast load
+swings and voltage ride-through behavior raise new questions for planning, stability and protection. The internship focuses on one well-defined case study using
+the partner's system data and a representative data center design. It produces modeling methods and findings that can be published.
+Job Duties And Responsibilities Include
+- Data center load characterization: review the literature, recent large-load disturbance events and industry guidance (including the NERC Large Loads Task
+Force), characterize the electrical behavior of a representative large load ata center), and analyze the partner’s measured data to quantify lad ramps,
+flucations and responses to voltage disturbances.
+- Model development: Develop positive-sequence dynamic (e.g., PSCAD) models of the data center that represent voltage-sensitive tripping, UPS transfer, ride-
+through behavior and the power-electronic interface, validate them against the partner's measured data, and document their structure, parameters and limits.
+- System impact studies: Use the partner's transmission models to study a planned or existing data center interconnection, covering steady-state thermal,
+voltage and short-circuit impacts, dynamic response to faults and sudden large-load loss, EMT weak-grid, control-interaction and power-quality effects, and
+transmission protection impacts, and identify the conditions under which reliability criteria are violated.
+- Mitigation and interconnection requirements: Evaluate mitigation options such as voltage ride-through requirements, load ramp-rate limits, on-site battery
+storage (including grid-forming operation), STATCOMs or synchronous condensers, and flexible load, and draft recommended interconnection requirements and study
+procedures for large data center loads from both the transmission owner's and the developer's perspective.
+- Collaboration and communication: Meet regularly with the lab mentor and the partner's technical contact, present progress at monthly partner reviews, handle
+partner data under the non-disclosure agreement, document all methods and results so the work can be reproduced, and prepare a final report, presentation and
+draft paper cleared for release by the partner.
+Required Qualifications
+- Currently enrolled in a Ph.D. program in electrical engineering, or a closely related field, with a focus on power systems.
+- Completed coursework in power system analysis, power system dynamics and stability, and power electronics or power system protection.
+- Hands-on experience with at least one positive-sequence simulation tool (PSS/E, PSLF or PowerWorld) and at least one EMT tool (PSCAD/EMTDC, EMTP or RTDS).
+- Programming skills in Python or MATLAB for study automation and data analysis, including large time-series data sets.
+- A working understanding of transmission planning criteria and the interconnection study process, such as NERC TPL and FAC standards.
+- Ability to work independently on a fixed 6-12-month schedule and to communicate technical results clearly to industry engineers, in writing and in
+presentations.
+Basic Qualifications
+Minimum of a 3.0 cumulative grade point average.
+Undergraduate: Must be enrolled as a full-time student in a bachelor’s degree program from an accredited institution.
+Post Undergraduate: Earned a bachelor’s degree within the past 12 months. Eligible for an internship period of up to one year.
+Graduate: Must be enrolled as a full-time student in a master’s degree program from an accredited institution.
+Post Graduate: Earned a master’s degree within the past 12 months. Eligible for an internship period of up to one year.
+Graduate + PhD: Completed master’s degree and enrolled as PhD student from an accredited institution.
+Please Note
+- Applicants are responsible for uploading official or unofficial school transcripts, as part of the application process.
+- If selected for position, a letter of recommendation will be required as part of the hiring process.
+- Must meet educational requirements prior to employment start date.
+- Must meet educational requirements prior to employment start date.
+Additional Required Qualifications
+Preferred qualifications
+- Research experience in load modeling, composite load models or power-electronic loads.
+- Experience modeling inverter-based resources, including grid-forming controls, or battery storage.
+- Familiarity with data center electrical architecture: medium-voltage distribution, UPS topologies, power supplies and backup generation.
+- Experience with model validation against PMU or disturbance-recorder data.
+- Knowledge of power quality analysis (harmonics, flicker) or of protection studies near large loads.
+- A record of peer-reviewed publications in power systems.
+Preferred Qualifications
+Job Application Submission Window
+The anticipated closing window for application submission is up to 30 days and may be extended as needed.
+Annual Salary Range (based on full-time 40 hours per week)
+Job Profile: / Annual Salary Range: $44,500 - $71,200
+NLR takes into consideration a candidate’s education, training, and experience, expected quality and quantity of work, required travel (if any), external market
+and internal value, inc

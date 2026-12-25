@@ -1,0 +1,42 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts
+as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the
+world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the
+team and see how you can make a lasting impact on the world.
+NVIDIA’s AI Factories rely on sophisticated physics-based digital twins to develop, validate, and optimize cooling infrastructure for the next generation of
+accelerated computing. Join our team to advance cooling digital twins and compose high-fidelity SimReady assets! As an intern working alongside DCE colleagues,
+you will deepen your modeling skills, exchange ideas, and help our team improve AI Factory infrastructure.
+What you'll be doing:
+- Develop high-fidelity CFD and thermofluidic models for cooling systems including cold plates, air cooling, and facility liquid cooling systems.
+- Build SimReady geometries and metadata for use in NVIDIA’s Omniverse platform using USD-based workflows.
+- Use Cadence, ANSYS Fluent, STAR-CCM+, Flownex, or equivalent tools to build and validate digital twin components.
+- Automate simulation workflows using Python, including parameter sweeps, sensitivity studies, multiphysics coupling, and surrogate model generation.
+- Collaborate with teammates to develop multi-domain digital twins spanning thermal, mechanical, electrical, and control systems.
+- Integrate simulation data with Omniverse extensions and work together to improve digital twin workflows through shared findings and feedback.
+- Partner with colleagues across the NVIDIA Data Center Engineering team in cooling, power, controls, and architecture, sharing knowledge and learning from one
+another to meet project goals.
+- Work with lab and field teams to validate simulations against measured data, refine models as we learn, and define performance envelopes for cooling
+technologies
+What we need to see:
+- Pursuing MS or PhD in Mechanical Engineering, Thermal Sciences, Computational Engineering, or closely related field.
+- Available for at least six months, starting as soon as April 5th, 2027.
+- Proven understanding of thermofluid dynamics, heat transfer, and data center cooling systems.
+- Experience with CFD tools such as Cadence, Ansys Fluent, STAR-CCM+, or similar as well as flow network modeling tools
+- Strong Python programming skills for engineering analysis and workflow automation.
+- Experience with USD, SimReady standards, or Omniverse workflows.
+- Ability to collaborate across the DCE organization, share ideas, and apply feedback to improve the team’s work.
+Ways to stand out from the crowd:
+- Familiarity with predictive digital twins or integrating ML/AI with physics-based models.
+- Experience developing custom Omniverse extensions or simulation automation tools.
+- Publications or research in thermal management or digital twins
+At NVIDIA, we learn and grow as a team. You will have opportunities to develop your skills, explore new approaches, and apply feedback while helping teammates
+solve engineering challenges. We value curiosity, dedication, and learning through experimentation.
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 94 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 20, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

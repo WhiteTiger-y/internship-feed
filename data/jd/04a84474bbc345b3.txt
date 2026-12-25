@@ -1,0 +1,66 @@
+The Opportunity
+Join Adobe as a GTM AI Product Management Intern and contribute to a team driving outstanding transformation in enterprise sales planning and execution! Our
+Agentic AI workflows shorten planning cycles from months to weeks, allowing more tailored campaigns and crafting more opportunities for customer engagement.
+Work within a world-class team developing a continuous operating layer that links strategy, data, and frontline execution.
+All 2027 Adobe interns will follow a hybrid co-location model. They will split their time between their designated office and home. Interns will be stationed at
+the office where their manager or team is based. This setup provides the most support for collaboration and enhances their experience. The manager and team will
+decide how often interns must come to the office to meet goals.
+What You’ll Do
+- Map end-to-end GTM workflows with sales, marketing and sales operations partners, from planning to campaign execution to seller follow-up, and find where
+agents can remove friction
+- Translate those workflows into clear product requirements, user stories and step-by-step experiences that AI engineers can build agentic workflows from
+- Help develop Planning Agents that propose territory, coverage, and capacity plans using live data and business constraints. Leaders can then review and adjust
+plans instead of starting from scratch.
+- Help codify successful campaigns into reusable agentic workflows that select audiences, prioritize accounts and recommend plays across segments and regions
+- Research seller workflows (account research, meeting prep, next best actions, follow-ups) and define AI assistant experiences that fit into CRM, email and
+calendar
+- Build experiments with clear hypotheses and success metrics, analyze results with SQL, and recommend roadmap decisions
+- Prototype and test prompts, context and agent behavior with AI tools, and help define evaluations for output quality
+- Stay ahead of industry trends in GTM AI, and bring innovative agentic use cases and workflows to help transform how Adobe goes to market
+What You Need to Succeed
+- Currently enrolled full time and pursuing a bachelor's or a master’s degree or equivalent experience in a related field, with expected graduation date between
+December 2027 and June 2028
+- Ability to participate in a full-time internship between May-September
+- Prior experience or strong curiosity in product management, sales planning, GTM systems, marketing technology, sales tools, or AI-powered products
+- Working knowledge of LLMs and agentic workflows, or a demonstrated ability to ramp up quickly
+- Experience outlining intricate business workflows and transforming them into clear requirements, using tools such as Figma, FigJam, or Lucid
+- Comfort with data and experimentation, including using SQL to explore data, validate hypotheses, and define success metrics
+- Knowledge of product delivery software such as Jira or Confluence to manage backlogs and draft concise tickets
+- A builder approach and first-principles thinking, with high ownership and the resilience to persevere in a fast-paced environment
+About Adobe
+Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s
+industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager,
+and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingenuity.
+Our 30,000+ employees worldwide are creating the future and raising the bar as we drive the next decade of growth. We’re on a mission to hire the very best and
+believe in creating a company culture where all employees are empowered to make an impact. At Adobe, we believe that great ideas can come from anywhere in the
+organization. The next big idea could be yours.
+Let’s Adobe together
+At Adobe, we believe in creating a company culture where all employees are empowered to make an impact. Learn more about Adobe life, including our values and
+culture , focus on people, purpose and community , Adobe for All , comprehensive benefits programs , the stories we tell , the customers we serve, and how you
+can help us advance our mission of empowering everyone to create.
+Adobe is proud to be an Equal Employment Opportunity employer. We do not discriminate based on gender, race or color, ethnicity or national origin, age,
+disability, religion, sexual orientation, gender identity or expression, veteran status, or any other protected characteristic. Learn more.
+Adobe aims to make our Careers website and recruiting process accessible to any and all users. If you have a disability or special need that requires
+accommodation to navigate our website or complete the application process, email accommodations@adobe.com .
+AI Use Guidelines for Interviews:
+Our interviews are designed to reflect your own skills and thinking. The use of AI or recording tools during live interviews is not permitted unless explicitly
+invited by the interviewer or approved in advance as part of a reasonable accommodation. If these tools are used inappropriately or in a way that misrepresents
+your work, your application may not move forward in the process.
+At Adobe, we empower employees to innovate with AI — and we look for candidates eager to do the same. As part of the hiring experience, we provide clear
+guidance on where AI is encouraged during the process and where it’s restricted during live interviews. See how we think about AI in the hiring experience .
+Expected Pay Range:
+Our compensation reflects the cost of labor across several  U.S. geographic markets, and we pay differently based on those defined markets. The U.S. pay range
+for this position is $38.00 - $51.00 hourly. Your recruiter can share more about the specific pay rate for your job location during the hiring process.
+State-Specific Notices:
+California :
+Fair Chance Ordinances
+Adobe will consider qualified applicants with arrest or conviction records for employment in accordance with state and local laws and “fair chance” ordinances.
+Colorado:
+Application Window Notice
+If this role is open to hiring in Colorado (as listed on the job posting), the application window will remain open until at least the date and time stated above
+in Pacific Time, in compliance with Colorado pay transparency regulations. If this role does not have Colorado listed as a hiring location, no specific
+application window applies, and the posting may close at any time based on hiring needs.
+Massachusetts:
+Massachusetts Legal Notice
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability.

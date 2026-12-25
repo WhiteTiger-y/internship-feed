@@ -1,0 +1,75 @@
+What You Will Do
+The Modeling and Observations of Earth systems group in the Earth and Environmental Sciences Division is seeking motivated researchers to contribute to high-
+impact projects in environmental science, monitoring and interactions with energy infrastructure. This role is designed as a bridge between academic study and
+professional research, pairing hands-on project work with mentorship in the scientific process.
+You will apply your skills to real-world challenges, such as:
+- Examining how environmental changes affects crop growth
+- Detecting and monitoring "orphan" oil and gas wells
+- Investigate and apply spatial patterns in environmental tracers (such as stable isotope ratios) to understand environmental processes
+Depending on project needs, you may be running Earth system or atmospheric transport models, analyzing complex spatial and temporal datasets, applying machine
+learning and neural network techniques to large environmental datasets, and/or developing software tools for use by landowners and other National Laboratories.
+In this role, you will learn more about the problems that National Laboratories solve while strengthening your technical foundation for a career in research.
+The initial appointment is for one year, with the possibility of extension to a second year, contingent on performance and funding availability. We plan to
+review the applications by Jan 2027; for full consideration, please submit your application by December 30th, 2026.
+What You Need
+Minimum Job Requirements:
+- Ability to work effectively as part of a team in a multi-disciplinary environment
+- Experience analyzing and visualizing environmental data in Python or R
+- Research or course background in Earth systems science, ecology, atmospheric science, hydrology, or computer science
+- General understanding of key mechanisms for ecosystem and earth systems
+Education/Experience:
+Post-Master's
+- Must have earned a Master's degree from an accredited institution (or international equivalent) within the last 3 years in an appropriate STEM field,
+including Earth and environmental science, applied math, statistics, hydrology, hydrogeology, civil/environmental engineering, atmospheric science, or computer
+science
+- Must have graduated with a cumulative GPA of 3.2 on a 4.0 scale (or equivalent).
+Desired Qualifications:
+No candidate is expected to have all the desired qualifications. Competitive applicants will bring depth in several areas rather than coverage of all of them:
+- Familiarity with Linux or high-performance computing environments
+- Experience with numerical models
+- Strong programming skills, including writing and debugging code, and an interest in leveraging coding harnesses (e.g., Claude Code, Codex, Copilot) to
+implement complex data analysis workflows.
+- Demonstrated experience applying machine learning, statistical modeling, or data-driven methods to environmental or geospatial data.
+- Proficiency in scientific computing language (Python, R, MATLAB) for data analysis, visualization, and model development.
+- Experience integrating and analyzing large, spatial and temporal environmental datasets.
+- Experience with statistical analysis (e.g., linear regression, hypothesis testing, and machine learning and/or neural networks)
+- Ability to independently investigate technical options, evaluate different methodologies, and effectively communicate the pros and cons of various approaches
+to a mentor.
+Work Environment:
+Work Location: Onsite/Hybrid: This position is located in Los Alamos, NM with the potential for a hybrid work arrangement (partially onsite/partially offsite)
+from a location within 2 hours ground commute of this location. Reporting onsite will be regularly required. Hybrid is at the discretion of management and can
+change at any time with appropriate notice. Some interns may work a 9/80 schedule at the discretion of management and in accordance with the Student Programs
+Office guidebook.
+Note to Applicants:
+Required Application Materials:
+- Current resume
+- Current official transcripts
+- Personal statement of interest (not to exceed one page)
+Due to federal restrictions contained in the current National Defense Authorization Act, citizens of the People's Republic of China-including the special
+administrative regions of Hong Kong and Macau-as well as citizens of the Islamic Republic of Iran, the Democratic People's Republic of Korea (North Korea), and
+the Russian Federation, who are not Lawful Permanent Residents ("green card" holders) are prohibited from accessing facilities that support the mission,
+functions, and operations of national security laboratories and nuclear weapons production facilities, which includes Los Alamos National Laboratory.
+Where You Will Work
+Located in beautiful northern New Mexico, Los Alamos National Laboratory (LANL) is a multidisciplinary research institution engaged in strategic science on
+behalf of national security. Our generous benefits package includes:
+- PPO or High Deductible medical insurance with the same large nationwide network
+- Dental and vision insurance
+- Free basic life and disability insurance
+- Paid childbirth and parental leave
+- Award-winning 401(k) (6% matching plus 3.5% annually)
+- Learning opportunities and tuition assistance
+- Flexible schedules and time off (PTO and holidays)
+- Onsite gyms and wellness programs
+- Extensive relocation packages (outside a 50 mile radius)
+Additional Details
+Directive 206.2 - Employment with Triad requires a favorable decision by NNSA indicating employee is suitable under NNSA Supplemental Directive 206.2. Please
+note that this requirement applies only to citizens of the United States. Foreign nationals are subject to a similar requirement under DOE Order 142.3A.
+No Clearance: Position does not require a security clearance. Selected candidates will be subject to drug testing and other pre-employment background checks.
+New-Employment Drug Test: The Laboratory requires successful applicants to complete a new-employment drug test and maintains a substance abuse policy that
+includes random drug testing. Although New Mexico and other states have legalized the use of marijuana, use and possession of marijuana remain illegal under
+federal law. A positive drug test for marijuana will result in termination of employment, even if the use was pre-offer.
+Internal Applicants: Regular appointment employees who have served the required period of continuous service in their current position are eligible to apply for
+posted jobs throughout the Laboratory. If an employee has not served the required period of continuous service, they may only apply for Laboratory jobs with the
+documented approval of their Division Leader. Please refer to Policy Policy P701 for applicant eligibility requirements.
+Equal Opportunity: Los Alamos National Laboratory is an equal opportunity employer. All employment practices are based on qualification and merit, without
+regard to protected categories such as race, color, 

@@ -1,0 +1,60 @@
+Veradigm's Client Success team is looking for a recent graduate with a strong statistics or analytics background to help make our client health scoring model
+more data-driven and predictive. You'll work with real client data to find which signals best predict client outcomes like renewal, expansion, and churn, and
+you'll help turn those findings into a scoring approach the team can trust and use. You'll also support the data quality, survey, and process work that keeps
+our client data reliable.
+This role is part of Veradigm's Spring Harbor Internship Program, with an anticipated start date of early 2027. This program is open to recent graduates as well
+as students with an expected May 2027 graduation date. This role requires 2 days per week onsite at our Raleigh office.
+What You'll Contribute
+Primary project: predictive client health scoring
+- Analyze historical client data (product usage, support activity, survey responses, renewal history) to identify which factors correlate with and predict
+client outcomes.
+- Evaluate the current health score's weighting and thresholds, and recommend changes backed by data, with guidance from the Client Success team.
+- Build and test a predictive model (for example, logistic regression or similar) with guidance from the Client Success team, and document how it performs and
+where it falls short.
+- Present findings and recommendations to Client Success leadership, with support from your manager.
+Supporting responsibilities
+- Gainsight and Salesforce data: Enter and update client data, follow and help maintain data governance standards, and flag recurring data quality issues.
+- Health score auditing and QA: Review scores against client reality, flag accounts where the score and actual health don't match, and track data issues to
+resolution.
+- Voice of the Customer (VOC): Help design surveys, manage distribution, and analyze responses to identify trends and themes.
+- Process documentation: Document workflows, data definitions, and scoring logic so the team can maintain them after the internship ends.
+Required Qualifications
+- Bachelor's degree or pursuing a degree with an expected Spring 2027 graduation date, in Statistics, Data Science, Mathematics, Economics, or a related
+quantitative field.
+- Coursework or project experience in regression, hypothesis testing, or predictive modeling.
+- Proficiency in Excel.
+- Experience with at least one of R, Python, or SQL through coursework or projects.
+- Attention to detail and willingness to work with messy, incomplete data.
+- Clear written and verbal communication, including explaining technical results to non-technical audiences.
+Preferred Qualifications
+- Exposure to CRM or customer success platforms (Salesforce, Gainsight).
+- Experience with survey design or analyzing survey data.
+- Interest in healthcare technology or SaaS.
+What You'll Gain
+- Hands-on experience building a predictive model that a business team will put into practice.
+- Exposure to customer success operations at a healthcare technology company.
+- A portfolio-ready project with measurable results.
+Working Arrangements
+- This position requires 2 days per week onsite at our Raleigh office.
+- This role is part of Veradigm's Harbor Internship Program.
+Compensation for this job is subject to market conditions, geographic considerations, the candidate’s unique skills and experience, state and local laws, and
+budget. Our commitment to pay transparency is a testament to our dedication to creating a fair, equitable, and inclusive workplace. By continuously analyzing
+market trends, staying abreast of changes in state laws, and making budgetary adjustments accordingly, we strive to ensure that our compensation practices
+reflect the value we place on our associates’ unique contributions and support their professional growth.
+Enhancing Lives and Building Careers
+Veradigm believes in empowering our associates with the tools and flexibility to bring the best version of themselves to work and to further their professional
+development. Together, we are In the Network. Interested in learning more?
+Take a look at our Culture, Benefits, Early Talent Program, and Additional Openings.
+Visa Sponsorship is not offered for this position.
+At Veradigm, our greatest strength comes from bringing together talented people with diverse perspectives to support the needs of healthcare providers, life
+science companies, health plans, and the patients they serve. The Veradigm Network is a dynamic, open community of solutions, external partners, and cutting-
+edge artificial intelligence technologies that provide advanced insights, technology, and data-driven solutions. Veradigm offers a comprehensive compensation
+and benefits package, including holidays, vacation, medical, dental, and vision insurance, company paid life insurance and retirement savings.
+Veradigm’s policy is to provide equal employment opportunity and affirmative action in all of its employment practices without regard to race, color, religion,
+sex, national origin, ancestry, marital status, protected veteran status, age, individuals with disabilities, sexual orientation or gender identity or
+expression or any other legally protected category. Applicants for North American based positions with Veradigm must be legally authorized to work in the United
+States or Canada. Verification of employment eligibility will be required as a condition of hire. Veradigm is proud to be an equal opportunity workplace
+dedicated to pursuing and hiring a diverse and inclusive workforce.
+From a "VEVRAA Federal Contractor" We request Priority Referral of Protected Veterans
+This is an official Veradigm Job posting. To avoid identity theft, please only consider applying to jobs posted on our official corporate site.
+Thank you for reviewing this Veradigm opportunity. Does this look like a great match for your skill set? If so, scroll on down and tell us more about yourself!

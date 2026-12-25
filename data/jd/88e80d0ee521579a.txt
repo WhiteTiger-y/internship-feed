@@ -1,0 +1,29 @@
+About Our Client:
+The organization operates in the digital engineering space, focusing on transforming product development through intelligent automation, applied AI, data
+management, and integrating a large network of engineering and R&D applications. It addresses challenges that traditional high-performance computing (HPC)
+cannot solve, supporting industries such as aerospace, energy, life sciences, and manufacturing.
+About the Opportunity:
+The SOFTWARE ENGINEERING INTERN role within the Storage and Billing team involves contributing to software features for storage and file systems supporting HPC
+simulations. The position offers hands-on experience in shipping real product features to production and working through the full development lifecycle with
+guidance from an engineering mentor. This role enables the intern to directly impact the efficiency and capabilities of HPC simulation products.
+Responsibilities:
+- Develop and ship software features used by customers running HPC simulations
+- Manage projects from design through release in HPC storage and file management products
+- Utilize AI agents throughout the development process to deliver quality, scalable software
+Requirements:
+- On track to graduate by May 2027 with a degree in Computer Science, Computer Engineering, or EECS
+- Experience developing substantial software systems with AI agent assistance
+- Strong knowledge of AI-driven agentic workflows
+- Understanding of software engineering principles
+- Familiarity with Go, Java, or Python
+- Availability for at least 20 hours per week during North American working hours, with preference for 40 hours per week
+- Interest in HPC and engineering simulation is a plus
+- Must be a US Person due to work requirements
+Pay Range and Compensation Package:
+- The pay range and compensation package for this role will be determined based on the candidate's experience, skills, and other relevant factors.
+Equal Opportunity Statement: Our client is an equal opportunity employer. They celebrate diversity and are committed to creating an inclusive environment for
+all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or
+expression, sexual orientation, or national origin.
+Note:
+RemoteHunter is a recruitment partner of this role. Please note that all employment decisions, including candidate assessment, interviews, hiring, compensation,
+and employment terms, are made exclusively by the hiring employer.

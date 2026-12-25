@@ -1,5 +1,5 @@
-Meta is seeking Research Interns to join our Fundamental AI Research (FAIR) FAIR Communication & Language teams. These teams are committed to advancing the
-field of artificial intelligence through fundamental breakthroughs in technologies that help machines interact with and understand our world. We're looking for
+Meta is seeking Research Interns to join our Fundamental AI Research (FAIR) Communication & Language teams. These teams are committed to advancing the field of
+artificial intelligence through fundamental breakthroughs in technologies that help machines interact with and understand our world. We're looking for
 individuals passionate about Natural Language Processing, audio and speech processing, computer vision, machine learning, deep learning, and reinforcement
 learning. Our interns have the opportunity to make core algorithmic advances and apply their ideas at an unprecedented scale.We're especially interested in
 candidates with expertise across natural language processing, computer vision, audio/speech, generative modeling, and other multimodal domains,

@@ -1,0 +1,84 @@
+By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my
+application will be processed in line with Takeda’s Privacy Notice and Terms of Use. I further attest that all information I submit in my employment application
+is true to the best of my knowledge.
+Job Description:
+Manufacturing Sciences combines engineering, biotechnology, materials science, and data science to improve pharmaceutical manufacturing. We collaborate across
+functions to analyze large datasets, understand variability, strengthen consistency, and improve yield and product quality in a regulated environment.
+Apply your data science, artificial intelligence (AI), and machine learning (ML) skills to real manufacturing challenges. Prepare historical data, evaluate
+predictive models, and communicate process-improvement insights with subject-matter experts, ensuring outputs are explainable, traceable, and appropriate for
+their intended use.
+How You Will Contribute:
+- Prepare manufacturing data Clean, combine, contextualize, and document large historical datasets with batch, process, equipment, and product context; assess
+quality, completeness, and modeling suitability while preserving traceability and provenance.
+- Explore variability Use exploratory analysis, visualization, and statistics to identify patterns, relationships, and potential process drivers.
+- Build predictive models Use Python or R, statistics, feature engineering, and ML to predict yield, quality, and consistency with reproducible workflows and
+validation that prevents data leakage.
+- Evaluate AI and ML Compare meaningful baselines and metrics; assess generalization, robustness, explainability, uncertainty, limitations, and feasibility for
+scientist-facing decision support.
+- Support responsible use Partner with Manufacturing Science and cross-functional experts to interpret results and document intended use, assumptions, and
+evaluations, supporting governance, quality, and regulatory expectations.
+- Share actionable insights Document data, code, methods, findings, and limitations; present clear visuals and reports to technical and nontechnical audiences.
+Explore guidance for scientist review through retrospective or appropriate shadow-mode evaluation, without influencing production or automatically controlling
+equipment.
+Internship Development Opportunities:
+- Receive mentorship from Manufacturing Science and cross-functional experts while applying AI/ML to real manufacturing challenges.
+- Gain hands-on experience preparing real-world datasets and developing, evaluating, and documenting predictive models in a regulated pharmaceutical
+environment.
+- Build scientific communication, reproducible analysis, and responsible AI skills; translate findings into recommendations for process understanding,
+consistency, and yield optimization.
+Job Requirements:
+- Schedule and location Full-time, five days in the office each week. Based in Round Lake, with time split between Round Lake and Libertyville as needed.
+- Education Pursuing a Bachelor’s or Master’s in Data Science, Computer Science, Statistics, Applied Mathematics, Engineering, or a related field, with relevant
+data science and ML coursework or experience.
+- Practical experience Hands-on AI and ML experience with real-world datasets through academic projects, research, internships, or other practical work. Be able
+to explain model selection, validation, and performance—academic experience counts.
+- Technical skills Proficiency in Python or R and relevant data science and ML libraries for data preparation, analysis, and predictive modeling; a foundation
+in statistics, feature engineering, model evaluation, and large, complex datasets.
+- Ways of working Strong analytical, problem-solving, communication, and teamwork skills; curiosity and a commitment to reproducible, well-documented work.
+- Helpful, not required SQL and version control; manufacturing, process, laboratory, or time-series data experience; interpretable modeling. Interest in
+learning pharmaceutical manufacturing and responsible AI practices is important.
+Internship Eligibility:
+- Authorized to work in the U.S. on a permanent basis without sponsorship.
+- Currently enrolled in a degree program, graduating December 2027 or later.
+- Commit to one full internship window June 1–August 20 OR June 14–August 20 (10–12 weeks, depending on start date).
+- Able to work full-time, 40 hours per week, during the internship dates.
+- Takeda does not provide a housing stipend or relocation support for the U.S. Summer Internship Program.
+Program Highlights:
+- Hands-on experience with real projects and responsibilities.
+- Dedicated mentorship pairing interns with experienced professionals.
+- Networking with industry professionals and fellow interns.
+- Internship events focused on professional and skills development.
+- Exposure to multiple business areas or departments within a pharmaceutical organization.
+Takeda Compensation and Benefits Summary:
+We understand compensation may be an important factor as you consider an internship opportunity. We are committed to equitable pay for all employees, and we
+strive to be more transparent with our pay practices.
+For Location:
+USA - IL - Round Lake - Drug Delivery
+U.S. Hourly Wage Range :
+$21.00 - $46.00
+The estimated hourly range reflects an anticipated range for this position. The actual hourly wage offered will depend on the candidate’s school year/level to
+be entered following completion of internship. The actual hourly wage offered will be in accordance with state or local minimum wage requirements for the job
+location.
+U.S. internship benefits vary by location and may include
+- Paid sick time
+- Civic Duty paid time off
+- Participation at company volunteer events
+- Participation at company sponsored special events
+- Access to on-site fitness center (where available)
+- Commuter Benefit To offset your work-commute expenses, Takeda provides U.S. employees with a fixed monthly subsidy to be used for either public transportation
+(transit) or parking.
+EEO Statement:
+Takeda is proud in its commitment to creating a diverse workforce and providing equal employment opportunities to all employees and applicants for employment
+without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, parental status, national origin, age, disability,
+citizenship status, genetic information or characteristics, marital status, status as a Vietnam era veteran, special disabled veteran, or other protected
+veteran in accordance with applicable federal, state and local laws, and any other characteristic protected by law.
+Locations:
+USA - IL - Round Lake - Drug Delivery
+Worker Type:
+Employee
+Worker Sub-Type:
+Paid Intern (Fixed Term) (Trainee)
+Time Type:
+Full time
+Job Exempt:
+No

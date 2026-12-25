@@ -1,0 +1,58 @@
+- Networking with our global leaders
+- Professional and technical workshops
+- Leadership opportunities
+- Energetic student community
+- Paid volunteer time off
+- Employee discounts at our top customer sites
+For more information regarding our Early Career programs and the Strategic Student Program please visit our website:  Student Programs and Early Careers
+AI Software Development Intern
+About the Role
+We are looking for a motivated and analytical AI Software Development Intern to join our software development team. In this role, you will work closely with
+experienced software developers to help build, validate , and scale cutting-edge AI capabilities and software solutions. If you are passionate about software
+craftsmanship, integrating AI capabilities, and rigorous testing methodologies, we want to hear from you.
+Key Responsibilities
+- Code & Validation: Write, validate , and maintain clean, efficient code across software components.
+- Testing & Automation: Test written code thoroughly and design automated testing pipelines to ensure high reliability and software quality.
+- Version Control: Collaborate effectively using source code repositories and Git workflows (branching, merging, pull requests)
+- Deliverable Validation & Reporting: Validate software deliverables against technical requirements and report development status, progress, and key metrics to
+the broader team.
+Required Skills
+- Programming Proficiency: Demonstrated proficiency in at least one core programming language (such as Java, C++, or Python).
+- Fundamentals: Strong understanding of data structures, algorithms, and object-oriented programming principles.
+- Problem-Solving: Analytical mindset with a strong drive for troubleshooting and debugging.
+Preferred Qualifications
+- AI & LLMs: Prior experience or hands-on projects working with Large Language Models (LLMs) and prompt engineering techniques.
+- Cloud Platforms: Familiarity with cloud services and infrastructure on AWS or Microsoft Azure.
+- CI/CD & Tooling: Exposure to continuous integration tools, containerization (e.g., Docker), or agile development environments.
+- Scaled Agile Framework ( SAFe ): Familiarity with SAFe methodology is beneficial but not required .
+The hourly range for this position is $18.00 to $50.00. Siemens offers a variety of health and wellness benefits to employees. The actual compensation offered
+is based on the successful candidate’s work location, as well as degree type and relevant education. Details regarding our benefits can be found here:
+www.benefitsquickstart.com . In addition, this position is eligible for time off in accordance with Company policies, including paid sick leave and paid
+volunteer time off.
+You’ll Benefit From
+The hourly pay range for this position 18 - 50 per hour, based off of your projected graduation year. The actual wage offered may be lower or higher depending
+on budget and candidate experience, knowledge, skills, qualifications, and premium geographic location. Additionally, interns for Siemens are eligible to
+contribute into our 401K program.
+Equal Employment Opportunity Statement
+Siemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without
+regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability,
+marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping,
+order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal,
+state or local law.
+EEO is the Law
+Applicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by
+Federal or other applicable law.
+Reasonable Accommodations
+If you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in
+the employee selection process, please fill out the accommodations form by clicking on this link Accommodation
+for disability form . If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR
+representatives do not have visibility of application or interview status.
+Pay Transparency
+Siemens follows Pay Transparency laws.
+Application Deadline
+This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we
+attract and consider a strong and representative candidate pool.
+California Privacy Notice
+California residents have the right to receive additional notices about their
+personal information. To learn more, click here .
+<div s

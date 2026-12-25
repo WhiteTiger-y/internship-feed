@@ -1,0 +1,71 @@
+Responsibilities
+About the Team
+The Inference Infrastructure team builds the infrastructure that large language model (LLM) inference runs on, supporting ByteDance's AI products and services.
+We operate this fleet end to end across multiple accelerator generations and global datacenters, spanning datacenter capacity planning, productionization of new
+and heterogeneous hardware, fleet management, rack-scale scheduling, and the Kubernetes control plane that underpins it all. The hard problems come from scale:
+fragmentation and low allocation rates, hardware failures in multi-node instances, minutes-long cold starts, slow scale-out, and data-plane bottlenecks between
+hardware and inference engines. Everything you build runs in production, where a one-percent efficiency gain frees a large number of accelerators.
+We are looking for talented individuals to join us for an internship. PhD internships at Our Company provide students with the opportunity to actively
+contribute to our products and research, as well as to the organization's future plans and emerging technologies.
+Our dynamic internship experience blends hands-on learning, enriching community-building and professional development events, and collaboration with industry
+experts.
+Applications will be reviewed on a rolling basis, so we encourage you to apply early. Please clearly state your availability in your resume (Start date, End
+date).
+Responsibilities
+- Design and build scheduling, placement, and autoscaling systems for LLM inference across heterogeneous graphics processing unit (GPU) and accelerator fleets,
+including rack-scale systems.
+- Plan datacenter and fleet capacity for inference, and turn measured workload data into requirements for new server and rack designs.
+- Bring new and heterogeneous accelerators into production, covering qualification, topology and device integration, and fleet-wide rollout.
+- Build and extend Kubernetes control-plane capabilities for inference, such as controllers, scheduling extensions, resource models, and fleet-scale upgrades.
+- Reduce cold-start and recovery time for model instances through faster weight loading, snapshot and restore, and host-side optimization.
+- Develop fault tolerance for large multi-node inference instances, with inference engine teams: fast failure detection, spare capacity, and recovery that
+avoids restarting the whole instance.
+- Analyze production telemetry to find where accelerator time is lost (fragmentation, idle allocation, startup, failures), and build the systems that recover
+it.
+- Optimize the host data plane that inference runs on: operating system (OS), kernel, driver, memory, non-uniform memory access (NUMA), and network
+configuration.
+- Work at the infrastructure layer in partnership with inference engine teams. This role does not involve training models or writing model kernels.
+Qualifications
+Minimum Qualifications
+- Currently pursuing a PhD in Computer Science or a related technical discipline.
+- Research or industry experience in distributed systems, operating systems, networking, cluster resource management, or ML systems, shown through publications,
+production systems, or substantial projects.
+- Proficiency in Go, C++, Rust, or Python, with experience developing and debugging on Linux.
+- Experience building, measuring, and debugging real systems, including end-to-end performance analysis.
+- Ability to own a technical problem end to end, from analysis and design to production rollout.
+Preferred Qualifications
+- Publications at systems venues such as OSDI, SOSP, NSDI, EuroSys, USENIX ATC, ASPLOS, MLSys, or SIGCOMM.
+- Experience deploying, scaling, or operating LLM serving systems from the system side.
+- Experience with Kubernetes or other cluster managers, such as schedulers, controllers, or resource management.
+- Experience with fault tolerance, gray failures or slow nodes, or reliability of large-scale distributed systems.
+- Experience with accelerator systems: interconnects (NVLink, RDMA), rack-scale systems, device management, or host OS tuning (NUMA, memory, kernel).
+- Experience analyzing large-scale production traces or cluster telemetry, or building simulators or optimization models for capacity planning and placement.
+- Contributions to open-source infrastructure projects such as AIBrix, llm-d, Dynamo, vLLM, SGLang, or Kubernetes.
+Job Information
+【For Pay Transparency】Compensation Description (Hourly) - Campus Intern
+The hourly rate range for this position in the selected city is $60- $60.
+Benefits may vary depending on the nature of employment and the country work location. Interns have day one access to health insurance, life insurance,
+wellbeing benefits and more. Interns also receive 10 paid holidays per year and paid sick time (56 hours if hired in first half of year, 40 if hired in second
+half of year). Interns who are not working 100% remote may also be eligible for housing allowance.
+The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
+For Los Angeles County (unincorporated) Candidates:
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los
+Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and
+negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:
+- Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;
+- Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems;
+and
+- Exercising sound judgment.
+About Us
+Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. With a suite of more than a dozen products, including TikTok, Lemon8, CapCut and
+Pico as well as platforms specific to the China market, including Toutiao, Douyin, and Xigua, ByteDance has made it easier and more fun for people to connect
+with, consume, and create content.
+Why Join ByteDance
+Inspiring creativity is at the core of ByteDance's mission. Our innovative products are built to help people authentically express themselves, discover and
+connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and enrich life - a mission we
+work towards every day.
+As ByteDancers, we strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company.
+By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our Company, and our users. When we create
+and grow together, the possibilities are limitless. Join us.
+Diversity & Inclusion
+ByteDance is committed to creati

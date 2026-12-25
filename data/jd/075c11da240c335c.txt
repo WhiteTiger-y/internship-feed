@@ -1,0 +1,44 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people.
+Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots,
+and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN,
+you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a
+lasting impact on the world!
+NVIDIA’s AI Factories rely on sophisticated physics-based digital twins to develop, validate, and optimize cooling infrastructure for the next generation of
+accelerated computing. Join our team to advance cooling digital twins and compose high-fidelity SimReady assets! As an intern working alongside DCE colleagues,
+you will deepen your modeling skills, exchange ideas, and help our team improve AI Factory infrastructure. Join our Data Center Engineering team to support
+research, development, modeling, and experimental validation of sophisticated data center cooling systems, particularly pumped two-phase cooling systems, for AI
+and high-performance computing. Working alongside colleagues, you will contribute to integration of novel CDUs, prototype and component development, laboratory
+testing, and field deployment. You will own a focused research study addressing cooling performance, with opportunities to develop your skills and share
+findings as we work together on system integration and testing.
+What you'll be doing:
+- Work with teammates to develop test plans, instrumentation and data acquisition configurations, and procedures for component testing, system commissioning,
+and on-site validation.
+- Characterize thermal resistance, pressure drop, flow distribution, and cooling electrical power to support PUE assessment, including measurement uncertainty.
+- Develop and evaluate prototype improvements and control strategies for startup and transient heat loads, using test results and feedback from colleagues to
+refine the designs.
+- Perform engineering calculations and model-to-test comparisons; deliver documented datasets, reusable analysis tools, technical reports, and a final
+presentation with design recommendations.
+- Work with colleagues to support field installation and testing; possible travel to supplier and demonstration sites.
+What we need to see:
+- Pursuing a PhD in Mechanical Engineering, Aerospace Engineering, Chemical Engineering, or a related field.
+- Available for at least six months, starting as soon as April 5th, 2027.
+- Strong fundamentals in heat transfer, fluid mechanics, and thermodynamics
+- Hands-on experience with experimental hardware, instrumentation, and dataacquisition systems.
+- Proficiency in Python, MATLAB, or comparable tools for data analysis and engineering calculations.
+- Ability to plan experiments, troubleshoot hardware, and communicate technical findings with teammates to support shared problem solving.
+Ways to stand out from the crowd:
+- Thermal-fluids system modeling, testing, and controls development experience
+- Pumped two-phase systems and refrigerant-based cooling experience
+- Mechanical prototyping and commissioning of cooling systems experience
+At NVIDIA, we learn and grow as a team. You will have opportunities to develop your skills, explore new approaches, and apply feedback while helping teammates
+solve engineering challenges. We value curiosity, dedication, and learning through experimentation.
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this
+position is 20 USD – 94 USD.
+You will also be eligible for Intern benefits .
+Applications for this job will be accepted at least until December 20, 2026.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

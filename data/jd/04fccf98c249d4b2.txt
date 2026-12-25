@@ -1,0 +1,34 @@
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers,
+robots, and self-driving cars that can understand the world. Doing what's never been done before takes vision, innovation, and the world's best talent. As an
+NVIDIAN, you'll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can
+make a lasting impact on the world.
+AI agents are moving from demos to daily engineering work, and running them reliably and safely at scale is a hard systems problem. Our team builds a shared
+platform that solves it. Teams package an AI agent once, then run it on a schedule, on demand or from chat, each run in its own isolated environment. The
+platform handles scheduling, safety rules, model access, file storage and monitoring. Teams across NVIDIA already rely on it for quality testing, performance
+tuning and alert diagnosis. As an intern, you will own one well-defined project from design through a production release, with a dedicated mentor and a weekly
+release cycle to ship on. You will be matched to one of the projects below based on your skills and interests, and you will see the effect of your work in
+measurable numbers.
+What you'll be doing:
+- Speed up how agents save and restore their working files: profile the process, find bottlenecks, and implement improvements such as batching, incremental or
+parallel transfer and smarter packing, then show a measured speedup on a benchmark with tens of thousands of files.
+- Or build a tool that lines up runs of two agent versions, compares outcomes, duration and cost-related signals, and highlights regressions, delivered as an
+API with a simple view in the web console.
+- Or build a run status view that shows which agent runs are blocked, failed or healthy, with a link to each run's detailed activity log, backed by an API and
+automated tests.
+- Fix bugs, write tests and documentation, and take part in code reviews alongside the engineers whose services your project builds on.
+- Ship your work to real teams through the weekly release cycle and present your results at a team demo.
+What we need to see:
+- Pursuing a BS, MS or PhD in Computer Science, Software Engineering, Computer Engineering or a related technical field, enrolled for the duration of the
+internship.
+- Python programming, with knowledge of data structures and algorithms.
+- Backend fundamentals: REST APIs, a relational database such as PostgreSQL, and concurrency.
+- Working knowledge of the Linux command line and Git.
+Ways to stand out from the crowd:
+- Experience with Docker or Kubernetes, or a prior project or internship building and testing backend services.
+- Interest in building with large language models or AI agents, including tool calling or MCP.
+- Experience with performance profiling, file systems or storage.
+- Experience with React and TypeScript (helpful for the web console project), or with metrics, tracing or logging tools.
+- Curious and proactive, with clean code habits and ownership of your deliverables. Comfortable reading unfamiliar code, asking good questions and working from
+a written design.
+NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking people in
+the world working for us. If you're creative and autonomous, we want to hear from you!
