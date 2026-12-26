@@ -1,0 +1,38 @@
+Company:
+MIT Lincoln Laboratory
+The Human Health & Performance Systems Group develops human-centered technologies to overcome operational challenges and to enhance human capability in domains
+of interest to national security. Our research programs focus on innovative and objective solutions in the areas of integrated wearable systems, human-machine
+teaming, enhanced communications, neurocognitive analytics, and medical technologies. Our group is highly interdisciplinary and includes scientific experts in
+physiology, cognitive science, neuroscience, psychology, biomechanics, computer science, engineering, and physics. Our core technical competencies include
+system-level modeling and gap analysis, advanced sensing and signal processing, machine learning and artificial intelligence, computational modeling, hardware
+and software prototyping, model-based systems engineering, and human data collection in laboratory and field environments.
+Job Description
+Our team is looking for a Co-Op student with an interest in solving challenging AI/ML and image processing problems for biomedical technologies. Through this
+opportunity, you will work with a multi-disciplinary team consisting of engineers, scientists, and clinicians to prepare and process large, multimodal
+biomedical datasets (e.g., ultrasound, x-ray, microscopy), develop and evaluate machine learning algorithms, and implement data visualization tools for advanced
+medical imaging technologies. We are looking for students who are self-motivated and interested in image processing, machine learning, deep learning,
+statistical pattern recognition, and high-performance cloud computing.
+Requirements/Skills:
+- The candidate is a student in a B.S., M.S., or Ph.D. program in Biomedical Engineering, Electrical Engineering, Computer Science, or other relevant degree.
+- Demonstrated theoretical knowledge of AI/ML methods and model architecture selection for application-specific requirements
+- Hands-on experience in AI/ML model development and testing
+- Experience with Python and PyTorch
+- Biomedical signal/image processing
+Preferred (not required):
+- Robotics control systems
+- Embedded software/AI
+- MATLAB
+Compensation
+- Technical Co-Op: $25 – $32 per hour (based on year in school)
+- Administrative Co-Op: $23 – $27 per hour (based on year in school)
+Nearest Major Market: Boston
+Job Segment:
+Cloud, Biomedical Engineering, Embedded, Computer Science, Testing, Technology, Engineering
+Apply now »
+Find similar jobs:
+Biotechnology and Human Systems
+- TERMS OF USE
+- PRIVACY POLICY
+- CONTACT
+- JOIN OUR TALENT NETWORK
+© 2019 LINCOLN LABORATORY, MASSACHUSETTS INSTITUTE OF TECHNOLOGY | 244 Wood Street, Lexington, MA 02421-6426

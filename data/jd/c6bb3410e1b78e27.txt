@@ -1,0 +1,101 @@
+Candidate Account
+Employee Login
+Filter jobs by Posting Language
+English (United States)
+Français (Canada)
+Candidate Account
+Employee Login
+Search Jobs
+Job Description
+Apply now
+Apply now
+Data Engineering Intern
+AMAT
+Atlanta, Georgia, United States | Atlanta, Georgia, United States
+Job ID: 531666
+CRH's Americas Materials business is the leading provider of building materials in North America. The aggregates, asphalt, ready mixed concrete, paving and
+construction services we deliver are critical to building our world. Our operations span 45 U.S. states and two Canadian provinces with over 30,000 employees
+across 1,700 operating locations.
+Position Overview
+As part of its Data & Analytics function, CRH Americas Materials is currently recruiting for the position of a 2027 Data Engineering Intern within the Data
+Engineering team based in Atlanta, GA. The successful intern candidate will help build and maintain the data pipelines and models that power AMAT analytics and
+reporting products, working in a modern cloud data stack (Snowflake, dbt, Python and SQL) during Spring/Summer 2027.
+Key Responsibilities (Essential Duties and Functions)
+To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.
+- Build and maintain data pipelines that ingest data from ERP and operational source systems into Snowflake
+- Develop, test and document dbt models that transform raw data into clean, analytics-ready datasets across a layered (medallion-style) data architecture
+- Write efficient, well-structured SQL to model, join and aggregate data from multiple sources
+- Develop Python scripts to automate data ingestion, validation and routine data engineering tasks
+- Implement data quality checks (e.g., dbt tests) and help troubleshoot pipeline failures and data issues
+- Work closely with BI, Performance and Finance teams to understand data requirements and deliver reliable datasets for dashboards and KPIs
+- Use Git for version control and follow team standards for code review, documentation and deployment
+Qualifications
+Education/Experience
+- Pursuing Bachelor's or Master’s degree in Computer Science, Data Engineering, Data Science, Information Systems, or related field
+- Strong SQL skills, including joins, aggregations, window functions and CTEs
+- Working experience with Python for data processing (e.g., pandas) and scripting
+- Exposure to Snowflake or another cloud data warehouse (e.g., Databricks, BigQuery, Redshift)
+- Familiarity with dbt (Core or Cloud) and data modeling concepts such as dimensional modeling and star schemas is a plus
+- Understanding of ETL/ELT concepts and experience with Git/GitHub
+- Familiarity with data ingestion or orchestration tools (e.g., Fivetran, Snowflake OpenFlow, Airflow) and cloud platforms (Azure or AWS) is a plus
+- Exposure to BI tools such as Tableau or Power BI is a plus
+- Proven problem-solving ability: debugging data issues, tracing data lineage and validating results
+- Strong written and verbal communication skills, including documenting technical work for others
+Work Requirements
+- Must be 18 years in age or older.
+- Must pass pre-employment drug screen and criminal background check.
+- Strict adherence to safety requirements and procedures as outlined in the Employee Handbook.
+- Willingness to work independently within in a team environment and assist the team with other duties as required.
+- Minimal travel required – less than 10%
+Knowledge/Skill Requirements
+- Ability to achieve results with a hands-on, collaborative approach; works well in a team.
+- Action orientated and drives for results
+- Demonstrate strong verbal and written communication skills with ability to actively listen
+- Have strong planning and organization skills
+- Strong attention to detail and commitment to data quality
+- Curiosity and eagerness to learn modern data engineering tools and best practices
+Physical Requirements
+The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job.
+- Able to communicate with others by telephone and in person.
+- Able to utilize a computer for word processing, email communication, and preparation of documents and presentations.
+- May require sitting for extended periods of time.
+Work Environment
+- Hybrid office work. The work environment characteristics described here are representative of those an employee encounters while performing the essential
+functions of this job. The noise level in the work environment is usually quiet.
+- The position may require work outside of normal business hours.
+The statements included in this job description are not intended to be all-inclusive. They represent typical elements and criteria necessary to successfully
+perform the job. Other duties may be assigned as required. Requirements for this job are subject to modification by the Company and its designees, and
+reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.
+What CRH Offers You
+- Highly competitive base pay
+- Comprehensive medical, dental and disability benefits programs
+- Group retirement savings program
+- Health and wellness programs
+- An inclusive culture that values opportunity for growth, development, and internal promotion
+About CRH
+CRH has a long and proud heritage. We are a collection of hundreds of family businesses, regional companies and large enterprises that together form the CRH
+family. CRH operates in a decentralized, diversified structure that allows you to work in a small company environment while having the career opportunities of a
+large international organization.
+If you’re up for a rewarding challenge, we invite you to take the first step and apply today! Once you click apply now, you will be brought to our official
+employment application. Please complete your online profile and it will be sent to the hiring manager. Our system allows you to view and track your status 24
+hours a day. Thank you for your interest!
+CRH Americas Materials Inc. is an Affirmative Action and Equal Opportunity Employer.
+EOE/Vet/Disability
+CRH is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual
+orientation, gender identity, national origin, age, disability, status as a protected veteran or any other characteristic protected under applicable federal,
+state, or local law.
+AI tools may be used in certain stages of the employment lifecycle, such as candidate review; however, all final employment decisions will be made by a person.
+Apply now
+Apply now
+Posting Start Date:
+12/21/26
+Posting End Date:
+2/5/27
+- Why choose CRH?
+- Create Candidate Profile
+- Applicant Assistance
+- Join Talent Community
+Opens in a new tab.
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect 

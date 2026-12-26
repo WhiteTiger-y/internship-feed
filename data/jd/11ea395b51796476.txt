@@ -1,0 +1,103 @@
+- Applicants must have housing accommodations or transportation in the Calgary area, as Precision does not provide internship housing.
+- By May 5, 2027 , applicants must have completed at least their first year of study in a post-secondary program/Technical Institute (see job posting).
+Summary
+The Energy & Emissions Intern will support EverGreen's technology and sustainability initiatives. This position provides an opportunity to gain hands-on
+experience in engineering data analysis, software development, and performance optimization within the drilling industry. Working alongside engineering and
+technical teams, the successful candidate will assist in developing data analytics tools to monitor drilling operations, establish fuel consumption baselines,
+and evaluate the potential fuel savings associated with hydrogen injection technology. The role will involve working with operational data, developing automated
+data extraction processes, and creating dashboards to support informed business and engineering decisions.
+Responsibilities
+- Develop an understanding of EverGreen's products, technologies, operational processes, and data structures to support engineering analysis and continuous
+improvement initiatives
+- Assist in designing and developing automated tools to extract, organize, validate, and analyze operational data from daily drilling reports
+- Support the development of analytical models and algorithms to establish fuel consumption baselines, identify operating trends, and evaluate drilling
+equipment performance
+- Assist in developing tools to estimate and quantify potential fuel savings associated with hydrogen injection technology, including integrating data and
+analytical results into Snowflake
+- Develop and maintain interactive dashboards, reports, and data visualizations using Power BI, Grafana, or similar platforms to communicate operational
+performance and engineering insights
+- Collaborate with engineering and technical teams to identify data requirements, troubleshoot data quality issues, and improve the accuracy and reliability of
+analytical tools
+- Support the testing, validation, and documentation of data models, scripts, and automated processes to ensure accuracy, consistency, and usability
+- Participate in engineering projects focused on fuel efficiency, energy optimization, and the development of innovative drilling technologies
+- Prepare technical documentation, summarize analytical findings, and present project progress and recommendations to engineering stakeholders
+- Perform additional engineering, data analysis, and technical support duties as assigned
+Knowledge & Skills
+- Foundational understanding of data analytics, data processing, and statistical analysis, with the ability to interpret technical information and identify
+trends
+- Familiarity with programming and scripting languages such as Python, SQL, or similar technologies used for data extraction, analysis, and automation
+- Working knowledge of Microsoft Excel, Power Query, Power BI, or other data visualization and reporting tools
+- Strong analytical and problem-solving skills, with the ability to troubleshoot technical issues and contribute to practical solutions
+- Strong attention to detail, organizational skills, and the ability to manage assigned tasks while maintaining accurate technical documentation
+- Effective written and verbal communication skills, with the ability to collaborate with technical teams and communicate analytical findings
+- Demonstrated initiative, willingness to learn new technologies, and interest in applying engineering principles to real-world operational challenges
+- Ability to work independently on assigned tasks while seeking guidance and collaborating with team members as required
+Education
+- Currently enrolled in, or recently graduated from, a post-secondary degree program in Software Engineering, Mechanical Engineering, Electrical Engineering,
+Computer Science, or a related technical discipline.
+Experience
+- Previous professional experience is not required
+- Academic coursework or projects involving data analytics, programming, software development, or engineering analysis are considered assets
+- Exposure to engineering systems, industrial equipment, energy management, or operational performance analysis is an asset.
+- Interest in energy efficiency, emerging technologies, and the application of data analytics within industrial operations.
+Apply now »
+Find similar jobs:
+View All Jobs,
+Student and New Grad
+- FRAUD ALERT
+- LEGAL NOTICE
+- PRIVACY POLICY
+- ETHICS
+- COOKIE CONSENT MANAGER
+- VIEW ALL JOBS
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+© PRECISION DRILLING CORPORATION
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you
+can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to
+offer.
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these cookies.
+Consent to all Functional Cookies
+Show More Details
+Functional Cookies
+Provider
+Description
+Enabled
+YouTube
+YouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies
+will disable your ability to watch or interact with YouTube videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider YouTube
+Vimeo
+Vimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or
+interact with Vimeo videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider Vimeo
+Confirm My Choices
+Accept All Cookies

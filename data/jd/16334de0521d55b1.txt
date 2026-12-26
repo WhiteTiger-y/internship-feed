@@ -1,0 +1,49 @@
+The Allen Institute accelerates science for a healthier world through large-scale research designed to answer some of the most complex questions in biology. Our
+multi-disciplinary teams generate foundational knowledge, tools, and data to understand how our brain, cells, and immune system work. We share our work openly
+so others can build on it, move faster, and ask bigger questions. We drive discovery forward and create new possibilities for improving human health.
+The goal of the Brain Science accelerator is to produce three interlocking resources: cell type atlases that catalog every kind of brain cell across ages and
+species, connectomes that chart the brain's intricate wiring, and a knowledge platform that knits it all together with powerful analysis tools. Every dataset is
+freely shared, so discoveries made here fuel discoveries everywhere.
+We are seeking a summer intern to join our Brain Science accelerator for the summer of 2027. They will work in a team environment mentored by Investigators and
+Scientists. The intern will learn to use bioinformatics and AI/ML approaches to study cell-type-specific gene expression or wiring diagram, and how they
+contribute to brain circuit function, leveraging Allen Institute's large-scale, multimodal datasets from the mammalian brains. In this project, single-cell
+transcriptomic and multiomic data will be integrated and modeled to predict cell type identity, lifespan trajectory, cross-species conservation and divergence,
+and changes in disease conditions.
+At the Allen Institute, we believe that science is for everyone – and should be open to everyone. We are dedicated to combating biases and reducing barriers to
+STEM careers more broadly.
+We also believe that science is better when it includes different perspectives and voices. We strive to make the Allen Institute a place where everyone feels
+like they belong and are empowered to do their best work in a supportive environment.
+We are an equal-opportunity employer and strongly encourage people from all backgrounds to apply for our open positions.
+For Priority Review, apply by Friday, January 8, 2027. Applications may not be considered after this date (dependent upon application volume).
+Educational Objectives
+- Learn to work with large-scale single-cell transcriptomic and multiomic datasets, including data quality assessment, preprocessing, and visualization
+- Apply computational and introductory AI/ML methods to identify and characterize cell types and patterns of gene expression
+- Explore how cell types vary across development, species, or disease conditions, and interpret results in a biological context
+- Develop skills in reproducible analysis, scientific collaboration, and communicating findings
+Required Knowledge And Experience
+- Experience with computational problem-solving, including developing, implementing, and troubleshooting code or algorithms, with a familiarity with AI or
+machine learning concepts
+- Experience working with data through coursework or projects, including basic analysis and visualization
+- Introductory knowledge of molecular biology or neuroscience
+Applicant Requirements
+- Must be enrolled in, or a 2027 graduate of an accredited associate’s, bachelor’s, or master’s degree program
+- Must be able to start in June 2027 and commit to the full 10-week program
+- Must be authorized to work in the U.S. for the program duration
+- Must be 18 years of age or older
+Work Environment
+- Open office environment
+Position Type/Expected Hours of Work
+- Interns are expected to work 35-40 hours a week throughout the 10-week period
+- This role is currently working onsite and is expected to work onsite for the majority of working hours. The primary work location for this role is 615
+Westlake Ave N., with flexibility to work remotely on a limited basis.
+Additional Comments
+- **Please note, this opportunity requires U.S work authorization and does not sponsor work visas**
+- **Travel and/or housing stipend available to qualifying interns**
+Compensation
+- $23.50 per hour (non-negotiable)
+Benefits
+- Interns will accrue paid sick days and receive a free Seattle transportation card (ORCA Business Passport)
+It is the policy of the Allen Institute to provide equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship
+status, physical or mental disability, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, genetic information, marital
+status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, the Allen
+Institute will provide reasonable accommodations for qualified individuals with disabilities.

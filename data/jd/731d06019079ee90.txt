@@ -1,0 +1,124 @@
+addition, Southwire supplies assembled products, contractor equipment, electrical components, hand tools and jobsite power and lighting solutions. The company
+also offers digital solutions including contractor planning and utility grid resiliency as well as field services including cable testing, rejuvenation and
+replacement to support our customers as a value-add partner.
+The purpose of Southwire’s College Programs is to provide valuable experience to students pursuing a bachelor’s degree or higher. Our goal is to give students
+meaningful work that builds on what they are learning in the classroom. Our programs are project based. Students will receive a project at the beginning of the
+summer and present it in our project expo at the end of the summer. Our more than seven decades of progressive growth can be attributed to our determination to
+develop innovative systems and solutions, exercising environmental stewardship and enhancing the well-being of the communities in which we work and live. How
+will you power what’s possible?
+Job Summary
+The Senior Quality Data & Systems Analyst provides enterprise analytical leadership by defining trusted quality measures, developing decision-support products,
+validating data, identifying trends and risks, and translating quality information into actionable insights. The role owns assigned KPI definitions, analytical
+methods, dashboards, scorecards, and interpretation of results, and serves as Quality's liaison to Corporate Data Governance, Artificial Intelligence (AI),
+Business Intelligence (BI), Data Engineering, IT, and Digital Quality & Infrastructure.
+Key Responsibilities
+Develop and sustain dashboards, scorecards, models, and recurring reports for COPQ, customer, supplier, operational, audit, CAPA, and QMS performance.
+Identify trends, systemic risks, and improvement opportunities and translate findings into concise recommendations for leaders.
+Provide analysis for management review, strategic priorities, risk assessments, root-cause investigations, corrective actions, and continuous improvement.
+Define and maintain KPI logic, business rules, source mappings, ownership, validation criteria, and controlled documentation.
+Align metric definitions and reporting standards with process owners, Finance, Quality, Corporate Data Governance, BI, and data owners.
+Represent Quality in applicable enterprise data-governance, BI, AI, and analytics councils or working teams.
+Partner with Corporate Data Governance on ownership, stewardship, critical data elements, business terminology, data-quality requirements, and escalation paths.
+Partner with Corporate BI on governed data products, semantic models, dashboard standards, visualization practices, priorities, and release validation.
+Partner with Corporate AI to identify and prioritize use cases, define business and data requirements, validate outputs and limitations, and support responsible
+adoption. Corporate AI retains model governance and technical ownership.
+Develop metric dictionaries, standards, user guides, and training for dashboards, AI-enabled insights, and quality-data interpretation.
+Required Education & Experience
+Bachelor's Degree
+Specialized Degree: Engineering, Data Science, Statistics, Information Systems, Business Analytics, Quality, or a related field.
+5-7 Years Experience
+Field(s) of Expertise: Manufacturing quality, quality analytics, business intelligence, ERP/QMS data, or related experience.
+Preferred Education & Experience
+Master's Degree
+8-11 Years Experience
+Spans of Control
+Does this role manage Southwire team members: No
+Travel
+Domestic - less than 20% of time
+Physical Requirements
+Moving - 5% of time
+Standing - 5% of time
+Sitting - 90% of time
+Working Conditions
+Office
+Equipment
+Computer/Keyboard
+Competencies
+Action Oriented
+Plans and Aligns
+Customer Focus
+Balances Stakeholders
+Collaborates
+Nimble Learning
+Skills
+Analytical Skills
+Data Governance
+Data Reporting
+Investigation
+JIRA
+MySQL
+Process Improvement
+Quality Control
+Tableau (Business Intelligence Software)
+Troubleshooting (Problem Solving)
+Benefits We Offer:
+- 401k with Matching & Pension Plan (Eligible for Pension after 1,000 Hours Worked)
+- Flexible Work Schedules
+Southwire is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex,
+sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law.
+Nearest Major Market: Atlanta
+Apply now »
+Find similar jobs:
+Business & Operations,
+Business & Operation
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Copyright © 2022 Southwire Company, LLC. All rights reserved.
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you
+can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to
+offer.
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these cookies.
+Consent to all Functional Cookies
+Show More Details
+Functional Cookies
+Provider
+Description
+Enabled
+Vimeo
+Vimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or
+interact with Vimeo videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider Vimeo
+YouTube
+YouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies
+will disable your ability to watch or interact with YouTube videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider YouTube
+Confirm My Choices
+Accept All Cookies

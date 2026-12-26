@@ -1,0 +1,60 @@
+Take-Two Interactive Software, Inc. is a leading developer, publisher, and marketer of interactive entertainment for consumers around the globe. The Company
+develops and publishes products principally through Rockstar Games, 2K, Private Division, and Zynga. Our products are currently designed for console gaming
+systems, PC, and Mobile, including smartphones and tablets, and are delivered through physical retail, digital download, online platforms, and cloud streaming
+services. The Company’s common stock is publicly traded on NASDAQ under the symbol TTWO.
+While our offices (physical and virtual) are casual and inviting, we are deeply committed to our core tenets of creativity, innovation and efficiency, and
+individual and team development opportunities. Our industry and business are continually evolving and fast-paced, providing numerous opportunities to learn and
+hone your skills. We work hard, but we also like to have fun, and believe that we provide a great place to come to work each day to pursue your passions.
+Who We Are:
+Take-Two Interactive Software, Inc. is a leading developer, publisher, and marketer of interactive entertainment for consumers around the globe. For more than
+25 years, our development teams have created some of the most critically acclaimed and commercially successful entertainment experiences, captivating and
+engaging audiences around the world. We are incredibly proud of our ability to deliver consistently the highest-quality titles, as well as our colleagues who
+help to create our unique culture and work environment that is inclusive, diverse, and dynamic.
+While our offices are casual and inviting, we are deeply committed to our core tenets of creativity, innovation and efficiency, and individual and team
+development opportunities. Our industry and business are continually evolving and fast-paced, providing numerous opportunities to learn and hone your skills. We
+work hard, but we also like to have fun, and believe that we provide a great place to come to work each day to pursue your passions.
+Our Internship Program:
+Take-Two’s Summer Internship Program is designed to provide students with an opportunity to gain substantive, first-hand business insight over the course of the
+summer. The internship is 10 weeks, paid with the expectations of 4 days in office (Monday-Thursday). Interns will gain hands-on exposure in the area(s) of
+their desired interests as well as participate in team-based projects. Our internships are created with the intent that students walk away with meaningful
+learning experiences that enhance both their personal and professional development goals.
+The Challenge:
+The Insights and Data Automation team builds and maintains the analytics platforms and reporting tools that power marketing decisions. As a Data Intelligence
+Analyst Intern, you will support our Marketing Analytics Platform (MAP) migration and take a dashboard from initial design review through launch. You will
+review the current design, gather requirements, build Tableau prototypes, support user testing, and write user documentation. Your work will give marketing
+teams reliable, accessible data to guide their decisions.
+What You’ll Take On:
+- Migrate an existing marketing dashboard to Tableau as part of our platform migration
+- Review current dashboard designs and collaborate with team members to document clear business and technical requirements
+- Build wireframes and interactive Tableau prototypes to test layout, functionality, and data views
+- Support user acceptance testing to validate data accuracy and gather feedback for improvements
+- Create clear documentation and user guides so stakeholders can understand metrics and navigate the new dashboard
+What You’ll Bring:
+- Pursuing a degree in Data Analytics, Business Intelligence, Computer Science, Mathematics, Statistics, or a related field
+- Hands-on experience with data visualization and dashboard creation, ideally using Tableau, through coursework, projects, or prior internships
+- Foundational knowledge of data analysis concepts, querying, or working with structured datasets
+- Strong written and verbal communication skills, with the ability to write clear requirements and documentation and present your work to broader teams
+- Attention to detail when checking data quality, testing dashboards, and troubleshooting discrepancies
+- Collaborative approach to learning, asking questions, and taking feedback from team members
+Bonus Points:
+- Basic SQL
+- Familiarity with APIs
+- Basic understanding of marketing metrics like cost per click and click-through rate
+- Interest in how AI can support data work
+The pay range for this position in New York, NY at the start of employment is expected to be $25 per hour. However, base pay offered is based on market
+location, and may vary further depending on individualized factors for job candidates, such as job-related knowledge, skills, experience, and other objective
+business considerations.
+Take-Two Interactive Software, Inc. (“T2”) is proud to be an equal opportunity employer, which means we are committed to creating and celebrating diverse
+thoughts, cultures, and backgrounds throughout our organization. Employment at T2 is based on substantive ability, objective qualifications, and work ethic –
+not an individual’s race, creed, color, religion, sex or gender, gender identity or expression, sexual orientation, national origin or ancestry, alienage or
+citizenship status, physical or mental disability, pregnancy, age, genetic information, veteran status, marital status, status as a victim of domestic violence
+or sex offenses, reproductive health decision, or any other characteristics protected by applicable law.
+Please be aware that Take-Two does not conduct job interviews or make job offers over third-party messaging apps such as Telegram, WhatsApp, or others. Take-Two
+also does not engage in any financial exchanges during the recruitment or onboarding process, and the Company will never ask a candidate for their personal or
+financial information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scam or phishing exercise. Take-Two’s in-house
+recruitment team will only contact individuals through their official Company email addresses (i.e., via a take2games.com email domain). If you need to report
+an issue or otherwise have questions, please contact Careers@take2games.com
+As an equal opportunity employer, Take-Two Interactive Software, Inc. (“Take-Two”) is committed to fostering and celebrating the diverse thoughts, cultures, and
+backgrounds of its talent, partners, and communities throughout its organization. Consistent with this commitment, Take-Two does not discriminate or retaliate
+against any employee or job applicant because of their race, color, religion, sex (including pregnancy, sexual orientation, and gender identity), national
+origin, age, disability, and genetic information (including family medical history), or on the basis o

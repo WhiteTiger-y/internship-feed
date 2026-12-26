@@ -1,0 +1,44 @@
+Job Details: Job Location: NEW YORK HEADQUARTERS - NEW YORK, NY, Salary Range: Undisclosed,
+Position Summary: The purpose of this job is to explore external data resources, to extract discovered data through web scraping, and to evaluate the
+effectiveness of the external data on model improvement
+Essential Duties and Responsibilities:
+Explore, clean, transform, and analyze structured and unstructured data from various sources.
+Assist with developing, testing, and evaluating statistical, machine learning, and AI models and analytical solutions.
+Investigate data patterns, trends, anomalies, and data quality issues and communicate findings through visualizations and analysis.
+Participate in special projects and perform additional duties as required.
+Qualifications:
+Education and Experience:
+Pursuing an undergraduate or graduate degree from an accredited institution in Data Science, Computer Science, Statistics, Mathematics, or a related
+quantitative field.
+Coursework or experience in data analysis, statistics, machine learning, AI, or related data science methods preferred.
+Skills:
+Proficient in Python, R, or SQL for data analysis and programming.
+Understanding of data structures, statistical analysis, and foundational machine learning and AI concepts.
+Strong analytical reasoning, problem-solving, and critical-thinking skills; curiosity about data; and the ability to investigate anomalies and reach sound
+conclusions.
+Good verbal and written communication skills with the ability to communicate analytical findings.
+The salary range for this role is $16/hr - $30/hr. The listed annual salary range posted for this position is subject to change and may vary depending on
+performance, education, experience, skills, geographic location, travel requirements, demonstrated proficiency in the competencies required for the role and
+business needs. Base pay is just one component of GNY’s total compensation package for employees. Other rewards include eligibility for an annual discretionary
+bonus based on performance.
+Position Summary: The purpose of this job is to explore external data resources, to extract discovered data through web scraping, and to evaluate the
+effectiveness of the external data on model improvement
+Essential Duties and Responsibilities:
+Explore, clean, transform, and analyze structured and unstructured data from various sources.
+Assist with developing, testing, and evaluating statistical, machine learning, and AI models and analytical solutions.
+Investigate data patterns, trends, anomalies, and data quality issues and communicate findings through visualizations and analysis.
+Participate in special projects and perform additional duties as required.
+Education and Experience:
+Pursuing an undergraduate or graduate degree from an accredited institution in Data Science, Computer Science, Statistics, Mathematics, or a related
+quantitative field.
+Coursework or experience in data analysis, statistics, machine learning, AI, or related data science methods preferred.
+Skills:
+Proficient in Python, R, or SQL for data analysis and programming.
+Understanding of data structures, statistical analysis, and foundational machine learning and AI concepts.
+Strong analytical reasoning, problem-solving, and critical-thinking skills; curiosity about data; and the ability to investigate anomalies and reach sound
+conclusions.
+Good verbal and written communication skills with the ability to communicate analytical findings.
+The salary range for this role is $16/hr - $30/hr. The listed annual salary range posted for this position is subject to change and may vary depending on
+performance, education, experience, skills, geographic location, travel requirements, demonstrated proficiency in the competencies required for the role and
+business needs. Base pay is just one component of GNY’s total compensation package for employees. Other rewards include eligibility for an annual discretionary
+bonus based on performance.

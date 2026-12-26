@@ -1,0 +1,29 @@
+Futurewei has opening for AI for Material Science intern. Candidates will participate in cutting edge research in artificial intelligence and machine learning
+applications, especially with respect to problems in computational chemistry and material science.
+Responsibilities
+- Developing, implementing, and deploying programs and computational solutions employing Machine Learning/Deep Learning for real world problems (computational
+chemistry and material science).
+- Provide research input on early explorations: determine the scope of the problem, the best use of ML, and the merits of different approaches. Provide guidance
+on data needs (size, type, variability).
+- Implementing, debugging, and maintaining computational tools in common programming languages
+- Collaborating with various disciplines, including internal computational chemistry and cheminformatics groups
+- Integrating latest research into applied projects.
+- Prepare reports, manuscripts, proposals, and technical manuals for use by other scientists.
+Qualifications
+- Master’s degree, Ph.D. or Ph.D. candidate in Computer Science, Material Science, Chemistry, Physics, and related major is preferred.
+- Knowledge and experience in Machine Learning Python toolboxes (NumPy, Pandas, PyTorch, scikit-learn, SciPy).
+- Knowledge and experience in molecular simulations including Density Function Theory (DFT) and Molecular Dynamics (MD).
+- Experience with ML pipelines, experiments and system evaluation. Experience with hardware-Software Integration (GPU programming, HPC clusters, performance
+optimization).
+- Programming experience with Machine Learning/Deep Learning frameworks (Deep Learning, Graph Neural Networks, Bayesian Optimization, Large Language Models,
+Reinforcement Learning, etc.).
+- Self-motivated detail-oriented team player.
+- Good verbal and written communication skills. Have track record of publishing scientific papers.
+Hourly interns pay range: $18 to $59, depending on degree-seeking academic program (PhD, Master’s, Bachelor’s, etc.), years of relevant experience, year in
+school, geographic location, credentials, qualifications, and other job-related factors.
+Housing allowance and relocation benefit might be provided to intern candidates who meet the qualifications. Additional details on the compensation package will
+be provided to candidates during the interview process.
+Futurewei Technologies, Inc. is proud to be an Equal Opportunity Employer.
+All qualified applicants will receive consideration for employment without regard to race, color, gender, sexual orientation, gender identity or expression,
+religion, national origin, marital status, age, disability, veteran status, genetic information, or any other protected status under federal, state, and local
+laws.

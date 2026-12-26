@@ -1,0 +1,55 @@
+United States (Remote)
+Apply
+Edged Energy has an exciting opportunity for a BIM & VDC AI Automation Intern to take part in our Summer Internship Program. If you’re passionate about
+sustainability and eager to be part of a company that’s on a journey to transform the world’s infrastructure, this may be the internship for you!
+The BIM & VDC AI Automation Intern is a vital member of Endeavour’s Edged Energy team, working directly with design, coordination, and Digital Asset Delivery
+teams to find where automation can cut manual modeling, model checking, and coordination work on data center projects.
+The BIM & VDC AI Automation Intern needs to be agile, professional, and comfortable in a rapidly changing environment. The right person is trustworthy with
+confidential information, highly organized, self-motivated, can think strategically, and works equally as well independently as with a team.
+Key responsibilities include but are not limited to:
+- BIM automation: Use AI tools and Revit to automate repetitive modeling, family, and sheet tasks.
+- Model QA: Build and test automated checks for model quality, naming, parameters, and standards.
+- Clash and coordination: Support AI-assisted clash detection and coordination across disciplines.
+- VDC workflows: Help automate scheduling, quantity takeoffs, and progress tracking from project models.
+- Data extraction: Pull model data into structured formats for estimating, forecasting, and handover.
+- Simulation and visualization: Support Omniverse and digital twin workflows for data center design reviews.
+- Documentation: Record workflows, test results, and recommendations for scaling what works.
+Skills & Requirements
+Education / Experience
+- Pursuing a Bachelor's or Master's degree in Architecture, Engineering, Construction Management, Computer Science, or a related field. Coursework in BIM, VDC,
+or construction is preferred.
+- Interest in BIM, VDC, and how buildings are designed and built
+- Coursework or prior exposure to BIM, coordination, or construction technology preferred
+- Familiarity with Revit, or willingness to learn it
+- Scripting experience (Dynamo, Python, Grasshopper) is a plus, not a requirement
+- Curiosity about how AI tools can speed up project work
+Specific Skills / Abilities
+- Basic understanding of BIM, 3D modeling, or parametric design
+- Comfort using AI chat and agent tools to build and test workflows
+- Willingness to read and check AI-generated scripts before using them
+- Strong attention to detail when checking models, data, and outputs
+- Ability to work with designers, engineers, and VDC coordinators
+- Clear written and verbal communication
+- Autodesk Revit, Navisworks, or Autodesk Construction Cloud
+- Dynamo or Python scripting
+- NVIDIA Omniverse or digital twin tools
+- Clash detection, scheduling, or quantity takeoff work
+- Construction or data center project experience
+About Endeavour
+Endeavour builds technology infrastructure for the benefit of all. As the AI revolution drives unprecedented demand for resources, Endeavour provides the
+integrated infrastructure required to support global innovation while restoring the local environments we serve.
+Inspired by nature, we design infrastructure as a cohesive system where every element feeds another to create a cycle of regeneration. This vision is realized
+through the Endeavour Stack, a collection of next-generation technologies that solve critical challenges in data, energy, materials, and water. Together, our
+systems allow AI cloud providers to scale with speed and agility, bypassing the constraints of traditional infrastructure.
+At Endeavour, we do things differently. As a purpose trust, we reinvest profits to solve global problems. We are a collection of changemakers driven by our
+connection to each other, our communities, and our planet. By bringing proven experts together to move fast and cut through complexity, we are building a new
+model for infrastructure that delivers lasting benefits to our customers and local communities.
+About Edged
+Edged builds and operates ultra-efficient, AI-ready data centers for hyperscale cloud providers, technology companies, and large enterprises, with waterless
+cooling and an average design PUE of 1.15. Backed by a gigawatt-scale pipeline across North America and Western Europe, Edged delivers scalable, eco-friendly
+infrastructure for high-performance AI workloads.
+Position : BIM & VDC AI Automation Intern
+Full-Time or Part-Time : Full-Time
+Reports to : Director of Digital Asset Delivery
+Location : United States (Remote)
+Contact: internships@endeavourii.com

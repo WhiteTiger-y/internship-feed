@@ -1,0 +1,38 @@
+## Standard Job Description
+At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make
+Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our
+flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place
+for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You
+will be part of something bigger. This is where the best are built.
+Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing
+Engineering) and has a completed Bachelors degree in an accredited degree program.
+## Basic Qualifications
+* Currently pursuing a Master’s degree in Computer Science, Aerospace Engineering, Applied Mathematics, Optical Engineering, or a related technical discipline.
+* Demonstrated academic, research, internship, or project experience in at least one relevant area, including computer vision and algorithm development,
+software development, or remote sensing (optics/radiometry/imaging systems)
+* Familiarity with one or more technical programming environments or languages, such as C++, Python, MATLAB, or similar
+* Familiarity with Linux/Unix operating systems
+* Evidence of initiative and ownership in coursework, research, student organizations, design teams, or other project-based environments
+* Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access
+## Desired Skills
+* Leadership experience on university design teams, research projects, capstone projects, student organizations, or other technical team environments
+* Experience designing, implementing, or evaluating classical computer-vision algorithms, including feature detection, tracking, stereo vision, optical flow,
+object detection, image registration, or segmentation
+* Familiarity with guidance, navigation, and control applications, state estimation, target tracking, or autonomous systems
+* Strong C++ programming ability, including object-oriented design, software architecture, debugging, and use of modern development practices
+* Experience working with camera hardware, lenses, focal-plane arrays, optical test equipment, or laboratory image-collection setups
+Pay Information
+Full-Time Salary Range: $30.16 - $40.67
+At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your
+well-being, and help you grow—both professionally and personally.
+The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin
+considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well
+as market(work location) and business considerations when extending an offer.
+Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP,
+Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability.
+* Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not
+guaranteed and can vary from year to year and are tied to a range of performance metrics.
+* For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for
+incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue
+up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date
+during the calendar year.

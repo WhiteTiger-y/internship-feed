@@ -1,0 +1,70 @@
+About Capcom
+Capcom is a leading worldwide developer, publisher and distributor of interactive entertainment for game consoles, PCs, handheld and wireless devices. Founded
+in 1983, the company has created hundreds of games, including ground-breaking franchises Resident Evil®, Street Fighter®, Monster Hunter™, Ace Attorney®, Mega
+Man®, and Devil May Cry® . Capcom maintains operations in the U.S., U.K., France, Germany, Japan, Taiwan, Hong Kong, and Singapore, with corporate headquarters
+in Osaka, Japan. More information about Capcom and its products can be found at www.capcom.com or www.capcom-unity.com.
+Position Intro
+This is a 12-week summer internship at our SF office. The Data Science & Business Analytics Intern will build scalable data workflows, automate reporting
+pipelines, build Python-based data preparation solutions, and improve the efficiency of business intelligence operations across the organization. This role
+provides hands-on experience with data engineering concepts, dashboarding platforms, multiple large datasets, and data quality systems. This internship is
+designed for students interested in applying data science, automation, and analytics skills to solve real-world business challenges. The ideal candidate is a
+curious and analytical problem-solver who enjoys working with data, learning new technologies, and finding ways to automate and improve processes, with
+foundational skills in Python, SQL, Excel, and data manipulation.
+Supervision Exercised
+- None
+Responsibilities
+- Data Engineering & Automation
+- Develop solutions in Python or other appropriate programming language to automate recurring reporting workflows, reduce manual effort, and improve consistency
+in analysis and reporting.
+- Transform and standardize datasets from multiple internal and external sources.
+- Identify opportunities for deeper analytical insights by combining and integrating multiple large datasets.
+- Data Science & Analytics Operations
+- Analyze ad-hoc reporting processes to identify opportunities for automation and optimization.
+- Work with Brand Health survey, audience segmentation, marketing, sales, PR/media, and syndicated industry datasets.
+- Evaluate data quality and help develop processes for improving reliability and consistency.
+- Business Intelligence & Reporting
+- Maintain, create, and enhance dashboards and reporting assets in Tableau and Excel.
+- Improve reporting workflows by creating tools and templates that accelerate reporting production.
+*Other duties as required
+Required Experience & Skills:
+- Excellent analytical, critical thinking, and problem-solving skills
+- Working knowledge of Python (or equivalent language), including:
+- Pandas / NumPy
+- Data manipulation and transformation
+- File processing
+- Intermediate knowledge in Excel
+- Understanding of ETL concepts and data workflows
+- Working knowledge of SQL
+- Experience with Tableau, including:
+- Dashboard development and/or maintenance
+- Data source management
+- Familiarity with APIs and working with data from API-based sources
+Preferred Skills:
+- Strong interest in console/PC video games and/or video game industry experience
+- Advanced knowledge in Excel, including:
+- Power Query
+- Pivot tables
+- Advanced formulas
+- Familiarity with Confluence and Jira
+Education
+- Pursuing or completing a Bachelor’s Degree in Data Science, Mathematics, Computer Science, Business Analytics or related field
+Travel Requirements
+- None
+Licenses, Certifications and Other
+- None
+Physical Demands
+Ability to perform the essential functions of the position, with or without reasonable accommodation.
+Working Environments
+Work is generally performed in an office environment and the noise level is usually moderate. Reasonable accommodations may be made to enable individuals with
+disabilities to perform the essential functions.
+Hourly Rate:
+$25 per hour
+Additional Information
+Relocation assistance is not provided.
+This job description is not intended to be an exhaustive list of duties, knowledge, skills, abilities, or requirements, as any one position in this
+classification may be assigned some or all of these duties, in addition to other duties not explicitly listed here. The various duties, responsibilities and/or
+assignments of this position may be unevenly balanced and changed from time to time based upon matters such as, but not limited to, variations in shift
+schedules, work demands, seasons, service levels and management’s decisions on how to best allocate department resources. Any shift, emphasis or rebalancing of
+these assigned duties, responsibilities and/or assignments does not constitute a change in the job classification.
+Capcom Privacy Policy:
+https://www.capcomusa.com/privacy/

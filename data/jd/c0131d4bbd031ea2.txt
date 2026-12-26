@@ -1,0 +1,40 @@
+NYC Department of Finance (DOF) is responsible for administering the tax revenue laws of the city fairly, efficiently, and transparently to instill public
+confidence and encourage compliance while providing exceptional customer service.
+DOF’s Property Valuation and Tax Mapping is responsible for valuing more than one million properties in the city and overseeing assessments and valuations in a
+fair and equitable manner. The valuations enable the efficient and effective collection of property tax revenues for New York City.
+Property Modeling and Valuation unit responsible for estimating the market value of much of 1M+ residential and commercial properties in the city every year to
+tax the property owners equitably, raising around 30% of the city's annual budget and around 44% of all city tax revenue.
+The Property Modeling and Research unit is seeking a highly motivated and organized individual, to serve as a Data Science Graduate Intern. The team is in the
+process of re-designing the unit’s internal workflows, moving much of our processes into open-source software that is reproducible and version controlled. The
+ideal candidate will assist with moving new and existing helper functions into the unit’s custom R/Python packages, generating shared geospatial variables for
+modeling, and supporting the analysis on the ratios of building value to land value citywide.
+Responsibilities
+Reporting to the Modeler of Property Modeling and Research, the selected candidate’s responsibilities will include but not be limited to the following:
+- Clean, transform, and analyze large datasets using Python, R and/or SQL.
+- Contribute to the development of internal R or python packages (e.g., shared functions, metrics, validation tools).
+- Build reproducible analytical workflows with clear documentation and version control.
+Additional Information
+In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required
+employment eligibility verification document form upon hire.
+SUMMER GRADUATE INTERN - 10232
+Minimum Qualifications
+Candidates must be currently enrolled in a graduate degree program in an accredited college, university or law school.
+Preferred Skills
+- Enrolled in a graduate degree in a related field of study such as data science, computer science, or a relevant field. - Proficiency in programming languages
+for data analysis, such as R and Python. - Experience using relational databases, data mining, and extracting data using SQL. - Experience with querying public
+APIs (NYC open data) and/or web scraping. - Experience with geospatial data analysis (e.g. sf in R, geopandas in python, QGIS, ArcGIS, etc.). - Proficiency with
+git and GitHub for version control and collaborative software development. - Comfort using the command line to run and debug code across various programming
+languages. - Ability to work independently with strong attention to detail and data quality checks. - Interest in or experience in test-driven software
+development is a plus.
+Public Service Loan Forgiveness
+As a prospective employee of the City of New York, you may be eligible for federal loan forgiveness programs and state repayment assistance programs. For more
+information, please visit the U.S. Department of Education’s website at https://studentaid.gov/pslf/.
+Residency Requirement
+New York City residency is generally required within 90 days of appointment. However, City Employees in certain titles who have worked for the City for 2
+continuous years may also be eligible to reside in Nassau, Suffolk, Putnam, Westchester, Rockland, or Orange County. To determine if the residency requirement
+applies to you, please discuss with the agency representative at the time of interview.
+Additional Information
+The City of New York is an inclusive equal opportunity employer committed to recruiting and retaining a diverse workforce and providing a work environment that
+is free from discrimination and harassment based upon any legally protected status or protected characteristic, including but not limited to an individual's
+sex, race, color, ethnicity, national origin, age, religion, disability, sexual orientation, veteran status, gender identity, or pregnancy.
+, $17.93 – $26.73

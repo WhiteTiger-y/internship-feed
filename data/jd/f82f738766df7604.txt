@@ -1,0 +1,66 @@
+MIT Lincoln Laboratory
+MIT Lincoln Laboratory, located in Lexington, Massachusetts, is a United States Federally-Funded Research and Development Center (FFRDC) chartered to apply
+advanced technology to problems of national security. The Laboratory provides technical expertise and system prototyping to the U.S. Government in domains
+ranging from cybersecurity to novel radar design to advanced microelectronics and more. http://www.ll.mit.edu.
+The Systems and Architectures Group provides technical analysis to the U.S. Department of Defense (DoD) to inform senior leaders and guide technology
+development in defense of the nation, allies, and deployed forces with an emphasis on air, missile, and maritime defense. This systems analysis often includes
+exploring novel and challenging defense problems, assessing current and future U.S. capabilities through modeling and simulation, and identifying opportunities
+for next-generation technologies. A key focus of the Group is putting technical analysis into its appropriate context and explaining the relevant details at a
+level appropriate to the goals and backgrounds of a diverse set of audiences. Through these presentations, the Group has had an out-sized impact on prototyping
+programs and government investment strategies, and has delivered high-level reports and briefings to Congressional committees and senior DoD leaders. We also
+collaborate closely with other Groups across the Laboratory as well as with other laboratories both inside and outside the government.
+https://www.ll.mit.edu/r-d/air-missile-and-maritime-defense-technology/systems-and-architectures
+Position Description
+The Systems and Architectures Group is seeking summer interns to contribute to multidisciplinary teams carrying out high-visibility studies involving many
+aspects of defensive systems, including sensors (e.g., radar, infrared, etc.), platforms (e.g., undersea, airborne, space-based, etc.), and algorithms (e.g.,
+for detection, tracking, identification, etc.). Projects are likely to include system modeling, development of simulation tools, data analysis, and identifying
+key technologies and performance trades. Interns will also get extensive coaching and experience solving open-ended problems and presenting their technical
+results to a wide spectrum of audiences. Specific project assignments may be tailored to the interest and background of the candidate.
+Project Examples:
+- Analysis of conventional and deep learning approaches to object tracking
+- Weapon-to-target assignment algorithm development for integrated defense architectures
+- Exploring coordinated scheduling of commercial space assets
+- Assessment of EO / IR sensors on a drone in adverse weather conditions
+- Architecture design for defense against novel airborne threats
+Qualifications:
+- Currently enrolled in a program working towards a BS, MS, or PhD degree in physics, astronomy, engineering, mathematics, computer science, or other technical
+fields
+- Programming ability, preferably in MATLAB or Python
+Summer Research Program Overview
+The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside
+leading scientists and engineers. As an SRP intern, you’ll engage in hands-on research, receive dedicated mentorship, and take part in professional development
+opportunities including workshops, tech talks, and networking events—all while building connections within a vibrant community of peers.
+- Internships are typically 10–12 weeks, with flexible start and end dates, typically May through early August.
+- Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation
+payment.
+- Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab.
+Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program
+Compensation
+Hourly pay rates are based on the highest academic year or degree completed before the internship start date.
+Freshman year completed: $25.00/hour
+Sophomore year completed: $27.00/hour
+Junior year completed: $29.00/hour
+4th year of 5 year program completed, no degree conferred: $32.00/hour
+Bachelors completed: $34.50/hour
+Bachelors + 1, one year of graduate study completed: $36.50/hour
+Bachelors + 2, two years of graduate study completed: $38.00/hour
+MS completed: $39.00/hour
+MS + 1, one year of graduate study completed after the MS: $41.00/hour
+MS + 2, two years of graduate study completed after the MS: $42.50/hour
+MS + 3, three years of graduate study completed after the MS: $43.50/hour
+Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance.
+MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be
+discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status,
+or genetic information; U.S. citizenship is required.
+Requisition ID: 43373
+Nearest Major Market: Boston
+Job Segment:
+Defense, DoD, R&D Engineer, Cyber Security, Security Clearance, Government, Engineering, Security
+Apply now »
+Find similar jobs:
+Air, Missile, and Maritime Defense Technology
+- TERMS OF USE
+- PRIVACY POLICY
+- CONTACT
+- JOIN OUR TALENT NETWORK
+© 2019 LINCOLN LABORATORY, MASSACHUSETTS INSTITUTE OF TECHNOLOGY | 244 Wood Street, Lexington, MA 02421-6426

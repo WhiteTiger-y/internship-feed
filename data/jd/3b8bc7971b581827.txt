@@ -1,0 +1,98 @@
+- Applicants must be 18 years or older.
+- Applicants must have housing accommodations or transportation in the Calgary area, as Precision does not provide internship housing.
+- By May 5, 2027 , applicants must have completed at least their first year of study in a post-secondary program/Technical Institute (see job posting).
+Summary
+The Controls Engineering Intern supports drilling performance and automation initiatives by leveraging data analysis, machine learning, and engineering
+technologies to improve operational efficiency and decision-making. Working closely with the Drilling Engineering team, the role contributes to the development
+and optimization of data-driven tools, validates system performance, and supports continuous improvement efforts across drilling operations. The position also
+provides exposure to rig control systems, drilling automation technologies, cross-functional collaboration, and technical project delivery.
+Responsibilities
+- Validate machine learning model performance by comparing model outputs against real-world drilling datasets, identifying discrepancies, assessing accuracy,
+and recommending improvements to enhance predictive capabilities and operational reliability
+- Analyze and improve real-time drilling alerts by compiling, validating, and organizing alert data and feedback from the Performance Drilling Team, then
+recommending enhancements to the automated logic used to detect drilling conditions across active rigs
+- Support the development of advanced data analysis tools by assisting with the creation of applications and dashboards that process and visualize high-
+frequency (1000Hz) downhole dynamics data, enabling more effective performance monitoring and decision-making
+- Perform feature engineering for machine learning initiatives by preparing, transforming, and optimizing data variables used in predictive models to improve
+the quality, efficiency, and accuracy of analytics projects across the organization
+- Develop technical and professional expertise by learning rig control systems, process control equipment, and autodriller technologies; collaborating with
+multidisciplinary teams; documenting standardized workflows and processes; and preparing a final presentation to communicate project findings and
+recommendations
+Knowledge & Skills
+- Strong analytical, problem-solving, and detail-oriented skills with the ability to identify discrepancies, ensure data accuracy, and maintain confidentiality
+in handling business information
+- Proficient in Microsoft 365 applications and technical documentation, with the ability to create clear reports, job aids, and process documentation while
+adhering to established governance and document-control standards
+- Effective organizational, communication, and collaboration skills, with the ability to manage priorities, work independently, engage with cross-functional
+stakeholders, and quickly learn new systems, processes, and technologies
+Education
+Enrolled or recently graduated from a Bachelor’s or Master’s degree in Engineering at an accredited Canadian University. Petroleum, Energy, Chemical, Systems
+Design, or Mechatronics disciplines preferred
+Experience
+- Previous experience with Data Analytics, Process Automation, Control Systems, or Drilling Rig experience is considered an asset
+- Demonstrates a strong analytical mindset with an aptitude for forward-thinking and problem-solving
+- Motivated, collaborative, organized, and able to manage multiple tasks & sub-projects
+- Shows solid interpersonal skills
+- Proficient in Python for exploratory data analysis and data visualization
+- Additional ‘stretch assignments’ may be possible for candidates familiar with C++ or JavaScript
+Apply now »
+Find similar jobs:
+View All Jobs,
+Student and New Grad
+- FRAUD ALERT
+- LEGAL NOTICE
+- PRIVACY POLICY
+- ETHICS
+- COOKIE CONSENT MANAGER
+- VIEW ALL JOBS
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+© PRECISION DRILLING CORPORATION
+×
+Cookie Consent Manager
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you
+can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to
+offer.
+Required Cookies
+These cookies are required to use this website and can't be turned off.
+Required Cookies
+Show More Details
+Required Cookies
+Provider
+Description
+Enabled
+SAP as service provider
+We use the following session cookies, which are all required to enable the website to function:
+- "route" is used for session stickiness
+- "careerSiteCompanyId" is used to send the request to the correct data center
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+Cookies from provider SAPasserviceprovider are required and cannot be turned off
+Functional Cookies
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with
+information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these
+third-parties make available may be impacted if you do not accept these cookies.
+Consent to all Functional Cookies
+Show More Details
+Functional Cookies
+Provider
+Description
+Enabled
+YouTube
+YouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies
+will disable your ability to watch or interact with YouTube videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider YouTube
+Vimeo
+Vimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or
+interact with Vimeo videos.
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Consent to cookies from provider Vimeo
+Confirm My Choices
+Accept All Cookies

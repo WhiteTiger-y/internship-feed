@@ -1,0 +1,77 @@
+Summary
+At the New York Power Authority, you will be empowered to think big, do good, and transform the energy industry. We are a collaborative team of over 2,400
+energy technologists, IT specialists, business experts, hydro engineers, and diverse professionals leading the energy revolution. With state-of-the-art
+technology, advanced research and development, a modernized infrastructure, and a focus on environmental, social and governance (ESG), we provide New Yorkers
+with low-cost, clean, reliable power — and we are well on the way to becoming the first end-to-end digital utility in the country.
+The AI Engineer Intern will support the development, testing, and documentation of AI-enabled applications using the Microsoft Azure stack. Working under the
+guidance of senior engineers and solution architects, the intern will contribute to a defined proof of concept or pilot while gaining hands-on experience across
+the AI solution lifecycle.
+Key Responsibilities
+- Develop a focused AI solution using Python, REST APIs, Azure SDKs, Azure OpenAI, Azure MCP and Microsoft Foundry.
+- Assist with prompt engineering, structured outputs, tool calling, AI agents, and retrieval-augmented generation solutions.
+- Build or support integrations with Azure AI Search, Azure Storage, Azure SQL, Cosmos DB, and approved enterprise APIs.
+- Prepare and validate approved data for AI use cases, including document chunking, metadata creation, embeddings, and search indexing.
+- Create unit, integration, and AI evaluation tests covering accuracy, relevance, groundedness, safety, and edge cases.
+- Identify hallucinations, unsupported responses, prompt-injection risks, and content-filtering issues.
+- Apply responsible AI and security practices, including least-privilege access, managed identities, Azure Key Vault, and protection of sensitive data.
+- Maintain technical documentation, architecture diagrams, test evidence, setup instructions, and troubleshooting guidance.
+Our paid 10-week Summer Developmental Internship program runs from June 8th - August 13th, 2027. As an Intern, you will receive professional development, on-the
+job experience in the energy industry, exposure to executives, and networking opportunities to help build a solid foundation for your future career.
+Applications will close on December 31st, 2026.
+If you are passionate about our mission – to lead the transition to a carbon-free, economically vibrant New York through customer partnerships, innovative
+energy solutions, community engagement and the responsible supply of affordable, clean, and reliable electricity, we are looking for you!
+Responsibilities
+- Participate in department-specific projects, analysis, research methods and learn project management skills
+- Support team in developing business solutions that contribute to NYPA’s VISION2030 strategic goals
+- Research industry trends and emerging technologies to contribute to the continuous improvement of our programs
+- Other projects as assigned; will vary based on focus area
+Knowledge, Skills and Abilities
+- Proficiency in Microsoft Office programs, especially Excel, PowerPoint, Outlook
+- Excellent verbal and written communication skills
+- Strong organizational skills and ability to multi-task with competing priorities
+- Ability to work both independently and collaborate as part of a team
+- Provide positive customer service for internal and external stakeholders
+Education, Experience and Certifications
+Enrollment in an associate’s, undergraduate or graduate program at a college or university is required. Recent graduates are not eligible for our Developmental
+Internship program.
+Must be legally eligible to work in the United States for the duration of the internship from June 8th - August 13th
+Physical Requirements
+The New York Power Authority is committed to providing fair, competitive, and market-informed compensation. The hourly rate for this position is based on the
+level of education at the time the intern program begins:
+LEVEL
+HOURLY RATE
+Sophomore
+$18.00
+Junior
+$22.00
+Senior (or May 2028 graduate)
+$22.00
+Current graduate/law student
+$25.00
+The New York Power Authority and Canal Corporation believe that diversity, equity, and inclusion drive our success, and we encourage all individuals to apply,
+including, but not limited to, those who identify as women, people of color, LGBTQIA+ individuals, individuals with disabilities, members of ethnic minorities,
+foreign-born residents and veterans. As an equal opportunity employer, NYPA/Canals is committed to building inclusive, innovative work environments with
+employees who reflect communities all across New York. We proudly celebrate diversity and do not discriminate based on race/color, creed/religion, national
+origin, citizenship or immigration status, age, disability, military status, gender/sex, sexual orientation, gender identity/expression, pregnancy and related
+conditions, familial/marital status, domestic violence victim status, predisposing genetic characteristics, arrest/criminal conviction record or any other
+category protected by applicable federal, state and local laws.
+NYPA/Canals also provides reasonable accommodations during the hiring process related to candidates’ disabilities, pregnancy-related conditions, religious
+observances/practices and/or domestic violence concerns. To request an accommodation, please email  accessibility@nypa.gov .
+Nearest Major Market: White Plains
+Nearest Secondary Market: New York City
+Job Segment:
+Manufacturing Engineer, R&D Engineer, Entry Level Engineer, Summer Internship, SQL, Engineering, Entry Level, Technology
+Apply now »
+Find similar jobs:
+Internships,
+Information Technology
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+Opens in a new tab.
+©2026 New York Power Authority. The New York Power Authority provides equal employment opportunities to all employees and applicants for employment, in
+accordance with all applicable federal, state and local laws governing non-discrimination in employment in every location in which the Authority has offices or
+facilities. The Authority also provides reasonable accommodation to individuals with a disability, in accordance with applicable law. This policy applies to all
+terms and conditions of employment, including, but not limited to, recruitment, hiring, promotion, termination, layoff, recall, transfer, leaves of absence,
+compensation and training.
