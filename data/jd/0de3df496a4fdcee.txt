@@ -1,0 +1,56 @@
+OUR STORY
+At STMicroelectronics, we design and make semiconductor technology from start to finish. We see ideas through, from the first concept, through our fabs and into
+the vehicles, factories, homes and connected infrastructure people rely on every day.
+When you join ST, you work alongside around 49,000 people from 122 nationalities across more than 40 countries. Engineers, operators, scientists and makers
+bring different skills and perspectives together to explore what technology could make possible next.
+Here, you can see where your work goes. You will get close to problems worth solving, learn from people who know their craft and help create technology that is
+more sustainable by design, as we work toward our 2027 carbon-neutrality goal.
+Bring your curiosity, your ideas and the drive to turn them into something real.
+Let’s make it happen.
+Summer project proposal
+Location: Edinburgh, United Kingdom
+Job Description:
+The Team
+STMicroelectronics Imaging develops CMOS imaging and light sensing solutions for a wide range of markets. Unique CMOS image sensors and light detection sensors
+are developed separately or in conjunction with companion ASICs, resulting in a complete imaging and sensing solution recognised as world leading in
+performance. This market is a growth area within semiconductors.
+The EOCS (Electro-Optical Characterization and Simulation) team is a multi-site, international team within the Technology for Optical Sensors Group. The team
+works closely with Design, Technology Research and Development, Engineering and Marketing teams in the definition and development of image sensor technologies,
+camera systems and light sensing and ranging technologies. The summer project placement will be part of the EOCS team based in Edinburgh.
+The group expertise lies in the areas of sensor technology, optical system specification and electro-optical performance assessment. One vital part of this
+function is to provide device and technology characterization and simulation data to support the decision making required to help direct the technology
+development.
+More recently, the need to characterize these sensing solutions under different conditions - such as temperature versus light incident angles - has created an
+opportunity to study and develop more robust characterization methodologies. One of these involves the integration of a robotic arm within our laboratorial
+environment. This work will enable the extraction of new key metrics necessary for assessing CMOS sensor performance, automate current characterization work,
+and ultimately allow deployment across different characterization and validation teams at ST sites. Additionally, it could also be used to pick-and-place CMOS
+samples allowing the speed-up of metrics capture as, potentially, it could run automatically or minimal user input.
+The Role
+The successful applicant will contribute to the development and assessment of an AI-enabled robotic manipulation workflow for laboratory characterization. A
+central part of the project will be implementing and evaluating a “see, grasp, verify” loop, where the system uses vision-based perception to identify and
+localize a target sample, plans and executes a grasp using the robotic arm, and then verifies that the sample has been successfully picked before proceeding.
+This is a hands-on opportunity to work at the intersection of robotics, AI, computer vision, and experimental characterization. The student will gain exposure
+to real-world automation challenges, including perception, motion control, feedback-based decision making, and system integration in a laboratory environment.
+Once this is complete, the student will have the opportunity to help assemble the unit, contribute to the control and verification software, and support
+deployment on a lab bench for initial characterization and qualification.
+Description of work:
+* Training on relevant internal characterization methodologies, analysis and simulation techniques, and a literature review of existing characterization methods
+for the relevant figures of merit.
+* Scripting, testing, and assessment of the robotic arm performance in repeatability, precision, and closed-loop operation.
+* Development of the see, grasp, verify loop, including:
+* vision-based sample detection and localization,
+* grasp planning and execution,
+* post-grasp verification using camera and/or sensor feedback,
+* failure detection, retry, and recovery logic.
+* Exploration of AI-assisted approaches to improve manipulation robustness, such as object recognition, pose estimation, and grasp success evaluation.
+* Extensive characterization work to identify limitations, quantify performance, and suggest improvements on the bench.
+* Collection and analysis of characterization data to qualify the solution and support future automation deployment.
+This project offers a unique opportunity to apply and strengthen skills in AI, machine vision, robotics, mechanics, software development, and laboratory
+experimentation. The student will work with industry-standard tools and receive support and mentoring from senior engineers throughout the placement.
+ST is one of only 17 companies certified as a 2026 Global Top Employer, and the first and only semiconductor company to receive this recognition. The
+certification reflects our ethics and integrity, our purpose and values, the way we manage change, and our business strategy and performance.
+At ST, your difference is our strength, and we have a zero tolerance for discrimination. Our equitable and inclusive workplace is where you can reach your full
+potential. We aim to attract, grow, and retain a workforce that reflects the diversity in the world around us. If this role excites you, but you do not meet
+every requirement, we would like to hear from you anyway. Hybrid work and employee networks for women, LGBTQIA+, young generation and people with disabilities
+are some reasons that makes us a great place to work.
+See where your work could go at st.com/careers.
