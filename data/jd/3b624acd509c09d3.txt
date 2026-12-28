@@ -1,0 +1,13 @@
+Build systems for collective intelligence
+All Purpose is building systems and infrastructure that enables humans and AI agents to work, decide, learn, and improve together.
+Master's and PhD students; semester or summer internships
+Flexible location
+Part-time schedules welcome
+Research & Engineering Interests
+Multi-agent coordination: Help humans and agents collaborate and coordinate their work and decisions
+Agent memory and learning: Explore how multi-agent systems retain and use experience to evolve over time.
+Safety, security, and oversight: Ensure that collective intelligence is built in a safe, secure, and controllable manner.
+Evaluation and reliable systems: Evaluate agent behavior and build more reliable multi-agent teams at scale
+Aligning collectives: Design the rules, incentives, and algorithms to align multi-agent systems to human purposes
+We welcome graduate students interested in machine learning, agentic systems, and software infrastructure. Share the research, projects, or code that best
+demonstrate your interests and skills.

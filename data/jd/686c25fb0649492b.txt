@@ -1,0 +1,77 @@
+Description
+About the Internship
+The Tolling Technology and Data Analytics team (TaDA), situated within the Tunnels, Bridges and Terminals Department's (TB&T) Regional E-ZPass unit, leads
+initiatives related to data governance and analytics, cybersecurity, and technological modernization for Port Authority tolling technology and information
+systems. Tolling is a major revenue generator for the Port Authority, so it is essential that the Agency's tolling data systems are reliable, consistent, and
+accurate. This role would be a great fit for someone interested in improving legacy systems and processes and creatively leveraging data and technology to meet
+operational needs. The selected candidate will develop hands-on experience with large transactional databases, analytics and visualization, Microsoft Azure,
+documenting datasets and workflows, process automation, and applying all of the above to real-world tolling challenges using tools like Oracle SQL, Python,
+Azure Databricks, Azure Data Factory, the Microsoft Power Platform, and more.
+Responsibilities
+- Develop SQL and/or Python scripts and procedures to reconcile information between distinct and/or partially integrated data sources, identify discrepancies,
+and notify relevant parties of any anomalies that should be addressed.
+- Support ongoing establishment of the TB&T E-ZPass Azure data warehouse using a variety of Azure services, including Azure Databricks, Azure Data Factory,
+Azure Data Lake, and more.
+- Support ongoing establishment of Azure DevOps pipelines, repositories, and libraries.
+- Support ongoing and upcoming E-ZPass fraud prevention and detection analytics work.
+- Develop automated reports and dashboards to monitor various tolling KPIs.
+- Develop statistical and machine learning models, particularly for prediction of fraudulent activity.
+- Engage with internal stakeholders on data and technology pain points and develop solutions for addressing these needs.
+- Research and evaluate modern data engineering and governance tools and make recommendations for their potential deployment in the context of current tolling
+technology systems.
+- Support development of long-term departmental data strategy and data governance initiatives.
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in Computer Science, Data Science, Information Systems, Urban Planning, Public Policy/Administration, or related discipline
+- Familiarity with Python and SQL, or the ability to rapidly learn these tools based on comparable coursework and/or programming experience.
+Desired Qualifications
+- Familiarity with Azure services, including Azure Databricks, Azure Data Factory, Azure Data Lake, Azure SQL, and more.
+- Knowledge of basic data engineering concepts and tools/approaches for data integration, transformation and warehousing.
+- Familiarity with basic software engineering principles and practices, including software design, data architecture, and continuous integration and delivery
+(CI/CD).
+- Familiarity with Git and collaborative development workflows, including branching, pull requests, and code reviews, using both command-line tools and web-
+based interfaces such as Azure DevOps.
+- Familiarity with PowerBI or other similar tools for data visualization.
+- Excellent attention to detail.
+- Excellent problem-solving and troubleshooting skills.
+- Experience working in the public sector.
+- Demonstrated interest in tolling, transportation and/or urban planning.
+Internship Details
+- The start date will be Thursday, June 3, 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 27, 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses.
+These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more
+information about how your data is processed, please contact us.
+How To Apply
+Interested candidates should apply to this job by clicking on the "Apply Now" button and submitting a resume. The Port Authority of NY & NJ welcomes veteran and
+military spouse applications.
+Only applicants under consideration will be contacted.
+About The Port Authority
+Founded in 1921, the Port Authority of New York and New Jersey builds, operates, and maintains many of the most important transportation and trade
+infrastructure assets in the country. The agency's network of aviation, ground, rail, and seaport facilities is among the busiest in the country, supports more
+than 550,000 regional jobs, and generates more than twenty three billion in annual wages and eighty billion in annual economic activity. The Port Authority also
+owns and manages the 16-acre World Trade Center site, where the 1,776-foot-tall One World Trade Center is now the tallest skyscraper in the Western Hemisphere.
+Equal Opportunity Employer
+The Port Authority of New York & New Jersey/Port Authority Trans-Hudson (PATH) is an Equal Opportunity Employer.
+It is the Port Authority’s policy, in accordance with the Americans with Disabilities Act (ADA) and other applicable laws, to provide reasonable accommodations
+to qualified persons with disabilities who are employees or applicants for employment and who request the Port Authority do so, unless providing the requested
+accommodation would result in an undue hardship to the Port Authority.
+Job applicants may request a reasonable accommodation (1) if they claim a disability is affecting the interview process, or (2) to ensure that if they are
+selected for a position, they can perform the essential job functions. To submit a request, please contact the recruiter or email the Human Resources
+Department’s Disability Accommodation Coordinator at [email protected] .
+The Port Authority will treat any request for Reasonable Accommodation by a job applicant confidentially.

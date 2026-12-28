@@ -1,0 +1,56 @@
+Standard Job Description
+The Lockheed Martin AI Factory Apps team within Enterprise Operations is seeking an AI software engineer intern to support our strong DevSecOps culture. Our
+skilled engineers have discipline and domain specific experience and training, best in industry software development practices and patterns, and cutting-edge
+tools for software design, development, configuration management, quality, security, and deployment.
+The selected candidate will possess a balance of foundational software development skills and familiarity with emerging AI technologies. This position is
+focused on developing and maintaining AI Utilities and Tools, that can be integrated into MS Office Applications that will eventually become available for teams
+and users for all LM employees. This position will also be involved in developing, modifying, testing deploying and maintaining applications in support of the
+Lockheed Martin AI Factory. The selected candidate will be a key technical resource on a team with other AI software engineers.
+Basic Qualifications
+- Proficiency in Python, JavaScript/TypeScript, Go, or Rust
+- Familiarity for agentic development
+- Familiarity with APIs and web services
+- Ability to work collaboratively in a virtual team environment
+- Experience with CI/CD pipeline automation, for example Gitlab CI
+- Full Stack Development experience preferably utilizing DevOps practices
+- Strong written and verbal communication skills
+- Willingness to operate in an interactive local and virtual team environment using pair programming and test driven development processes
+Desired Skills
+- Experience with AI frameworks
+- Familiarity with prompt engineering and LLM integration
+- Familiarity with MCP (Model Context Protocol)
+- Experience with prototype development or rapid iterations
+- Understanding of AI governance and responsible AI practices
+- Experience authoring documentation
+- Familiarity with cloud platforms (AWS, Azure) and containerization
+- Previous exposure to AI application development or chatbot/agent building
+- Ability to thrive in ambiguity and adapt to the fast-evolving AI landscape
+Interview Questions
+Technical - General: Tell me about the most recent project you worked on. What were your responsibilities?
+Job Fit: What is your preferred work style? Do you prefer working alone or as part of a team? What percentage of your time would you allocate to each, given the
+choice?
+Mental Agility: Would you prefer to learn by reading instructions, watching someone else perform a task, or by doing it on your own by trial and error?
+Pay Information
+GeoZone Definition: GeoZones are geographic groupings created by Lockheed Martin to align compensation ranges with regional labor markets and cost-of-labor
+differences across the United States. Locations are assigned a Geo Zone based on the primary work location of the role.
+- Full-time salary range (GEOZONE 1): $25.18 - $35.19
+- Includes metropolitan areas such as Sunnyvale CA; Pal Alto, CA; New York City metropolitan area; Newark, New Jersey; etc.
+- Full-time salary range (GEOZONE 2): $22.66 - $31.67
+- Includes metropolitan areas such as Denver, CO; King of Prussia, PA; Stratford, CT; Moorestown, NJ; etc.
+- Full-time salary range (GEOZONE 3): $20.14 - $28.15
+- Includes metropolitan areas such as Dallas–Fort Worth, TX; Orlando, FL; Grand Prairie, TX; Marietta, GA; etc.
+- Full-time salary range (GEOZONE 4): $18.31 - $25.59
+- Includes metropolitan areas such as Camden, AR; Lexington, KY; Lufkin, TX; etc.
+At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your
+well-being, and help you grow—both professionally and personally.
+The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only.
+Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key
+skills as well as market(work location) and business considerations when extending an offer.
+Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP,
+Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability.
+- Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not
+guaranteed and can vary from year to year and are tied to a range of performance metrics.
+- For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for
+incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue
+up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date
+during the calendar year.

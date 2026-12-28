@@ -1,0 +1,55 @@
+About the Internship
+The Tolling Technology and Data Analytics team (TaDA), situated within the Tunnels, Bridges and Terminals Department's (TB&T) Regional E-ZPass unit, leads
+initiatives related to data governance and analytics, cybersecurity, and technological modernization for Port Authority tolling technology and information
+systems. Tolling is a major revenue generator for the Port Authority, so it is essential that the Agency's tolling data systems are reliable, consistent, and
+accurate. This role would be a great fit for someone interested in improving legacy systems and processes and creatively leveraging data and technology to meet
+operational needs. The selected candidate will develop hands-on experience with large transactional databases, analytics and visualization, Microsoft Azure,
+documenting datasets and workflows, process automation, and applying all of the above to real-world tolling challenges using tools like Oracle SQL, Python,
+Azure Databricks, Azure Data Factory, the Microsoft Power Platform, and more.
+Responsibilities
+- Develop SQL and/or Python scripts and procedures to reconcile information between distinct and/or partially integrated data sources, identify discrepancies,
+and notify relevant parties of any anomalies that should be addressed.
+- Support ongoing establishment of the TB&T E-ZPass Azure data warehouse using a variety of Azure services, including Azure Databricks, Azure Data Factory,
+Azure Data Lake, and more.
+- Support ongoing establishment of Azure DevOps pipelines, repositories, and libraries.
+- Support ongoing and upcoming E-ZPass fraud prevention and detection analytics work.
+- Develop automated reports and dashboards to monitor various tolling KPIs.
+- Develop statistical and machine learning models, particularly for prediction of fraudulent activity.
+- Engage with internal stakeholders on data and technology pain points and develop solutions for addressing these needs.
+- Research and evaluate modern data engineering and governance tools and make recommendations for their potential deployment in the context of current tolling
+technology systems.
+- Support development of long-term departmental data strategy and data governance initiatives.
+Minimum Qualifications
+- Enrollment at a college or university at the time of the internship
+- Major in Computer Science, Data Science, Information Systems, Urban Planning, Public Policy/Administration, or related discipline
+- Familiarity with Python and SQL, or the ability to rapidly learn these tools based on comparable coursework and/or programming experience.
+Desired Qualifications
+- Familiarity with Azure services, including Azure Databricks, Azure Data Factory, Azure Data Lake, Azure SQL, and more.
+- Knowledge of basic data engineering concepts and tools/approaches for data integration, transformation and warehousing.
+- Familiarity with basic software engineering principles and practices, including software design, data architecture, and continuous integration and delivery
+(CI/CD).
+- Familiarity with Git and collaborative development workflows, including branching, pull requests, and code reviews, using both command-line tools and web-
+based interfaces such as Azure DevOps.
+- Familiarity with PowerBI or other similar tools for data visualization.
+- Excellent attention to detail.
+- Excellent problem-solving and troubleshooting skills.
+- Experience working in the public sector.
+- Demonstrated interest in tolling, transportation and/or urban planning.
+Internship Details
+- The start date will be Thursday, June 3, 2027
+- The internship will last approximately 12 weeks, ending on Friday, August 27, 2027
+- This is a full-time internship (5 days per week at 7.25 hours per day)
+- In accordance with Port Authority policy, this position permits interns to work remotely a maximum of one day per week. In person collaboration is essential
+to how the Port Authority conducts business and regular in-office days or team collaboration days may be required depending on business needs. Some internships
+may require interns to be fully in-person.
+Selection Process
+- Only applicants under consideration will be contacted
+- If selected to move forward, the hiring team will reach out directly to schedule 1-2 interviews
+- Different internships will have different timelines for interviews
+Compensation & Benefits
+- The hourly rate range is $18.07 to $30.31 (the exact rate will be determined by internship type and rising school year)
+- Ability to opt in to the New York State and Local Retirement System
+- Access to Employee Business Resource Groups
+- Facility Tours
+- Career Panels
+- Social/Networking Events

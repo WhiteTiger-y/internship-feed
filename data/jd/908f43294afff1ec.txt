@@ -1,0 +1,67 @@
+Job Details
+Job Description:
+We are seeking a highly motivated MS candidate to join our AI Software Engineering team as an intern. This is an exceptional opportunity for a university
+student to gain hands-on experience in cutting-edge AI development while contributing to real-world solutions that impact Intel's business objectives. As our AI
+Software Engineering Graduate Intern, you will contribute to the design, development, and optimization of AI software solutions including algorithms,
+frameworks, and AI software architectures across domains such as computer vision, automation process control, machine learning, and deep learning.
+You'll assist in implementing and tuning models for performance and accuracy, and hardware/software integration. This role may also include contributing to the
+development of AI software solutions in partnership with internal product teams as well as system level deployment to enable scalable and efficient AI
+solutions.
+As an intern, you will learn and apply knowledge, build skills, and explore future career opportunities through hands-on experience and projects that support
+Intel business goals in a collaborative environment.
+What We Offer
+- Mentorship from industry-leading AI engineers and researchers
+- Exposure to cutting-edge AI technologies and real-world applications
+- Collaborative work environment with opportunities for professional growth
+- Networking opportunities within Intel's global AI community
+- Potential pathway to full-time opportunities upon graduation
+Key Responsibilities
+- Contribute to the development and optimization of AI algorithms and software architectures
+- Assist in model implementation, tuning, and performance optimization for computer vision and machine learning applications
+- Engage in learning opportunities and skill-building activities aligned with career development goals
+- Support various projects that advance Intel's AI software engineering objectives
+Behavioral Skills
+- Strong analytical and problem-solving abilities
+- Excellent communication skills
+- Self-motivation and ability to work effectively in team environments
+Qualifications
+You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum
+qualifications and are considered a plus factor in identifying top candidates. Experience listed below would be obtained through a combination of your
+schoolwork, classes, research, relevant previous job, and/or internship experiences.
+Minimum Qualifications
+- Must be actively pursuing a Masters degree in engineering or computer science program with emphasis on Artificial Intelligence.
+- Knowledge in topics related to Deep Learning, Federated Learning, Reinforcement Learning, and feature engineering.
+Coursework Or Experience In The Following
+- Data engineering and preparation expertise: data engineering, feature engineering, data imbalance, noisy dataset management
+- Python and C#/.Net
+- PyTorch, TensorFlow, and OpenCV
+Preferred Qualifications
+- Experience in deploying AI applications in production environments, requiring high levels of precision and accuracy
+- Experience working within the semiconductor industry or similar technology sectors
+- Experience with Git, cloud platforms, cloud concepts, containers, Docker, and MLOps
+- Experience with Generative AI/LLMs, Time-Series AI, Agentic AI, Multi-Agent Systems. Additional opportunities for experience on image classification,
+multiscale attention for object detection, computer vision, and image processing.
+- GPA 3.0 or higher.
+Shift
+Shift 1 (United States of America)
+Primary Location:
+US, Arizona, Phoenix
+Additional Locations:
+Posting Statement
+All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry,
+age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression,
+gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.
+Position of Trust
+N/A
+Benefits
+We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which
+include health, retirement, and vacation. Find out more about the benefits of working at Intel.
+Annual Salary Range for jobs which could be performed in the US: $133,498.00 - $133,502.00
+The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Our standard internship
+rates are based on your degree, location, and the job role. Your recruiter can share more about the specific compensation range for your preferred location and
+job role during the hiring process.
+Work Model for this Role
+This role will require an on-site presence. * Job posting details (such as work model, location or time type) are subject to change.
+ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our
+hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you
+are asked to pay any fees during our hiring process, please report this immediately to your recruiter.

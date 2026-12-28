@@ -1,0 +1,87 @@
+Davidson, NC, US, 28036
+Req ID:
+21579
+Current employees: please log into our system to apply
+Ingersoll Rand is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, color,
+family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental
+disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic
+protected by applicable laws, regulations and ordinances.
+Position Summary
+The AI for SAP internship gives a college student the chance to prove that AI delivers measurable business value in a global manufacturing company. The intern
+will learn how a manufacturing, supply chain, or logistics process runs in SAP today, find the time-consuming, repetitive work, and build a working AI or
+automation solution that removes it.
+Success is measured in business terms: hours saved, errors avoided, faster cycle times, or better data quality, not in how advanced the technology is.
+About the Team
+Ingersoll Rand operates in more than 40 countries, and SAP runs much of how we make, store, ship, and bill our products. The Global SAP/ERP Center of Excellence
+owns SAP ECC, S/4HANA, and EWM across that footprint, covering supply chain, order fulfillment, warehouse management, finance, and master data governance.
+We are actively building AI into how we run and support these systems: AI-assisted ticket routing, order fulfillment tracking, data migration, and AI-assisted
+ABAP development. The intern joins that effort and works directly with SAP functional architects, ABAP developers, integration specialists, and business users.
+Essential Job Duties
+- Shadow business users and SAP analysts to learn a process end to end, and measure where time goes today (manual steps, rework, hand-offs, waiting).
+- Pick the highest-value, most repetitive tasks and agree with the business owner on what success looks like, including a baseline to measure against.
+- Recommend the right approach for each problem: generative AI, machine learning, rules-based automation, or a combination, including when AI is not the right
+answer.
+- Design, build, and test a working prototype using approved AI tools, large language models, Python, SAP APIs, and integration or automation platforms.
+- Work with SAP data (material master, orders, deliveries, inventory, warehouse tasks) and process documentation so the solution produces accurate, trustworthy
+results.
+- Validate AI outputs for accuracy and reliability, and build in checks and human review before anything changes data in SAP.
+- Follow company security, data access, change management, and responsible AI guidelines throughout the project.
+- Quantify the business value delivered (hours saved, error reduction, cycle time) against the baseline.
+- Document the solution, design decisions, test results, and support steps so the team can run and extend it.
+- Provide weekly progress updates and raise blockers early.
+- Deliver a final demonstration to COE and business leadership covering the problem, approach, measured results, and a recommendation on whether and how to
+scale.
+Potential Assignment Areas
+The intern will own one or more below defined project chosen from current COE priorities. Examples of the type of work include:
+Area
+Example problem the intern could solve
+Manufacturing
+Use AI to summarize production order exceptions, flag likely delays from scheduling and component shortages, or answer planners' questions about MRP results in
+plain language.
+Supply chain and order fulfillment
+An AI assistant that tells customer service where an order stands across sales order, delivery, warehouse, and shipment, and predicts which orders are at risk
+of missing their promise date.
+Quote-to-cash tracking
+Use AI to give end-to-end visibility from quote through sales order, credit, production, delivery, invoice, and payment, flagging where a transaction is stuck
+and why.
+Logistics and warehouse
+Automate analysis of warehouse task errors, stuck deliveries, or shipping exceptions, and suggest the fix before a user raises a ticket.
+Material master
+AI that checks new or changed materials for missing fields, inconsistent descriptions, wrong units of measure, or likely duplicates before they reach SAP.
+Knowledge management
+Use AI to turn scattered project artifacts (specs, process documents, training material, ticket history) into a structured, searchable knowledge base that users
+can query in plain language.
+AI-assisted coding
+Use AI coding assistants to speed up ABAP development: generate code from functional specs, review code against standards, write unit tests, or document legacy
+custom programs.
+Integrations
+Build or test AI-driven monitoring of SAP interfaces (IDocs, APIs, middleware) that explains failures in plain language and recommends or applies the fix.
+Support operations
+Extend AI triage of SAP support tickets: classify, route, suggest known solutions, and draft responses for repetitive requests.
+Whatever the area, the project must start from a real, measurable pain point and end with a working solution and evidence of its value.
+Skills and Experience
+- Programming experience in Python or a similar language, from classes, labs, or personal projects.
+- Interest in generative AI and large language models; hands-on exposure such as prompt design, calling an AI API, or building a simple agent or chatbot is a
+plus.
+- Working knowledge of SQL, data analysis, and REST APIs with JSON.
+- Interest in how manufacturing, supply chain, and logistics work, and in the business side of technology.
+- Ability to break down a messy problem, try ideas quickly, and explain results in plain business language.
+- Careful about correctness: these solutions touch real orders, inventory, and product data.
+- Good written, verbal, and presentation skills.
+Nice to Have, Not Expected
+AI and automation
+- Experience with LLM APIs (Anthropic, OpenAI, Azure OpenAI) and tool calling
+- Exposure to RAG, vector search, or document extraction
+- Hands-on use of AI coding assistants
+- Awareness of model limitations: hallucination, non-determinism, and the need for human review
+- Exposure to workflow or low-code automation tools (Power Automate, Copilot Studio, or similar)
+SAP and enterprise systems
+- Coursework or exposure to ERP concepts, especially SAP (MM, SD, PP, EWM)
+- Familiarity with SAP data structures, OData services, or IDocs
+- Basic ABAP, or interest in learning it
+- Git, any cloud platform (SAP BTP, Azure, AWS), or basic CI/CD
+Additional Qualifications
+- Acts with integrity and handles company and customer data responsibly.
+- Curious about emerging AI technology and how it applies on a factory floor, in a warehouse, or across a supply chain.
+- Dependable and organized, able to manage tasks and deadlines with guidance from the team.
+- Comfortable asking questions,

@@ -1,0 +1,45 @@
+Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by
+strengthening the companies in which the firm invests. Blackstone’s nearly $1.4 trillion in assets under management include global investment strategies focused
+on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at
+www.blackstone.com. Follow @blackstone on LinkedIn, X (Twitter), and Instagram. 2027 Blackstone Investment Data Science Summer Analyst Job Title Summer Analyst
+Business Unit Blackstone Data Science Blackstone Data Science Overview Blackstone Data Science (“BXDS”) is the firm-wide team that uses statistics, machine
+learning, and AI techniques to make us better investors and business operators, the first such team in private equity. BXDS sits at the intersection of
+quantitative and qualitative investment analysis with an explicit focus on engagements that move the needle. We use financial data, alternative datasets, and
+analytical methods to help source new investment opportunities, develop a perspective on our live deals, and accelerate growth at our portfolio companies. You
+will have the opportunity to work directly with investors and senior management at Blackstone. If you’re seeking stimulating quantitative work with clear,
+tangible business impact, BXDS may be a good fit for you. Program Description Blackstone's Summer Analyst Program is a 10-week in-person experience, offering
+participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical
+and soft skill training, networking opportunities with professionals across the firm, and the unique chance to fully immerse themselves in Blackstone's culture.
+As a Summer Analyst in BXDS, you will take full ownership of a project end-to-end that directly supports deal teams in sourcing or underwriting new investment
+opportunities. You will also collaborate on and gain exposure to other projects across the team, providing a broad and well-rounded learning experience. Job
+Description Blackstone is looking to hire a passionate undergraduate to join BXDS as a Summer Analyst. This individual needs to be dedicated to the application
+of quantitative methods to drive investment analysis and business impact, and intellectually curious about solving real-world questions using data. This
+individual will be responsible for developing novel approaches to critical investment processes and driving innovation across private equity, real estate,
+strategic partners, and other asset classes. Successful candidates must be creative, strategic, detail-oriented, and highly motivated. They also must be
+effective communicators of technical outcomes to non-technical and can translate complex insights into compelling visual narratives. Qualifications Proficiency
+in Python (required) and SQL (preferred) Experience building AI/ML tools leveraging LLM-powered tools (e.g., Claude Code), with strong judgment to evaluate,
+challenge, and explain model outputs Experience developing AI and generative AI applications preferred Foundation in statistics, probability, and mathematics
+Comfortable working with and combining data from disparate sources. Strong skills using analytical methodologies and desire to solve novel technical challenges
+Experience balancing multiple projects and efficiently meeting goals in a fast-paced environment Strong written and verbal communication skills Excellent
+commercial-mindedness and understanding of what matters in a business / investment context Independently drives key workstreams forward and collaborates
+effectively with internal and external stakeholders Strong work ethic, responsiveness, and ownership in driving workstreams forward Experience in a data-driven
+professional setting preferred No previous experience in the financial services industry is required, however, genuine interest in investing and applying ML,
+AI, and analytical tools to business and investment questions is preferred To be considered for the 2027 Summer Analyst Program, applicants must meet the
+following criteria: Currently enrolled in an undergraduate program or pursuing a master’s degree immediately following undergraduate studies Anticipated
+graduation date: Fall 2027 – Spring 2028 Resume must include expected graduation month/year and GPA Resume must be in PDF format Application submitted by
+01/15/2027 at 12:00pm ET Applications are reviewed on a rolling basis, and candidates are encouraged to apply as early as they are able. If you do not meet
+these criteria, please see Blackstone’s Careers website for other opportunities that may be available, including other entry level positions. The duties and
+responsibilities described here are not exhaustive and additional assignments, duties, or responsibilities may be required of this position. Assignments,
+duties, and responsibilities may be changed at any time, with or without notice, by Blackstone in its sole discretion. Expected annual base salary range:
+$110,000 - $110,000 Actual base salary within that range will be determined by several components including but not limited to the individual's experience,
+skills, qualifications and job location. For roles located outside of the US, please disregard the posted salary bands as these roles will follow a separate
+compensation process based on local market comparables. Additional compensation: Base salary does not include other forms of compensation or benefits offered in
+connection with the advertised role. Blackstone is committed to providing equal employment opportunities to all employees and applicants for employment without
+regard to race, color, creed, religion, sex, pregnancy, national origin, ancestry, citizenship status, age, marital or partnership status, sexual orientation,
+gender identity or expression, disability, genetic predisposition, veteran or military status, status as a victim of domestic violence, a sex offense or
+stalking, or any other class or status in accordance with applicable federal, state and local laws. This policy applies to all terms and conditions of
+employment, including but not limited to hiring, placement, promotion, termination, transfer, leave of absence, compensation, and training. All Blackstone
+employees, including but not limited to recruiting personnel and hiring managers, are required to abide by this policy. If you need a reasonable accommodation
+to complete your application, please contact Human Resources at 212-583-5000 (US), +44 (0)20 7451 4000 (EMEA) or +852 3656 8600 (APAC). Depending on the
+position, you may be required to obtain certain securities licenses if you are in a client facing role and/or if you are engaged in the following: Attending
+client meetings where you are discussing Blackstone products and/or and client questions; Marketing Blackstone fun

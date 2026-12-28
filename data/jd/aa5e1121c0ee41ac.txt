@@ -1,0 +1,59 @@
+WAGNER is a well-established company with 75 years of operating experience. With over 2000 employees worldwide, the WAGNER Group is a world leading manufacturer
+and supplier of high technology surface finishing products and systems. Users of our efficient, reliable, and cost-effective solutions include final consumers,
+contractors, and industrial manufacturing companies. The company operates as two divisions, Decorative Finishing (DF) and Industrial Solutions (IS).
+Position Objective:
+Identify, build, and measure AI-driven solutions that improve processes across the business and reduce the time teams spend on repetitive or manual tasks. Works
+with stakeholders to map current workflows, find high-effort, low-value steps, and prototype automations and AI tools that address them. Measures time saved
+before and after rollout and directly expands the organization's capacity to drive adoption of its AI tools, which is where the return on that investment is
+realized.
+Responsibilities:
+• Meet with stakeholders across the business to map current workflows and document how work gets done, identifying high-effort, low-value steps that are
+candidates for automation or AI.
+• Evaluate and prioritize improvement opportunities based on estimated time savings, effort to build, and number of users helped, and agree on a shortlist with
+the manager.
+• Prototype automations and AI tools using approved AI platforms, such as document summarization, data extraction, report generation, or internal Q&A
+assistants.
+• Test prototypes with end users, validate AI-generated outputs for accuracy, and refine solutions based on feedback before rollout.
+• Establish baseline measurements of time spent on targeted tasks, then measure time saved and adoption after rollout.
+• Support adoption of AI tools by creating short user guides, running demonstrations, and helping teams apply the tools in their daily work.
+• Follow data security and responsible AI practices, ensuring confidential data is used with AI tools only in approved ways and that AI-generated outputs are
+reviewed for accuracy.
+• Document solutions, prompts, and processes so they can be maintained after the internship, and present results, time savings, and recommended next steps to
+leadership at the end of the summer.
+• Perform other duties and assumes accountabilities as apparent or as delegated.
+Relationship To Others:
+Works with stakeholders and team members across the business to understand current workflows and gather feedback on solutions. Collaborates with IT and the
+Business Intelligence team on data access, integration, and data security.
+Dimensions of Position:
+May work with confidential business information, such as costs, sales figures, customer pricing, inventory data, and forecasts, while mapping workflows and
+building solutions. Responsible for protecting this information and using it with AI tools only in approved ways.
+Qualifications:
+Education and Experience
+Currently enrolled in a bachelor's or master's degree program in computer science, data science, information systems, business analytics, engineering, or
+related field; and some experience with Python, data analysis, and AI tools through coursework, personal projects, prior work, or internships.
+Knowledge, Skills, and Abilities
+• Hands-on familiarity with AI tools (e.g., Claude, Microsoft Copilot) and interest in applying them to business problems.
+• Some experience with data analysis and data manipulation tools (e.g., Excel, SQL, pandas).
+• Exposure to AI model APIs, automation tools, Python, or data visualization tools (Power BI) is a plus.
+• Ability to learn new tools and techniques quickly and apply them independently.
+• Analytical and problem-solving skills, with the ability to break a process into steps and spot inefficiencies.
+• Strong communication skills to interview stakeholders, explain technical concepts to non-technical users, and present findings.
+• Attention to detail, including checking AI-generated outputs for accuracy.
+• Strong organizational skills and the ability to manage multiple tasks simultaneously.
+• Live our Values of: Open, Cooperative, Accountable, Progressive, and Customer Centric.
+Working Conditions
+Work is performed in a standard or home office environment which requires occasionally lifting articles such as file boxes or heavier materials with help from
+others and/or lifting and carrying light objects frequently. A job in this category may require walking or standing to a significant degree or may involve
+sitting most of the time with long periods of computer work and phone usage. This is a full-time, temporary summer position of approximately 10-12 weeks; the
+in-office schedule is typically 2-4 days a week in office.
+Nearest Major Market: Minneapolis
+Apply now »
+Find similar jobs:
+实习生/临时雇员,
+Stage e Lavoro Interinale,
+Praktikum, Werkstudenten- und Aushilfstätigkeit,
+Internship and Temporary Employment
+- Contact
+- Legal Notice
+- Privacy Notice
+© 2025 J. Wagner GmbH - All rights reserved.
