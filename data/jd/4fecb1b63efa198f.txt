@@ -15,7 +15,7 @@ What You’ll Learn
 What You’ll Do
 You’ll be part of the Multimedia Software team and you will work alongside senior software engineers and researchers to develop AI-based tools that will be used
 by other teams within Samsung to make data mining and data extraction faster and more efficient.
-Location: Daily onsite presence at our San Jose headquarters in alignment with our Flexible Work policy
+Location: Daily onsite presence at our San Diego office in alignment with our Flexible Work policy
 Reports to: Sr. Principal Engineer
 - Understand the problem statements and define potential LLM- based solutions.
 - Perform literature survey of existing state-of-the-art for the specific problem

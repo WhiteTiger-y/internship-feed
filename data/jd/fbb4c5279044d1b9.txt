@@ -1,0 +1,73 @@
+Posting Title
+Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment
+Location
+CO - Golden
+Position Type
+Intern (Fixed Term)
+Hours Per Week
+40
+Working at NLR
+NLR is located at the foothills of the Rocky Mountains in Golden, Colorado is the nation's primary laboratory for energy systems research and development.
+Join the National Laboratory of the Rockies (NLR), where world-class scientists, engineers, and experts are accelerating energy innovation through breakthrough
+research and systems integration. From our mission to our collaborative culture, NLR stands out in the research community for its commitment to an affordable
+and secure energy future. Spanning foundational science to applied systems engineering and analysis, we focus on solving complex challenges to deliver advanced,
+secure, reliable, and cost-effective energy solutions. Our work helps strengthen U.S. industries, support job creation, and promote national economic growth.
+At NLR, you'll find a mission-driven environment supported by state-of-the-art facilities, multidisciplinary research teams, and strong collaborations with
+industry, academia, and other national laboratories. We offer robust professional development opportunities, and a competitive benefits package designed to
+support your career and well-being.
+The Intern Experience. We see our interns as the workforce of the future, helping us drive our mission and the nation forward. Our interns: (1) Gain access to
+state-of-the-art systems and seasoned mentors. (2) Strengthen skills through professional development. (3) Hear from world-class experts and top executives
+during our lecture series. (4) Learn about our lab buildings and the work going on by taking onsite tours. (5) Have fun and engage with other interns by joining
+clubs and personal interest groups.
+Job Description
+The Grid Innovation and Operations (GIO) group, which advances research and development across the power grid, spanning transmission, distribution, and grid-
+edge systems, has an exciting opportunity for a graduate intern to support research in modeling and simulation of modern power grids, particularly as the
+electric grid undergoes rapid transformation driven by the growth of hyper-scale data centers. The GIO team focuses on pioneering digital twins, super-
+intelligence, and other emerging technologies to transform how power grids are monitored, controlled, and operated. Through cutting-edge research and innovative
+solutions, the group aims to enable a more reliable, secure, resilient, and affordable electric grid of the future.
+The successful candidate will contribute to data center modeling, EMT/phasor simulation, and stability analysis. We are looking for a highly motivated
+individual with strong expertise in inverter-based resource (IBR) modeling and power-system dynamics who is passionate about addressing emerging reliability
+challenges in future high-load, high-IBR grids. This role is ideal for candidates who enjoy solving complex problems at the intersection of large loads and
+modern grid stability.
+Job Duties And Responsibilities Include
+- Develop phasor-domain/EMT models for hyper-scale data centers to support large-scale power system planning and operational studies.
+- Conduct model validation using real-world event data and commercial simulation tools (e.g., PSSE, PSLF, DIgSILENT PowerFactory, PSCAD).
+- Conduct a system impact study of data centers on large-scale bulk power systems.
+- Document results through high-quality reports, presentations, and briefings for internal teams, DOE sponsors, and external partners.
+- Publish research findings in peer-reviewed journals, IEEE transactions, conference proceedings, and NLR technical reports.
+Basic Qualifications
+Minimum of a 3.0 cumulative grade point average.
+Undergraduate: Must be enrolled as a full-time student in a bachelor’s degree program from an accredited institution.
+Post Undergraduate: Earned a bachelor’s degree within the past 12 months. Eligible for an internship period of up to one year.
+Graduate: Must be enrolled as a full-time student in a master’s degree program from an accredited institution.
+Post Graduate: Earned a master’s degree within the past 12 months. Eligible for an internship period of up to one year.
+Graduate + PhD: Completed master’s degree and enrolled as PhD student from an accredited institution.
+Please Note
+- Applicants are responsible for uploading official or unofficial school transcripts, as part of the application process.
+- If selected for position, a letter of recommendation will be required as part of the hiring process.
+- Must meet educational requirements prior to employment start date.
+- Must meet educational requirements prior to employment start date.
+Additional Required Qualifications
+- Experience with parameter identification for dynamic electrical devices.
+- Strong understanding of small-signal, transient, and voltage stability.
+- Hands-on experience developing user-defined dynamic models of IBRs in PSS®E or PSLF.
+- Experience in modeling and simulation of inverter-based resources (IBRs) and conducting stability analysis of high-IBR-dominated power systems.
+- Experience with data center modeling and SST experience is a plus.
+- Hands-on experience with new IBR models (e.g., WECC REGFMA1, REGFMB1, vendor-provided models) is a plus.
+- Experience with software development in Python, C++, or other programming languages.
+- Strong analytical skills with the ability to process, interpret, and present technical results clearly.
+- Excellent written and verbal communication skills.
+Preferred Qualifications
+- A background in power systems dynamics and modeling including load flow, short-circuit, and contingency analysis.
+- Proficiency with power system simulation tools in Phasor-domain (e.g.,PSSE, PSLF, Powerworld, etc., PSCAD or EMTP experience a plus).
+- Strong understanding of inverter-based resource(IBR) integration challenges, and power system stability concepts.
+Job Application Submission Window
+The anticipated closing window for application submission is up to 30 days and may be extended as needed.
+Annual Salary Range (based on full-time 40 hours per week)
+Job Profile: / Annual Salary Range: $51,200 - $81,900
+NLR takes into consideration a candidate’s education, training, and experience, expected quality and quantity of work, required travel (if any), external market
+and internal value, including seniority and merit systems, and internal pay alignment when determining the salary level for potential new employees. In
+compliance with the Colorado Equal Pay for Equal Work Act, a potential new employee’s salary history will not be used in compensation decisions.
+Benefits Summary
+Benefits include medical, dental, and vision insurance; 403(b) Employee Savings Plan with employer match*; and sick leave (where required by law). NLR employees
+may be eligible for, but are not guaranteed, performance-, merit-, and achievement- based awards that inc

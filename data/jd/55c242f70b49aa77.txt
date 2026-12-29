@@ -1,0 +1,86 @@
+Location:
+This internship role is scheduled to be flexible. Please be prepared to spend part of your time working remotely and part of your time working at the following
+address: 2521 Michelle Dr, Tustin, CA 92780
+Department-s Description:
+The CTO Applied Data & Analytics (ADA) team drives enterprise-wide innovation by leveraging advanced analytics, AI, and automation to transform care delivery
+and operational efficiency. Our mission is to enable data-driven decision-making and technology-enabled
+Intern Project:
+- NLP models for patient and clinician message management and care navigation
+- Predictive modeling for risk mitigation around post-operative and post-hospital discharge care
+- Computer vision to assist in results interpretation and anomaly detection for imaging in ophthalmologic, radiologic, and cardiology care
+- Patient/member profiling to anticipate behaviors affecting care and treatment
+- Formulary optimization for Pharmaceutical Services
+- Quality and safety analytics and governance frameworks and executive oversight
+Target Major:
+Major: Data Science; Business Administration; Computer Science
+Target Skills:
+Technical Skills:
+- Proficiency in Python, R, or SQL for data analysis and modeling.
+- Experience with data visualization tools (Power BI, Tableau).
+- Familiarity with machine learning concepts and frameworks (e.g., scikit-learn, TensorFlow).
+Analytical Skills:
+- Strong ability to interpret complex datasets and derive actionable insights.
+- Understanding of data governance and compliance principles.
+Soft Skills:
+- Excellent communication and presentation skills.
+- Ability to work collaboratively in a cross-functional team environment.
+- Curiosity and adaptability in a fast-paced, innovation-driven setting.
+Preferred:
+- Exposure to healthcare analytics, AI ethics, or automation technologies.
+- Interest in digital transformation and operational efficiency.
+Experience
+Basic Qualifications:
+- N/A
+Education
+- Current enrollment in an accredited college or university program Or recent graduate.
+License, Certification, Registration
+- N/A
+Additional Requirements:
+- Excellent written and oral communication skills.
+- Proficiency with Microsoft Office Suite - excel, word, access and PowerPoint.
+- Proficient with a variety of software applications.
+- Must be able to work in a Labor/Management Partnership environment.
+Preferred Qualifications:
+Technical Skills:
+- Proficiency in Python, R, or SQL for data analysis and modeling.
+- Experience with data visualization tools (Power BI, Tableau).
+- Familiarity with machine learning concepts and frameworks (e.g., scikit-learn, TensorFlow).
+Preferred:
+- Exposure to healthcare analytics, AI ethics, or automation technologies.
+- Interest in digital transformation and operational efficiency.
+Kaiser Permanente is an equal opportunity employer committed to fair, respectful, and inclusive workplaces. Applicants will be considered for employment without
+regard to race, religion, sex, age, national origin, disability, veteran status, or any other protected characteristic or status.
+For Jobs Where Work Will Be Performed In Unincorporated LA County, The Employer Provides The Following Statement In Accordance With The Los Angeles County Fair
+Chance Ordinance. Criminal History May Have a Direct, Adverse, And Negative Relationship On The Following Job Duties, Potentially Resulting In The Withdrawal Of
+The Conditional Offer Of Employment:
+- Consistently supports compliance and the Principles of Responsibility (Kaiser Permanente's Code of Conduct) by maintaining the privacy and confidentiality of
+information, protecting the assets of the organization, acting with ethics and integrity, reporting non-compliance, and adhering to applicable federal, state,
+and local laws and regulations, accreditation, and licensure requirements (where applicable), and Kaiser Permanente's policies and procedures.
+- Models and reinforces ethical behavior in self and others in accordance with the Principles of Responsibility, adheres to organizational policies and
+guidelines; supports compliance initiatives; maintains confidences; admits mistakes; conducts business with honesty, shows consistency in words and actions;
+follows through on commitments.
+- Job duties with at least occasional or possible access to: (1) patients, the general public, or other employees; (2) confidential protected health information
+and other confidential KP information (including employee, proprietary, financial or trade secret information); (3) KP property and assets, for example,
+electronic assets, medical instruments, or devices; (4) controlled substances regulated by federal law or potentially subject to diversion.
+Primary Location: California,Tustin,Tustin Ranch Medical Offices
+Scheduled Weekly Hours: 40
+Shift: Day
+Workdays: Mon, Tue, Wed, Thu, Fri
+Working Hours Start: 08:30 AM
+Working Hours End: 05:00 PM
+Job Schedule: Full-time
+Job Type: Standard
+Worker Location: Flexible
+Employee Status: Regular
+Employee Group/Union Affiliation: NUE-SCAL-01|NUE|Non Union Employee
+Job Level: Entry Level
+Department: Regional Offices - Pasadena - Rgnl MG_Care DeliveryAnalytics - 0806
+Pay Range: $25 - $25 / hour
+Kaiser Permanente strives to offer a market competitive total rewards package and is committed to pay equity and transparency. The posted pay range is based on
+possible base salaries for the role and does not reflect the full value of our total rewards package. Actual base pay determined at offer will be based on labor
+market data, internal alignment, and a candidate's years of relevant work experience, education, certifications, skills, and geographic location.
+Travel: No
+Work Setting: Flexible
+Worker location must align with Kaiser Permanente's Authorized States policy.
+Kaiser Permanente is an equal opportunity employer committed to fair, respectful, and inclusive workplaces. Applicants will be considered for employment without
+regard to race, religion, sex, age, national origin, disability, veteran status, or any other protected characteristic or status.

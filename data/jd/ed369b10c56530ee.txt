@@ -1,0 +1,51 @@
+It's fun to work in a company where people truly BELIEVE in what they're doing!
+We're committed to bringing passion and customer focus to the business.
+If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us!
+It's fun to work in a company where people truly BELIEVE in what they're doing! We're committed to bringing passion and customer focus to the business. If you
+like wild growth and working with happy, enthusiastic overachievers, you'll enjoy your career with us!
+Team Overview
+Delivering critical operations, engineering and quality metrics & tools that provide global visibility to supply chain performance, factory efficiency, product
+performance at customers and service level to customer commitments, all of which are directly tied to Lumentum employee rewards. The team supports creating
+innovative, impactful and arresting data visualizations and tools that enable users to quickly, efficiently arrive at meaningful insights from data. We develop
+complex data preparation logic to cleanse and transform raw data into standardized form that supports today’s analysis needs but is ready to be scaled to meet
+future needs.
+The team works with engineers to understand product requirements and then mine through unknown databases to locate critical data for advanced analysis such as
+statistical prediction models. We work with Lumentum IT and/or non-IT database owners to establish automated data pipelines that quickly and efficiently extract
+& transform from multiple sources to create new, rich data sets that enable insight into previously impossible analysis problems. We develop internal
+monitoring, alerting and control systems to manage and optimize performance and reliability of numerous data processes that refresh many times a day and serve
+hundreds of distinct users and tens of thousands of users views every week.
+Responsibilities
+- Deliver data insights to users ranging from executive managers to engineers to factory floor personnel, enabling faster and better-informed decisions and
+actions
+- Support ad-hoc statistical analysis, integration into automated data analysis/reporting systems and development of predictive modeling and anomaly detection
+systems
+- Build systemic quality measurement processes to drive efficiency and high quality throughout product's lifecycle from R&D/development to manufacturing to
+performance at the customer site
+- Automate and create data visualizations that help the business answer questions
+- Work with IT, Engineering and 3rd party companies to define data standards, databases and processes to improve accessibility of data for analytic purposes and
+enabling creation of a standardized, sustainable and scalable data framework
+- Research and develop statistical learning models and algorithms
+- Use Project Management principles to lead and drive projects and programs to support cross functional process improvement initiatives
+Minimum Qualifications
+- Currently enrolled in an undergraduate or graduate engineering, computer science, applied science, mathematics, statistics or related technical program.
+- Foundational knowledge of concepts, tools, or methods relevant to the internship.
+- Demonstrated ability to apply classroom learning through coursework, projects, laboratory work, research, or other relevant experience.
+- Available for the full internship period.
+Desired Qualifications
+- Currently enrolled graduate degree students
+- Experience with Databricks (AI/BI, Genie, Lakeflow)
+- Experience with AI, context engineering or machine learning models
+- Data visualization tools, such as Tableau, Tableau Desktop & Tableau Online
+- Programming experience: C / C++, Python, R, Perl preferred
+- Experience with databases and database extracts and proficiency in using query languages (knowledge of SQL)
+- Statistics skills, such as distributions, statistical testing, regression, etc. Experience with JMP desirable
+- Data science toolkits, such as R, Weka, NumPy, MATLAB, etc. Excellence in at least one of these is highly desirable
+- Familiarity with supply chain operations, manufacturing processes and experience with Quality data and metrics
+- Microsoft applications especially Excel, PowerPoint, SharePoint and Power Automate/PowerApps
+- Familiarity with Atlassian applications especially Jira and Confluence
+Pay Range: $27.75 - $54.30/hour
+Disclaimer
+Pay Range:
+Final base salary for the successful candidate will depend on multiple factors, including but not limited to, job location, where work will be performed,
+qualifications, work history and relevant experience. With our continual goal of making Lumentum a best place to work for our employees, we strive to offer
+employees competitive total compensation packages, which may include annual bonus, commission for certain sales roles, equity, and health and welfare benefits.

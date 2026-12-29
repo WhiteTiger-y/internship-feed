@@ -1,0 +1,45 @@
+Overview
+Why Choose PPL for Your Internship?
+At PPL, we believe in investing in the next generation of technology professionals. As an AI Solutions Engineering Intern, you’ll gain meaningful, hands-on
+experience applying AI and emerging technologies to real-world business and technology challenges.
+You’ll work alongside experienced IT professionals to explore, develop, test, and implement AI-enabled solutions while learning how artificial intelligence is
+used in a large-scale enterprise environment. This internship is ideal for a student who is curious about AI, enjoys solving problems, and wants to turn
+classroom learning into practical experience.
+Responsibilities
+What You’ll Do
+As An AI Solutions Engineering Intern, You Will Work With Technology Professionals On Projects That Support PPL’s Business And Technology Needs. Your
+Responsibilities May Include:
+- Supporting the development, testing, and implementation of AI-enabled solutions
+- Exploring the use of generative AI, AI agents, automation, and other emerging technologies to address business challenges
+- Collaborating with IT professionals and business partners to identify opportunities where AI can improve processes and productivity
+- Testing AI solutions and documenting results, use cases, and lessons learned
+- Working with data, prompts, APIs, and other tools used to support AI solutions
+- Participating in technology projects and contributing ideas for the responsible and effective use of AI
+- Working with mentors and experienced technology professionals to develop your technical and professional skills
+What You’ll Learn
+- How artificial intelligence and emerging technologies are applied to real-world business challenges
+- How AI solutions are designed, developed, tested, and implemented in an enterprise environment
+- Fundamentals of generative AI, prompt engineering, AI agents, automation, and related technologies
+- How data, APIs, cloud technologies, and software development can support AI solutions
+- How to collaborate with business and technical teams to identify and develop AI use cases
+- Considerations for the responsible, secure, and effective use of AI in an enterprise environment
+Required Qualifications
+- Currently pursuing a degree in Computer Science, Information Technology, Data Analytics, Engineering, Management Information Systems, Artificial Intelligence,
+or a related field
+- Minimum 3.00 GPA
+- Strong problem-solving skills and an interest in artificial intelligence and emerging technologies
+- Willingness to learn, ask questions, and take on new challenges
+- Effective communication and collaboration skills
+Preferred Qualifications
+- Strong interest in artificial intelligence, generative AI, machine learning, or automation
+- Exposure to technologies such as Python, SQL, APIs, GitHub, Azure, AI tools, or low-code/no-code platforms
+- Experience through technical coursework, labs, personal projects, hackathons, or other hands-on technology activities
+- Interest in learning how AI solutions are developed and applied within an enterprise environment
+Remote Work
+The Company reserves the right to determine whether this position will be assigned to work on-site, remotely, or in a hybrid arrangement. Any assigned work
+location, including a remote work arrangement, is subject to change at any time based on business needs, operational requirements, performance considerations,
+or other factors as determined by the Company in its sole discretion.
+Equal Employment Opportunity
+Our company is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, age, religion,
+sex, national origin, protected veteran status, sexual orientation, gender identify, genetic information, disability status, or any other protected
+characteristic.

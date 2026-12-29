@@ -1,0 +1,50 @@
+Job Type
+Internship
+Description
+Midland Scientific is growing industrial laboratory supply distribution company, and we're looking for a curious, innovative, and technically driven Agentic AI
+Developer Intern who wants to move beyond simply using AI and start building solutions that make a real impact inside a growing business. This is not your
+typical IT internship. You'll have the opportunity to work alongside our IT team, department leaders, and employees to identify opportunities, experiment with
+emerging technologies, and develop AI-powered tools that make work faster, smarter, and easier. Your work could impact everything from Order Processing and
+Purchasing to Accounting, Customer Service, Sales, and Operations. We want someone who isn't afraid to experiment, challenge traditional processes, and ask, "Is
+there a better way to do this?"
+What You'll Do
+- Explore opportunities where AI, automation, and technology can eliminate manual work and improve business processes.
+- Collaborate with department leaders and employees to understand business challenges and identify potential solutions.
+- Assist in designing, developing, testing, and implementing AI-powered solutions, applications, automations, and integrations.
+- Develop and experiment with agentic AI solutions that can perform multi-step tasks, interact with business systems, and assist employees.
+- Explore and leverage Microsoft technologies, including Copilot, Azure AI, Power Platform, Power Automate, and other emerging AI tools.
+- Assist in developing APIs, integrations, workflows, and applications that connect people, systems, data, and AI.
+- Work with databases, enterprise systems, and business data to develop practical solutions.
+- Build prototypes and proof-of-concepts to demonstrate potential business applications.
+- Assist in moving successful prototypes into production under the guidance of the IT team.
+- Test AI solutions for accuracy, reliability, security, and effectiveness.
+- Document solutions, development processes, and technical findings.
+- Help measure the business impact, efficiency gains, and time savings of AI-powered solutions.
+- Research emerging AI technologies and recommend opportunities to leverage new capabilities at Midland Scientific.
+- Share discoveries, ideas, and lessons learned with the IT team.
+Requirements
+We're looking for someone who is passionate about technology, naturally curious, and excited about the possibilities of artificial intelligence. You don't need
+years of professional experience, but we want to see that you've taken the initiative to explore, experiment, and build things. In addition, this position is an
+In-Office role at our headquarters location in LaVista, NE.
+Required Experience Includes
+- Currently pursuing a degree in Computer Science, Software Engineering, Artificial Intelligence, Data Science, Computer Engineering, Information Technology, or
+a related field.
+- Foundational knowledge of software development and programming.
+- Hands-on experience with agentic AI and AI automation.
+- Experience with Microsoft AI technologies, including:
+- Microsoft Copilot
+- Azure AI
+- Microsoft Power Platform
+- Power Automate
+- Related Microsoft AI and automation technologies
+- Development experience with:
+- Python
+- PHP
+- Vue.js
+- APIs and integrations
+- SQL and relational databases
+- Ability to work independently, manage multiple priorities, and take ownership of projects from start to finish.
+- Ability to communicate technical concepts to both technical and non-technical individuals.
+- Willingness to experiment, learn from failures, and continuously improve.
+Salary Description
+$25 - $30 per hour +bonuses

@@ -1,0 +1,63 @@
+areas such as:
+· Mathematical modeling and simulation: building models of complex systems and the simulation environments used to test ideas, make predictions and support
+decisions.
+· Optimization and decision support: designing algorithms that find the best plan or allocation under real-world constraints.
+· Uncertainty quantification and stochastic modeling: including Monte Carlo methods, to understand how much confidence a result deserves.
+· Machine learning and reinforcement learning: including scientific machine learning, surrogate models and synthetic data, used where they help solve a
+mathematically driven problem.
+· Autonomous systems and mission autonomy: helping teams of autonomous agents plan, adapt and build an accurate picture of the world around them.
+· Large language models: including using them to help people direct and communicate with autonomous systems.
+· Robotics and hardware-in-the-loop testing: moving ideas from simulation onto real hardware.
+Two ways to contribute
+Our work runs from the math behind an idea all the way to a robot carrying it out in the real world. Interns join in one of two ways.
+Algorithm and research track
+This track is for students who love math. You'll help develop the models, simulations and algorithms at the core of our research: reading technical papers,
+understanding the math behind them, turning ideas into code and designing experiments to test whether they work. It's a good fit if you study applied or
+computational mathematics, physics, operations research, aerospace or mechanical engineering, computer science or a related field and enjoy working through hard
+problems.
+Hardware autonomy and robotics track
+This track is for students who love making robots do things. You'll help bring autonomy out of simulation and onto real hardware: assembling and configuring
+robotic arms and platforms, connecting cameras and sensors, getting perception, planning and learning software running on the physical system. You'll work with
+tools like ROS 2 and Gazebo, test simulation first, and then figure out what it takes to make the same behavior work on a real robot. It's a good fit if you
+study robotics, mechanical, electrical or computer engineering, computer science or a related field, and you like getting hands-on with both hardware and code.
+Past Intern Projects
+Each summer, interns take on a real research problem connected to our ongoing work. Here are some recent examples:
+· Autonomous chess-playing robots. The team designed a system in which two robotic arms use a camera to read a physical chessboard, choose moves with a chess
+engine, and pick up and place the pieces.
+· Trash and recycling sorting robot. The team designed a robot that uses computer vision to identify items, then uses reinforcement learning to learn how to
+grasp each one and place it in the correct bin.
+· Teaching AI teammates to communicate and switch tasks. An intern used Overcooked, a cooperative cooking game that researchers use to test AI. The project
+studied how a team of AI agents can share information and reassign work when goals change partway through.
+· Combining reinforcement learning with optimization for logistics. An intern built an approach that uses reinforcement learning to explore possible plans, then
+uses classic operations research tools to refine them. The target was logistics and scheduling problems where plans have to hold up when circumstances change.
+· Training agents that compete as their world evolves. An intern designed multi-agent training algorithms that combine league play with environments that
+automatically adapt over time. In league play, agents train against a growing pool of opponents. The work was tested on benchmark games.
+Every project ends with a presentation to company leadership, where interns share their problem statement, approach and results. Our 2026 robotics teams also
+assembled real robotic arms and built simulated environments to train them in. Your project will be your own. When you apply, we'll ask what you'd like to
+explore.
+How the Program Works
+· First four weeks: hands-on training on our tools and methods, including Python, Git, simulation environments, reinforcement learning and AI coding assistants.
+· Rest of the summer: research projects, with weekly check-ins and guidance from our technical staff.
+· Final week: you present your problem, your approach and your results to company leadership.
+Internship details
+· Location: Remote, United States
+· Dates: approx. 12 weeks, Summer 2027
+· Schedule: Full-time
+· Compensation: $1,000-$5,000 total
+Requirements
+Who we're looking for
+Required:
+· Current enrollment in a degree program in mathematics, applied mathematics, physics, operations research, engineering, computer science or a related technical
+field.
+· Some experience with Python or another programming language.
+· Curiosity, initiative and a willingness to pick up new tools quickly.
+· Comfort working remotely, on a team and sharing your work with others.
+· U.S. citizenship is required due to the nature of our work supporting U.S. government contracts.
+It's a plus if you also have:
+· For the algorithm track, coursework in linear algebra, probability and statistics, numerical methods, optimization or machine learning, plus experience using
+Python (NumPy, SciPy or PyTorch) or MATLAB for modeling or simulation
+· For the robotics track, hands-on experience with robots, sensors, microcontrollers or embedded systems (robotics clubs and competitions count), plus
+familiarity with ROS 2, Linux, Git, and Python
+Apply through our application portal by uploading your resume and answering the application questions.
+Apply
+View All Jobs

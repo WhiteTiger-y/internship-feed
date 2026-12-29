@@ -1,0 +1,20 @@
+Description
+Futurewei has opening for Optics and Photonics research intern position. Candidate will conduct research, modeling, and/or prototyping in the pioneering field
+of inverse-design large-scale photonics metamaterials and system. The intern will have the opportunity to work alongside and learn from senior researchers to
+explore and develop new and impactful technologies.
+Responsibilities
+- Model and evaluate photonic and nanostructured materials with FDTD
+- Differentiable ray tracing
+- Apply artificial intelligence toolboxes for inverse design
+- Publish papers
+Qualifications
+- Ph.D. candidate in Mechanical Engineering or Electrical Engineering or Applied Physics or relative major.
+- Experience in running FDTD solver such as Tidy3D, MEEP, or Lumerical.
+- Experience in optical design software such as OpticStudio/Zemax is a plus.
+- Knowledge and experience in Machine Learning Python toolboxes .
+- Self-motivated detail-oriented team player.
+- Good verbal and written communication skills. Have track record of publishing scientific papers.
+Futurewei Technologies, Inc. is proud to be an Equal Opportunity Employer.
+All qualified applicants will receive consideration for employment without regard to race, color, gender, sexual orientation, gender identity or expression,
+religion, national origin, marital status, age, disability, veteran status, genetic information, or any other protected status under federal, state, and local
+laws.

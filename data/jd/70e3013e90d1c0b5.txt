@@ -1,0 +1,27 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by
+great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts
+as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the
+world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the
+team and see how you can make a lasting impact on the world. As a Treasury Accounting AI Solution Engineer Intern, you will join a team applying AI-enabled
+systems and processes for Treasury Accounting. NVIDIA’s Treasury Accounting team manages the end-to-end accounting and reporting of NVIDIA's cash, marketable
+investments, hedging derivatives, debt issuances. In this role, you will help plan, design and execute AI-built technical solutions to reengineer the processes
+for Treasury accounting. If you are a curious problem-solver with a passion for finance, engineering, and AI, this is your opportunity to drive real-world
+impact in a dynamic, high-growth environment. What you'll be doing: You will quickly develop a thorough understanding of the existing processes and dataflows in
+Treasury Accounting as they are today. Partner with Controllership, Treasury, IT and our Finance Data Engineering teams, along with 3rd party service providers
+to design and deploy daily, monthly and quarterly agentic workflows. Collaborate with Treasury Accounting and data engineers to build, test, and deploy skills
+and agents, with evals and audit-ready evidence for monthly and quarterly controllership close cycles. What we need to see: Currently pursuing a Bachelor's or
+Master's degree in accounting, finance, information systems, computer science, engineering, or a related field. Additional accounting credentials or coursework
+are a strong plus. Strong fundamentals, including proficiency in Python and SQL, a working understanding of accounting fundamentals (e.g., journal entries,
+account reconciliations, and the month-end close). Professional or personal experience with data engineering, API/MCP usage, harnesses, skills and agentic
+management. Creative and innovative problem-solving skills with a positive approach and a focus on business resolution. Excellent communication and
+interpersonal skills, with the desire to build successful partnerships within all levels of the company. Ways to stand out from the crowd: Experience with SAP,
+Databricks, financial markets (Bloomberg) hedge (Advanced FX/Ripple) and/or investment accounting platforms (Clearwater Analytics, Investment custodians).
+Experience in accounting, audit, internal controls, or finance operations. Energy and real passion for delivering results in a dynamic growth environment.
+Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package.
+As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/ Our internship hourly rates are a standard pay based on the
+position, your location, year in school, degree, and experience. The expected hourly rate for this position is 20 USD – 71 USD. You will also be eligible for
+Intern benefits. Applications for this job will be accepted at least until December 25, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in
+its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value
+diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color,
+national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by
+law. NVIDIA pioneered accelerated computing. Today, our AI infrastructure powers global intelligence, transforming every industry. Learn more about NVIDIA.

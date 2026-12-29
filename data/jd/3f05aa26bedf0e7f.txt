@@ -1,0 +1,51 @@
+About Us
+Proofpoint is a global leader in human- and agent-centric cybersecurity. We protect how people, data, and AI agents connect across email, cloud, and
+collaboration tools. Over 80 of the Fortune 100, 10,000 large enterprises, and millions of smaller organizations trust Proofpoint to stop threats, prevent data
+loss, and build resilience across their people and AI workflows. Our mission is simple safeguard the digital world and empower people to work securely and
+confidently. Join us in our pursuit to defend data and protect people.
+How We Work
+At Proofpoint you’ll be part of a global team that breaks barriers to redefine cybersecurity guided by our BRAVE core values
+Bold in how we dream and innovate
+Responsive to feedback, challenges and opportunities
+Accountable for results and best in class outcomes
+Visionary in future focused problem-solving
+Exceptional in execution and impact
+About The Role
+Drive Enterprise AI adoption across the organization by administering, securing, and building on top of major enterprise AI platforms. You'll manage platform
+operations, build autonomous agentic workflows for corporate functions, and ensure governance, security, and visibility across our AI ecosystem. This role spans
+hands-on system administration, solutions development, and cross-platform reporting, with exposure to multiple enterprise AI vendors and teams across the
+company.
+This is a 12-week full-time internship opportunity for Summer 2027, based at Proofpoint’s Sunnyvale, CA office.
+Your Day-to-Day
+- Assist with administering and configuring enterprise AI platforms, including user provisioning, workspace management, and integrations.
+- Support the implementation of AI-powered workflows and automation solutions for internal business teams.
+- Help manage identity and access controls, data governance, and security policies across AI platforms.
+- Assist with compliance reviews, vendor security assessments, and risk mitigation initiatives.
+- Develop dashboards and reports to track platform usage, spend, adoption, and performance.
+- Support platform onboarding, documentation, training, and internal AI adoption initiatives.
+What You Bring to the Team
+- Currently pursuing a Bachelor's degree in Information Technology, Information Systems, Computer Science, Cybersecurity, or a related field.
+- Interest in enterprise technology, AI platform administration, and business process automation.
+- Basic understanding of identity and access management, data governance, or cybersecurity principles.
+- Strong analytical, problem-solving, and communication skills.
+Nice to Have
+- Experience with AI workflow automation or agent configuration.
+- Familiarity with identity and access management tools (LDAP, Active Directory, or similar).
+- Exposure to enterprise administration consoles, API integrations, or Jira/Confluence.
+- Basic scripting knowledge (Python or Bash) for automation and reporting.
+Why Proofpoint?
+At Proofpoint, we believe that an exceptional career experience includes a comprehensive compensation and benefits package. Here are just a few reasons you’ll
+love working with us
+- Competitive compensation
+- Comprehensive benefits
+- Career success on your terms
+- Flexible work environment
+- Annual wellness and community outreach days
+- Always on recognition for your contributions
+- Global collaboration and networking opportunities
+Our Culture
+Our culture is rooted in values that inspire belonging, empower purpose and drive success-every day, for everyone.
+We encourage applications from individuals of all backgrounds, experiences, and perspectives. If you need accommodation during the application or interview
+process, please reach out to accessibility@proofpoint.com.
+How To Apply
+Interested? Submit your application along with any supporting information- we can’t wait to hear from you!

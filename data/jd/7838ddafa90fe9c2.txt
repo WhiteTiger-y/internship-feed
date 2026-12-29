@@ -1,0 +1,31 @@
+C3 AI (NYSE: AI) makes C3 Code, the Enterprise AI application builder. Describe the application you need, and C3 Code designs, builds, tests, and deploys it,
+with security, access controls, and governance built in, so every application and agent stays under the customer’s control. C3 Code brings together 16 years and
+billions of dollars of C3 AI engineering, pre-built ML and optimization models proven in production at Fortune 500 organizations. Learn more at: c3.ai
+As an AI Product Manager Intern at C3 AI, you'll help drive enhancements to our Agentic AI Platform and domain-specific AI applications. You'll write product
+specs, define success metrics, prototype new features, build hi-fidelity prototypes and test features, and actively engage in problem-solving sessions that
+shape product improvements. Product managers serve as the primary point of collaboration across the design, development, and implementation of all C3 AI
+products, and this internship gives you a front row seat to solving complex industrial problems that unlock high economic value for customers. You'll work
+closely with cross-functional teams, contribute meaningful work from day one, and build real expertise in product management.
+Responsibilities
+- Write product specs that define new capabilities across C3 AI's agentic AI platform and domain-specific AI applications, translating customer and technical
+requirements into clear product direction
+- Define success metrics and partner with engineering to validate new capabilities against quality, reliability, and scalability benchmarks before they ship
+- Build hi-fidelity prototypes and test features, providing structured feedback to engineering teams
+- Define evals and success metrics for agent accuracy, reliability, and task completion, then pressure-test new capabilities against them and feed structured
+findings back to engineering
+- Participate actively in problem-solving sessions to identify and drive product improvements
+- Partner across product engineering, forward deployed engineering, design, data science, and go-to-market to move capabilities from discovery to launch
+Qualifications
+- Currently pursuing a MBA; Bachelor's degree in Computer Science, Engineering, Statistics, or a similar analytical field required
+- Excellent verbal and written communication and presentation skills
+- Strong analytical and problem-solving skills, with the ability to break down ambiguous, complex problems into structured approaches
+- Conceptual understanding of agentic systems and ML & optimization models, including LLMs, agents, and tool use
+- Comfortable prototyping and building applications using agentic application building tools
+- Ability to juggle multiple projects simultaneously, working both independently and collaboratively across diverse teams
+Candidates must be authorized to work in the United States without the need for current or future company sponsorship.
+C3 AI provides excellent benefits and a competitive compensation package, which include:
+- Salary range: $8,000 - $10,000 USD per month.
+At the office, we offer a fully stocked kitchen with catered lunches, a free on-site gym membership, biweekly social hour with food, drinks, music, and plenty
+of opportunities to connect and network with your team.
+C3 AI is proud to be an Equal Opportunity and Affirmative Action Employer. We do not discriminate on the basis of any legally protected characteristics,
+including disabled and veteran status.

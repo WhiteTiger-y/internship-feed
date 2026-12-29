@@ -1,0 +1,48 @@
+The Position
+2027 Summer Intern - Applied AI for In Vivo Scientific Workflows
+Department Summary
+Genentech’s Computational Sciences Center of Excellence (CS CoE) partners with scientists and engineers to improve the tools used in early research. In this
+internship, you’ll prototype an AI assistant that helps researchers turn an approved protocol into a draft study plan and check study records as the work
+progresses.
+This hybrid internship is based in South San Francisco, California.
+The Opportunity
+- Work with researchers and software engineers to understand how studies are set up, how events are recorded, and where users need help.
+- Analyze approved protocols and historical study records to identify which details can be carried into a study plan and which need user input.
+- Build a prototype that prepopulates an editable draft study from an approved protocol, shows where proposed entries came from, and asks for clarification when
+information is missing.
+- Add checks that flag missing or inconsistent study event entries and offer guidance based on the study plan and workflow documentation.
+- Test the prototype with representative studies and feedback from researchers. Measure how accurately it fills study fields and how reliably it flags issues.
+Program Highlights
+- Six-month, full-time (40 hours per week), paid internship.
+- Expected start in summer 2027.
+- A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+- Ownership of challenging and impactful business-critical projects.
+- Work with some of the most talented people in the biotechnology industry.
+Who You Are (Required)
+Required Education:
+You must be currently enrolled in a degree program or have graduated within one year of your last degree, meeting one of the following criteria:
+- Must be pursuing a Bachelor's Degree (enrolled student).
+- Must be pursuing a Master's Degree (enrolled student).
+- Must be pursuing a PhD (enrolled student).
+Required Majors: Computer science, data science, computational biology, bioinformatics, engineering, or a related field.
+Required Skills
+- Experience programming in Python and working with data through coursework, research, or projects.
+- Experience building or testing an application that uses a large language model.
+- Ability to work with structured data and test software or model outputs.
+- Ability to communicate clearly, learn from domain experts, and collaborate across scientific and technical teams.
+Preferred Knowledge, Skills, And Qualifications
+- Excellent communication, collaboration, and interpersonal skills.
+- Complements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion.
+- Experience with retrieval-augmented generation, information extraction, agentic workflows, or LLM evaluation.
+- Familiarity with SQL, data integration, and user-facing application prototypes.
+- Familiarity with fine-tuning small language models.
+- Interest or experience in experimental design, biomedical research, or scientific workflow systems.
+Relocation benefits are not available for this job posting.
+The expected salary range for this position based on the primary location of South San Francisco, California is $28.00-$52.00 per hour. Actual pay will be
+determined based on experience, qualifications, geographic location, and other job-related factors permitted by law. This position also qualifies for paid
+holiday time off benefits.
+Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the
+basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the
+basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws.
+If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for
+Applicants.
