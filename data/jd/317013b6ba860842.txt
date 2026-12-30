@@ -1,0 +1,28 @@
+At NVIDIA, we build AI systems that help engineers solve complex technical problems. As an AI/ML Engineering Intern, you will work with experienced engineers on
+large language models (LLMs), information retrieval, and AI agents that use tools to complete tasks. You will contribute to a defined project, learn how to
+evaluate AI behavior, and test ideas through practical experiments. We value sound fundamentals, careful experimentation, and a willingness to learn. Tell us
+how you approached a problem, checked your results, and improved your work. Coursework and student projects are welcome examples; production experience and
+research publications are not expected.
+What you'll be doing:
+- Implement and test AI workflows using existing models and tools, with guidance from the team.
+- Prepare datasets and test cases to measure answer quality and identify errors.
+- Run experiments, compare results, and document what worked and what needs improvement.
+- Explore how AI agents retrieve information, use tools, and complete tasks.
+- Collaborate with software engineers to integrate and test your work.
+- Investigate incorrect answers and test changes to prompts or retrieved information.
+What we need to see:
+- Currently pursuing an undergraduate degree in Computer Science, Computer Engineering, Artificial Intelligence, Mathematics, or a related technical field.
+- Ability to write and debug Python code, demonstrated through coursework, personal projects, or other practical experience.
+- Foundational knowledge of machine learning and basic probability or statistics.
+- Interest in LLMs, information retrieval, or AI agents, and a willingness to learn new tools.
+- Ability to compare experimental results and explain your reasoning clearly.
+- Familiarity with basic data structures and algorithms.
+Ways to stand out from the crowd:
+- A course, personal, or research project using LLMs or other machine learning models.
+- Experience measuring model performance or analyzing errors in predictions.
+- Familiarity with embeddings, semantic search, or retrieval-augmented generation (RAG), which supplies relevant information to a model before it answers.
+- Experience testing prompts or comparing different approaches to an AI task.
+- Exposure to a machine learning library such as PyTorch or scikit-learn.
+NVIDIA is committed to fostering a diverse work environment and is proud to be an equal opportunity employer. As we highly value diversity in our current and
+future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender,
+gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

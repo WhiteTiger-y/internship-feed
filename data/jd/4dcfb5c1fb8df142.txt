@@ -1,0 +1,77 @@
+By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my
+application will be processed in line with Takeda’s Privacy Notice and Terms of Use. I further attest that all information I submit in my employment application
+is true to the best of my knowledge.
+Job Description:
+The R&D Quality Compliance, Systems, & Data team is part of Takeda’s global R&D Quality organization. We make sure that quality data generated across clinical,
+non-clinical, and quality systems is trusted, well-governed, and ready to use for decision-making. The team builds and maintains governed data products, data
+quality rules, dashboards, and AI-enabled tools on a modern cloud data platform (Databricks), and partners with Global Quality, Data, Digital & Technology
+(DD&T), and business stakeholders to support digital transformation of the Quality Management System (QMS).
+As a Data Science Intern in R&D Quality, you will join a global team applying data science, generative AI, and data governance to pharmaceutical quality.
+Building on the success of our previous summer internship, you will work on a real project supporting AI and GenAI data products for R&D Quality, such as
+natural-language data assistants, automated data quality checks, and analytics that help quality professionals find and act on insights from quality records
+(e.g., deviations, audits, and CAPAs). You will learn how data science is delivered in a regulated (GxP) environment and present your results to R&D Quality
+leadership at the end of the internship.
+How You Will Contribute:
+- Support the development and testing of data models, analyses, and machine learning or GenAI solutions using pharmaceutical quality and R&D data.
+- Help evaluate and improve AI-enabled tools (for example, text-to-SQL and natural-language query assistants) by building test questions, comparing results, and
+documenting accuracy and gaps.
+- Write SQL and Python in Databricks to explore, clean, and prepare quality data, and help develop and monitor data quality rules.
+- Support data governance activities, such as documenting data definitions, data lineage, and metadata for governed data products.
+- Assist with data mapping and validation activities that support the transition of quality records to a new electronic QMS.
+- Create clear reports, dashboards, and visualizations, and present findings to technical and non-technical stakeholders.
+- Collaborate with cross-functional and global teams and follow GxP and Takeda Software Development Lifecycle (SDLC) practices.
+Internship Development Opportunities:
+- Hands-on experience applying data science, machine learning, and generative AI / large language models to real business problems in a pharmaceutical company.
+- Practical skills with an enterprise cloud data platform (Databricks, Unity Catalog, SQL, and Python).
+- Exposure to data governance, data quality management, and data integrity (ALCOA+) principles in a regulated GxP environment.
+- Understanding of how R&D Quality and Quality Management Systems support drug development and patient safety.
+- One-on-one mentorship from data science and data governance professionals, and the chance to present your project to R&D Quality leadership.
+- Development of communication, stakeholder management, and agile project delivery skills in a global, cross-functional team.
+Job Requirements:
+- Hybrid role (on-site in the office several days per week, with remote flexibility).
+- Office location Lexington, MA.
+- Currently enrolled in a Bachelor’s degree program in Data Science, Computer Science, Statistics, Computational Biology, Bioinformatics, or a related field.
+- Coursework or project experience applying machine learning, deep learning, or statistical analysis; experience in life sciences or healthcare is a plus.
+- Proficiency in Python and SQL; experience with Databricks or another cloud data platform is a plus.
+- Familiarity with generative AI and large language models (e.g., prompt design, retrieval-augmented generation, or text-to-SQL).
+- Interest in data governance and data quality; basic understanding of GxP, regulatory requirements, or quality standards in the pharmaceutical industry is a
+plus.
+- Experience creating data visualizations or dashboards (e.g., Power BI).
+- Strong problem-solving skills and attention to details.
+- Excellent written and verbal communication skills, including the ability to explain technical results to non-technical audiences.
+- Curiosity, willingness to learn, and ability to work collaboratively in a global, multicultural team.
+Internship Eligibility:
+- Must be authorized to work in the U.S. on a permanent basis without requiring sponsorship
+- Must be currently enrolled in a degree program graduating December 2027 or later
+- The internship program is 10-12 weeks depending on the two start dates (June 1st -August 20th OR June 14th-August 20th)
+- The intern must be able to commit to one of these time frames
+- Able to work full time 40 hours a week during internship dates
+- Takeda does not provide a housing stipend or relocation support for the U.S Summer Internship Program
+Program Highlights:
+- Hands-on experience with real projects and responsibilities
+- Dedicated mentorship program pairing interns with experienced professionals
+- Networking opportunities with industry professionals and fellow interns
+- Internship events focused on professional and skills development
+- Exposure to multiple business areas or departments within a Pharmaceutical Organization
+Takeda Compensation and Benefits Summary:
+We understand compensation may be an important factor as you consider an internship opportunity. We are committed to equitable pay for all employees, and we
+strive to be more transparent with our pay practices.
+For Location:
+Lexington, MA
+U.S. Hourly Wage Range :
+$21.00 - $46.00
+The estimated hourly range reflects an anticipated range for this position. The actual hourly wage offered will depend on the candidate’s school year/level to
+be entered following completion of internship. The actual hourly wage offered will be in accordance with state or local minimum wage requirements for the job
+location.
+U.S. internship benefits vary by location and may include
+- Paid sick time
+- Civic Duty paid time off
+- Participation at company volunteer events
+- Participation at company sponsored special events
+- Access to on-site fitness center (where available)
+- Commuter Benefit To offset your work-commute expenses, Takeda provides U.S. employees with a fixed monthly subsidy to be used for either public transportation
+(transit) or parking.
+EEO Statement:
+Takeda is proud in its commitment to creating a diverse workforce and providing equal employment opportunities to all employees and applicants for employment
+without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, parental status, national origin, age, disability,
+citizenship 

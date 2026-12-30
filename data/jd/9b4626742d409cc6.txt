@@ -1,0 +1,63 @@
+In a world of possibilities, pursue one with endless opportunities. Imagine Next!
+At Parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. Guided by our leadership vision of valuing people,
+embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. Unleash your talent and redefine
+what’s possible.
+Job Description
+Parsons is now accepting applications for our Summer 2027 Electro-Optical Systems / Computer Vision Internship, supporting research and development initiatives
+involving advanced sensing technologies, optical systems, and computer vision for engineering applications.
+This internship offers an exciting opportunity to apply electrical engineering, optical sensing, and software development skills to real-world technical
+challenges. Working alongside experienced engineers and technology specialists, you will help investigate emerging sensing technologies, develop experimental
+prototypes, and evaluate methods for acquiring, processing, and interpreting spatial information.
+You will gain hands-on experience with hardware and software integration, sensor characterization, experimental testing, and applied research while contributing
+to the development of innovative engineering capabilities.
+What You'll Be Doing
+- Research and evaluate emerging optical sensing, imaging, and measurement technologies for engineering applications.
+- Support the integration and testing of electro-optical sensors, imaging devices, and associated electronic components.
+- Develop Python and/or C++ tools for sensor data acquisition, processing, analysis, and visualization.
+- Investigate techniques for sensor calibration, synchronization, and spatial data alignment.
+- Assist with hardware and software prototyping, including sensor interfaces, embedded systems, and data acquisition workflows.
+- Conduct controlled experiments to evaluate sensor performance, including accuracy, precision, repeatability, resolution, and environmental sensitivity.
+- Apply computer vision and image processing techniques to extract and analyze information from experimental datasets.
+- Investigate methods for combining complementary sensor measurements and associating observations with three-dimensional spatial information.
+- Evaluate sensor specifications, identify technical limitations, and recommend potential improvements.
+- Document experimental procedures, technical findings, and prototype performance.
+- Collaborate with engineers, software developers, and other technical specialists to support ongoing research and development activities.
+What Required Skills You'll Bring
+- Must be enrolled in a Bachelor's or Master's program in Electrical Engineering, Computer Engineering, Optical Engineering, Photonics, Applied Physics,
+Robotics, Computer Science, or a related field at an accredited college or university.
+- Strong programming skills in Python and/or C++, with experience using libraries such as NumPy, OpenCV, or similar scientific computing tools.
+- Coursework or project experience involving electro-optical systems, semiconductor devices, embedded systems, signal processing, or electronic instrumentation.
+- Familiarity with fundamental concepts in optics, photonics, electronic sensing, or time-based measurement systems.
+- Basic understanding of three-dimensional geometry, coordinate systems, and spatial transformations.
+- Interest in hardware/software integration, experimental prototyping, and emerging sensing technologies.
+- Ability to interpret technical specifications, analyze experimental measurements, and troubleshoot hardware or software challenges.
+- Strong analytical, organizational, problem-solving, and communication skills.
+- A GPA of 3.0 or higher is desirable.
+- Prior project or internship experience involving optical sensing, embedded systems, computer vision, robotics, or sensor integration is preferred but not
+required.
+What Desired Skills You’ll Bring
+- Familiarity with active optical sensing, laser-based measurement, photodetectors, or three-dimensional imaging technologies.
+- Exposure to time-of-flight measurement principles, semiconductor imaging devices, or high-speed electronic systems.
+- Experience with laboratory instrumentation such as oscilloscopes, logic analyzers, or optical measurement equipment.
+- Familiarity with embedded development platforms such as NVIDIA Jetson, Raspberry Pi, Arduino, or similar systems.
+- Experience with sensor communication interfaces, hardware triggering, synchronization, or data acquisition.
+- Familiarity with MATLAB, Open3D, Point Cloud Library (PCL), ROS/ROS2, or similar technical development tools.
+- Exposure to camera calibration, computer vision, photogrammetry, or three-dimensional reconstruction.
+- Experience designing, assembling, testing, or troubleshooting experimental hardware prototypes.
+Security Clearance Requirement
+None
+This position is part of our Critical Infrastructure team.
+For more than 80 years, our experts have designed and delivered the critical infrastructure that connects and protects communities around the world. We work in
+collaborative teams, both within the company and with our partners and customers, to plan, design, build, and modernize infrastructure. We take special pride in
+projects and solutions that improve communities as well as people’s quality of life by promoting economic growth, enhancing mobility, and increasing
+sustainability and resiliency. Powered by our people, we provide the imagination necessary to support our customers’ visions—and to help them see what's next!
+Salary Range: $22.93 - $40.14
+We value our employees and want our employees to take care of their overall wellbeing, which is why we offer best-in-class benefits such as 401K!
+This position will be posted for a minimum of 3 days and will continue to be posted for an average of 30 days until a qualified applicant is selected or the
+position has been cancelled.
+Parsons is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex,
+national origin, disability, veteran status or any other protected status.
+We truly invest and care about our employee’s wellbeing and provide endless growth opportunities as the sky is the limit, so aim for the stars! Imagine next and
+join the Parsons quest—APPLY TODAY!
+Parsons is aware of fraudulent recruitment practices. To learn more about recruitment fraud and how to report it, please refer to
+https://www.parsons.com/fraudulent-recruitment/.

@@ -1,0 +1,62 @@
+About Loop
+Loop is industrializing services through AI, starting with the global supply chain. Our Logistics Data Platform turns fragmented, unstructured logistics data
+into a trusted foundation for automation, financial clarity, and decision intelligence. Today, Loop serves more than 20% of the Fortune 100, manages over $30B
+in supply chain spend, and saves clients hundreds of millions of dollars a year.
+AI-native from the start. AI is at the core of how we serve customers and run our business, and we rebuild processes designed before AI so our people can do far
+more with it. Whatever your role, you will get the tools, the time, and real customer problems to build with AI. Our strongest results still come from human
+judgment and great teams - you will work alongside talented colleagues who openly share ideas, solve hard problems together, and push each other to do their
+best work.
+Our momentum is getting noticed. In 2026, Loop ranked #10 on the Inc. 5000 and was named a LinkedIn Top Startup (#1 in Chicago, #4 in San Francisco). We
+recently closed a $95M Series C and are backed by Valor Equity Partners, Founders Fund, 8VC, Index Ventures, J.P. Morgan, and more than 50 angel investors. Our
+team includes alumni of Stanford, UC Berkeley, Northwestern, UChicago, and the University of Illinois, and people who have built at Google, Meta, Uber, Amazon,
+C3 AI, and Box.
+Come build what comes next.
+About The Internship Program
+Most AI stays in the browser. Ours moves atoms. You aren't just building features; you are building the autonomous brain for the Fortune 100’s global supply
+chain.
+This is a full-stack engineering internship with AI at its core. You will build across the stack, from frontend UX to APIs, database schemas, and event
+infrastructure, and ship the LLM agents and AI-powered workflows that run on top of it. You will use AI-native tools every day to move faster than a traditional
+engineer can.
+This program is designed to compress 12 months of learning into 12 weeks by throwing you into the deep end of production AI systems on Day 1. Instead of
+sandboxed projects, you get to solve real problems and impact customers directly. This program demands intense investment, but by the end, you will perform as a
+strong entry-level engineer jumpstarting your career.
+The Schedule
+- Week 1 (Onboarding): Deep dive into tools and domain. You will ship code to production on Day 1 and fully grasp our dev loop by Friday.
+- Weeks 2-4 (Project 1): You will finish your first project, which matches a typical entry-level engineer’s initial project.
+- Weeks 5-8 (Project 2): Your second project will have more ambiguity, and you will take on more autonomy in completing it.
+- Weeks 9-11 (The Stretch Goal): Your third project comes with bigger scope and more ambiguity, typically expected of mid-level engineers.
+- This is the stretch goal. We do not expect everyone to finish this project, but we expect you to try your best!
+- Week 12 (Demo & Reflection): You present your work to the exec team and engineering org, detailing the technical tradeoffs and business impact. You capture
+your experience as an engineering blog post.
+About You
+We're not just looking for strong academic performers. We're looking for people who are genuinely driven to build things and go deep on hard problems. If the
+following resonates, you belong here:
+- You go above and beyond. You have a repo, a side hustle, or a project you built just because you are curious. You’re self-directed and don't need an
+assignment to start coding.
+- You have a bias towards action. You prefer to ship, break, fix, and apologize rather than wait for a committee decision.
+- You are drawn to hard problems. You want problems that are more than one prompt away from a solution.
+- You get absorbed in mastering your craft. Whether it’s climbing the Esports ladder, acing a math competition, winning a hackathon, or debugging a complex
+issue, you know what it feels like to lose track of time working on something you care about.
+Responsibilities
+- Ship critical infrastructure. Manage real-world logistics and financial data for the largest enterprises in the world.
+- Full-stack proficiency. Work across system boundaries, from frontend UX to LLM agents, database schemas, and event infrastructure.
+- Build with AI, not just around it. Ship LLM-powered features and agents that automate real freight audit and payment workflows.
+- Leverage AI tools to handle the 90% boilerplate, so you can focus on the highest-leverage 10%: quality, architecture, and product taste.
+Qualifications
+- Pursuing a BS or higher in a STEM field; available to start full-time in 2028-2029.
+- Excited to engage onsite in our San Francisco office 4+ days per week.
+- Proficiency with a modern tech stack.
+- AI literate. You have strong intuition on how LLMs work: where they excel and where they generate slop. You live and breathe AI-native tools (Cursor, Codex,
+Claude Code, etc.).
+Compensation And Perks
+The pay for this internship is $11,000 per month. This reflects the pay that Loop reasonably expects to pay for the position at the time of hire. Actual
+compensation will depend on job-related factors, including skills, qualifications, location, and business needs.
+- Fireside chats and code reviews with the exec leadership team.
+- Direct interaction with customers and production data.
+- Full-time offer. If you crush the stretch goal, you will receive a return offer for after graduation.
+Visa Sponsorship
+Loop may provide employment visa sponsorship for this role. Green card sponsorship may also be available based on business needs and eligibility requirements.
+Equal Opportunity
+Loop is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants
+will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability,
+veteran status, or any other characteristic protected by law.

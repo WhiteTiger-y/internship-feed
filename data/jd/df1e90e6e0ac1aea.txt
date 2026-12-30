@@ -1,0 +1,63 @@
+Company Description
+About AbbVie
+AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of
+tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and
+products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com. Follow @abbvie on LinkedIn,
+Facebook, Instagram, X and YouTube.
+Job Description
+Envision spending your summer working with energetic colleagues and inspirational leaders, all while gaining world-class experience in one of the most dynamic
+organizations in the pharmaceutical industry. This is a reality for AbbVie Interns.
+As an RDQA AI Tools Intern at AbbVie, you will spend your summer engaged with energetic colleagues and inspirational leaders, gaining world-class experience
+within one of the most dynamic organizations in the pharmaceutical and medical device industry.
+You will support the R&D Quality Transformation and Data Science team within R&D Quality Assurance, with a focus on developing, evaluating, and enabling AI and
+automation tools that can scale across RDQA. This team advances data-driven quality transformation by identifying opportunities to improve documentation review,
+quality-event summarization, workflow automation, training alignment, knowledge management, and human oversight practices. The function partners across RDQA and
+cross-functional R&D stakeholders to design practical, compliant solutions that strengthen quality systems, improve cycle time, and help ensure AI-enabled
+outputs remain accurate, traceable, reproducible, and appropriately reviewed by RDQA personnel.
+Key Responsibilities Include:
+- Collaborate with RDQA, R&D Quality Transformation and Data Science, and cross-functional stakeholders to identify quality-process opportunities where AI,
+automation, or data-enabled tools can improve consistency, efficiency, and compliance.
+- Participate in department meetings, trainings, and project working sessions to learn about RDQA quality systems, GxP expectations, data integrity, and
+responsible use of AI-enabled tools.
+- Support development of a document-grounded AI assistant or prompt-based solution that helps draft GxP documentation reviews, quality-event summaries, and
+meeting-preparation materials for RDQA use cases.
+- Map and automate a recurring RDQA workflow end to end, replacing manual hand-offs with structured exception reporting, clear escalation points, and reusable
+process documentation.
+- Build or refine an evaluation approach for scoring AI outputs for accuracy, traceability, reproducibility, and fit-for-purpose use as part of reusable RDQA
+benchmark practices.
+- Define human-oversight and GxP validation controls, including reviewed outputs, audit-trail expectations, and guardrails that prevent autonomous release
+decisions.
+- Prepare clear project documentation, status updates, and final recommendations that communicate expected value, lessons learned, risks, and opportunities for
+scaling AI and automation solutions across RDQA.
+Qualifications
+Minimum Qualifications:
+- Currently enrolled in university, pursuing a Bachelor’s degree in pharmacy, pharmaceutical sciences, life sciences (e.g. biology, biochemistry),
+bioengineering, biomedical engineering, public health, health sciences, biomedical sciences, or other related degree
+- Must be enrolled in university for at least one semester following the internship
+- Expected graduation date between December 2027 – July 2028
+Preferred Qualifications:
+- Strong written and verbal communication skills, with the ability to translate technical or quality concepts into clear summaries, project updates, and
+recommendations.
+- Interest in applying AI, automation, analytics, or digital tools to improve quality processes, documentation review, workflow efficiency, training alignment,
+or knowledge management.
+- Familiarity with generative AI tools, prompt writing, responsible AI principles, data integrity concepts, or evaluation methods for AI-generated outputs.
+- Comfort working with structured information, process maps, procedures, training materials, or quality documentation to identify improvement opportunities.
+- Ability to collaborate across functions, ask thoughtful questions, manage ambiguity, and balance innovation with appropriate quality, compliance, and human-
+oversight expectations.
+Additional Information
+Benefits and Amenities:
+- Competitive pay
+- Relocation support for eligible students
+- Select wellness benefits and paid holiday / sick time
+Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law:
+The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the
+time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic
+location, and we may ultimately pay more or less than the posted range. This range may be modified in the future.
+Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any
+bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole
+and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law.
+AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community.  Equal
+Opportunity Employer/Veterans/Disabled.
+US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html
+US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more:
+https://www.abbvie.com/join-us/reasonable-accommodations.html

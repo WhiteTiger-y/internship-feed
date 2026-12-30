@@ -1,0 +1,77 @@
+About Mondee
+Mondee is the world's largest AI-first travel platform, changing how people experience the world
+through artificial intelligence. We have built an integrated ecosystem serving millions of
+customers globally, partnering with hundreds of airlines and hotels to power searches and
+bookings at massive scale. Our AI platforms, Mondee, Miraee and Abhee, bring agentic AI
+together to build the infrastructure for the future of intelligent travel.
+Our Founder, Chairman and Group CEO, Prasad Gundumogula, is a serial entrepreneur
+focused on building platforms that impact billions of lives. At Mondee, we believe technology
+should create opportunity at scale for partners, customers and communities worldwide.
+The Opportunity: Tabhi Aviators, AI Builder Intern (USA)
+Tabhi Aviators is back for a new cohort. This is a six-month, high-performance internship in the
+Founder & CEOs office, building enterprise-grade agentic AI for travel at scale. You will build
+agents that book, plan, support and sell for real travelers and teams.
+You will have real ownership, real stakes and direct exposure to how a world-scale platform
+gets built. If you have already built an AI agent and want to do it at a scale most people never
+touch, this is the role.
+Who You Are
+• A builder. You have written code that runs in production or a working demo environment.
+• Agentic-first. You understand what makes an agent agentic: tool use, multi-step
+reasoning and autonomous decisions, beyond a chatbot with a prompt.
+• A systems thinker. You see how pieces connect. You design before you code.
+• Execution-oriented. You prioritize ruthlessly, move fast and close loops.
+• Curious and self-directed. You figure things out.
+What You Will Do
+• Work directly with the Founder-CEO on high-impact, future-focused projects that shape
+strategy
+• Design, build and ship AI agents that solve real problems across product, content and
+GTM
+• Tackle unsolved problems no traditional team owns, turning ambiguity into working
+solutions
+• Prototype agents that automate workflows and unlock new capabilities for the business
+• Partner with product, content and GTM leaders to surface gaps and architect agentic
+solutions
+• Research cutting-edge AI tools, frameworks and architectures to inform what we build
+next
+• Go from idea to functional agent in days, and iterate based on real usage
+What You Will Gain
+• A front-row seat to how a Founder-CEO thinks, prioritizes and decides, with no middle
+layer
+• Ownership of real problems with real business impact
+• A portfolio of AI agents you designed, built and shipped
+• Mastery of the modern AI stack: LLMs, agent frameworks, orchestration and evals
+• A path to a full-time offer for top builders
+Eligibility
+• Graduated in or before December 2026
+• Able to work on-site in Austin, Texas, full time, from day one
+• Able to join in January 2027
+• F-1 students on OPT are welcome to apply
+What to Submit
+1. Your resume as a PDF
+2. A 90 to 120 second demo video, as a YouTube link (public or unlisted) or a file upload
+3. A GitHub repo or live link that opens
+What a valid demo looks like: 90 to 120 seconds of your agent running live. Show it receiving
+an input, making decisions, calling tools or APIs, and returning a meaningful output. The agent
+must be visibly doing real work. Slide decks and narration over a static interface will not count.
+How Selection Works
+1. Apply (under six minutes)
+2. Automatic eligibility check
+3. AI review of your demo and resume
+4. AI interview, four questions, if you pass
+5. Technical review: a live call on your build
+6. Final decision within a week of the technical review
+7. Offer and join, January 2027
+Logistics
+• Duration: 6 months, full time
+• Location: On-site, Austin, TX
+• Travel: The role may require travel to India or other countries for 2 to 3 weeks at a time.
+Compensation
+USD 4,000 per month stipend during the internship.
+Is This You?
+Perfect if you want to learn from a proven founder, are ready to prove yourself fast, and want to
+build something that touches hundreds of millions of lives. Expect ambiguity, changing scope
+and a high bar.
+You will work harder than you have before. You will be challenged constantly. And you will build
+a foundation of skills, pattern recognition and network that most people spend a decade trying to
+develop.
+Equal Opportunity Employer. We value diverse backgrounds and perspectives.

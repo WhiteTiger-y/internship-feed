@@ -1,0 +1,44 @@
+About The Institute Of Foundation Models
+We are a dedicated research lab for building, understanding, using, and risk-managing foundation models. Our mandate is to advance research, nurture the next
+generation of AI builders, and drive transformative contributions to a knowledge-driven economy.
+As part of our team, you’ll have the opportunity to work on the core of cutting-edge foundation model training, alongside world-class researchers, data
+scientists, and engineers, tackling the most fundamental and impactful challenges in AI development. You will participate in the development of groundbreaking
+AI solutions that have the potential to reshape entire industries. Strategic and innovative problem-solving skills will be instrumental in establishing MBZUAI
+as a global hub for high-performance computing in deep learning, driving impactful discoveries that inspire the next generation of AI pioneers.
+The Role
+As an AI Research Intern, you will work on foundation models that run directly on edge devices, such as phones, laptops, and wearables. Our open K2 Horizon
+family already includes 0.9B, 3.7B, and 7B models suited to on-device use. You will help make small models like these faster, lighter, and more capable within
+tight limits on memory, power, and latency.
+You will join our applied AI team and work closely with researchers and engineers across IFM.
+Key Responsibilities
+- Research and prototype methods that make foundation models smaller, faster, and more efficient on edge devices
+- Adapt and optimize small language models with techniques such as quantization, distillation, pruning, or efficient architecture design
+- Build benchmarks that measure model quality, latency, memory, and energy use on real devices
+- Run experiments, analyze the trade-offs between quality and efficiency, and recommend next steps
+- Work with engineers to test models in on-device runtimes and find performance bottlenecks
+- Document findings and contribute to technical reports, research publications, and open-source software
+Academic Qualifications
+Currently pursuing or recently completed a Master’s or Ph.D. in Computer Science, Data Science, Artificial Intelligence, Applied Mathematics, Statistics, or a
+related quantitative field.
+Minimum Qualifications
+- Strong programming skills in Python and experience with PyTorch or a similar framework
+- Good understanding of deep learning and large language models
+- Hands-on experience in at least one related area, such as model compression, efficient architectures, fine-tuning, inference, or deployment, through research,
+coursework, projects, internships, or open-source work
+- Ability to design experiments and explain the results clearly
+- Ability to work independently and collaborate effectively with a remote team
+Preferred Qualifications
+- Experience running models on phones, laptops, embedded boards, or other resource-limited hardware
+- Familiarity with on-device inference tools, such as llama.cpp, ExecuTorch, MLX, or ONNX Runtime
+- Experience with C++ or performance optimization on CPUs, GPUs, or NPUs
+- Experience evaluating language models
+- Relevant publications, open-source contributions, or personal projects
+Compensation
+$100,000 - $140,000/year, prorated for the length of the internship
+The posted salary range represents the company’s good faith estimate of the base compensation for this position upon hire. The actual base compensation offered
+may vary within this range depending on individual qualifications, including but not limited to relevant skills, experience, education, certifications, and
+specific business needs.
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses
+and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment
+team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is
+processed, please contact us.

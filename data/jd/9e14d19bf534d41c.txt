@@ -1,0 +1,45 @@
+At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our
+purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and
+meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work
+that transforms the lives of patients, and the careers of those who do it. Position Summary Project: Deep learning and foundation models (Protein Homeostasis)
+Our Protein Homeostasis IPS team applies modern deep learning to large-scale, high-dimensional experimental data to inform drug discovery decisions. As a summer
+intern, you will design, adapt and apply innovative machine learning models to real discovery data. You will develop predictive models that integrate multiple
+types of biological data with structural data to better understand cellular response to pharmacological perturbations. Success means biological insight that a
+program team can act on, not benchmark performance alone. Project: Deep learning and foundation models (Oncology) Our Oncology IPS team uses modern deep
+learning on large-scale, high-dimensional experimental data to support drug discovery decisions. As a summer intern, you will adapt and apply state-of-the-art
+models, including multi-modal foundation models, to real discovery data. You will work closely with the team to turn complex datasets into insights that can
+guide research direction. You will apply advanced machine learning approaches to large-scale cancer datasets, such as spatial transcriptomics and pathology
+images, to uncover biological patterns linked to disease behavior and patient outcomes. The work combines hands-on model development with scientific
+interpretation, giving you exposure to how machine learning is used in translational oncology research. Key Responsibilities Deep learning and foundation models
+(Protein Homeostasis) · Curate and process transcriptomics and proteomics datasets for training and evaluation, with train/test splits that test real
+generalization · Develop, adapt, and train deep learning models on experimental data · Evaluate and optimize model performance, and benchmark with other models
+· Build reproducible, well-documented workflows · Recommend whether and how model outputs should inform program decisions, including limitations and suggested
+next experiments · Present your findings to the program team at the end of the internship Deep learning and foundation models (Oncology) · Curate and prepare
+multimodal training and evaluation datasets, with train/test splits that test real generalization · Develop, adapt, train and evaluate deep learning models on
+experimental data · Assess predictions using biologically meaningful readouts such as marker genes, cell types, niches or known targets · Build reproducible,
+well-documented workflows · Recommend whether and how model outputs should inform program decisions, including limitations and suggested next experiments ·
+Present your findings to the program team at the end of the internship Qualifications & Experience Required (all projects) · Currently enrolled in a PhD program
+(strong Master’s candidates considered for the Oncology project). · All candidates must be legally authorized to work in the United States at the time of hire
+and for the duration of their employment. Please note that visa sponsorship, including for student or temporary work authorization programs, is not available
+for this role. Candidates must have work authorization that does not require sponsorship now or in the future. Deep learning and foundation models (Protein
+Homeostasis) Required · Currently enrolled in a PhD program in computational biology, bioinformatics, biomedical engineering, computer science or a related
+field · Strong Python programming skills and experience with a deep learning framework · Solid foundation in statistics and machine learning · Hands-on
+experience with at least two of the following: protein structure, proteomics or transcriptomics data, cofolding or protein language models Preferred ·
+Experience with graph neural network architectures · Experience with HPC or cloud environments and Git Deep learning and foundation models (Oncology) ·
+Currently enrolled in a PhD program (strong MS candidates considered) in computational biology, bioinformatics, biomedical engineering, computer science or a
+related field · Strong Python programming skills and experience with a deep learning framework (PyTorch preferred) · Solid foundation in statistics and machine
+learning · Hands-on experience with different omics modalities, e.g., spatial transcriptomics and single cell, and digital pathology. · Ability to connect
+computational results to biological questions, and strong scientific communication · Experience with HPC or cloud environments and Git Core Skills Deep learning
+and foundation models (Protein Homeostasis) Python, PyTorch / deep learning, graph neural networks, protein language models, statistics and machine learning,
+multi-omics Deep learning and foundation models (Oncology) Python, PyTorch / deep learning, foundation models, spatial transcriptomics, digital pathology,
+statistics and machine learning We hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume,
+we encourage you to apply anyway. Compensation Overview: $32.00 - $45.00 Pay for this internship/co‑op position is provided in accordance with local market
+practices and applicable laws. Pay may be offered as an hourly rate and/or monthly stipend, or other locally compliant structure. Pay is determined based on
+objective factors such as academic level, relevant experience, skills, and work location. Interns and co‑op participants may be eligible for limited benefits
+depending on program structure, work location, and local requirements. Eligibility and offerings are governed by applicable policies and employment regulations.
+This is a temporary, time‑bound position intended for the duration of the internship or co‑op program and does not guarantee continued or permanent employment
+following program completion. How We Work Where you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are
+structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core
+responsibilities. Learn more at https://careers.bms.com/ways-of-working. Supporting People with Disabilities BMS is dedicated to ensuring that people with
+disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants
+can request a reasonable workplace accommodation/adjustment prior to accepting

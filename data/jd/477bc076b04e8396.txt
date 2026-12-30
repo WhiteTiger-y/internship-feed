@@ -1,0 +1,62 @@
+Sandisk understands how people and businesses consume data and we relentlessly innovate to deliver solutions that enable today’s needs and tomorrow’s next big
+ideas. With a rich history of groundbreaking innovations in Flash and advanced memory technologies, our solutions have become the beating heart of the digital
+world we’re living in and that we have the power to shape.
+Sandisk meets people and businesses at the intersection of their aspirations and the moment, enabling them to keep moving and pushing possibility forward. We do
+this through the balance of our powerhouse manufacturing capabilities and our industry-leading portfolio of products that are recognized globally for
+innovation, performance and quality.
+Sandisk has two facilities recognized by the World Economic Forum as part of the Global Lighthouse Network for advanced 4IR innovations. These facilities were
+also recognized as Sustainability Lighthouses for breakthroughs in efficient operations. With our global reach, we ensure the global supply chain has access to
+the Flash memory it needs to keep our world moving forward.
+Description
+Are you interested in developing AI-powered tools that help engineers understand and solve complex firmware problems? We are looking for a motivated Computer
+Engineering, Computer Science, Electrical Engineering, or Data Science student to join our engineering organization as an intern.
+In this internship, you will gain hands-on experience developing AI-assisted engineering tools for SSD firmware development, debugging, and validation. You will
+work with experienced engineers on practical projects involving Python, telemetry and log analysis, structured engineering knowledge, APIs, automation, and
+generative AI.
+This opportunity is a good fit if you enjoy building software, working with data, experimenting with AI technologies, and learning how firmware and hardware
+systems operate.
+Essential Duties & Responsibilities
+- Develop and evaluate AI-assisted tools for firmware debugging, issue triage, and engineering knowledge retrieval.
+- Build Python applications, data pipelines, APIs, and automation that connect AI capabilities with engineering workflows.
+- Prepare and analyze logs, telemetry, test results, source information, and other engineering data for AI-enabled use cases.
+- Prototype solutions using generative AI, retrieval techniques, structured data, and prompt or model evaluation.
+- Learn SSD firmware concepts and work with engineers to translate real debugging needs into practical AI features.
+- Document results and participate in code reviews, technical discussions, testing, and project demonstrations.
+Qualifications
+Required
+- Currently pursing a bachelor's or Masters degree in Computer Science, Computer Engineering, Electrical Engineering, Data Science, or a related field.
+- Programming experience in Python; experience with C or C++ is also valuable.
+- Understanding of software-development fundamentals, data structures, APIs, or data-processing concepts
+- Interest in AI/ML, generative AI, data analytics, or intelligent software tools.
+- Ability to learn new technologies, solve problems, communicate clearly, and collaborate in an engineering environment.
+Preferred Skills
+- Coursework or project experience with machine learning, natural language processing, generative AI, retrieval-augmented generation, or data science.
+- Experience with AI development frameworks, model APIs, vector search, databases, or structured data.
+- Experience analyzing logs, telemetry, test data, or other technical datasets.
+- Familiarity with embedded systems, firmware, computer architecture, PCIe, NVMe, SSDs, or storage systems.
+- Familiarity with Git, collaborative development, testing, or issue-tracking tools such as Jira.
+Example Project Areas
+- Your project will be selected based on team priorities, your interests, and your experience.
+- Examples include:
+- AI assistant for firmware debugging and issue triage
+- Engineering knowledge retrieval using generative AI and retrieval techniques
+- Telemetry, log, and failure-data analysis with AI/ML
+- Automated summarization, classification, and correlation of engineering information
+- AI evaluation tools, datasets, and quality measurements
+- Python applications, APIs, and workflow automation for firmware engineering
+Additional Information
+Sandisk is committed to providing equal opportunities to all applicants and employees and will not discriminate based on their race, color, ancestry, religion
+(including religious dress and grooming standards), sex (including pregnancy, childbirth or related medical conditions, breastfeeding or related medical
+conditions), gender (including a person’s gender identity, gender expression, and gender-related appearance and behavior, whether or not stereotypically
+associated with the person’s assigned sex at birth), age, national origin, sexual orientation, medical condition, marital status (including domestic partnership
+status), physical disability, mental disability, medical condition, genetic information, protected medical and family care leave, Civil Air Patrol status,
+military and veteran status, or other legally protected characteristics. We also prohibit harassment of any individual on any of the characteristics listed
+above. Our non-discrimination policy applies to all aspects of employment. We comply with the laws and regulations set forth in the Equal Employment Opportunity
+is the Law poster.
+Sandisk thrives on the power and potential of diversity. As a global company, we believe the most effective way to embrace the diversity of our customers and
+communities is to mirror it from within. We believe the fusion of various perspectives results in the best outcomes for our employees, our company, our
+customers, and the world around us. We are committed to an inclusive environment where every individual can thrive through a sense of belonging, respect and
+contribution.
+Sandisk is committed to offering opportunities to applicants with disabilities and ensuring all candidates can successfully navigate our careers website and our
+hiring process. Please contact us at jobs.accommodations@sandisk.com to advise us of your accommodation request. In your email, please include a description of
+the specific accommodation you are requesting as well as the job title and requisition number of the position for which you are applying.
