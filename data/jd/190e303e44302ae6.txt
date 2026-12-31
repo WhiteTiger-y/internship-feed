@@ -1,0 +1,49 @@
+The Meta Reality Labs Research Team brings together researchers, developers, and engineers to create the future of augmented reality, virtual reality, and
+contextual AI. The Surreal Vision group at Reality Labs Research is seeking outstanding Research Scientist Interns to advance eye tracking and explore how eye-
+derived signals can support health and well-being. As an intern, you will develop novel computer vision and machine learning methods for wearable sensing,
+working with a collaborative team across algorithms, software, hardware, and experimental research.Your research project may cover or relate to the following
+topics:- Eye tracking and computational models of eye appearance, geometry, and behavior.- Learning from eye images and multimodal wearable data.- Eye-derived
+signals for visual health, broader health, and well-being.- Robust and generalizable eye sensing for contextual AI and everyday use.Our internships are twelve
+(12) to twenty-four (24) weeks long, with various start dates throughout the year.
+Research Scientist Intern, Eye Tracking and Health (PhD) Responsibilities:
+- Plan and execute innovative research to advance the state of the art in eye tracking, eye sensing, and their applications to health and contextual AI.
+- Collaborate with researchers and engineers across disciplines to develop algorithms, experiments, and prototype systems.
+- Design and conduct rigorous evaluations of accuracy, robustness, and generalization across people and real-world conditions.
+- Communicate research plans, progress, and findings to internal and external audiences.
+- Aim to publish high-quality research findings in premier peer-reviewed conferences or leading journals in the areas of eye tracking, computer vision, machine
+learning, human–computer interaction, vision science, and health research.
+Minimum Qualifications:
+- Currently has, or is in the process of obtaining, a PhD in computer science, engineering, vision or cognitive sciences (including psychology and
+neuroscience), or a related field
+- Demonstrated research experience in eye tracking, computer vision, machine learning, computational imaging, health research, or a related field
+- 2+ years of experience with state-of-the-art machine learning and coding tools
+- Hands-on experimental research experience, including designing experiments, collecting data, and analyzing results to test scientific hypotheses
+- Experience collaborating across disciplines and communicating research clearly in a team environment
+- Must obtain work authorization in the country of employment at the time of hire, and maintain ongoing work authorization during employment
+Preferred Qualifications:
+- Proven record of significant research results, demonstrated by first-authored publications in high-quality peer-reviewed conferences or journals. Examples
+include (but are not limited to) ACM ETRA, CVPR, NeurIPS, CHI, SIGGRAPH/SIGGRAPH Asia (ACM TOG), Journal of Vision, and Nature Biomedical Engineering
+- Demonstrated research results in eye tracking, eye modeling, vision science, or eye-derived physiological and health signals or related fields
+- Experience setting up and conducting experiments as well as developing models for multimodal or temporal sensor data and evaluating their generalization
+across people and conditions
+- Proven experience building and validating hardware research prototypes in collaboration with scientists and engineers
+- Demonstrated software engineering experience through internships, work experience, or widely used contributions to open-source projects
+- Intent to return to a degree program after completion of the internship
+About Meta:
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
+Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like
+augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help
+shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the
+rules of physics.
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin,
+sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual
+stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also
+consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in
+certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with
+applications for employment.
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or
+accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+$7,650/month to $12,667/month + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
+rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
+benefits. Learn more about benefits at Meta.

@@ -1,0 +1,100 @@
+Apply
+Knowledge Engineering Intern – Summer 2027
+Dalio Family Office
+Dalio Family Office Overview:
+The Dalio Family Office (DFO) supports Barbara and Ray Dalio and their family in their ventures, investments, and philanthropic efforts under Dalio
+Philanthropies, which includes OceanX, Dalio Education, Endless Network, and the Beijing Dalio Foundation. The core of the DFO’s culture is built around
+meaningful work and meaningful relationships and the family’s commitment to giving back. The office is headquartered in Westport, CT with regional offices in
+New York City, Singapore, and Abu Dhabi.
+Position Summary:
+The Knowledge Engineering Intern will join the Dalio Family Office's Information Technology Pillar, gaining hands-on experience exploring how AI agents and
+knowledge management methods can reduce unstructured data debt and support the Document Warehouse program. This role will focus on developing technology
+demonstrations, organizing and analyzing document collections, designing metadata schemas and taxonomies, and prototyping AI-driven knowledge management
+solutions. The intern will collaborate with knowledge owners and technologists to evaluate scalable AI strategies and present findings to IT leadership.
+Day-to-day responsibilities would include a combination of the following:
+- Developing a technology demonstrator with knowledge owners to address knowledge debt and unstructured data accumulation using scalable AI agent strategies.
+- Inventorying and evaluating proof-of-concept document collections to establish measurable outcomes.
+- Drafting metadata schemas and taxonomies to support AI consumption and security.
+- Prototyping entity extraction, topic modeling, knowledge graphs, and self-maintaining knowledge bases.
+- Building and evaluating AI agents with human approval steps to support content triage.
+- Working with metadata and synthetic samples without direct access to sensitive content.
+- Presenting findings to IT leadership and at an intern Demo Day.
+- Supporting additional duties as assigned.
+Illustrative Benefits:
+- Friday summer hours
+- Monthly community happy hours
+- Hybrid work environment
+- Free catered food services for in-office days
+- Casual dress code
+Qualifications:
+- Currently pursuing a graduate-level degree in Information Science, Library Science, Computational Linguistics, Data Science, or related fields.
+- Proficiency in Python and APIs, including hands-on experience using large language models in agentic contexts.
+- Coursework or experience in metadata, taxonomy, ontology, archives, or records management.
+- Strong technical writing skills with the ability to communicate structured knowledge management concepts to technical and non-technical audiences.
+- Ability to collaborate effectively with business stakeholders and handle confidential information with discretion.
+- Ability to work closely with and learn from other technologists.
+- Preferred Qualifications:
+- Familiarity with Microsoft 365, Microsoft Purview, Copilot Studio, Microsoft Fabric, and SQL.
+- Familiarity with GitHub.
+- Familiarity with Microsoft Foundry and/or agentic frameworks.
+- Experience with knowledge graphs and entity resolution.
+- Exposure to Confluence, SharePoint, or other content and document management platforms.
+Internship Dates: June 14th – Augst 13th, 2027
+Application Deadline: February 1st, 2027
+This role requires regular in-office presence 3 days a week on a hybrid schedule.
+Compensation:
+Compensation for the role includes an hourly wage of $20/Hour depending upon education level and experience. This position is eligible for statutory benefits
+only.
+Please note that we are unable to provide immigration sponsorship for this position.
+Use of AI in the Application Process:
+We recognize that candidates may use AI-enabled tools to assist with resume drafting, application preparation, and interview preparation. Such use is permitted
+provided all submitted materials accurately reflect the candidate's own qualifications, experience, skills, and work history.
+Candidates may not submit hidden instructions, embedded prompts, misleading metadata, deceptive content, code, or other materials intended to interfere with or
+improperly influence the Company's recruiting process or the administration of candidate applications
+Any attempt to misrepresent qualifications or improperly interfere with the recruiting process may result in disqualification from consideration.
+At the DFO, we believe our biggest asset is our people. We are proud to be an equal opportunity employer, hiring and developing individuals from diverse
+backgrounds and experiences to add to our collaborative culture. The DFO treats all candidates and employees with respect and does not discriminate in our
+recruiting, hiring, and promoting processes and general treatment during employment, including on the basis of actual or perceived race, creed, color, religion,
+sex, age, sexual orientation, gender identity and/or expression, alienage or national origin, ancestry, citizenship status, marital status, veteran status, or
+disability .
+Apply for this job
+*
+indicates a required field
+Autofill my application
+First Name *
+Last Name *
+Email *
+Phone Country *
+Phone *
+Location (City) *
+Locate me
+Resume/CV *
+Attach Attach
+Dropbox
+Google Drive
+Enter manually Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+Cover Letter
+Attach Attach
+Dropbox
+Google Drive
+Enter manually Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+Education
+School * Select...
+Degree * Select...
+Discipline * Select...
+Add another
+ELECTRONIC RECORD AND SIGNATURE DISCLOSURE
+From time to time, Marino Management, LLC and/or its subsidiaries, affiliates, other related entities, successors, and/or assigns (the “Company”, “we” or “us”)
+may provide you with notices, disclosures, authorizations, acknowledgements, agreements, and other documents. Described below are the terms and conditions for
+providing to you such documents electronically through the Greenhouse system. Please read the information below carefully and thoroughly, and if you can access
+this information electronically to your satisfaction and agree to this Electronic Record and Signature Disclosure (“ERSD”), please confirm your agreement by
+providing your signature below.
+Getting paper copies
+At any time, you may request from us a paper copy of any record provided or made available electronically to you by us. [You will have the ability to download
+and print documents we send to you through the Greenhouse system during and immediately after the signing session and, if you elect to create a Greenhouse
+account, you may access the documents for a limited period of time (usually 30 days) after such documents are first sent to you.] After such time, if you wish
+for us to send you paper copies of any such documents, you may request delivery of such paper copies from us by following the procedure described below.
+Withdrawing your consent
+If you decide to receive documents from us ele

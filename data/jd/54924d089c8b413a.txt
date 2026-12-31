@@ -1,0 +1,81 @@
+Job Requirements
+Brooks Running hosts summer internships at our Seattle HQ offices to provide hands-on, meaningful work experience to further enhance your education and
+professional aptitude. Our interns gain exposure to real work, and projects while working side by side with Brooks employees and leadership. If chosen for this
+role, you will join a cohort of interns at Brooks and embark on a summer of learning, professional development, and exposure to the Brooks brand and culture.
+We evaluate applications throughout the recruiting season. Whether or not we are able to offer you an interview, you’ll hear from us shortly after you submit
+your application to confirm we’ve received it, later on in the season with a status update, and at the end of the season.
+Details:
+- Duration: 3 months
+- Dates: Start dates will align for both quarter and semester students. May/June - August/September 2027
+- Location: Seattle, HQ
+- Schedule: 40 hours / week
+This Opportunity:
+The AI & Data team is seeking a full-time undergraduate intern to work at our Seattle HQ offices. This position will work closely with the AI & Data team, which
+is responsible for spearheading the development and management of applications of data and AI work at Brooks. The team also works closely with a multitude of
+stakeholders within the organization, advancing initiatives in a safe and responsible manner. Key stakeholders include Supply Chain, Run Research Lab, Product
+Innovation, Marketing, and Sales.
+Through this opportunity you will help solve real customer problems through data engineering, cloud technologies, and AI to contribute to the strategic goals of
+Brooks. You will gain exposure to various functions by interacting with experienced cross-disciplinary team members. You will shadow and work under the
+mentorship of the Senior Director, AI, Data & Technology Innovation and complete work with the goal of solving business opportunities through a systematic
+process of product development lifecycle for Data and AI.
+Your Impact:
+- Collaborate with business teams to identify strategic opportunities for Data and AI product applications that support Brooks' growth.
+- Follow the AI products development lifecycle to scope and define the goals of the opportunity, frame the approach, identify user personas, define product and
+system requirements, build a prototype, and validate the proposed solution.
+- Perform research on the project assigned and present findings to senior members of the team.
+- Learn and utilize Snowflake (i.e., cloud data warehouse), AWS, and coding tools like Python and basic statistics.
+- Leverage and contribute to the development of process, product, and workflow documentation.
+- Participate in internal business partner and stakeholder conversations and confirm that the solution development confirms the safe and responsible usage of
+data and AI at Brooks.
+- Undertake process mapping, data analysis, and write clean and simple code to undertake basic data analysis that covers data science best practices and design
+patterns.
+- Demonstrate a continuous sense of curiosity to learn and share opinions about business opportunities.
+- Receive mentorship from internal data and AI team plus internal stakeholders like Supply Chain, Marketing, Run Research Lab, and Product Innovations team to
+understand their roles and impact to the broader department and business.
+- Gain industry and organizational knowledge through daily business interactions and job assignments.
+- Develop data foundation, analytical, business thinking, AI foundational, cross collaboration, and presentation skills needed for career in AI and Data product
+management.
+- Flex your fundamental data science, programming, SQL, BI tools, metrics, storytelling, and business understanding while also optimizing, improving, and
+driving quality to solve a problem or improve an existing process.
+- Experience on-the-job training through real work projects/situations, showcasing how your academic experience translates to the professional environment.
+- Learn directly from experienced coworkers, managers, and leaders with specialized experience and technical knowledge across numerous professional fields.
+- Build connections with a network of professional, managers, and leaders.
+Project:
+As a part of your experience as an intern at Brooks, you will have the opportunity to complete a project under the support and supervision of your
+mentor/manager. Details of your project will be finalized once you arrive at Brooks based on your interests, and the needs of the business. You will present
+your work and findings to leadership at Brooks, to hone-in-on your research, analysis, and recommendations, and to refine your presentations skills.
+A high-level project outline for this internship opportunity is as follows:
+As part of the internship program, the interns will work on a wide range of initiatives within Brooks. Interns, under the guidance of the mentor/advisor, will
+work on a high-impact operational problem and analyze available data to understand root causes. Various functional units include Supply Chain (e.g., forecasting
+variability, inventory visibility, or production bottlenecks), Run Research Lab (e.g., data can enhance athlete insights, testing efficiency, or research
+workflows) or the Sales/Marketing teams (e.g., understanding customer demand, territory performance, or order-book trends). Interns will gather requirements
+from business stakeholders and translate those needs into clear product and data specifications. The project will culminate in designing and demonstrating a
+lightweight analytics or AI-enabled prototype with the potential to scale the solution across Brooks.
+Work Experience
+- Currently pursuing an undergraduate degree in Computer Science, Computer Engineering, Data Science, Information Systems, Data Science, Informatics,
+Innovation, or a related field
+- Individuals entering Junior/Senior year of their program are encouraged to apply
+- Willing to commit to the intern position for three months onsite in Seattle, WA
+- Willingness to learn and gain hands-on experience
+- Able to commit up to 40 hours a week to be physically present at HQ
+- Strong verbal and written communication skills, demonstrating effective listening through concise, clear verbal and written communication.
+- Experience with Microsoft Office, including Word, Excel, and PowerPoint
+- Demonstrated experience or course work in one or more of the following:
+- Statistics and Algebra
+- Discrete Math
+- Data science
+- Basic algorithm development
+- Prompt writing and LLM s
+- Database systems (SQL )
+- Debugging and troubleshooting systems
+- Strong organizational skills
+- Detail-oriented with an emphasis on quality work products
+- Must be able to collaborate in a team-oriented environment
+- Embrace Brooks values!
+Benefits
+Paid Internship
+Week One Lump Sum Bonus to provide financial support before first paycheck
+Housing Stipend
+Travel Cost Coverage
+Medical/Dental/Vision Benefits
+60% 

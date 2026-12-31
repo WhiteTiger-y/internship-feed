@@ -1,0 +1,64 @@
+At Genmab, we are dedicated to building extra[not]ordinary® futures, together, by developing antibody products and groundbreaking, knock-your-socks-off KYSO
+antibody medicines® that change lives and the future of cancer treatment and serious diseases. We strive to create, champion and maintain a global workplace
+where individuals’ unique contributions are valued and drive innovative solutions to meet the needs of our patients, care partners, families and employees.
+Our people are compassionate, candid, and purposeful, and our business is innovative and rooted in science. We believe that being proudly authentic and
+determined to be our best is essential to fulfilling our purpose. Yes, our work is incredibly serious and impactful, but we have big ambitions, bring a ton of
+care to pursuing them, and have a lot of fun while doing so.
+Does this inspire you and feel like a fit? Then we would love to have you join us!
+Job Title
+Data Engineer and Analyst Intern (Databricks)
+Why Genmab
+At Genmab, interns don’t just learn about the work - they help move it forward. Our internship program provides meaningful, hands-on experience through real
+projects that directly support our teams, business priorities, and mission to transform the lives of people with cancer and other serious diseases.
+From day one, interns are welcomed as part of the team and given opportunities to contribute, collaborate, and make an impact. Along the way, you’ll learn from
+talented colleagues and senior leaders, build new skills, expand your professional network, and gain exposure to the innovative work happening across Genmab.
+We’re always looking for smart, curious, purpose-led people who are ready to bring fresh perspectives and bold ideas. Explore our website to learn more about
+Genmab and how you could play a role in our bold, extra[not]ordinary® future.
+Job Overview
+The Databricks Intern supports Genmab’s data and analytics initiatives by gaining hands-on experience in platform operations, data engineering, and AI-enabled
+analytics. The role offers exposure to Databricks workspace administration, data pipeline development, reporting, analysis and Databricks Genie through
+practical assignments. The intern will work closely with cross-functional teams to improve data quality, accessibility, and consistency, contribute to reusable
+analytical solutions, and streamline ongoing platform maintenance.
+What you’ll do
+- Assist with Databricks workspace configuration, user access and permissions, compute resources, and SQL warehouses in accordance with established platform
+policies and company standards.
+- Support platform monitoring, performance reviews, and routine maintenance, including reviewing job execution results and investigating data processing issues.
+- Contribute to the development and validation of data pipelines and API integrations using Python, PySpark, and SQL to support reliable data processing and
+analytics.
+- Assist in developing and validating standards and reusable deliverables, solutions, or AI infrastructure for Databricks Genie, including semantic definitions,
+business instructions, prompt templates, example SQL queries, and trusted analytical assets.
+- Support the monitoring of integrations across Databricks, Unity Catalog, data transformation and semantic layers, and downstream business intelligence and
+analytics tools.
+- Participate in the review of AI-generated SQL and analytical outputs to assess accuracy, consistency, and alignment with business requirements.
+- Maintain technical documentation, reusable templates, and version-controlled assets to support consistent implementation across studies and datasets.
+Required qualifications, capabilities and skills
+- Currently enrolled in an undergraduate, graduate, or professional degree program (e.g., Bachelor’s, Master’s, PhD, PharmD).
+- Familiarity with Databricks tools and concepts, including notebooks, Databricks SQL, Delta tables, Unity Catalog, and reviewing job execution results.
+- Academic or project-based experience programming in Python and PySpark, including familiarity with APIs, JSON, authentication, and processing API responses.
+- Foundational understanding of SQL, with the ability to review AI-generated queries and verify that results use the correct populations, filters, date ranges,
+grouping, and calculations.
+- Academic or project-based experience with Qlik Sense, Power BI, or Databricks dashboards, including working with data models, visualizations, and interactive
+filters.
+- Foundational understanding of AI-assisted analytics, including preparing clear instructions and prompts, managing conversation context, and validating inputs
+and outputs.
+- Ability to maintain reusable prompt templates, instructions, and SQL examples, document study-specific assumptions, and track changes through version control.
+- Strong analytical and problem-solving skills, with attention to accuracy, consistency, and data quality.
+- Ability to communicate technical work and findings clearly to both technical and non-technical colleagues.
+- Ability to take initiative, ask questions, and have a ‘self-starter’ mindset.
+Preferred qualifications, capabilities and skills
+- Exposure to cloud storage and data services on Azure and/or AWS through coursework, research, internships, or independent projects.
+- Familiarity with Databricks Delta Lake, incremental data processing, and data modeling concepts.
+- Experience configuring Databricks Genie, including selecting relevant datasets, documenting tables and columns, defining business instructions, adding SQL
+examples, and evaluating response quality.
+- Experience developing reusable analytical solutions, including separating common analytical logic from study-specific settings and evaluating whether
+templates work correctly across different datasets.
+General Intern Information – Date/Location/Schedule
+Internships will take place over 10 weeks from June – August 2027. This role will be based in Princeton, NJ and operate on a required hybrid schedule – 3 days
+in the office and 2 days remote per week. This role is not eligible for work visa sponsorship at the time of the application or in the future.
+What’s next?
+Help us learn about you by submitting a complete and thoughtful application, which includes your resume. Your application and resume are a way for us to
+initially get to know you, so it’s important to complete all relevant questions to ensure we have as much information about you as possible.
+Every application matters to us, and we’ll carefully review each submission as quickly as possible to see if your qualifications align with the role. While
+we’re unable to provide individual updates, rest assured that we’re working diligently to move through the process efficiently.
+If you move forward in the process, you’ll receive an email invitation to connect with us and dive deeper into this exciting opportunity. The final stage will
+bring selected candidates meeting directly with our hiring teams, where yo

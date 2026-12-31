@@ -1,0 +1,33 @@
+Who We Are: Neurocrine Biosciences is a leading biopharmaceutical company with a simple purpose: to relieve suffering for people with great needs. We are
+dedicated to discovering, developing and commercializing life-changing treatments for patients with under-addressed neurological, psychiatric, endocrine and
+immunological disorders. The company's diverse portfolio includes FDA-approved treatments for tardive dyskinesia, chorea associated with Huntington's disease,
+classic congenital adrenal hyperplasia, hyperphagia in Prader-Willi syndrome, endometriosis* and uterine fibroids*, as well as a robust pipeline including
+multiple compounds in mid- to late-phase clinical development across our core therapeutic areas. For more than three decades, we have applied our unique insight
+into neuroscience and the interconnections between brain and body systems to treat complex conditions. We relentlessly pursue medicines to ease the burden of
+debilitating diseases and disorders, because you deserve brave science. For more information, visit neurocrine.com, and follow the company on LinkedIn, X,
+Facebook and YouTube. (*in collaboration with AbbVie) About the Role: Neurocrine Biosciences, Inc. (NASDAQ: NBIX) is offering the opportunity to gain hands-on
+data engineering, automation, and analytics experience in the world of biopharma. Our intern program offers exposure to clinical study operations, biometrics
+programming workflows, and AI-enabled automation. _ Your Contributions (include, but are not limited to): Supporting a range of activities, including
+operational reporting for clinical studies, data engineering and automation projects for biometrics, and AI-enabled workflow development Designing and building
+data pipelines that integrate clinical data from various vendors and clinical systems Developing Python and SQL scripts that automate manual data processing,
+statistical programming, and data review tasks Building and deploying AI workflows that automate routine documentation, data review, and reporting tasks
+Delivering solutions that give clinical study teams clear, timely visibility into study progress and data status Interacting with IT, clinical data management,
+statistical programming, biostatistics, and clinical operations teams Collaborating with a mentor team of cross-functional team members as well as the other
+interns in the class Completing a special project and presenting the recommendations to senior management upon completion Requirements: Enrolled in an
+undergraduate degree with an interest in biopharma (or graduated with a undergraduate degree between December 2026 and June 2027) Pursuing a degree in computer
+science, software engineering, data science, or a related engineering/technical field Biopharma or life sciences exposure is an asset but not required
+Proficiency in Python or another programming language, and familiarity with SQL and relational databases Exposure to Git, CI/CD, and AWS or other cloud
+platforms is a plus Interest in applying AI and large language models to real-world workflows Curious, self-driven, and entrepreneurial, with the initiative to
+take a project from idea to working solution Interest in clinical trials and drug development Good verbal and written communication skills Ability to think
+creatively and be a team player Flexibility and willingness to work on multiple projects simultaneously Interest in attending various program events, including
+social gatherings, career development workshops, and more Ability to commit to a 10-week, full-time summer program (40 hours/week) Can commit to working onsite
+in San Diego Able to work during one of the following cohorts: June 7th to August 13th or June 21st to August 27th Neurocrine Biosciences is an
+EEO/Disability/Vets employer. We are committed to building a workplace of belonging, respect, and empowerment, and we recognize there are a variety of ways to
+meet our requirements. We are looking for the best candidate for the job and encourage you to apply even if your experience or qualifications don’t line up to
+exactly what we have outlined in the job description. _ The hourly rate we reasonably expect to pay is $21.00-$28.12. Individual pay decisions depend on various
+factors, such as primary work location, complexity and responsibility of role, job duties/requirements, and relevant experience and skills. We are a top place
+to work. Neurocrine Biosciences was named one of the FORTUNE Best Workplaces in Biopharma™ 2026. We were also named a Great Place to Work® Certified company. ©
+2026 © 2025 Fortune Media IP Limited. All rights reserved. Used under license. OUR VALUES: PASSION: We are driven and love what we do. We are committed to our
+goals and to making a difference. INTEGRITY: We do the right thing for patients and our community. We take accountability. We speak up. COLLABORATION: We trust
+one another. We are inclusive. We are respectful. We are transparent. Together we succeed. INNOVATION: We seek and create optimal solutions. TENACITY: We do not
+quit. We adapt. We accomplish what others cannot. Come join our team during this exciting time of growth and opportunities!

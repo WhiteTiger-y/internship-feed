@@ -1,0 +1,45 @@
+Job Description The Connected Experience and Agentic Systems Research organization is seeking a motivated graduate student for a summer internship focused on
+advanced controls, vehicle dynamics, estimation, and emerging embodied-intelligence applications. The role is intentionally interdisciplinary and may include
+model predictive control, model-based estimation, system modeling, simulation, and the use of AI to improve vehicle behavior and customer experience. The intern
+will work with researchers and engineers to develop prototypes, analyze vehicle and user data, and evaluate methods that improve vehicle behavior, comfort,
+safety, personalization, and the overall ownership experience. Applicants with strong advanced-controls backgrounds are encouraged to apply, even if their
+experience with AI is limited. Key responsibilities Develop and evaluate advanced-control concepts for vehicle dynamics, including model predictive control,
+feedback control, optimization, and motion or ride-comfort applications. Develop and assess model-based estimation methods using vehicle models, sensor data,
+and system identification techniques. Build and validate vehicle-dynamics models, simulations, data-processing workflows, and evaluation frameworks. Explore how
+embodied intelligence and AI methods can complement controls and estimation for customer-experience applications such as personalized vehicle behavior, context-
+aware interaction, intelligent assistance, and adaptive experiences. Analyze vehicle, sensor, simulation, or human-interaction data to assess system performance
+and customer impact. Implement prototypes and experiments using appropriate machine-learning, controls, modeling, or software techniques. Analyze results,
+identify limitations, and recommend improvements through clearly defined metrics and experiments. Collaborate with cross-functional researchers and engineers in
+a fast-paced, team-oriented environment. Document technical work and communicate findings through demonstrations, presentations, and written reports. Required
+qualifications Currently enrolled in a graduate program leading to a master’s or doctoral degree in controls, electrical engineering, mechanical engineering,
+robotics, computer science, artificial intelligence, or a related field. Experience programming in Python, MATLAB, C++, or a comparable technical language.
+Experience with artificial intelligence or machine learning through coursework, research, or projects, including topics such as supervised learning, deep
+learning, reinforcement learning, or intelligent-agent methods. Academic or project experience with advanced controls, such as model predictive control, optimal
+control, feedback control, system identification, or control-oriented modeling. Academic or project experience with model-based estimation, state estimation,
+observers, Kalman filtering, sensor fusion, or related methods. Ability to work independently, learn quickly, and collaborate effectively with technical team
+members. Strong analytical, problem-solving, written, and verbal communication skills. Preferred qualifications Experience with MATLAB/Simulink, Python
+scientific-computing tools, or vehicle-dynamics simulation environments. Exposure to vehicle dynamics, vehicle controls, robotics, autonomous systems, digital
+twins, or physics-based simulation. Familiarity with reinforcement learning, including policy learning, value-based methods, model-based reinforcement learning,
+or reinforcement-learning simulation environments; experience with machine learning, PyTorch, TensorFlow, JAX, ROS, or intelligent-agent methods is also
+valuable. Interest in human-centered systems, multimodal interaction, intelligent assistance, or customer-experience design. Experience designing experiments
+and presenting technical results through visualizations or live demonstrations. Expected internship outcomes By the end of the internship, the candidate is
+expected to have: Delivered a working prototype, analysis, or evaluation framework addressing an embodied-AI opportunity in vehicle dynamics or customer
+experience. Demonstrated the approach using relevant simulation, data, or vehicle-related scenarios. Established metrics and documented findings, limitations,
+and recommended next steps. Shared results with technical and cross-functional stakeholders. GM does not provide immigration-related sponsorship for this role.
+Do not apply for this role if you will need GM immigration sponsorship now or in the future. This includes direct company sponsorship, entry of GM as the
+immigration employer of record on a government form, and any work authorization requiring a written submission or other immigration support from the company
+(e.g., H1-B, OPT, STEM OPT, CPT, TN, J-1, etc.) The position is subject to export control restrictions and requires the successful candidate to be a U.S. Person
+(U.S. citizen, U.S. permanent resident, asylee or refugee). Work Arrangement: Hybrid. This role is categorized as hybrid. This means the successful candidate is
+expected to report to Warren, MI three times per week, at minimum About GM Our vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we
+embrace the responsibility to lead the change that will make our world better, safer and more equitable for all. Why Join Us We believe we all must make a
+choice every day – individually and collectively – to drive meaningful change through our words, our deeds and our culture. Every day, we want every employee to
+feel they belong to one General Motors team. Benefits Overview From day one, we're looking out for your well-being–at work and at home–so you can focus on
+realizing your ambitions. Learn how GM supports a rewarding career that rewards you personally by visiting Total Rewards resources. Non-Discrimination and Equal
+Employment Opportunities (U.S.) General Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely
+fosters inclusion and belonging. We strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop
+better products for our customers. All employment decisions are made on a non-discriminatory basis without regard to sex, race, color, national origin,
+citizenship status, religion, age, disability, pregnancy or maternity status, sexual orientation, gender identity, status as a veteran or protected veteran, or
+any other similarly protected status in accordance with federal, state and local laws. We encourage interested candidates to review the key responsibilities and
+qualifications for each role and apply for any positions that match their skills and capabilities. Applicants in the recruitment process may be required, where
+applicable, to successfully complete a role-related assessment(s) and/or a pre-employment screening prior to beginning employment. To learn more, visit How we
+Hire. Accommodations General Motors offers opportuniti

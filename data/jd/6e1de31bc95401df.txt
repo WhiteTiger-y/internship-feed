@@ -1,0 +1,62 @@
+Job Requirements
+Brooks Running hosts summer internships at our Seattle HQ offices to provide hands-on, meaningful work experience to further enhance your education and
+professional aptitude. Our interns gain exposure to real work, and projects while working side by side with Brooks employees and leadership. If chosen for this
+role, you will join a cohort of interns at Brooks and embark on a summer of learning, professional development, and exposure to the Brooks brand and culture.
+We evaluate applications throughout the recruiting season. Whether or not we are able to offer you an interview, you’ll hear from us shortly after you submit
+your application to confirm we’ve received it, later on in the season with a status update, and at the end of the season.
+Details:
+- Duration: 3 months
+- Dates: Start dates will align for both quarter and semester students. May/June - August/September 2027
+- Location: Seattle, HQ
+- Schedule: 40 hours / week
+This Opportunity:
+The mission of the Brooks Run Research Lab is to unlock the future of the run by transforming human movement and runner experience into innovations that help
+runners go faster, run longer and feel more alive.
+The Run Research Lab is seeking a full-time undergraduate intern to work at our Seattle HQ offices. As the Run Research Data Science Intern, you will gain
+hands-on experience in product research to help unlock the future of the run. You will support the integration, preparation, and analysis of human performance
+and runner behavior data, helping make data accessible for research and uncover insights that inform product creation. Working with Run Research Data Scientists
+and cross-functional partners, you will build your skills in data pipelines, analytics and modeling, visualizations, and research while learning how runner data
+can be translated into innovations that improve the runner experience.
+Your Impact:
+- Understand quantitative and qualitative human subject data pipelines and how they inform product creation and model a holistic view of the runner.
+- Receive mentorship from senior teammates to understand their roles and impact to the broader department and business.
+- Gain experience in product research analysis by gathering and synthesizing data to inform product decisions.
+- Write code to maintain our self-service pipelines for data sources used by the Run Research Team in Python and SQL and build data visualization tools.
+- Assist in the organization, cleaning, and optimization of data preparation at scale from a variety of data sources for further analysis.
+- Use your analytical modeling skills to conduct research that leads to optimized products and experiences for all who run.
+- Create and update relevant SOPs (Standard Operating Procedure) for designated projects or processes.
+- Meet with members of Enterprise Data & Analytics, Run Research, and other Footwear teams to understand their roles, areas of responsibility, and current
+projects.
+Project:
+As a part of your experience as an intern at Brooks, you will have the opportunity to complete a project under the support and supervision of your
+mentor/manager. Details of your project will be finalized once you arrive at Brooks based on your interests, and the needs of the business. You will present
+your work and findings to leadership at Brooks, to hone-in-on your research, analysis, and recommendations, and to refine your presentations skills.
+A high-level project outline for this internship opportunity is as follows:
+Use our runner data platform to research human performance and runner behaviors. The goal is to identify insights that can be used to inform the fit, feel,
+ride, or performance of our product or provide an optimized product/experience for the runner. This will include analyzing both quantitative and qualitative
+data. The methods and results of the research will be shared in a final presentation to the Run Research Team and others.
+Work Experience
+- Currently pursuing an undergraduate degree in Computer Science, Data Science, or a related Engineering field
+- Individuals entering Junior/Senior year of their program are encouraged to apply
+- Willing to commit to the intern position for three months onsite in Seattle, WA
+- Willingness to learn and gain hands-on experience
+- Able to commit up to 40 hours a week to be physically present at HQ
+- Strong verbal and written communication skills, demonstrating effective listening through concise, clear verbal and written communication
+- Experience with Microsoft Office, including Word, Excel, and PowerPoint
+- Well-developed data management and analytical modeling skills with an aptitude for working with quantitative and qualitative human subject data
+- Hands-on experience with writing code (Python, SQL, etc.) and creating data visualizations (matplotlib, Plotly, Streamlit, Tableau, Power BI)
+- Knowledge of anatomy, physiology, running biomechanics, running performance, and injury prevention is ideal
+- Strong organizational skills
+- Detail-oriented with an emphasis on quality work products
+- Must be able to collaborate in a team-oriented environment
+- Embrace Brooks values!
+Benefits
+Paid Internship
+Week One Lump Sum Bonus to provide financial support before first paycheck
+Housing Stipend
+Travel Cost Coverage
+Medical/Dental/Vision Benefits
+60% Employee Discount
+Paid Holidays
+Compensation:
+Undergraduate Intern: $31/hour
