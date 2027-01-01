@@ -1,0 +1,53 @@
+Job Subcategory
+Intern (Technical-Engineering)
+Hire Type
+Intern
+Remote Eligible
+No
+Base Salary Range: $ - $
+Descriptions & Requirements
+Job Description and Requirements
+We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver
+industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of
+industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow.
+Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide,
+and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to
+bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and
+start shaping your future today!
+Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what’s possible,
+strive for excellence in the value we deliver, and build trust through how we work with one another. We’re creating a culture where people can thrive, bold
+ideas can grow, and together we can shape what’s next.
+What You’ll Be Doing:
+- Explore, prototype, and evaluate AI algorithms and AI-driven solutions for engineering use cases within the STG organization.
+- Work with modern AI infrastructure patterns (e.g., agentic workflows such as MCP and A2A, decision models such as Jev, knowledge graphs, and vector stores) to
+support experimentation and product-ready prototyping.
+- Prepare and analyze project data: checking quality, documenting assumptions, and following applicable data protection and security requirements.
+- Develop and test AI prototypes using appropriate programming tools and frameworks, validating results and iterating based on findings and feedback.
+- Collaborate with engineering and product partners to integrate promising AI capabilities into software, products, or workflows, and document experiments and
+code so others can reproduce and build on your work.
+What You’ll Need:
+- Currently pursuing a Master’s degree in Computer Science, Electrical Engineering, Data Science, or Artificial Intelligence/Machine Learning (or a closely
+related technical field).
+- Working knowledge of AI infrastructure, such as agentic workflows (MCP, A2A), decision models (Jev), knowledge graphs, and vector stores.
+- Foundational programming skills, including the ability to write, test, and debug code for data analysis and AI prototyping.
+- Understanding of AI/ML concepts through coursework, research, or hands-on projects, with an experimental mindset and comfort iterating on ideas.
+- Strong collaboration and communication skills: able to share learnings clearly, ask thoughtful questions, and work effectively with cross-functional partners.
+Key Program Facts:
+- Program Length: 3 months (Summer 2027)
+- Location: Morrisville, USA. Candidates living in proximity to Morrisville will be preferred.
+- Working Model: In Office (5 days per week)
+- Full-Time/Part-Time: Full-Time
+- Start Date: May 2027
+- Compensation: Salary range is between USD $41-$46 per hour
+Equal Opportunity Statement:
+Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age,
+color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other
+characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us.
+At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment
+without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability.
+In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health,
+wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related
+factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The
+base salary range for this role is across the U.S.
+Back to job list
+Apply

@@ -1,0 +1,69 @@
+Data Science Intern (Technology) - Summer 2027
+Program Dates: June 1 - August 6, 2027
+The base pay for this position is $35 per hour.
+This is a Boston-based opportunity with a 3 day in-office expectation (Tuesday - Thursday) with 2 days remote (Monday and Friday).
+Wayfair is not able to sponsor or take over sponsorship of an employment-based immigration benefit for this role, now or in the future. Candidates must be
+authorized to work in the United States on a full-time basis without current or future employer sponsorship.
+Who We Are
+Wayfair was selected as a Top 100 Internship program for 2026 by Yello & WayUp! This list showcases the employers who went above and beyond for their interns in
+the past year. We take pride in delivering a best in-class experience!
+Our 10-week summer internship program is designed to give you a feel for what it would be like to work at Wayfair as a full-time employee. You’ll be assigned
+real projects and contribute directly to your team’s goals and objectives.
+As a Data Science Intern within Wayfair’s collaborative Tech team, you will help lead the next frontier of e-commerce innovation. You will dive into massive
+clickstream, logistics, and behavioral datasets to solve critical business problems and build scalable analytics solutions using Python, SQL, and Google Cloud
+technologies, and AI tools like Cursor and Claude. By partnering directly with cross-functional leaders to engineer custom data visualizations and optimize
+customer targeting, your insights will directly influence executive strategy and power daily decisions across our global network.
+What You’ll Do
+- Design and build solutions to empower stakeholders across Wayfair to self-serve analytical needs.
+- Comprehend, extract, and massage information from multi-terabyte data sources including sales, clickstream, logistics, product, and customer databases to
+deliver business insights and recommendations.
+- Collaborate with leaders of functional areas (e.g., Product Management, Software Engineering, Product Design, Analytics) to identify the most impactful ways
+for data and analytics to drive decision making and accelerate profitable growth.
+- Become the subject matter expert for data, analytics, and testing within a business unit to ensure accurate and proper interpretation of core business metrics
+and consumer behavior.
+- Perform deep-dive analysis, including the application of advanced analytical techniques, to solve some of the more critical and complex business problems
+including website funnel progression, customer segmentation and targeting, and customer engagement and behavior.
+- Develop data visualizations via reports, dashboards, and analyses to distribute data insights in an easily digestible manner to over 10,000 global employees.
+What You’ll Need
+Basic Qualifications:
+- Currently pursuing a Bachelor's degree in Data Science, Computer Science/Engineering, Analytics, Mathematics, Statistics, or other quantitative discipline
+with the expectation that the degree will be obtained between December 2027 and May 2028
+- Minimum GPA of 3.0
+- Must be returning to the course of study following completion of the internship
+- Authorization to work in the United States on a full-time basis without the need for current or future employer sponsorship
+- Proficient knowledge of SQL (incl. Aggregate functions, joins, etc.), Python, or other structured programming language(s) (e.g., Java, C)
+Preferred Qualifications
+- Experience in an analytics, business intelligence, data science or engineering role performing quantitative analysis
+- Hands-on experience conducting quantitative analyses on large data sets; experience with Excel (pivot tables, vlookup, etc.) and Looker a plus.
+- Experience with cloud technologies and tools including VertexAI, GBQ and GCS
+- Analytical, creative, and innovative approach to solving problems
+- Strong written and verbal communication
+- Strong comfort level and appetite to use AI in daily workflow (Cursor and Claude a plus)
+- Ecommerce or retail analytics experience a strong plus
+Possible Team Placements
+Global Supplier Tech: Architect the high-throughput data engines, pricing algorithms, and virtual media systems that power millions of product listings across
+our global catalog. On a typical day, you will tackle massive data pipeline challenges to convert complex supplier inputs into clean, trustworthy product pages
+that give shoppers absolute purchasing confidence. Your code directly fuels our core catalog foundation, shaping how every single product is visualised, priced,
+and sold.
+Customer Technology: Shape the high-concurrency web and mobile platforms that guide millions of shoppers every day from initial home design inspiration to final
+checkout. On any given day, you will optimize personalized search models, refine high-volume payment microservices, or launch live storefront experiments that
+directly impact customer conversion. Your work sits on the front lines of our digital business, building the foundational web architecture that drives global
+revenue.
+Why You’ll Love Wayfair
+We’re committed to creating an experience that is meaningful, supportive, and designed to help you launch your career. During our 10-week summer internship
+program, you won’t just observe—you’ll take ownership of real projects, contribute to core business goals, and see your work directly impact the organization.
+You’ll also get a firsthand look at what it’s like to build your career here, with opportunities to:
+- Build Future-Ready Skills: Gain hands-on experience using modern technology platforms and approved AI tools, developing practical fluency for today’s tech
+landscape.
+- Receive Dedicated Mentorship: Get regular 1:1 guidance and feedback from your manager, alongside personalized support from a formal mentor.
+- Learn from Senior Leaders: Explore various career paths through open dialogues and Q&A sessions with Wayfair leadership.
+- Tackle Real Challenges: Participate in an intern-wide innovation project to build your strategic thinking and creative problem-solving skills in high-growth
+areas.
+- Grow Your Network: Connect with peers and colleagues through casual coffee chats, social gatherings, and professional development workshops.
+- Make an Impact: Give back to local communities through organized volunteer opportunities and join intern-led social events.
+- Experience Boston: Enjoy iconic city events with your cohort, including a Red Sox game and a Boston Harbor cruise.
+- Enjoy Employee Perks: Take advantage of the Wayfair employee discount throughout your internship, as well as office amenities like our yoga studio, Peloton
+bikes, game rooms, free snacks and coffee.
+Purpose & Inclusion At Wayfair
+At Wayfair, we pride ourselves on fostering an environment where every individual experiences a fair and equitable employee journey. We are committed to
+developing targeted resources that raise awareness around inclusion and eliminate barriers, ensuring Wayfair provides a fair and

@@ -1,0 +1,53 @@
+Legend Biotech is a global biotechnology company dedicated to treating and, one day, curing life-threatening diseases. Headquartered in Bridgewater, New Jersey,
+we are advancing the next generation of cell therapy through a portfolio of innovative technologies, including autologous, allogeneic, and in vivo cell therapy
+approaches. Our research spans chimeric antigen receptor T-cell (CAR-T), T-cell receptor (TCR-T), natural killer (NK) cell-based therapies, and other emerging
+platforms designed to transform the treatment of serious diseases. From our global network of research and development sites, we are committed to discovering
+and developing safe, effective, and cutting-edge therapies for patients worldwide.
+Legend Biotech entered into a global collaboration agreement with Johnson & Johnson to jointly develop and commercialize CARVYKTI® (ciltacabtagene autoleucel;
+cilta-cel). Through this strategic partnership, we combine complementary expertise and capabilities to advance innovative immunotherapies for patients living
+with multiple myeloma.
+Legend Biotech is seeking a Translational Data Science Intern as part of the Early Drug Development team based in Somerset, NJ.
+Role Overview
+We are seeking a postgraduate intern with strong computational and biological training to drive data science and multi-omics analyses supporting translational
+and clinical research.
+The intern will work with complex datasets including bulk and single-cell transcriptomics, proteomics, immune profiling, cytokines, flow cytometry, and clinical
+biomarker data to identify biological mechanisms, candidate biomarkers, and determinants of therapeutic response and safety.
+This role provides an opportunity to take ownership of an analytical question from data integration and statistical analysis through biological interpretation
+and communication of findings.
+Key Responsibilities
+- Independently analyze complex clinical biomarker and multi-omics datasets using R, Python, and established bioinformatics frameworks.
+- Analyze bulk RNA-seq and/or scRNA-seq datasets using approaches such as differential expression, pathway enrichment, cell-state characterization, and
+longitudinal analysis.
+- Integrate multiple data modalities to identify biological patterns associated with pharmacodynamics, efficacy, safety, and patient heterogeneity.
+- Develop and test hypotheses linking molecular or cellular features to clinically relevant phenotypes.
+- Apply statistical and computational methods for biomarker discovery, including multivariable analysis, dimensionality reduction, clustering, feature
+selection, and predictive modeling where appropriate.
+- Build reproducible analysis pipelines and high-quality data visualizations.
+- Interpret computational findings in the context of immunology, disease biology, therapeutic mechanism of action, and clinical outcomes.
+- Collaborate with translational scientists, computational biologists, clinicians, and other cross-functional partners.
+- Present findings through scientific presentations and contribute analyses suitable for internal decisions, publications, or conference presentations.
+- Obtain public datasets.
+- Conducting analysis based on the data to support internal projects.
+Requirements
+- Exceptional post graduate student with extensive experience with omics data.
+- Computer science, data science background.
+- Experience with Biology is a plus.
+- Experience with single-cell RNA-seq and tools such as Seurat, Scanpy, or related frameworks.
+- Experience with pathway analysis, gene-set enrichment, cell-type/state annotation, or multimodal data integration.
+- Familiarity with clinical biomarker analyses and longitudinal datasets.
+- Knowledge of T-cell biology, immunology, oncology, CAR-T/cell therapy, or gene therapy.
+- Experience with Git, reproducible workflows, cloud/HPC environments, or machine-learning methods.
+- Evidence of scientific productivity through publications, presentations, computational projects, or open-source contributions.
+Please note: These benefits are offered exclusively to permanent full-time employees. Contractors are not eligible for benefits through Legend Biotech.
+Work Authorization & Employment Eligibility
+Applicants must be authorized to work in the United States. As part of our commitment to maintaining a lawful workforce and ensuring compliance with federal
+employment regulations, we participate in the E-Verify program. If you are selected for employment, you will be required to complete the Form I-9 process, and
+your employment eligibility will be verified through E-Verify in accordance with applicable federal law. We are committed to providing a fair, transparent, and
+welcoming hiring experience for all candidates.
+EEO Statement
+It is the policy of Legend Biotech to provide equal employment opportunities without regard to actual or perceived race, color, creed, religion, national
+origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, related medical conditions and lactation), gender identity or gender
+expression (including transgender status), sexual orientation, marital status, military service and veteran status, disability, genetic information, or any
+other protected characteristic under applicable federal, state or local laws or ordinances.
+Employment is at-will and may be terminated at any time with or without cause or notice by the employee or the company.For information related to our privacy
+notice, please review: Legend Biotech Privacy Notice.

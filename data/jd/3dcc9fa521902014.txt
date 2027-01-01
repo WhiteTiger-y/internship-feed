@@ -1,0 +1,29 @@
+Job title: AI Software Engineer Intern
+Company: Pulsewave Inc. · Employment type: Internship (unpaid) · Workplace: [Remote / Hybrid – Bay Area]
+About Pulsewave
+Pulsewave turns live music performance into data intelligence. We help the people behind live music, including venues, festivals, event organizers, artists,
+DJs, fitness studios and creators, understand how audiences respond to music in real time and use those insights to create better experiences. We're an early-
+stage startup building a new category, and our engineers ship real product from day one.
+The Role
+As an AI Software Engineer Intern, you'll help build the intelligence behind Pulsewave, turning the energy of live music into insights our customers can act on.
+You'll work closely with our CEO and engineering team, own features end to end, and use modern AI tools to move fast.
+What You'll Do
+- Build and improve features across the Pulsewave platform
+- Develop and evaluate AI models that turn live music moments into meaningful insights
+- Prototype machine learning, computer vision and audio analysis ideas, and take the best ones to production
+- Use AI coding agents and LLM tools to speed up development, testing and documentation
+- Build internal tools that help the team sell, ship and scale
+- Write clean, tested, well-documented code
+What We're Looking For
+- Currently pursuing or recently completed a degree in computer science, engineering, data science or a related field, or equivalent experience
+- Proficiency in Python and/or TypeScript/JavaScript
+- Experience building backend services or full-stack applications
+- Familiarity with machine learning, computer vision or audio/signal processing
+- Shipped projects you can show us (GitHub, demos or portfolio)
+- Bonus: experience with real-time systems, wearables, or LLM and agent tooling, or a passion for live music, events or fitness
+What You'll Gain
+- Direct mentorship and real ownership of production features
+- Hands-on experience at the intersection of AI, live music and audience engagement
+- A portfolio of shipped work at an early-stage startup
+Compensation
+This is an unpaid internship. High-performing interns may be considered for future compensation and/or equity opportunities as Pulsewave grows.

@@ -1,0 +1,40 @@
+2027 Summer Intern - Roche R&D Autonomous Lab Accelerator Department Summary Advances in AI, data, robotics, and laboratory automation are transforming drug
+discovery and development. The Roche R&D Autonomous Lab Accelerator brings together multiple disciplines across the organization to build closed-loop Lab-in-
+the-Loop capabilities that connect scientific intent, experimental execution, analysis, and high-quality data generation. By integrating advances in artificial
+intelligence, physical AI, robotics, and laboratory automation, we aim to enable scalable, intelligent, and increasingly autonomous laboratory operations. Our
+interdisciplinary efforts bridge computational innovation and physical experimentation to accelerate scientific discovery, enhance experimental efficiency and
+reproducibility, and establish the technological foundations for next-generation autonomous biological laboratories. This internship position is located in
+South San Francisco, on-site. The Opportunity Advances in robotics and physical AI are creating new opportunities to automate complex laboratory workflows and
+accelerate scientific discovery. Representative datasets and simulation environments are essential for evaluating these technologies and advancing their
+application to biological research. The Roche R&D Autonomous Lab Accelerator is seeking an intern to contribute to the development of benchmark datasets and
+simulation environments for autonomous laboratories. The candidate will collaborate with an interdisciplinary team of scientists and engineers to explore
+computational approaches for evaluating robotic capabilities in biological research settings. The intern will have opportunities to: Contribute to the
+collection, curation, and development of benchmark datasets for laboratory automation. Define representative tasks and evaluation criteria for robotic systems.
+Develop and extend simulation environments for laboratory workflows. Evaluate the performance and capabilities of robotic systems through computational
+experiments. This internship offers a unique opportunity to work at the intersection of robotics, physical AI, computational simulation, and biological
+research, contributing to the advancement of next-generation autonomous laboratories. Program Highlights Intensive 6 months, full-time (40 hours per week) paid
+internship. Program start dates are in May/June (Summer). A stipend, based on location, will be provided to help alleviate costs associated with the internship.
+Ownership of challenging and impactful business-critical projects. Work with some of the most talented people in the biotechnology industry. Who You Are
+Required Education: Must be pursuing a PhD (enrolled student). Required Majors: Computer Science, Robotics, Computational Biology, or a related field. Required
+Skills Strong background in robotics, computer science, computer vision, or computational simulation. Proficiency in Python programming and scientific
+computing. Experience with robotic simulation, robotic manipulation, or physics-based simulation environments. Experience in developing computational tools,
+processing datasets, or designing systematic evaluation workflows. Strong analytical and problem-solving skills. Preferred Knowledge, Skills, and Qualifications
+Excellent communication, collaboration, and interpersonal skills. Complements our culture and the standards that guide our daily behavior and decisions:
+Integrity, Courage, and Passion. Experience with robotic simulation platforms such as NVIDIA Isaac Sim and Isaac Lab. Experience with robotic manipulation
+benchmarks, Vision-Language-Action (VLA) models, or physical AI systems. Experience with video data collection, computer vision, or dataset annotation.
+Familiarity with 3D asset creation, OpenUSD, digital twins, or physics-based rendering. Familiarity with biological wet-lab workflows or laboratory automation
+is a plus. Relocation benefits are not available for this job posting. The expected salary range for this position based on the primary location of CA is
+$47.00-$52.00 per hour. Actual pay will be determined based on experience, qualifications, geographic location, and other job-related factors permitted by law.
+This position also qualifies for paid holiday time off benefits. Genentech is an equal opportunity employer. It is our policy and practice to employ, promote,
+and otherwise treat any and all employees and applicants on the basis of merit, qualifications, and competence. The company's policy prohibits unlawful
+discrimination, including but not limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities status, and consistent with
+all federal, state, or local laws. If you have a disability and need an accommodation in relation to the online application process, please contact us by
+completing this form Accommodations for Applicants. Who We Are Genentech, a member of the Roche group and founder of the biotechnology industry, is dedicated to
+pursuing groundbreaking science to discover and develop medicines for people with serious and life-threatening diseases. To solve the world's most complex
+health challenges, we ask bigger questions that challenge our industry and the boundaries of science to transform society. Our transformational discoveries
+include the first targeted antibody for cancer and the first medicine for primary progressive multiple sclerosis. The next step is yours. To apply today, click
+on the "Apply for this job" button. Genentech is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and
+all employees and applicants on the basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not
+limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local
+laws. If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations
+for Applicants.

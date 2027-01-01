@@ -1,0 +1,45 @@
+By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my
+application will be processed in line with Takeda’s Privacy Notice and Terms of Use. I further attest that all information I submit in my employment application
+is true to the best of my knowledge. Job Description Business Excellence (BE) (Strategy, Governance & Portfolio Management, Operational Excellence – Continuous
+Improvement, and Learning & Development) strengthens operational performance through Lean practices, structured problem solving, and continuous improvement
+across safety, quality, compliance, delivery, and cost. The intern will explore AI/Machine Learning (ML) use cases that turn operational data into practical
+insights and decision support in a regulated pharmaceutical manufacturing environment. Join Business Excellence to develop and evaluate AI/ML prototypes
+supporting operational excellence. Potential use cases include performance trending, downtime and product-loss analysis, and throughput improvement. Mentors
+will select projects based on business priorities and data readiness. Work uses approved data and tools, with expert oversight, human review, and no autonomous
+production changes. How You Will Contribute: Define AI use cases with Business Excellence, DDT (Data, Digital, and Technology), Engineering mentors and other
+process owners, including how these cases enable identification of business-related issues, problem solving, , intended use, scope, and success measures. Clean
+and contextualize operational data; assess quality and explore trends, losses, and improvement opportunities. Build reproducible AI/ML prototypes in Python or
+R, with appropriate feature preparation and validation to avoid data leakage. Compare models with meaningful baselines; assess explainability and limitations,
+distinguishing model performance from operational benefits requiring validation. Collaborate with operational, technical, and quality experts; follow data-
+access, confidentiality, AI governance, and compliance requirements. Connect findings to Lean problem solving; present recommendations and document data
+provenance, code, assumptions, evaluation results, and handover materials. Internship Development Opportunities: Mentorship and hands-on AI use-case experience
+from problem definition through prototype evaluation. Exposure to pharmaceutical operations, Lean problem solving, performance management, and responsible AI.
+Build analytical, collaboration, and communication skills through real projects, presentations, and cross-functional engagement. Job Requirements: This position
+will be full-time and require 5 days in the office per week. Primary location is in Libertyville, IL, but time will be split between Libertyville and Round
+Lake, IL offices as needed. Pursuing a Bachelor’s or Master’s degree in Data Science, Computer Science, Statistics, Applied Mathematics, Industrial Engineering,
+Operations Management, Engineering, or a related field, with relevant data science/ML coursework or experience. Practical AI/ML experience through coursework,
+research, internships, or projects; able to explain model selection, validation, and results. Proficiency in Python or R and relevant libraries. SQL, Excel, and
+visualization experience preferred (i.e. Databricks, Power BI). Strong statistics, analytical, problem-solving, and communication skills; able to connect
+analysis to business needs and document reproducible work. Interest in BE, operational excellence, and responsible AI. Lean/Six Sigma, process mapping, root-
+cause analysis, time-series, or operational data experience is a plus; Lean/Six Sigma certification not required. Internship Eligibility Must be authorized to
+work in the U.S. on a permanent basis without requiring sponsorship Must be currently enrolled in an accredited undergraduate or graduate degree program with an
+anticipated graduation date of December 2027 or later. The internship program is 10-12 weeks in duration with a start date of June 7, 2027. The intern must be
+able to commit to this time frame. Able to work full time 40 hours a week during internship dates Takeda does not provide a housing stipend or relocation
+support for the U.S Summer Internship Program Program Highlights: Hands-on experience with real projects and responsibilities Dedicated mentorship program
+pairing interns with experienced professionals Networking opportunities with industry professionals and fellow interns Internship events focused on professional
+and skills development Exposure to multiple business areas or departments within a Pharmaceutical Organization Takeda Compensation and Benefits Summary We
+understand compensation may be an important factor as you consider an internship opportunity. We are committed to equitable pay for all employees, and we strive
+to be more transparent with our pay practices. For Location: USA - IL - Round Lake Innovation Park U.S. Hourly Wage Range: $21.00 - $46.00 The estimated hourly
+range reflects an anticipated range for this position. The actual hourly wage offered will depend on the candidate’s school year/level to be entered following
+completion of internship. The actual hourly wage offered will be in accordance with state or local minimum wage requirements for the job location. U.S.
+internship benefits vary by location and may include: Paid sick time Civic Duty paid time off Participation at company volunteer events Participation at company
+sponsored special events Access to on-site fitness center (where available) Commuter Benefit: To offset your work-commute expenses, Takeda provides U.S.
+employees with a fixed monthly subsidy to be used for either public transportation (transit) or parking. EEO Statement Takeda is proud in its commitment to
+creating a diverse workforce and providing equal employment opportunities to all employees and applicants for employment without regard to race, color,
+religion, sex, sexual orientation, gender identity, gender expression, parental status, national origin, age, disability, citizenship status, genetic
+information or characteristics, marital status, status as a Vietnam era veteran, special disabled veteran, or other protected veteran in accordance with
+applicable federal, state and local laws, and any other characteristic protected by law. Locations USA - IL - Round Lake Innovation Park Worker Type Employee
+Worker Sub-Type Paid Intern (Fixed Term) (Trainee) Time Type Full time Job Exempt No Takeda is an industry-leading, global pharmaceutical company with an
+unwavering dedication to putting patients at the center of everything we do. We live our values of Takeda-ism – Integrity, Fairness, Honesty, and Perseverance –
+and are united by our mission to strive towards Better Health and a Brighter Future for people worldwide through leading innovation in medicine. Here, everyone
+matters and you will be a vital contributor to our inspiring, bold mission. A

@@ -1,0 +1,49 @@
+About Code Metal
+Code Metal is the leader in automated software engineering you can trust. As AI writes more of the world's code, the bottleneck in software has shifted from
+writing code to verifying it works, and AI cannot verify its own work with certainty. Code Metal takes a fundamentally different approach: constrain AI to what
+it does reliably, verify every step independently of the model using formal methods, and keep engineers in the loop on the decisions that matter. The result
+isn't code that probably works — it's code that is provably correct, with auditable proof. Customers including the U.S. Air Force, L3Harris, RTX, and Toshiba
+use Code Metal to modernize legacy code, optimize performance on real hardware, and move prototypes to production, fast. Founded in 2023 with offices in Boston
+and San Francisco, Code Metal is funded by Accel, Salesforce Ventures, B Capital, Smith Point Capital, J2 Ventures, Shield Capital, Overmatch, RTX, and others.
+Learn more at codemetal.ai.
+What We’re Looking For
+- Currently pursuing a Master’s or PhD in Computer Science, Computer Engineering, or a related field, or an exceptional undergraduate student with relevant
+research experience.
+- Strong programming skills and familiarity with at least one language such as Python, C++, or Rust.
+- Solid understanding of fundamental computer science concepts, including algorithms, data structures, and programming languages.
+- Interest in one or more of the following areas:
+- Formal verification and automated theorem proving
+- Static analysis and abstract interpretation
+- SMT/SAT solving and symbolic execution
+- Programming language semantics and type systems
+- Neuro-symbolic AI and LLM-assisted automated reasoning
+- Strong analytical and problem-solving skills.
+- Ability to work independently, explore research ideas, and collaborate effectively with a technical team.
+- Curiosity, creativity, and enthusiasm for tackling challenging research problems.
+Nice to Have
+- Previous research experience in formal methods, programming languages, automated reasoning, or related areas.
+- Experience with verification tools and frameworks such as Z3, CVC5, Lean, Rocq (Coq), Dafny, or similar systems.
+- Familiarity with compiler infrastructure, intermediate representations, or program analysis frameworks such as LLVM.
+- Experience with abstract interpretation, symbolic execution, or deductive verification.
+- Interest or experience in using LLMs for program synthesis, verification, proof generation, or automated reasoning.
+- Experience contributing to research publications or open-source projects.
+What You’ll Gain
+- Cutting-Edge Research: Work on challenging problems at the intersection of formal methods and AI, exploring new approaches to trustworthy software generation
+and verification.
+- Real-World Impact: See how research ideas translate into practical tools used to improve the reliability of software in safety-critical and high-assurance
+applications.
+- Mentorship: Collaborate closely with experienced researchers and engineers with expertise in formal verification, programming languages, and AI.
+- Research Opportunities: Contribute to research prototypes, open-source tools, and potentially publications at leading conferences in formal methods,
+programming languages, and software engineering.
+- Technical Growth: Gain hands-on experience with advanced verification techniques, automated reasoning tools, and modern AI-assisted software development.
+Benefits
+- Pay depends on experience, but we strive to be at the upper end of the salary range
+- Health care plan with 100% premium coverage, including medical, dental, and vision
+- 401k with 5% matching
+- Paid Time Off (uncapped vacation, plus sick and public holidays)
+- Flexible hybrid or remote work arrangement
+- Relocation assistance for qualifying employees
+Wage Transparency - The salary range for this role is not a guarantee of compensation or salary, as the final offer amount may vary based on factors including,
+but not limited to, individual proficiency, skills, experience, and location.
+We are an equal opportunity employer. US Citizenship may be required for certain project assignments involving security clearance.
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.

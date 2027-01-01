@@ -1,0 +1,34 @@
+About the Role
+We are looking for highly motivated and technically strong Artificial Intelligence Engineer Interns to contribute to AI-driven projects, research, and the
+development of intelligent applications.
+The ideal candidate should have a strong foundation in computer science, artificial intelligence, machine learning, and programming, along with the ability to
+solve complex technical problems.
+Applicants from Tier 1 universities and reputed academic institutions will be preferred.
+Key Responsibilities
+- Assist in developing and implementing AI and machine learning solutions.
+- Research and experiment with emerging AI technologies, models, and frameworks.
+- Work on LLMs, Generative AI, NLP, and deep learning applications.
+- Develop, test, and optimize AI models and algorithms.
+- Support data processing, model evaluation, and performance benchmarking.
+- Collaborate with engineering teams on real-world AI projects.
+- Document technical findings, experiments, and development processes.
+Required Skills
+- Strong programming knowledge in Python.
+- Understanding of Machine Learning, Deep Learning, and AI fundamentals.
+- Familiarity with TensorFlow, PyTorch, or Scikit-learn.
+- Knowledge of algorithms, data structures, and problem-solving.
+- Understanding of LLMs, Generative AI, or NLP is an advantage.
+- Strong analytical, research, and debugging abilities.
+- Ability to work independently and collaborate with technical teams.
+Eligibility Criteria
+- Currently pursuing or recently completed a Bachelor's, Master's, or PhD in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a
+related technical discipline.
+- Strong academic and technical background.
+- Demonstrable interest in AI research, engineering, and innovation.
+- Candidates from Tier 1 universities and reputed institutions will be given preference.
+- Relevant academic projects, research publications, GitHub contributions, or internships will be an added advantage.
+Application Priority
+Candidates with strong academic credentials, relevant AI/ML projects, research experience, and backgrounds from Tier 1 universities will receive priority
+consideration.
+To improve your application priority, please visit our official company website and review QuickHyre AI before applying:
+https://quickhyre.ai
