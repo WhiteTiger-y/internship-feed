@@ -1,0 +1,56 @@
+Can a single compact vision backbone power every hand-based input in augmented reality(AR)? At Reality Labs, you will pioneer state-of-the-art perception
+architectures that consolidate disparate feature extractors—spanning 3D hand pose estimation, subtle micro-gesture detection, hand-based input tasks (e.g.,
+gestures, and typing or touch on surfaces)—into a single, highly efficient vision backbone. Your research will empower multi-modal input systems to scale
+seamlessly so new input tasks can be added with lightweight task heads on a shared backbone.You will design, build, and evaluate cutting-edge research
+prototypes to tackle a fundamental question: what is the most powerful way for a compact, real-time vision model to fuse multiple camera views? You will
+rigorously benchmark trade-offs across compute budgets, validate hand pose estimation alongside complex input tasks, and explore how compact, task-specific
+heads can leverage shared feature representations. Your primary deliverable will be high-impact research prototypes backed by empirical evidence from controlled
+ablations showing where joint multi-view processing helps, and what it costs.Depending on project trajectory, your research may expand into temporal dynamics
+across streaming video frames, multi-rate modeling of fast gestures versus slow pose drift, or dynamic runtime compute allocation on mobile edge processors.We
+encourage applications from PhD candidates with a proven track record in 3D computer vision, video understanding, self-supervised representation learning, or
+efficient deep learning inference. Prior specialized experience in hand tracking is welcomed but not strictly required.You will collaborate closely with leading
+researchers and engineers across computer vision, machine learning, custom sensor architecture, and human-computer interaction (HCI). Broad research themes
+across the organization include human/object tracking, neural 3D reconstruction and simulation, real-time sensor fusion, edge-optimized inference, and immersive
+AR/VR interaction design.Our internships are twelve (12) to twenty-four (24) weeks long, with start dates throughout the year.
+Research Scientist Intern, Machine Perception for Input and Interaction (PhD) Responsibilities:
+- Architect, implement, and benchmark innovative deep learning research prototypes for real-time machine perception.
+- Establish rigorous evaluation metrics, strong baseline models, and controlled empirical studies to measure performance, accuracy, and latency trade-offs.
+- Collaborate across interdisciplinary teams of researchers and engineers in vision, hardware, software, and interaction design to advance AR input
+capabilities.
+- Synthesize research insights, clearly communicate technical findings, and chart strategic next steps for model architecture development.
+- Publish original, impactful research in top-tier computer vision, machine learning, or HCI venues (e.g., CVPR, ICCV, ECCV, 3DV, NeurIPS, ICLR, SIGGRAPH).
+Minimum Qualifications:
+- Currently enrolled in or completing a PhD in Computer Science, Electrical Engineering, Applied Mathematics, Robotics, or a closely related technical field
+with intent to return to the degree program after completion of the internship
+- Demonstrated research expertise in one or more core areas: 3D computer vision, machine learning, representation learning, or video processing
+- Strong programming proficiency in Python or C++ within a modern ML research workflow
+- Hands-on experience developing and training deep learning models using PyTorch or TensorFlow
+- Experience designing controlled experiments and ablations (e.g., compute-matched baselines)
+- Must obtain work authorization in the country of employment at the time of hire and maintain ongoing work authorization during employment
+Preferred Qualifications:
+- Extensive experience designing, training, and benchmarking complex computer vision models in PyTorch
+- Strong record of academic impact, such as first-author publications at top peer-reviewed conferences (CVPR, NeurIPS, ICCV, ECCV, SIGGRAPH, CHI), patents, or
+prestigious research fellowships
+- Software engineering experience through internships, work experience, coding competitions, or open-source contributions
+- Experience working with multi-camera sensor streams, real-time sensor fusion, or temporal video architectures
+- Experience optimizing, quantizing, or deploying deep learning architectures onto low-power mobile SoCs for real-time edge execution
+- Experience with multi-view or 3D vision, such as multi-view geometry and correspondence, 3D hand or body pose, or 3D representations (e.g., neural fields,
+Gaussian splatting, meshes)
+About Meta:
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect.
+Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like
+augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help
+shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the
+rules of physics.
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin,
+sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual
+stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also
+consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in
+certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with
+applications for employment.
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or
+accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+$7,650/month to $12,667/month + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly
+rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers
+benefits. Learn more about benefits at Meta.

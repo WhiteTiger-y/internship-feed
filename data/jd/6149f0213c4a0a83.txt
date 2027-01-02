@@ -1,0 +1,61 @@
+Join Our Biomedical Engineering Research Team at Z-Score Health!
+Location: Atlanta, Georgia (In-Person, Once Weekly)
+About Z-Score Health:
+Z-Score Health is a health technology and research organization focused on advancing the intersection of biomedical engineering, artificial intelligence,
+computational medicine, and predictive health analytics. Our Biomedical Engineering Research Internship is a selective, technically rigorous program designed to
+identify and develop high-potential individuals interested in addressing complex challenges at the frontier of biomedical science and engineering. Through
+weekly in-person technical sessions, independent research, and interdisciplinary engineering projects, participants will develop the scientific, mathematical,
+and computational foundations necessary to contribute to the next generation of healthcare technologies, diagnostic systems, and precision medicine.
+We Are Looking For:
+Intellectually curious, analytically driven, and ambitious individuals passionate about advancing human health through scientific research, engineering, and
+emerging technologies. We particularly encourage applications from undergraduate and graduate students pursuing degrees in biomedical engineering, biological
+sciences, mechanical engineering, electrical engineering, computer science, applied mathematics, neuroscience, and related scientific disciplines. We invite you
+to apply if your academic background or research interests align with any of the following areas:
+• Biomedical Engineering and Computational Medicine
+• Artificial Intelligence and Machine Learning in Healthcare
+• Medical Imaging and Computational Diagnostics
+• Neural Engineering and Brain-Computer Interfaces
+• Biomechanics and Human Movement Science
+• Cardiovascular Engineering and Hemodynamics
+• Biomedical Signal Processing and Physiological Modeling
+• Wearable Technologies and Biosensor Engineering
+• Medical Device Design and Instrumentation
+• Computational Neuroscience and Neurotechnology
+• Biomaterials and Regenerative Medicine
+• Digital Twins and Multiscale Physiological Modeling
+• Precision Medicine and Predictive Health Analytics
+• Biostatistics and Clinical Data Science
+• Rehabilitation Engineering and Assistive Technologies
+• Healthcare Robotics and Intelligent Medical Systems
+Key Qualifications:
+• Relevant academic, research, or independent project experience in a scientific, engineering, or quantitative discipline
+• Foundational understanding of mathematics, physics, biology, physiology, or engineering principles
+• Familiarity with Python, MATLAB, R, C++, or other scientific computing environments is encouraged
+• Experience with computational modeling, statistical analysis, signal processing, or engineering simulation is advantageous
+• Strong analytical reasoning and the ability to approach complex, interdisciplinary scientific problems independently
+• Interest in reading, interpreting, and critically evaluating contemporary biomedical research publications
+• Ability to communicate complex scientific and technical concepts across multiple disciplines
+• Commitment to attending weekly in-person research sessions in Atlanta, Georgia, and completing independent research assignments between sessions
+• Demonstrated intellectual curiosity, scientific initiative, and capacity for accelerated learning
+What We Offer:
+• A selective, research-oriented internship focused on rigorous technical development at the frontier of biomedical engineering
+• Weekly in-person scientific seminars, technical workshops, and interdisciplinary research discussions
+• Hands-on experience with computational modeling, physiological simulation, medical data analysis, and healthcare technology development
+• Opportunities to reproduce published computational research, evaluate scientific findings, and investigate emerging biomedical engineering challenges
+• Exposure to advanced research in medical artificial intelligence, personalized diagnostics, digital physiology, and intelligent healthcare systems
+• Structured opportunities to strengthen mathematical reasoning, experimental design, scientific computing, and quantitative research skills
+• Technical mentorship, collaborative research, peer review, and individualized performance feedback
+• Opportunities to develop a substantive research portfolio through computational projects, scientific literature reviews, technical reports, and engineering
+presentations
+• Potential eligibility for bachelor’s or master’s degree academic credit, experiential learning requirements, or internship obligations, subject to prior
+approval and applicable requirements of the participant’s academic institution
+• A collaborative, intellectually demanding environment that recognizes scientific originality, technical ability, research initiative, and demonstrated
+potential
+How to Apply:
+Submit your resume along with a brief cover letter highlighting your academic background, scientific interests, and motivation for pursuing advanced biomedical
+engineering research. Applicants are encouraged to include relevant research publications, academic projects, engineering design portfolios, GitHub
+repositories, laboratory experience, scientific presentations, or independently conducted research. We are particularly interested in applicants who demonstrate
+an ability to investigate challenging scientific questions, integrate knowledge across disciplines, and translate theoretical concepts into meaningful
+biomedical engineering solutions.
+Z-Score Health is an equal opportunity employer. We actively seek diversity and encourage individuals from all backgrounds to apply, fostering an inclusive
+environment where scientific curiosity, technical excellence, and individual potential can thrive.

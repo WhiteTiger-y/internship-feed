@@ -1,0 +1,42 @@
+Job Responsibilities & Requirements MiTek's Internship Program offers a paid, 12-week full-time experience that runs Monday, May 17th through Friday, August 6th
+designed for students nearing completion of their degree. Interns are paired with a Manager and Mentor to work on impactful projects and present final outcomes
+at the end of the program. The program includes networking opportunities, leadership exposure, and engagement in a hybrid work environment that fosters
+innovation and inclusivity. For internships that outside your current geographic location, we offer a $6,000 Intern Stipend to help cover your temporary housing
+and travel for the duration of the program. This internship will contribute directly to MiTek's Digital Thread strategy by establishing a scalable data
+foundation that connects operational, electrical, software, controls, and mechanical asset data into a unified digital representation of automation equipment.
+This opportunity is ideal for students pursuing degrees in: Data Science Computer Engineering Computer Science Applied Mathematics or Analytics Interns will
+gain hands-on experience working with Industrial IoT, Digital Twins, Edge Computing, Machine Learning, and Industry 4.0 technologies while helping shape the
+future of connected automation systems. This internship provides a unique opportunity to help build the foundation of MiTek's next-generation Digital Twin and
+Digital Thread ecosystem. Interns will work with real machine telemetry, connected equipment, cloud technologies, and advanced analytics while contributing
+directly to strategic initiatives that support predictive maintenance, operational excellence, and future AI capabilities across MiTek automation products.
+Responsibilities: Data Discovery & Mapping Inventory available telemetry signals from connected edge devices Document PLC tags, controls data, software
+telemetry, and machine-generated events Analyze available operational and performance datasets Create a telemetry data dictionary Map telemetry sources to
+Digital Twin asset structures Identify gaps and opportunities within the current telemetry framework Digital Twin Enhancement Identify additional live-state
+parameters that should be represented within the Digital Twin Support creation of machine and subsystem asset hierarchies Validate telemetry quality,
+consistency, and completeness Assist with development of descriptive Digital Twin models Help define relationships between operational data and digital assets
+Analytics & Machine Learning Exploration Analyze telemetry data to identify trends and operational insights Develop foundational KPIs for machine health and
+performance monitoring Evaluate potential machine learning use cases Investigate predictive maintenance opportunities Recommend telemetry signals most valuable
+for future AI initiatives Reporting & Visualization Create dashboards and reporting concepts for internal stakeholders Develop customer-facing insight
+recommendations Present findings using data visualization tools and reports Assist with executive-level communication of project outcomes Qualifications:
+Currently pursuing a bachelor’s degree in Computer Science/Engineering with Data Science/Analytics focus with an expected graduation of Fall 2027 or Spring
+2028. Cumulative grade point average of 3.0 or higher; ability to accept full-time offer Experience or coursework in C#, .NET, SQL, Python and Object-Oriented
+Design. Experience or familiarity with Digital Twin. Experience or familiarity with AI/Machine Learning concepts. Strong problem-solving skills with the ability
+to analyze and troubleshoot technical challenges. Passion for software development and eagerness to learn and contribute. Ability to work in a fast-paced,
+collaborative environment. Nice to have experience with Power BI or Tableau. MiTek Perks: Generous time off including Paid Time Off, 13 annual holidays, and
+volunteer time off Day One Medical/Rx, Dental and Vision Plans Family friendly benefits including Paid Caregiver Leave, Paid Parental Leave and Adoption
+Reimbursement Performance/Incentive bonuses Career advancement, training opportunities, Employee Resource Groups, and tuition reimbursement Retirement programs
+including Matching 401(k) Contributions and Profit Sharing Employer paid Short-Term Disability, Long-Term Disability and Life Insurance myFlexPay partner –
+allows you to track, manage and access your pay anytime MiTek is a platform innovator and enabler that exists to transform the building industry with better
+building solutions. In 1955, MiTek transformed residential construction with the invention of the Gang-Nail plate and a digital platform that provided an
+affordable and scalable way to manufacture wood trusses. Today, MiTek delivers software, services, engineered products, and automated solutions that enable the
+building industry to improve efficiencies by optimizing the balance between off-site and on-site. With nearly 5,600 team members worldwide, MiTek collaborates
+across the building industry to enable and accelerate transformational breakthroughs in design and construction to transform the way the industry designs,
+makes, and builds. As a Berkshire Hathaway (NYSE: BRK-A, NYSE: BRK-B) company since 2001, MiTek has a record of continuous growth and innovation. MiTek is an
+E-Verify and Drug and Tobacco-Free Workplace. We are an equal opportunity employer; and all qualified applicants will receive consideration for employment
+without regard to race, color, creed, religion, national origin, ethnicity, physical or mental disability, sex (including pregnancy, sexual orientation, gender
+identity or expression, or transgender status), age (40 and over), genetic information (including family medical history), veteran status, or any other
+protected characteristic. For accommodation to assist with completing this application, please contact Human Resources at +1 314-434-1200. www.mii.com BUILDING
+COMMUNITIES AND CAREERS TOGETHER WE’RE TURNING JOBS INTO HIGHER CALLINGS At MiTek, we’ve built a best-in-class competitive Total Rewards package that supports
+the employee on many levels including protection, formal education, financial wellness tools, a recognition platform and all above and beyond our generous
+healthcare, disability and retirement plans. If you’re looking for more than just a job, join MiTek a place where people come to learn, grow and forge deep
+lasting relationship with each other and the communities in which we thrive.

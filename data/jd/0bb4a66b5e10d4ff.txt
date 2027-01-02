@@ -1,0 +1,87 @@
+By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my
+application will be processed in line with Takeda’sPrivacy Notice and Terms of Use. I further attest that all information I submit in my employment application
+is true to the best of my knowledge.
+Job Description
+The Molecular AI team at Takeda integrates computational chemistry, agentic AI, and advanced machine learning—including diffusion models and flow matching—to
+advance small-molecule drug discovery. We develop and apply computational technologies to address complex scientific challenges and support data-driven
+decisions throughout the discovery process. Working closely with medicinal chemists, structural biologists, and other research teams, we aim to accelerate the
+discovery and optimization of novel therapeutics.
+We are seeking a motivated summer intern to help develop and apply AI/ML methods for small-molecule drug discovery. Under the guidance of Molecular AI
+scientists, the intern will contribute to a focused project involving molecular generation, property prediction, structure-based modeling, or agentic workflow
+automation. This role offers hands-on experience applying computational methods to pharmaceutical research in a collaborative, interdisciplinary environment.
+How You Will Contribute
+Curate and analyze chemical structures, protein–ligand complexes, and experimental assay data for computational modeling.
+Develop, test, and document reproducible Python workflows for molecular design, scoring, and compound prioritization.
+Support the training, fine-tuning, and evaluation of AI/ML models for molecular generation, property prediction, or biological activity prediction.
+Apply structure-based modeling tools to investigate protein–ligand interactions and evaluate proposed compounds.
+Explore AI agents and automated workflows that connect molecular design, filtering, and predictive modeling.
+Maintain well-documented code using version control and collaborative software development practices.
+Present findings, discuss model limitations, and collaborate with scientists to identify next steps.
+Internship Development Opportunities
+Gain hands-on experience applying AI/ML to real-world challenges in small-molecule drug discovery.
+Deepen your understanding of molecular representation learning, geometric deep learning, and generative modeling.
+Build practical skills in structure-based drug design, protein–ligand interaction analysis, and molecular optimization.
+Strengthen your scientific communication, reproducible research, and interdisciplinary collaboration skills.
+Job Requirements
+Available to work fully onsite in Cambridge, MA.
+Currently pursuing a bachelor’s or master’s degree in Computational Chemistry, Chemistry, Computer Science, Artificial Intelligence, Machine Learning,
+Bioinformatics, or a related field.
+Foundational knowledge of chemistry, including molecular structures, chemical properties, and molecular interactions.
+Proficiency in Python, with experience in scientific computing, data analysis, or computational research.
+Foundational understanding of machine learning, deep learning, or computational modeling.
+Ability to analyze scientific data, troubleshoot technical problems, and interpret computational results.
+Strong communication, problem-solving, and collaboration skills.
+Preferred Qualifications
+Experience with deep learning frameworks such as PyTorch or TensorFlow, including model training and evaluation.
+Familiarity with cheminformatics, molecular modeling, or visualization tools such as RDKit or PyMOL.
+Exposure to structure-based drug design, protein–ligand modeling, molecular property prediction, or generative molecular design.
+Familiarity with large language models, AI agents, tool-calling frameworks, or automated scientific workflows.
+Experience with Linux, Git, or cloud or high-performance computing environments.
+Internship Eligibility
+Must be authorized to work in the U.S. on a permanent basis without requiring sponsorship
+Must be currently enrolled in a degree program graduating December 2027 or later
+The internship program is 10-12 weeks depending on the two start dates (June 1st -August 20th OR June 14th-August 20th)The intern must be able to commit to one
+of these time frames
+Able to work full time 40 hours a week during internship dates
+Takeda does not provide a housing stipend or relocation support for the U.S Summer Internship Program
+Program Highlights
+Hands-on experience with real projects and responsibilities
+Dedicated mentorship program pairing interns with experienced professionals
+Networking opportunities with industry professionals and fellow interns
+Internship events focused on professional and skills development
+Exposure to multiple business areas or departments within a Pharmaceutical Organization
+Takeda Compensation And Benefits Summary
+We understand compensation may bean important factor as you consider an internship opportunity. We are committed to equitable pay for all employees, and we
+strive to be more transparent with our pay practices.
+For Location:
+Cambridge, MA
+U.S. Hourly Wage Range
+$21.00 - $46.00
+The estimated hourly range reflects an anticipated range for this position. The actual hourly wage offered will depend on the candidate’s school year/level to
+be entered following completion of internship.The actual hourly wage offered will be in accordance with state or local minimum wage requirements for the job
+location.
+U.S. internship benefits vary by location and may include:
+Paid sick time
+Civic Duty paid time off
+Participation at company volunteer events
+Participation at company sponsored special events
+Access to on-site fitness center (where available)
+Commuter Benefit: To offset your work-commute expenses, Takeda provides U.S. employees with a fixed monthly subsidy to be used for either public transportation
+(transit) or parking.
+EEO Statement
+Takeda is proud in its commitment to creating a diverse workforce and providing equal employment opportunities to all employees and applicants for employment
+without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, parental status, national origin, age, disability,
+citizenship status, genetic information or characteristics, marital status, status as a Vietnam era veteran, special disabled veteran, or other protected
+veteran in accordance with applicable federal, state and local laws, and any other characteristic protected by law.
+Locations
+Cambridge, MA
+Worker Type
+Employee
+Worker Sub-Type
+Paid Intern (Fixed Term) (Trainee)
+Time Type
+Full time
+Job Exempt
+No
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this
+law shall be subject to criminal penalties and civil liability.

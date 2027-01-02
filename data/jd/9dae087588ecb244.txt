@@ -1,0 +1,62 @@
+Our Internship Program
+Our Internship Program Our summer internship program lasts 10-12 weeks beginning in May/June and ending in August/September. We offer a fast-paced, flexible,
+fun environment where you will have the opportunity to work on meaningful projects and face new challenges every day.
+Our Company
+At Teradata, we believe that people thrive when empowered with better information. Teradata Autonomous Knowledge Platform activates enterprise intelligence by
+unifying data, knowledge and business context to achieve tangible outcomes. With Teradata, organizations can provide agents with full context for impact when it
+matters. Our solution lets businesses connect and scale on premises, in the cloud, or through a hybrid approach. Teradata delivers real business value with AI.
+What You'll Do
+In this role, you will build and improve backend services and data-processing capabilities that power observability, metering, and billing across Teradata
+products.
+- Develop backend services and product features that collect and process telemetry data from cloud and on-premises environments.
+- Implement data-processing components that aggregate usage metrics and support consumption reporting, showback, and billing workflows.
+- Build and enhance APIs and database integrations to enable reliable access to observability and usage data.
+- Write unit and integration tests to validate data accuracy, service behavior, and software reliability.
+- Investigate software defects and performance issues using logs, metrics, and debugging tools, and implement appropriate fixes.
+- Collaborate with engineers and product partners to refine requirements, review designs, and deliver end-to-end features.
+- Contribute to code reviews, technical documentation, and automated testing to improve code quality and maintainability.
+Who You'll Work With
+You will join Teradata's AI Observability engineering team, which develops product capabilities for telemetry, observability, usage metering, and billing across
+cloud and on-premises environments. You will report to an Engineering Manager and receive technical guidance and mentorship from experienced software engineers.
+You will collaborate with backend, platform, and infrastructure engineers, as well as product managers and partner teams, to deliver integrated product
+features. You will participate in design discussions, code reviews, and team planning throughout your internship.
+Required
+What Makes You a Qualified Candidate
+- Currently pursuing a Bachelor's or Master's degree in Computer Science, Computer Engineering, or a related technical field.
+- Familiarity with at least one programming language, such as Java, Python, Go, or C++.
+- Understanding of fundamental data structures, algorithms, and object-oriented programming.
+- Basic knowledge of relational databases and SQL.
+- Experience completing coursework, academic projects, or personal projects involving software development.
+Preferred
+- Familiarity with REST APIs, backend services, or distributed systems.
+- Exposure to Linux, Git, Docker, Kubernetes, or public cloud platforms.
+- Coursework or project experience involving data processing, monitoring, telemetry, or event-driven systems.
+- What You'll Bring
+- Intellectual curiosity and enthusiasm for understanding how large-scale software systems work.
+- An analytical approach to breaking down complex problems and evaluating potential solutions.
+- A willingness to take ownership of a defined project and follow it through implementation, testing, and delivery.
+- Openness to feedback and a commitment to improving through code reviews and technical mentorship.
+- The ability to communicate technical ideas clearly and collaborate effectively with teammates.
+- Initiative in exploring unfamiliar technologies, debugging challenging issues, and learning from experimentation.
+What You'll Gain
+- Hands-on product engineering experience: Develop and deliver a production-oriented software feature for observability, telemetry processing, metering, or
+consumption reporting.
+- Distributed systems knowledge: Learn how backend services and data pipelines collect, process, and aggregate telemetry across cloud and on-premises products.
+- Engineering mentorship: Receive guidance from experienced engineers through technical design discussions, code reviews, and regular project feedback.
+- End-to-end project ownership: Experience the software development lifecycle, from requirements and design through implementation, testing, and demonstration.
+- Modern development practices: Gain practical exposure to automated testing, debugging, source control, API design, and collaborative software development.
+- Technical communication experience: Document your work and present your project outcomes, design decisions, and lessons learned to the engineering team.
+Why We Think You'll Love Teradata
+We prioritize a people-first culture because we know our people are at the very heart of our success. We embrace a flexible work model because we trust our
+people to make decisions about how, when, and where they work. We focus on well-being because we care about our people and their ability to thrive both
+personally and professionally. We are committed to actively working to foster an inclusive environment that celebrates people for all of who they are.
+Why We Think You’ll Love Teradata
+We prioritize a people-first culture because we know our people are at the very heart of our success. We embrace a flexible work model because we trust our
+people to make decisions about how, when, and where they work. We focus on well-being because we care about our people and their ability to thrive both
+personally and professionally. We are an anti-racist company because our dedication to Diversity, Equity, and Inclusion is more than a statement. It is a deep
+commitment to doing the work to foster an equitable environment that celebrates people for all of who they are.
+Teradata invites all identities and backgrounds in the workplace. We work with deliberation and intent to ensure we are cultivating collaboration and
+inclusivity across our global organization. We are proud to be an equal opportunity and affirmative action employer. We do not discriminate based upon race,
+color, ancestry, religion, creed, sex (including pregnancy, childbirth, breastfeeding, or related conditions), national origin, sexual orientation, age,
+citizenship, marital status, disability, medical condition, genetic information, gender identity or expression, military and veteran status, or any other
+legally protected status.

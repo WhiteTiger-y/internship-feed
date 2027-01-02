@@ -1,0 +1,14 @@
+In this Data Science Intern role, you’ll support strategic analytics initiatives by taking data from raw and unstructured inputs to well-prepared datasets that
+can power both explanatory and predictive work. You’ll build practical experience through exploratory data analysis, data cleaning, and hands-on data
+preparation—spotting patterns, diagnosing issues, and translating findings into actionable insights.
+You’ll also contribute to feature engineering, turning domain-relevant variables into signals that improve model performance and interpretability. Your work
+will include developing and refining modeling approaches under mentorship, helping evaluate outcomes, iterate on assumptions, and present results clearly for
+stakeholders.
+The internship is structured around close guidance from experienced data scientists in a corporate environment, with opportunities to share what you learn
+through intern events and presentations.
+Key Focus Areas
+- Exploratory data analysis and statistical insight generation
+- Data preparation, quality checks, and dataset transformation
+- Feature engineering for modeling readiness and performance
+- Explanatory and predictive modeling with evaluation and iteration
+- Communicating results through presentations and team collaboration
